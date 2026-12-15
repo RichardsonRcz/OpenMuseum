@@ -22,3 +22,12 @@ Please share links only until permission to redistribute and adapt the assets is
 Use lowercase ASCII names with hyphens. Keep translated display names in the exhibition data.
 
 目录名使用小写英文字母、数字和连字符。多语言展示名称保存在展览数据中。
+
+## First pull request · 第一次提交
+
+1. Copy museums/the-met/water/exhibition.json into a new folder beside water. Use a unique lowercase slug. For another institution, also copy and edit museum.json.
+2. Keep the English and Simplified Chinese strings in that order. Write your own short viewing prompt. If you only speak one language, open an issue and ask for a translation partner.
+3. For this pilot use CC0 images only. Add an optimized WebP under public/art with a unique filename. Include the exact collection URL, creator, date and license. Document evidence in ASSET_LICENSES.md.
+4. Run `npm run build`. Check both languages and include a screenshot and rights link in your PR. Reviewers check provenance manually. A passing build only checks structure and file availability.
+
+复制 museums/the-met/water 下的展览配置到同级新目录。每组文字依次填写英文和简体中文。试运行期间仅接收 CC0 图片，请在 public/art 添加不重名的 WebP，补充来源和授权记录。运行构建并检查两种语言，提交截图和授权链接。暂时没有翻译也可以先发 Issue。

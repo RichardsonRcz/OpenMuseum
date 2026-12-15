@@ -1,0 +1,38 @@
+{
+  "title": [
+    "Face to Face",
+    "凝视之间"
+  ],
+  "items": [
+    {
+      "image": "436532.webp",
+      "title": [
+        "Self-Portrait with a Straw Hat",
+        "戴草帽的自画像"
+      ],
+      "text": [
+        "Compare the short strokes in the beard, the hat and the background. Notice how each changes direction.",
+        "比较胡须、草帽和背景中的短笔触，留意画笔方向的变化。"
+      ],
+      "creator": "Vincent van Gogh",
+      "date": "1887",
+      "source": "https://www.metmuseum.org/art/collection/search/436532",
+      "license": "CC0-1.0"
+    },
+    {
+      "image": "436121.webp",
+      "title": [
+        "A Woman beside Flowers",
+        "花瓶旁的女人"
+      ],
+      "text": [
+        "The bouquet fills the center. Follow her gaze beyond the edge of the painting.",
+        "花束占据画面中央。顺着她的视线，想象画框外的景象。"
+      ],
+      "creator": "Edgar Degas",
+      "date": "1865",
+      "source": "https://www.metmuseum.org/art/collection/search/436121",
+      "license": "CC0-1.0"
+    }
+  ]
+}

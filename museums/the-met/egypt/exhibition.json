@@ -1,0 +1,53 @@
+{
+  "title": [
+    "Colors of the Nile",
+    "尼罗河的颜色"
+  ],
+  "items": [
+    {
+      "image": "544227.webp",
+      "title": [
+        "William the Hippopotamus",
+        "河马威廉"
+      ],
+      "text": [
+        "Look for water plants drawn on the blue body. The animal carries its habitat with it.",
+        "在蓝色的身体上寻找水草。这只河马把自己的栖息地带在了身上。"
+      ],
+      "creator": "Ancient Egypt",
+      "date": "ca. 1961–1878 B.C.",
+      "source": "https://www.metmuseum.org/art/collection/search/544227",
+      "license": "CC0-1.0"
+    },
+    {
+      "image": "544232.webp",
+      "title": [
+        "A Princess’s Pectoral",
+        "公主的胸饰"
+      ],
+      "text": [
+        "Trace the gold outlines. How do the colored stones fit inside each cell?",
+        "沿着黄金的轮廓，看看工匠如何将彩色宝石嵌进细小的格子。"
+      ],
+      "creator": "Ancient Egypt",
+      "date": "ca. 1887–1878 B.C.",
+      "source": "https://www.metmuseum.org/art/collection/search/544232",
+      "license": "CC0-1.0"
+    },
+    {
+      "image": "544442.webp",
+      "title": [
+        "Sphinx of Hatshepsut",
+        "哈特谢普苏特的狮身人面像"
+      ],
+      "text": [
+        "Follow the edge of the headdress down to the shoulders, where the royal portrait meets a lion’s body.",
+        "沿头巾的边缘看到肩部，王者的面孔在这里与狮子的身体相接。"
+      ],
+      "creator": "Ancient Egypt",
+      "date": "ca. 1473–1458 BCE",
+      "source": "https://www.metmuseum.org/art/collection/search/544442",
+      "license": "CC0-1.0"
+    }
+  ]
+}

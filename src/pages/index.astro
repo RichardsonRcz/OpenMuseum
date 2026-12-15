@@ -1,0 +1,120 @@
+---
+import { existsSync } from "node:fs";
+const museums = import.meta.glob("../../museums/*/museum.json", {
+  eager: true,
+  import: "default",
+});
+const exhibitions = import.meta.glob("../../museums/*/*/exhibition.json", {
+  eager: true,
+  import: "default",
+});
+const catalog = Object.entries(exhibitions)
+  .map(([path, e]: [string, any]) => {
+    const [, , , museum, slug] = path.split("/");
+    const m: any = museums["../../museums/" + museum + "/museum.json"];
+    const pair = (x: any) =>
+      Array.isArray(x) &&
+      x.length === 2 &&
+      x.every((t) => typeof t === "string" && t.trim());
+    if (
+      !pair(m?.name) ||
+      !pair(m.city) ||
+      !pair(e.title) ||
+      !e.items?.length ||
+      !/^[a-z0-9-]+\/[a-z0-9-]+$/.test(museum + "/" + slug)
+    )
+      throw Error(path);
+    for (const a of e.items)
+      if (
+        !pair(a.title) ||
+        !pair(a.text) ||
+        !a.creator ||
+        !a.date ||
+        !/^https:\/\//.test(a.source) ||
+        a.license !== "CC0-1.0" ||
+        !/^[a-zA-Z0-9_-]+\.webp$/.test(a.image) ||
+        !existsSync("public/art/" + a.image)
+      )
+        throw Error("Invalid object in " + path);
+    return { ...e, m, id: museum + "/" + slug };
+  })
+  .sort((a, b) => b.id.localeCompare(a.id));
+---
+
+<!doctype html>
+<html lang="en">
+  <head
+    ><meta charset="UTF-8" /><meta
+      name="viewport"
+      content="width=device-width,initial-scale=1"
+    /><title>OpenMuseum · 开放博物馆</title><link
+      rel="icon"
+      href={import.meta.env.BASE_URL + "mark.svg"}
+    /></head
+  >
+  <body data-catalog={JSON.stringify(catalog)}>
+    <header>
+      <a class="brand" href="#"
+        ><img src={import.meta.env.BASE_URL + "mark.svg"} alt="" />OpenMuseum</a
+      ><a href="#explore" id="explore"></a><a
+        target="_blank"
+        rel="noopener"
+        href="https://github.com/RichardsonRcz/OpenMuseum"
+        id="git"></a><button id="lang"></button>
+    </header>
+    <main>
+      <section id="hero">
+        <div class="text">
+          <div class="tag" id="label"></div><h1></h1><button
+            class="red"
+            id="random"
+            ><svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              ><path
+                d="M3 6h3C11 6 13 18 18 18h3m-4-4 4 4-4 4M3 18h3c2 0 3-2 4-3m4-6c1-2 2-3 4-3h3m-4-4 4 4-4 4"
+              ></path></svg
+            ><span></span></button>
+        </div>
+        <div class="credit">
+          <a id="featured"></a><button id="prev">←</button><button id="next"
+            >→</button>
+        </div>
+      </section>
+      <section id="shelf">
+        <div class="row"><h2></h2><span id="count"></span></div><div id="grid">
+        </div>
+      </section>
+    </main>
+    <article hidden>
+      <button id="back"></button><div id="room">
+        <div id="stage">
+          <video playsinline muted autoplay></video><img
+            alt=""
+            id="photo"
+          /><div id="mount"></div><div id="tools">
+            <button id="flat"></button><button id="model">3D</button><button
+              id="camera">AR</button>
+          </div>
+        </div>
+        <aside>
+          <div class="tag" id="show"></div><h2 id="work"></h2><div id="meta">
+          </div><p></p><a id="source" rel="noopener" target="_blank"></a><div
+            class="row"
+          >
+            <button id="left">←</button><span id="index"></span><button
+              id="right">→</button>
+          </div><small id="hint" role="status"></small>
+        </aside>
+      </div>
+    </article>
+    <footer></footer>
+    <script>
+      import "../app";
+    </script>
+  </body>
+</html>
