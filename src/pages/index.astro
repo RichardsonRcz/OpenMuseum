@@ -1,6 +1,7 @@
 ---
 import { existsSync, readFileSync } from "node:fs";
 import { checkGLB, validate, type Museum, type Exhibition } from "../catalog";
+import { checkAssets } from "../dedupe";
 const museums = import.meta.glob<Museum>("../../museums/*/museum.json", {
   eager: true,
   import: "default",
@@ -27,6 +28,12 @@ const catalog = Object.entries(exhibitions)
       Number(!!b.items[0].model) - Number(!!a.items[0].model) ||
       b.id.localeCompare(a.id),
   );
+const hashes = JSON.parse(readFileSync("asset-hashes.json", "utf8"));
+await checkAssets(
+  catalog,
+  (path) => readFileSync("public/" + path),
+  hashes,
+);
 ---
 
 <!doctype html>
