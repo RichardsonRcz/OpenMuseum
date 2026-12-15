@@ -1,4 +1,4 @@
-﻿# 永不闭馆的博物馆
+﻿# OpenMuseum · 开放博物馆
 
 [English](README.md)
 

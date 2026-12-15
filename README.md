@@ -1,4 +1,4 @@
-﻿# Never Closed Museum
+﻿# OpenMuseum
 
 [简体中文](README.zh-CN.md)
 
