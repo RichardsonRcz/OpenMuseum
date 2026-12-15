@@ -1,0 +1,42 @@
+{
+  "title": ["From Hongshan Jade to Song Cranes", "从红山玉龙到北宋瑞鹤"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Jade Pig-Dragon", "玉猪龙"],
+      "creator": "China · Hongshan culture",
+      "date": "Neolithic, c. 3500–3000 BCE",
+      "image": "liaoning-jade-pig-dragon.webp",
+      "source": "https://lnmuseum.com.cn/#/collect",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the thick body as it curls into a nearly closed ring, then find the small hole near the neck and the large opening at the center. The broad ears, round eyes and protruding snout turn the polished pale jade into a pig-like dragon; such pendants were placed on the chest of the dead.",
+        "沿着肥厚的身躯看它蜷成近乎闭合的环，再找到颈部的小穿孔与中央的大圆孔。肥大的双耳、圆睁的眼睛与前突的吻部，把温润的浅色玉石变成了一头猪首龙身的灵物；这类玉佩常成对佩于墓主人胸前。"
+      ]
+    },
+    {
+      "title": ["Duck-Shaped Glass Vessel", "鸭形玻璃注"],
+      "creator": "China · Northern Yan period",
+      "date": "Northern Yan period, 5th century CE",
+      "image": "liaoning-duck-glass.webp",
+      "source": "https://www.lnww.com.cn/cl_detail/1039531196788031488.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the translucent green glass: a long neck opens into a duck-bill mouth, a thin tail stretches behind, and glass threads form a folded wing on its back. The vessel is front-heavy, so it only stands steadily when water fills its belly about halfway.",
+        "看这件半透明的淡绿色玻璃器：长颈前端如鸭嘴般张开，细长的尾部向后延伸，背上用玻璃条贴出收拢的翅膀。它重心偏前，只有腹部注水至半满、后身加重时，才能稳稳立住。"
+      ]
+    },
+    {
+      "title": ["Auspicious Cranes", "瑞鹤图"],
+      "creator": "Emperor Huizong (赵佶), Northern Song",
+      "date": "1112",
+      "image": "liaoning-auspicious-cranes.webp",
+      "source": "https://zhuanti.mct.gov.cn/lnsbwg2022/detail/7363.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Count the white cranes wheeling against the deep blue sky, then find the two that have already settled on the ends of the palace roof ridge. Their wings turn at different angles as if caught mid-beat, while the roof tiles glow beneath them in warm ochre clouds.",
+        "数一数在深蓝天空中盘旋的白鹤，再找找已经落在宫殿屋脊两端的另外两只。它们翅羽的朝向各不相同，像被定格在扇动的一瞬；脚下屋瓦在暖黄色云气中泛着微光。"
+      ]
+    }
+  ]
+}

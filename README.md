@@ -8,7 +8,7 @@ Live site: https://richardsonrcz.github.io/OpenMuseum/
 
 I missed an exhibition of ancient Egyptian civilization in Shanghai. What if exhibitions could stay open after the objects go home?
 
-Visit exhibitions across thirteen independent digital galleries—including masterpieces from The Met, Smithsonian National Museum of Asian Art, Rijksmuseum, National Gallery of Art, The J. Paul Getty Museum, The Cleveland Museum of Art, the National Palace Museum, Taipei via its Open Data API, and the Henan Museum, Shanxi Museum, Hebei Museum and Zhejiang Provincial Museum. See how the Smithsonian’s bronze ewer fits together, inspect Vermeer and Rembrandt in Amsterdam, trace Northern Song mountains and calligraphy, or follow Song-dynasty clouds alongside Turner and Monet.
+Visit exhibitions across seventeen independent digital galleries—including masterpieces from The Met, Smithsonian National Museum of Asian Art, Rijksmuseum, National Gallery of Art, The J. Paul Getty Museum, The Cleveland Museum of Art, the National Palace Museum, Taipei via its Open Data API, and the Henan Museum, Shanxi Museum, Hebei Museum, Zhejiang Provincial Museum, Liaoning Provincial Museum, Tianjin Museum, Hubei Provincial Museum and Hunan Museum. See how the Smithsonian’s bronze ewer fits together, inspect Vermeer and Rembrandt in Amsterdam, trace Northern Song mountains and calligraphy, or follow Song-dynasty clouds alongside Turner and Monet.
 
 ![The Great Wave, Katsushika Hokusai, The Metropolitan Museum of Art, CC0](public/art/45434.webp)
 

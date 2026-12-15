@@ -56,7 +56,7 @@ Because the NPM image endpoint returned HTTP 403 from the build environment, fil
 - [北宋蘇東坡書黃州寒食詩 卷](https://digitalarchive.npm.gov.tw/Collection/Detail/14714?dep=P) (購書00100100000) · `npm-su-shi-cold-food.webp` · CC0 1.0
 - [唐懷素自敘帖 卷](https://digitalarchive.npm.gov.tw/Collection/Detail/14901?dep=P) (故書00006200000) · `npm-huai-su-autobiography.webp` · CC0 1.0
 
-Other Chinese institutions checked during this update (the Palace Museum in Beijing, the National Museum of China, Digital Dunhuang, and M+ in Hong Kong) do not provide CC0 or CC-BY museum image APIs; M+'s CC0 dataset explicitly excludes images. Henan Museum, Shanxi Museum, Hebei Museum and Zhejiang Provincial Museum also lack open CC0/CC-BY image APIs. For those four museums, the works added in `henan-museum`, `shanxi-museum`, `hebei-museum` and `zhejiang-provincial-museum` use CC0 photographs from Wikimedia Commons, and each `source` field points to the official museum collection page. The official sites publish their own photographs under all-rights-reserved terms, so those were not downloaded or reused. The Changxin Palace Lamp (长信宫灯) of Hebei Museum was not included because only CC BY-SA or CC BY 3.0 photographs were available, which do not meet the project's CC0/CC BY 4.0 policy. The Shandong and Shaanxi "digital gallery" entries remain independent thematic galleries rather than official museum collections.
+Other Chinese institutions checked during this update (the Palace Museum in Beijing, the National Museum of China, Digital Dunhuang, and M+ in Hong Kong) do not provide CC0 or CC-BY museum image APIs; M+'s CC0 dataset explicitly excludes images. Henan Museum, Shanxi Museum, Hebei Museum, Zhejiang Provincial Museum, Liaoning Provincial Museum, Tianjin Museum, Hubei Provincial Museum and Hunan Museum also lack open CC0/CC-BY image APIs. For those museums, the works added in `henan-museum`, `shanxi-museum`, `hebei-museum`, `zhejiang-provincial-museum`, `liaoning-provincial-museum`, `tianjin-museum`, `hubei-provincial-museum` and `hunan-museum` use CC0 or CC BY 4.0 photographs from Wikimedia Commons, and each `source` field points to an official museum page where available (for three Tianjin works it points to the Commons file page, because the official site does not expose a stable public record for them). The official sites publish their own photographs under all-rights-reserved terms, so those were not downloaded or reused. The Changxin Palace Lamp (长信宫灯) of Hebei Museum was not included because only CC BY-SA or CC BY 3.0 photographs were available, which do not meet the project's CC0/CC BY 4.0 policy. The Shandong and Shaanxi "digital gallery" entries remain independent thematic galleries rather than official museum collections.
 
 ## Henan, Shanxi, Hebei and Zhejiang museums
 
@@ -78,6 +78,29 @@ The `henan-*.webp`, `shanxi-*.webp`, `hebei-*.webp` and `zhejiang-*.webp` files 
   - [河姆渡猪纹陶钵](https://www.zhejiangmuseum.com/topic/ydbz/education02.html) · `zhejiang-hemudu-pig.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Hemudu_Culture_Pottery_with_Pig_(16457841673).jpg) · CC0 1.0
   - [良渚玉琮王](https://www.zhejiangmuseum.com/topic/ydbz/education03.html) · `zhejiang-jade-cong.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Ornament_(Jade_Cong)_Zhejiang_Provincial_Museum,_Wulin_Branch,_West_Lake_Cultural_Square,_Hangzhou,_China.jpg) · CC0 1.0
   - [越王者旨於睗剑](https://www.zhejiangmuseum.com/topic/ywsd/collection2-1-3.html) · `zhejiang-yue-sword.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Yuyue_People-_Warring_States_Bronze_Sword_of_Zhu_Ji_Yu_Shi,_King_of_the_Yue_越王者旨於睗剑_浙江博物馆.jpg) · CC0 1.0
+
+## Liaoning, Tianjin, Hubei and Hunan museums
+
+The `liaoning-*.webp`, `tianjin-*.webp`, `hubei-*.webp` and `hunan-*.webp` files are resized conversions of photographs from Wikimedia Commons. Most are CC0 (Gary Todd / Gary Lee Todd, Ph.D.; Huangdan2060; Yoohhee1982; 子燮); `hubei-sword-goujian.webp` is CC BY 4.0 by Xiedada05 and carries the attribution "Xiedada05, CC BY 4.0". CC0 requires no attribution; photographers and Commons file pages are listed here for provenance. `liaoning-duck-glass.webp` is cropped to remove a display label, `liaoning-auspicious-cranes.webp` is cropped to the painting portion of the scroll, and `tianjin-lake-mountains-spring.webp` and `tianjin-plum-bamboo.webp` are detail crops from long handscrolls; other files are resized only. Selections and viewing prompts are independent editorial work; the museums do not endorse this project.
+
+- Liaoning Provincial Museum:
+  - [玉猪龙](https://lnmuseum.com.cn/#/collect) · `liaoning-jade-pig-dragon.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Hongshan_Culture_Jade_Pig_Dragon_02.jpg) · Gary Todd · CC0 1.0
+  - [鸭形玻璃注](https://www.lnww.com.cn/cl_detail/1039531196788031488.html) · `liaoning-duck-glass.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Xianbei_Glass_(14177509113).jpg) · Gary Todd · CC0 1.0
+  - [瑞鹤图](https://zhuanti.mct.gov.cn/lnsbwg2022/detail/7363.html) · `liaoning-auspicious-cranes.webp` · [Commons](https://commons.wikimedia.org/wiki/File:瑞鹤图·宋·赵佶·绢本设色·于辽宁省博物馆藏.jpg) · Yoohhee1982 · CC0 1.0
+- Tianjin Museum:
+  - [湖山春暖图](https://commons.wikimedia.org/wiki/File:湖山春暖图全图·清·恽寿平·绢本设色·天津博物馆藏.jpg) · `tianjin-lake-mountains-spring.webp` · Yoohhee1982 · CC0 1.0
+  - [梅竹双清图](https://commons.wikimedia.org/wiki/File:梅竹双清图卷·清·罗聘·纸本水墨·天津博物馆藏.jpg) · `tianjin-plum-bamboo.webp` · Yoohhee1982 · CC0 1.0
+  - [张明山作彩塑](https://commons.wikimedia.org/wiki/File:張明山作棋彩塑.jpg) · `tianjin-clay-figures.webp` · 子燮 · CC0 1.0
+- Hubei Provincial Museum:
+  - [越王勾践剑](https://www.hbww.org.cn/xwdt/p/12838.html) · `hubei-sword-goujian.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Goujian%27s_Sword_2024-06-21.jpg) · Xiedada05 · CC BY 4.0
+  - [曾侯乙编钟](https://m-www.hbww.org.cn/p/7534.html) · `hubei-bells-marquis-yi.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Two_Tone_Set-bells_of_Marquis_Yi_of_Zeng_(10166095374).jpg) · Gary Todd · CC0 1.0
+  - [曾侯乙尊盘](https://www.hbww.org.cn/p/11355.html) · `hubei-zun-pan.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Two_Tone_Set-bells_of_Marquis_Yi_of_Zeng_(10166420833).jpg) · Gary Todd · CC0 1.0
+  - [彩漆木雕鸳鸯形盒](https://m-www.hbww.org.cn/p/5004.html) · `hubei-mandarin-duck-box.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Painted_Lacquered_Wood_Mandarin_Duck-shaped_Case,_Tomb_of_Marquis_Yi_of_Zeng_(10167097453).jpg) · Gary Todd · CC0 1.0
+- Hunan Museum:
+  - [素纱襌衣](https://www.hnmuseum.com/en/node/1450) · `hunan-gauze-gown.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Plain_Unlined_Silk_Gauze_Gown,_Hunan_Museum,_picture2.jpg) · Huangdan2060 · CC0 1.0
+  - [T形帛画](https://www.hnmuseum.com/en/node/7369) · `hunan-t-silk-painting.webp` · [Commons](https://commons.wikimedia.org/wiki/File:T-shaped_Painting_on_Silk_from_Xin_Zhui%27s_Tomb,_Hunan_Museum,_picture1.jpg) · Huangdan2060 · CC0 1.0
+  - [皿方罍](https://web.hnmuseum.com/gallery/node/9984/4) · `hunan-min-fanglei.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Min_Er_Quan_Bronze_Square_Lei,_Shang_dynasty,_Hunan_Museum,_picture4.jpg) · Huangdan2060 · CC0 1.0
+  - [象尊](https://www.hnmuseum.com/fr/node/1424) · `hunan-elephant-zun.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Bronze_Zun_with_Elephant_Pattern,_Shang_dynasty,_Hunan_Museum.jpg) · Huangdan2060 · CC0 1.0
 
 ## Imagined interiors
 

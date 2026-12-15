@@ -1,0 +1,55 @@
+{
+  "title": ["Bells, Sword, and Lacquer", "钟鸣、剑影与漆器"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Sword of Goujian", "越王勾践剑"],
+      "creator": "China · Spring and Autumn period",
+      "date": "Spring and Autumn period, c. 6th century BCE",
+      "image": "hubei-sword-goujian.webp",
+      "source": "https://www.hbww.org.cn/xwdt/p/12838.html",
+      "license": "CC-BY-4.0",
+      "attribution": "Xiedada05, CC BY 4.0",
+      "text": [
+        "Look along the blade for the dark diamond pattern, then find the eight bird-script characters near the guard—they name King Goujian of Yue. The guard still holds blue glass and turquoise inlay, and the pommel is cast with eleven concentric rings.",
+        "沿着剑身寻找黑色的菱形暗纹，再在剑格附近找到八个鸟篆铭文——它们记下了越王勾践的名字。剑格上仍嵌着蓝色琉璃与绿松石，剑首则铸出十一圈同心圆。"
+      ]
+    },
+    {
+      "title": ["Chime Bells of Marquis Yi of Zeng", "曾侯乙编钟"],
+      "creator": "China · Early Warring States period",
+      "date": "early Warring States period, c. 5th century BCE",
+      "image": "hubei-bells-marquis-yi.webp",
+      "source": "https://m-www.hbww.org.cn/p/7534.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look closely at the rows of raised bosses on each bell and the red-and-black lacquered beam behind them. Each bell was cast to sound two different notes depending on where it is struck, and many carry inscriptions explaining the musical system of the day.",
+        "细看每件钟体上成排的乳钉，以及背后红黑相间的漆木钟架。每件钟都能在敲击不同位置时发出两个不同的音，许多钟体上还铸有记录当时乐律体系的铭文。"
+      ]
+    },
+    {
+      "title": ["Zun and Pan of Marquis Yi of Zeng", "曾侯乙尊盘"],
+      "creator": "China · Early Warring States period",
+      "date": "early Warring States period, c. 5th century BCE",
+      "image": "hubei-zun-pan.webp",
+      "source": "https://www.hbww.org.cn/p/11355.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Let your eye travel across the openwork skirt of the pan: dozens of small dragons, snakes and curling coils interlock so tightly that the bronze seems to breathe. Look for the loose rings hanging from the beasts' mouths and the smooth vessel rising from the centre.",
+        "让视线沿着盘沿的透空纹饰移动：无数小龙、蟠螭与卷曲的纹样彼此勾连，密得仿佛青铜在呼吸。找找兽首口中衔着的圆环，以及从盘中央升起的尊体。"
+      ]
+    },
+    {
+      "title": ["Painted Lacquer Mandarin Duck Box", "彩漆木雕鸳鸯形盒"],
+      "creator": "China · Early Warring States period",
+      "date": "early Warring States period, c. 5th century BCE",
+      "image": "hubei-mandarin-duck-box.webp",
+      "source": "https://m-www.hbww.org.cn/p/5004.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the duck's curved neck and rounded body, then find the small painted scene on its side: tiny figures strike bells, play stone chimes and dance. The head was made separately and could turn, while the hollow body once held small objects.",
+        "先看鸳鸯弯曲的颈与圆润的身躯，再找它腹侧那幅小小的彩绘：画中人物撞钟、击磬、起舞。鸳鸯的头与身分别雕成，可以转动；中空的腹部则用来盛放小物。"
+      ]
+    }
+  ]
+}

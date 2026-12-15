@@ -1,0 +1,54 @@
+{
+  "title": ["Gauze, Silk, and Bronze", "素纱、帛画与青铜"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Plain Gauze Gown", "素纱襌衣"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty, 2nd century BCE",
+      "image": "hunan-gauze-gown.webp",
+      "source": "https://www.hnmuseum.com/en/node/1450",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at how the pale gauze folds into soft, almost transparent layers, with a darker geometric border along the edges. The whole gown weighs less than 50 grams—light enough to drift in a breath—and was probably worn over a heavier robe.",
+        "看这层素纱如何叠成轻薄近乎透明的褶皱，衣缘则以深色几何纹锦收边。整件衣服重量不到 50 克，轻得仿佛能随风飘起，当年可能穿在锦袍之外。"
+      ]
+    },
+    {
+      "title": ["T-Shaped Silk Painting", "T形帛画"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty, 2nd century BCE",
+      "image": "hunan-t-silk-painting.webp",
+      "source": "https://www.hnmuseum.com/en/node/7369",
+      "license": "CC0-1.0",
+      "text": [
+        "The silk is cut into a T shape: a wide heavenly realm at the top and a long lower section narrowing toward the earth. Find the sun and moon above, the dragons coiling through the middle, and the tiny figures below; the painting was laid over the innermost coffin as a guide for the soul's journey.",
+        "这块丝帛裁成“T”字形：上方横宽处是天界，下方长条逐渐收窄，通向地下。找找上方的日与月、中间盘绕的龙，以及下方细小的人物；它曾覆盖在内棺之上，被视为引导墓主灵魂升天的图景。"
+      ]
+    },
+    {
+      "title": ["Min Fanglei", "皿方罍"],
+      "creator": "China · Late Shang dynasty",
+      "date": "late Shang dynasty, c. 12th–11th century BCE",
+      "image": "hunan-min-fanglei.webp",
+      "source": "https://web.hnmuseum.com/gallery/node/9984/4",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the eight tall flanges running from the roof-shaped lid down to the foot, framing bands of animal masks, dragons and birds. The lid and body were separated for nearly a century before being reunited in 2014; look for the ring handles on the shoulders and the beast-head handle on the belly.",
+        "沿着从庑殿顶形器盖一直延伸到圈足的八道高高扉棱向下看，它们把兽面纹、夔龙纹与凤鸟纹分隔成层层画面。器盖与器身曾分离近百年，2014 年才重新合璧；留意肩部双耳衔环与腹部正面的兽首鋬。"
+      ]
+    },
+    {
+      "title": ["Elephant-Shaped Zun", "象尊"],
+      "creator": "China · Late Shang dynasty",
+      "date": "late Shang dynasty, c. 13th–11th century BCE",
+      "image": "hunan-elephant-zun.webp",
+      "source": "https://www.hnmuseum.com/fr/node/1424",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the elephant's trunk lifted high and its open mouth, then trace the dense patterns of dragons and animal masks across its rounded body. An opening on the back served as the vessel mouth; the whole animal stands on four stout legs.",
+        "先看高高扬起的长鼻与张开的象口，再把目光移向圆浑的腹部：夔龙纹与兽面纹几乎铺满全身。象背上的开口用来注酒；四只粗壮的象足稳稳托住整个器身。"
+      ]
+    }
+  ]
+}

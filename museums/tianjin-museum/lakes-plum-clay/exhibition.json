@@ -1,0 +1,42 @@
+{
+  "title": ["Lakes, Plum Blossoms, and Clay", "湖山、梅竹与泥人"],
+  "theme": "nile",
+  "items": [
+    {
+      "title": ["Lake and Mountains in Warm Spring", "湖山春暖图"],
+      "creator": "Yun Shouping (恽寿平)",
+      "date": "c. 1682, Qing dynasty",
+      "image": "tianjin-lake-mountains-spring.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:湖山春暖图全图·清·恽寿平·绢本设色·天津博物馆藏.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "This detail from a long handscroll sets dark foreground rocks and clusters of trees against pale peaks across the water. Find the small pavilion tucked into the hillside on the right, then follow the green washes from the near bank to the hazy mountains beyond.",
+        "这是长卷中的一段：浓重的近景山石与成丛树木，隔着水面与远处淡峰相望。找找右侧山腰上那座小屋，再顺着青绿设色从近岸一路看向雾中的远山。"
+      ]
+    },
+    {
+      "title": ["Plum Blossoms and Bamboo", "梅竹双清图"],
+      "creator": "Luo Ping (罗聘)",
+      "date": "Qing dynasty, 18th century",
+      "image": "tianjin-plum-bamboo.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:梅竹双清图卷·清·罗聘·纸本水墨·天津博物馆藏.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the thick plum trunk sweeping across the paper in broad wet strokes, then find the sharp double outlines of bamboo leaves behind it. Plum blossoms are drawn in pale ink with dark dots for calyx and stamens, so the eye moves between soft washes and crisp marks.",
+        "先看老梅树干以浓淡相间的湿笔横扫过纸面，再找它背后用双钩画出的竹叶。梅花以淡墨勾瓣、浓墨点蕊，视线就在柔和的墨晕与利落的线条之间来回移动。"
+      ]
+    },
+    {
+      "title": ["Clay Figures by Zhang Mingshan", "张明山作彩塑"],
+      "creator": "Zhang Mingshan (张明山), Clay Figure Zhang",
+      "date": "late Qing dynasty, 19th century",
+      "image": "tianjin-clay-figures.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:張明山作棋彩塑.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "Four painted clay figures gather around a small table: one leans in with a hand raised, another sits opposite, while two stand close behind. Look at how the folds of their robes and the tiny objects on the table turn a quiet everyday scene into a miniature stage.",
+        "四个人物彩塑围坐在一张小桌旁：一人抬手倾身，对面一人端坐，另外两人立在身后。细看衣褶的起伏与桌上小小的物件，寻常的生活场景被捏成了一座微缩的戏台。"
+      ]
+    }
+  ]
+}
