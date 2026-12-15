@@ -162,7 +162,13 @@ export function openHall(
   $("meta").textContent = work.creator + "　·　" + work.date;
   hall.querySelector("aside p")!.textContent = work.text[l];
   $("source").setAttribute("href", work.source);
-  $("source").textContent = t("Collection record", "馆藏档案") + "　·　CC0 ↗";
+  const badge = work.license === "CC0-1.0" ? "CC0" : "CC BY 4.0";
+  $("source").textContent =
+    t("Collection record", "馆藏档案") + "　·　" + badge + " ↗";
+  const credit = $("credit");
+  const attr = work.attribution?.trim();
+  credit.hidden = !attr;
+  credit.textContent = attr ? t("Attribution · ", "署名 · ") + attr : "";
   $("flat").textContent = work.model ? t("Still", "静帧") : t("Photo", "原图");
   $("index").textContent =
     String(i + 1).padStart(2, "0") +

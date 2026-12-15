@@ -208,6 +208,13 @@ aside p {
   border-bottom: 1px solid #ebd29b73;
   padding: 0 0 5px;
 }
+#credit {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #e6d5b8;
+  max-width: 34em;
+}
 #stage {
   position: absolute;
   top: 10%;
@@ -571,5 +578,9 @@ body:has(.detail) {
   }
 }
 
-.room-bar { pointer-events: none; }
-.room-bar > * { pointer-events: auto; }
+.room-bar {
+  pointer-events: none;
+}
+.room-bar > * {
+  pointer-events: auto;
+}

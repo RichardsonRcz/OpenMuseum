@@ -18,6 +18,15 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - if: github.event_name == 'pull_request'
+        run: |
+          git fetch --no-tags --depth=1 origin "${{ github.base_ref }}"
+          changed=$(git diff --name-status --diff-filter=MDR FETCH_HEAD HEAD -- public/art public/models)
+          if [ -n "$changed" ]; then
+            echo "Existing assets under public/art or public/models must not be modified or deleted:"
+            echo "$changed"
+            exit 1
+          fi
       - run: npm run check
       - run: npm run build
       - if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'

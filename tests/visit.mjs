@@ -55,6 +55,10 @@ try {
   await p.selectOption("#museum", "smithsonian");
   await p.click("#library button:nth-child(1)");
   await p.click("#library button:nth-child(2)");
+  await p.selectOption("#libraryScope", "all");
+  await p.fill("#librarySearch", "夜巡");
+  assert.equal(await p.locator("#library button").count(), 1);
+  await p.fill("#librarySearch", "");
   await p.click("#up");
   await p.click(".themes button:nth-child(3)");
   await p.waitForFunction(() =>
@@ -84,6 +88,20 @@ try {
     "my-new-show",
   ]);
   await p.click("#newWork");
+  await fill("#workFields input", [
+    "测试重复",
+    "Dup Test",
+    "Hokusai",
+    "1831",
+    "https://www.metmuseum.org/art/collection/search/45434?ft=wave",
+  ]);
+  await p.waitForSelector("#dupNotice:visible #reuseWork");
+  await p.click("#reuseWork");
+  await p.waitForFunction(() =>
+    document.getElementById("status").textContent.includes("复用"),
+  );
+  await p.click("#remove");
+  await p.click("#newWork");
   await p.click("#export");
   await p.waitForSelector("#status.error");
   await fill("#workFields input", [
@@ -94,6 +112,10 @@ try {
     "https://asia.si.edu/",
   ]);
   await fill("#workFields textarea", ["导览", "Guide"]);
+  await p.selectOption("#licenseSelect", "CC-BY-4.0");
+  await p.click("#export");
+  await p.waitForSelector("#status.error");
+  await p.fill("#attributionInput", "Test Museum, CC BY 4.0");
   await p.setInputFiles("#modelFile", "public/models/cosmic.glb");
   await p.waitForSelector('#sample[src^="blob:"]:visible');
   const downloaded = p.waitForEvent("download");
@@ -103,6 +125,8 @@ try {
   const record = JSON.parse(
     strFromU8(files["museums/test-museum/my-new-show/exhibition.json"]),
   );
+  assert.equal(record.items[0].license, "CC-BY-4.0");
+  assert.equal(record.items[0].attribution, "Test Museum, CC BY 4.0");
   assert(files["museums/test-museum/museum.json"]);
   assert(files["public/models/" + record.items[0].model]);
   assert(files["public/art/" + record.items[0].image]);
@@ -121,6 +145,7 @@ try {
       document.querySelector("canvas"),
   );
   assert.equal(await p.locator("#work").textContent(), "佛像");
+  assert.match(await p.locator("#credit").textContent(), /Test Museum/);
   assert(
     await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth),
   );

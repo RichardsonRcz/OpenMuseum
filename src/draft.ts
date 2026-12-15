@@ -60,6 +60,45 @@ export async function toWebp(file: Blob) {
     ),
   );
 }
+export async function imageDHash(
+  source: Blob | HTMLImageElement,
+): Promise<bigint> {
+  const c = document.createElement("canvas");
+  c.width = 9;
+  c.height = 8;
+  const ctx = c.getContext("2d", { willReadFrequently: true })!;
+  if (source instanceof Blob) {
+    const pic = await createImageBitmap(source);
+    try {
+      ctx.drawImage(pic, 0, 0, 9, 8);
+    } finally {
+      pic.close();
+    }
+  } else {
+    ctx.drawImage(source, 0, 0, 9, 8);
+  }
+  const data = ctx.getImageData(0, 0, 9, 8).data;
+  let hash = 0n;
+  for (let y = 0; y < 8; y++) {
+    for (let x = 0; x < 8; x++) {
+      const i = (y * 9 + x) * 4;
+      const j = (y * 9 + x + 1) * 4;
+      const l1 = 0.299 * data[i] + 0.587 * data[i + 1] + 0.114 * data[i + 2];
+      const l2 = 0.299 * data[j] + 0.587 * data[j + 1] + 0.114 * data[j + 2];
+      if (l1 > l2) hash |= 1n << BigInt(y * 8 + x);
+    }
+  }
+  return hash;
+}
+export function dhashDistance(a: bigint, b: bigint): number {
+  let diff = a ^ b;
+  let n = 0;
+  while (diff) {
+    diff &= diff - 1n;
+    n++;
+  }
+  return n;
+}
 export async function exportZip(d: Draft, library: Exhibition[]) {
   const { m, id, title, theme, items } = d.e;
   const [museum, name] = id.split("/");

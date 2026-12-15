@@ -28,12 +28,7 @@ const catalog = Object.entries(exhibitions)
       Number(!!b.items[0].model) - Number(!!a.items[0].model) ||
       b.id.localeCompare(a.id),
   );
-const hashes = JSON.parse(readFileSync("asset-hashes.json", "utf8"));
-await checkAssets(
-  catalog,
-  (path) => readFileSync("public/" + path),
-  hashes,
-);
+await checkAssets(catalog, (path) => readFileSync("public/" + path));
 ---
 
 <!doctype html>
@@ -99,7 +94,8 @@ await checkAssets(
         <img alt="" id="photo" />
         <div id="tools">
           <button id="flat"></button><button id="model">3D</button><button
-            id="camera">AR</button>
+            id="camera">AR</button
+          >
         </div>
         <div id="adjust">
           <button id="spin" aria-pressed="false"
@@ -136,12 +132,14 @@ await checkAssets(
           ></button><button data-part="lid"></button>
         </div>
         <a id="source" rel="noopener" target="_blank"></a>
+        <div id="credit" hidden></div>
       </aside>
       <div id="dock">
         <small id="hint" role="status"></small>
         <div id="stepper">
           <button id="left">←</button><div id="strip"></div><button id="right"
-            >→</button>
+            >→</button
+          >
         </div>
         <span id="index"></span>
       </div>

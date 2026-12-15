@@ -182,7 +182,58 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 8px;
-  margin-top: 12px;
+  margin-top: 10px;
+  max-height: 290px;
+  overflow: auto;
+  padding-right: 2px;
+}
+.library-bar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+.library-bar select,
+.library-bar input {
+  padding: 7px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  font-family: inherit;
+  font-size: 13px;
+  background: white;
+  color: #211b12;
+  min-width: 0;
+}
+.library-empty {
+  grid-column: 1 / -1;
+  margin: 6px 0;
+}
+.dup-notice {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  border: 1px solid #d99f77;
+  background: #fff3e6;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+#studio .dup-notice p {
+  margin: 0;
+  color: #7c3317;
+  flex: 1 1 220px;
+}
+#studio .dup-notice button {
+  background: var(--red);
+  color: white;
+  border-color: var(--red);
+  padding: 8px 13px;
+}
+#studio .dup-notice button:hover {
+  background: #812b17;
+  color: white;
 }
 #library button {
   padding: 3px;

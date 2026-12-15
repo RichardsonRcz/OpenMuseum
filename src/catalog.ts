@@ -5,6 +5,11 @@ export const themes = {
   salon: ["Velvet salon", "绛红画廊"],
 } satisfies Record<string, Pair>;
 export type Theme = keyof typeof themes;
+export const licenses = {
+  "CC0-1.0": ["CC0 1.0 · Public Domain", "CC0 1.0 · 公共领域"],
+  "CC-BY-4.0": ["CC BY 4.0 · Attribution", "CC BY 4.0 · 署名授权"],
+} satisfies Record<string, Pair>;
+export type License = keyof typeof licenses;
 export interface Work {
   title: Pair;
   creator: string;
@@ -15,7 +20,8 @@ export interface Work {
   method?: "scan" | "model";
   yaw?: number;
   source: string;
-  license: "CC0-1.0";
+  license: License;
+  attribution?: string;
 }
 export interface Museum {
   name: Pair;
@@ -36,6 +42,66 @@ export const validLink = (s: string) => {
     return false;
   }
 };
+const trackingParams = new Set([
+  "fbclid",
+  "gclid",
+  "searchfield",
+  "ft",
+  "offset",
+  "pos",
+  "rpp",
+]);
+export function normalizeSource(raw: string): string {
+  const trimmed = raw.trim();
+  if (!trimmed) return "";
+  try {
+    const u = new URL(trimmed);
+    const host = u.hostname.toLowerCase().replace(/^www\./, "");
+    const path = u.pathname.replace(/\/+$/, "") || "/";
+    if (host === "metmuseum.org") {
+      const m = path.match(/^\/art\/collection\/search\/(\d+)$/i);
+      if (m) return "met:" + m[1];
+    }
+    if (host === "clevelandart.org") {
+      const m = path.match(/^\/art\/([^/]+)$/i);
+      if (m) return "cma:" + m[1].toLowerCase();
+    }
+    if (host === "nga.gov") {
+      const m = path.match(
+        /^\/(?:collection\/art-object-page\.(\d+)\.html|artworks\/(\d+))$/i,
+      );
+      if (m) return "nga:" + (m[1] || m[2]);
+    }
+    if (host === "getty.edu") {
+      const m = path.match(/^\/art\/collection\/object\/([^/]+)$/i);
+      if (m) return "getty:" + m[1].toLowerCase();
+    }
+    if (host === "rijksmuseum.nl") {
+      const m = path.match(
+        /^\/(?:en|nl)\/collecti(?:e|on)\/(?:object\/)?([^/?#]+)$/i,
+      );
+      if (m) {
+        const code = m[1].split("--")[0];
+        return "rijks:" + code.toLowerCase();
+      }
+    }
+    const kept = [...u.searchParams.entries()]
+      .filter(([k]) => {
+        const lower = k.toLowerCase();
+        return !lower.startsWith("utm_") && !trackingParams.has(lower);
+      })
+      .sort(([a], [b]) => a.localeCompare(b));
+    const qs = kept.length
+      ? "?" +
+        kept
+          .map(([k, v]) => encodeURIComponent(k) + "=" + encodeURIComponent(v))
+          .join("&")
+      : "";
+    return `${u.protocol.toLowerCase()}//${host}${path.toLowerCase()}${qs}`;
+  } catch {
+    return trimmed.toLowerCase();
+  }
+}
 export function validate(e: Exhibition, has: (path: string) => boolean) {
   const pair = (p: Pair) =>
     Array.isArray(p) &&
@@ -59,7 +125,9 @@ export function validate(e: Exhibition, has: (path: string) => boolean) {
       !a.creator?.trim() ||
       !a.date?.trim() ||
       !validLink(a.source) ||
-      a.license !== "CC0-1.0" ||
+      !Object.hasOwn(licenses, a.license) ||
+      (a.attribution !== undefined && typeof a.attribution !== "string") ||
+      (a.license !== "CC0-1.0" && !a.attribution?.trim()) ||
       !/^[a-zA-Z0-9_-]+\.webp$/.test(a.image) ||
       !has("art/" + a.image) ||
       (a.model !== undefined &&

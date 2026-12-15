@@ -2,11 +2,14 @@ import "./studio.css";
 import {
   asset,
   checkGLB,
+  licenses,
+  normalizeSource,
   slug,
   themes,
   validLink,
   validate,
   type Exhibition,
+  type License,
   type Work,
   type Pair,
   type Theme,
@@ -14,7 +17,9 @@ import {
 import {
   type Draft,
   dbRequest,
+  dhashDistance,
   exportZip,
+  imageDHash,
   importZip,
   checkSize,
   paths,
@@ -28,6 +33,7 @@ let storage = true;
 let busy = false;
 let version = 0;
 const urls = new Map<string, string>();
+const dhashes = new Map<string, bigint>();
 function fresh(museum: string): Draft {
   const sample = library.find((e) => e.id.startsWith(museum + "/"));
   return {
@@ -82,7 +88,12 @@ export function restore(catalog: Exhibition[]) {
 export function preview() {
   if (
     !draft.e.items.length ||
-    draft.e.items.some((a) => !a.image || !validLink(a.source))
+    draft.e.items.some(
+      (a) =>
+        !a.image ||
+        !validLink(a.source) ||
+        (a.license !== "CC0-1.0" && !a.attribution?.trim()),
+    )
   )
     return;
   return { e: draft.e, files: urls };
@@ -92,8 +103,25 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
   const get = (id: string) => root.querySelector<HTMLElement>("#" + id)!;
   const input = (id: string) => get(id) as HTMLInputElement;
   let stale = false;
+  let scope: "current" | "all" = "current";
+  let query = "";
   const museums = new Map(catalog.map((x) => [x.id.split("/")[0], x.m]));
   const shared = paths(catalog.flatMap((e) => e.items));
+  const pool: { e: Exhibition; w: Work; norm: string }[] = [];
+  const seenImages = new Set<string>();
+  const sourceIndex = new Map<string, { e: Exhibition; w: Work }>();
+  const imageIndex = new Map<string, { e: Exhibition; w: Work }>();
+  for (const e of catalog)
+    for (const w of e.items) {
+      const norm = normalizeSource(w.source);
+      if (norm && !sourceIndex.has(norm)) sourceIndex.set(norm, { e, w });
+      if (!imageIndex.has("art/" + w.image))
+        imageIndex.set("art/" + w.image, { e, w });
+      if (!seenImages.has(w.image)) {
+        seenImages.add(w.image);
+        pool.push({ e, w, norm });
+      }
+    }
   const saved = () =>
     storage
       ? t("Local draft", "本地草稿")
@@ -175,6 +203,100 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       );
     parent.append(pair);
   }
+  function findDuplicate(cur: Work) {
+    const norm = normalizeSource(cur.source);
+    if (norm) {
+      const hit = sourceIndex.get(norm);
+      if (
+        hit &&
+        (cur.image !== hit.w.image || draft.assets.has("art/" + cur.image))
+      )
+        return { kind: "source" as const, e: hit.e, w: hit.w };
+    }
+    const key = cur.image ? "art/" + cur.image : "";
+    const curHash = key ? dhashes.get(key) : undefined;
+    if (curHash !== undefined && draft.assets.has(key)) {
+      let best: { dist: number; e?: Exhibition; w: Work } | undefined;
+      for (const [otherKey, otherHash] of dhashes) {
+        if (otherKey === key) continue;
+        const dist = dhashDistance(curHash, otherHash);
+        if (dist > 6) continue;
+        const catHit = imageIndex.get(otherKey);
+        if (catHit && (!best || dist < best.dist)) {
+          best = { dist, e: catHit.e, w: catHit.w };
+          continue;
+        }
+        const draftHit = draft.e.items.find(
+          (o) => o !== cur && "art/" + o.image === otherKey,
+        );
+        if (draftHit && (!best || dist < best.dist))
+          best = { dist, e: draft.e, w: draftHit };
+      }
+      if (best) return { kind: "image" as const, e: best.e, w: best.w };
+    }
+  }
+  function applyReuse(cur: Work, target: Work) {
+    cur.image = target.image;
+    cur.source = target.source;
+    if (!cur.creator.trim()) cur.creator = target.creator;
+    if (!cur.date.trim()) cur.date = target.date;
+    cur.license = target.license;
+    if (target.attribution) cur.attribution = target.attribution;
+    else delete cur.attribution;
+    if (target.model) {
+      cur.model = target.model;
+      cur.method = target.method;
+      cur.yaw = target.yaw;
+    } else {
+      delete cur.model;
+      delete cur.method;
+      delete cur.yaw;
+    }
+    if (!cur.title[0].trim()) cur.title[0] = target.title[0];
+    if (!cur.title[1].trim()) cur.title[1] = target.title[1];
+    if (!cur.text[0].trim()) cur.text[0] = target.text[0];
+    if (!cur.text[1].trim()) cur.text[1] = target.text[1];
+    sync();
+    render();
+    save();
+    note(
+      t(
+        "Reused existing collection asset. No duplicate upload needed.",
+        "已一键复用馆藏现有素材，无需重复上传。",
+      ),
+    );
+  }
+  function updateDupNotice() {
+    const box = root.querySelector<HTMLElement>("#dupNotice");
+    const cur = draft.e.items[draft.selected];
+    if (!box || !cur) return;
+    const dup = findDuplicate(cur);
+    if (!dup) {
+      box.hidden = true;
+      box.replaceChildren();
+      return;
+    }
+    box.hidden = false;
+    const msg = document.createElement("p");
+    const title = dup.w.title[lang] || dup.w.title[1 - lang];
+    const from = dup.e ? dup.e.m.name[lang] : t("this draft", "当前草稿");
+    msg.textContent =
+      dup.kind === "source"
+        ? t(
+            `This collection link already exists as “${title}” (${from}). Reuse the existing asset instead of uploading a duplicate:`,
+            `馆藏库已收录相同来源的作品「${title}」（${from}），可直接复用现有高清图与档案：`,
+          )
+        : t(
+            `This image closely matches “${title}” (${from}). Reuse it to avoid duplicates:`,
+            `检测到图片与「${title}」（${from}）高度相似，建议直接复用以免重复上传：`,
+          );
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.id = "reuseWork";
+    btn.textContent = t("Reuse existing work", "一键复用已有作品");
+    btn.onclick = () => applyReuse(cur, dup.w);
+    box.replaceChildren(msg, btn);
+  }
   function issue() {
     const { e } = draft;
     const [museum, key] = e.id.split("/");
@@ -201,12 +323,30 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       if (!o.image) return prefix + t("Add a cover image.", "需要一张预览图。");
       if (!validLink(o.source))
         return prefix + t("Add the HTTPS source.", "请填写 HTTPS 来源链接。");
+      if (o.license !== "CC0-1.0" && !o.attribution?.trim())
+        return (
+          prefix +
+          t(
+            "Add attribution for CC BY 4.0 works.",
+            "CC BY 4.0 作品请填写署名信息。",
+          )
+        );
       if ([...o.title, ...o.text, o.creator, o.date].some((v) => !v.trim()))
         return (
           prefix +
           t(
             "Complete titles, descriptions, creator and date.",
             "请补全中英文名称、导览、作者和年代。",
+          )
+        );
+      const norm = normalizeSource(o.source);
+      const hit = norm ? sourceIndex.get(norm) : undefined;
+      if (hit && draft.assets.has("art/" + o.image) && o.image !== hit.w.image)
+        return (
+          prefix +
+          t(
+            "Source matches an existing library work. Reuse it instead of uploading a duplicate.",
+            "来源链接与馆藏已有作品重复，请点击“一键复用已有作品”。",
           )
         );
     }
@@ -275,11 +415,68 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
         return b;
       }),
     );
+    updateDupNotice();
+  }
+  function renderLibrary(museum: string, hasMuseum: boolean) {
+    const libEl = get("library");
+    const q = query.trim().toLowerCase();
+    const useAll = !hasMuseum || scope === "all" || q.length > 0;
+    const list = useAll
+      ? pool
+      : catalog
+          .filter((a) => a.id.startsWith(museum + "/"))
+          .flatMap((e) => e.items.map((w) => ({ e, w, norm: "" })));
+    const filtered = q
+      ? list.filter(({ e, w }) =>
+          [...w.title, ...e.m.name, ...e.m.city, w.creator, w.date]
+            .join(" ")
+            .toLowerCase()
+            .includes(q),
+        )
+      : list;
+    libEl.replaceChildren();
+    if (!filtered.length) {
+      const empty = document.createElement("p");
+      empty.className = "library-empty";
+      empty.textContent = t(
+        "No matching works in this collection.",
+        "当前筛选下没有匹配的馆藏作品。",
+      );
+      libEl.append(empty);
+      return;
+    }
+    const add = (w: Work) => {
+      draft.e.items.push(structuredClone(w));
+      selectWork(draft.e.items.length - 1);
+    };
+    for (const { e, w } of filtered) {
+      const b = document.createElement("button"),
+        img = new Image();
+      img.loading = "lazy";
+      img.alt = w.title[lang];
+      b.title = w.title[lang] + " · " + e.m.name[lang];
+      img.onload = () => {
+        const key = "art/" + w.image;
+        if (!dhashes.has(key))
+          imageDHash(img)
+            .then((h) => {
+              dhashes.set(key, h);
+              if (!stale) updateDupNotice();
+            })
+            .catch(() => {});
+      };
+      img.src = asset("art/" + w.image);
+      b.append(img);
+      b.onclick = () => add(w);
+      libEl.append(b);
+    }
   }
   function render() {
     const { e, selected } = draft,
       cur = e.items[selected],
       [museum, key] = e.id.split("/");
+    const hasMuseum = existing();
+    if (!hasMuseum) scope = "all";
     root.innerHTML = `
  <div class="studio-head"><div><span class="tag">OpenMuseum　/　Studio</span><h2>${t("Curate an exhibition", "策展工作台")}</h2></div>
  <div class="commands"><button id="clearDraft">${t("New", "新建")}</button><label class="file">${t("Open ZIP", "打开 ZIP")}<input type="file" accept=".zip" id="openZip"/></label><button id="export">${t("Export ZIP", "导出 ZIP")}</button><button id="preview">${t("Visit preview →", "预览展厅 →")}</button></div></div>
@@ -290,8 +487,10 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
  <h3>${t("Sequence", "展品顺序")}　<small id="countWorks"></small></h3>
  <div id="list"></div>
  <button id="newWork">＋ ${t("Add my own work", "添加自己的作品")}</button>
- <h3>${t("Museum collection", "馆藏选件")}</h3><div id="library"></div>
- <p>${t("Choose a work to add it to your show. The first work is the cover.", "点击图片加入展览，第一件作品将作为封面。")}</p>
+ <h3>${t("Collection pool", "馆藏选件（支持跨馆复用）")}</h3>
+ <div class="library-bar"><select id="libraryScope"></select><input id="librarySearch" type="search" placeholder="${t("Search title, museum, artist…", "搜索作品、博物馆、作者…")}"/></div>
+ <div id="library"></div>
+ <p>${t("Click any work to reuse it in your show without re-uploading. The first work is the cover.", "点击任意馆藏即可跨馆加入展览，无需重复上传。第一件作品将作为封面。")}</p>
  </section>
  <div class="sheet">
  <section><h3>01　${t("Exhibition", "展览设置")}</h3>
@@ -301,23 +500,46 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
  </section>
  <section id="piece" hidden><div class="studio-head"><h3>02　${t("Work", "编辑作品")}　${selected + 1}</h3><div class="commands"><button id="up">↑</button><button id="down">↓</button><button id="remove">${t("Remove", "移除")}</button></div></div>
  <div id="workFields"></div>
+ <div id="dupNotice" class="dup-notice" hidden></div>
  <div class="commands"><label class="file">${t("Choose image", "选择图片")}<input id="photoFile" type="file" accept="image/jpeg,image/webp,image/png"></label><label class="file">${t("Attach GLB", "添加 GLB")}<input type="file" id="modelFile" accept=".glb"></label><button id="detach">${t("Remove model", "移除模型")}</button></div>
  <p id="format"></p></section>
- <p>${t("One local draft per browser. Export a ZIP before switching devices. It includes new assets and links to existing collection files. Only submit CC0 assets.", "每个浏览器保留一个本地草稿。换设备前请导出 ZIP。包内含新增素材，已有馆藏沿用站点文件。仅提交具有 CC0 授权的素材。")}</p>
+ <p>${t("One local draft per browser. Export a ZIP before switching devices. It includes new assets and links to existing collection files. Submit CC0 or properly attributed CC BY 4.0 assets.", "每个浏览器保留一个本地草稿。换设备前请导出 ZIP。包内含新增素材，已有馆藏沿用站点文件。支持 CC0 或规范署名的 CC BY 4.0 素材。")}</p>
  </div></div>`;
     note(saved(), !storage);
     const picker = get("museum") as HTMLSelectElement;
     for (const [id, m] of museums) picker.add(new Option(m.name[lang], id));
     picker.add(new Option(t("＋ New museum", "＋ 新博物馆"), ""));
-    picker.value = existing() ? museum : "";
+    picker.value = hasMuseum ? museum : "";
     picker.onchange = () => {
       if (!confirmReset()) {
         render();
         return;
       }
+      scope = picker.value ? "current" : "all";
+      query = "";
       draft = fresh(picker.value);
       render();
       changed();
+    };
+    const scopeSelect = get("libraryScope") as HTMLSelectElement;
+    if (hasMuseum)
+      scopeSelect.add(new Option(t("Current museum", "当前博物馆"), "current"));
+    scopeSelect.add(
+      new Option(
+        t(`All collections (${pool.length})`, `全站馆藏 (${pool.length})`),
+        "all",
+      ),
+    );
+    scopeSelect.value = hasMuseum ? scope : "all";
+    scopeSelect.onchange = () => {
+      scope = scopeSelect.value as "current" | "all";
+      renderLibrary(museum, hasMuseum);
+    };
+    const searchInput = input("librarySearch");
+    searchInput.value = query;
+    searchInput.oninput = () => {
+      query = searchInput.value;
+      renderLibrary(museum, hasMuseum);
     };
     const details = get("details");
     if (!picker.value) {
@@ -354,23 +576,10 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       };
       root.querySelector(".themes")!.append(btn);
     }
-    const add = (w: Work) => {
-      e.items.push(w);
-      selectWork(e.items.length - 1);
-    };
-    if (picker.value)
-      for (const a of library.filter((a) => a.id.startsWith(museum + "/")))
-        for (const o of a.items) {
-          const b = document.createElement("button"),
-            img = new Image();
-          img.src = asset("art/" + o.image);
-          img.alt = b.title = o.title[lang];
-          b.append(img);
-          b.onclick = () => add(structuredClone(o));
-          get("library").append(b);
-        }
+    renderLibrary(museum, hasMuseum);
     get("newWork").onclick = () => {
-      add(blank());
+      draft.e.items.push(blank());
+      selectWork(draft.e.items.length - 1);
       get("piece").scrollIntoView({ block: "nearest" });
     };
     if (cur) {
@@ -413,6 +622,40 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
         cur.source,
         (s) => (cur.source = s),
       );
+      const licRow = document.createElement("div");
+      licRow.className = "duo";
+      fields.append(licRow);
+      const licLabel = document.createElement("label");
+      licLabel.textContent = t("License", "授权协议");
+      const licSelect = document.createElement("select");
+      licSelect.id = "licenseSelect";
+      for (const [id, pairText] of Object.entries(licenses))
+        licSelect.add(new Option(pairText[lang], id));
+      licSelect.value = Object.hasOwn(licenses, cur.license)
+        ? cur.license
+        : "CC0-1.0";
+      licLabel.append(licSelect);
+      licRow.append(licLabel);
+      const attrInput = field(
+        licRow,
+        t("Attribution (required for CC BY 4.0)", "署名（CC BY 4.0 必填）"),
+        cur.attribution ?? "",
+        (s) => {
+          if (s.trim()) cur.attribution = s;
+          else delete cur.attribution;
+        },
+      );
+      attrInput.id = "attributionInput";
+      const attrLabel = attrInput.parentElement!;
+      const syncAttrVisibility = () => {
+        attrLabel.hidden = cur.license === "CC0-1.0";
+      };
+      syncAttrVisibility();
+      licSelect.onchange = () => {
+        cur.license = licSelect.value as License;
+        syncAttrVisibility();
+        changed();
+      };
       if (cur.model) {
         const method = document.createElement("select");
         method.add(
@@ -488,9 +731,18 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
               }
             }
             const used = paths(e.items.map((o) => (o === cur ? update : o)));
-            for (const key of assets.keys())
-              if (!used.has(key)) assets.delete(key);
+            for (const assetKey of assets.keys())
+              if (!used.has(assetKey)) assets.delete(assetKey);
             checkSize(assets);
+            if (!isModel) {
+              try {
+                dhashes.set("art/" + name, await imageDHash(blob));
+              } catch {}
+            } else if (cover && update.image) {
+              try {
+                dhashes.set("art/" + update.image, await imageDHash(cover));
+              } catch {}
+            }
             Object.assign(cur, update);
             draft.assets = assets;
             sync();
@@ -507,8 +759,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       if (!preview()) {
         note(
           t(
-            "Add works with images and HTTPS sources first.",
-            "请先添加展品，并为每件作品填写图片和 HTTPS 来源。",
+            "Add works with images, HTTPS sources, and attribution if CC BY 4.0.",
+            "请先添加展品，填写图片与 HTTPS 来源（CC BY 4.0 需补全署名）。",
           ),
           true,
         );
@@ -518,6 +770,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
     };
     get("clearDraft").onclick = () => {
       if (confirmReset()) {
+        scope = "current";
+        query = "";
         draft = fresh(library[0].id.split("/")[0]);
         render();
         changed();
@@ -533,8 +787,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
         draft.assets.size &&
         !confirm(
           t(
-            "I have verified that all new images and models are CC0.",
-            "我已确认新增的图片和模型均为 CC0 授权。",
+            "I have verified that all new images and models are CC0 or properly attributed CC BY 4.0.",
+            "我已确认新增的图片和模型均为 CC0 或已规范署名的 CC BY 4.0 授权。",
           ),
         )
       )
@@ -543,8 +797,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
         await exportZip(draft, library);
         note(
           t(
-            "ZIP exported. Check the files before submitting.",
-            "已导出 ZIP，请检查后再提交。",
+            "ZIP exported. Submit it in a PR or attach it to a GitHub Issue.",
+            "已导出 ZIP，可通过 GitHub PR 或附加在 Issue 中提交。",
           ),
         );
       });
@@ -558,6 +812,12 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
           urls.clear();
           draft = next;
           sync();
+          for (const [p, b] of draft.assets) {
+            if (p.startsWith("art/"))
+              imageDHash(b)
+                .then((h) => dhashes.set(p, h))
+                .catch(() => {});
+          }
           if (!stale) render();
           save();
         });

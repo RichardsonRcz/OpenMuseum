@@ -1,4 +1,4 @@
-import type { Exhibition } from "./catalog";
+import { normalizeSource, type Exhibition } from "./catalog";
 
 type Read = (path: string) => Uint8Array;
 
@@ -9,23 +9,7 @@ const sha256 = async (data: Uint8Array) => {
     .join("");
 };
 
-export async function checkAssets(
-  catalog: Exhibition[],
-  read: Read,
-  manifest: Record<string, string>,
-) {
-  for (const [file, expected] of Object.entries(manifest)) {
-    const relative = file.startsWith("public/") ? file.slice(7) : file;
-    let actual: string;
-    try {
-      actual = await sha256(read(relative));
-    } catch {
-      throw Error("Missing tracked asset: " + file);
-    }
-    if (actual !== expected)
-      throw Error("Asset changed without updating asset-hashes.json: " + file);
-  }
-
+export async function checkAssets(catalog: Exhibition[], read: Read) {
   const images = new Map<string, string>();
   const models = new Map<string, string>();
   const sources = new Map<string, string>();
@@ -50,7 +34,7 @@ export async function checkAssets(
         models.set(modelHash, a.model);
       }
 
-      const source = a.source.trim().toLowerCase();
+      const source = normalizeSource(a.source);
       const seenSource = sources.get(source);
       if (seenSource && seenSource !== a.image)
         throw Error(
