@@ -14,6 +14,10 @@ The GLB files and corresponding transparent WebP renders are derivatives of [Smi
 
 Medium Web3D derivatives were decoded, aligned using the Voyager scene transforms, scaled to meters and repacked with glTF Transform and Meshopt. The separately scanned lid and body share one GLB for each bronze. Display scale is normalized for viewing. Previews are Three.js renders.
 
+## Provincial digital galleries
+
+The `henan-museum`, `shandong-museum` and `shaanxi-history-museum` directories are independent digital galleries themed around Zhengzhou, Jinan and Xi'an. They reuse the CC0 images and models documented above. The named institutions do not hold, endorse or curate these objects; each work's `source` field and viewing text point to the actual Smithsonian record.
+
 ## Imagined interiors
 
 The jade, Nile and salon backdrops in public/rooms are original AI-generated settings made using OpenAI image generation for OpenMuseum. They do not document actual galleries. The museum CC0 notices do not apply to the backdrops.

@@ -1,0 +1,21 @@
+{
+  "title": ["A Landscape in Stone", "石上的山水"],
+  "items": [
+    {
+      "title": ["The Cosmic Buddha", "毗卢遮那佛立像"],
+      "text": [
+        "Independent digital gallery: this object comes from Smithsonian Open Access and is not an official holding of the museum named on this card. The robe is a landscape in stone. Zoom in on the faint lines, then turn the sculpture around: the carved scenes continue across the back.",
+        "独立数字展厅：展品来自 Smithsonian Open Access，并非本卡片所示博物馆的官方馆藏。这件袈裟展开了一幅石上的世界。放大细看浅浅的刻线，再绕到身后，衣纹之间的场景仍在延续。"
+      ],
+      "creator": "China · Limestone",
+      "date": "550–577 CE",
+      "image": "cosmic.webp",
+      "model": "cosmic.glb",
+      "method": "scan",
+      "yaw": -12,
+      "source": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1923.15/",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

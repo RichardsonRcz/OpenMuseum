@@ -1,0 +1,21 @@
+{
+  "title": ["Bronze Echoes of the Central Plains", "中原青铜回响"],
+  "items": [
+    {
+      "title": ["A bronze menagerie", "兽形青铜觥"],
+      "text": [
+        "Independent digital gallery: this object comes from Smithsonian Open Access and is not an official holding of the museum named on this card. Start with the curling horns. Follow the ridge of the cover past the eyes and ears, then turn the vessel towards its handle to find a second face among the smaller creatures.",
+        "独立数字展厅：展品来自 Smithsonian Open Access，并非本卡片所示博物馆的官方馆藏。从卷曲的角开始，沿器盖的脊线找到兽眼与双耳，再转向把手，看看密密的小动物之间还藏着哪一张面孔。"
+      ],
+      "creator": "China · Bronze",
+      "date": "c. 1100–1050 BCE",
+      "image": "guang.webp",
+      "model": "guang.glb",
+      "method": "scan",
+      "yaw": -145,
+      "source": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1961.33a-b/",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}
