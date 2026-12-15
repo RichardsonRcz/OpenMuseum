@@ -1,0 +1,54 @@
+{
+  "title": ["Jade Seals and Imperial Porcelain", "玉印与御窑瓷器"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Jade Seal of the Imperial Preceptor of the Great Yuan", "大元帝师统领诸国僧尼中兴释教之印"],
+      "creator": "China · Yuan dynasty",
+      "date": "Yuan dynasty, c. 1295 (Zhenyuan 1)",
+      "image": "tibet-yuan-jade-seal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yuan_Jade_Seal_00.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The seal is carved from white jade, with two dragons crouching back to back as its knob and a red silk cord threaded through. Its square face bears 'Phags-pa script in relief; made in the Yuan dynasty for the imperial preceptor who administered Buddhist affairs in Tibet, it is a vivid witness to the ties between the central government and the plateau.",
+        "玉印以白玉雕成，印钮为双龙盘卧，红色丝绶穿过钮孔；方形印面阳刻八思巴字。它是元代颁赐帝师、管理西藏佛教事务的印信，见证了中央政权与西藏地方的紧密联系。"
+      ]
+    },
+    {
+      "title": ["Ming Jade Seal", "明代玉印"],
+      "creator": "China · Ming dynasty",
+      "date": "Ming dynasty (1368–1644)",
+      "image": "tibet-ming-jade-seal.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ming_Jade_Seal_04.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "This green jade seal has a crouching dragon knob and a thick square base, with a red cord looped through. Look at the coiled dragon's head and the worn edges of the stone; Ming emperors bestowed jade seals on Tibetan religious leaders, and such seals are among the museum's most valued documents of Ming–Tibet relations.",
+        "这方青玉印以盘龙为钮，方形印体厚重，红色绶带穿过龙钮。看龙首的回卷与印石的磨损；明代皇帝曾向西藏宗教领袖颁赐玉印，这类印章是西藏博物馆最重要的明代历史见证之一。"
+      ]
+    },
+    {
+      "title": ["Ming Yongle Blue-and-White Ewer", "明永乐青花执壶"],
+      "creator": "China · Ming dynasty, Yongle reign",
+      "date": "Ming dynasty, Yongle period (1403–1424)",
+      "image": "tibet-yongle-ewer.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Ming_Porcelain,_Yongle_Reign_09.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The ewer has a long curved spout, a tall loop handle and a rounded body painted in cobalt blue with scrolling flowers and a large medallion. Look at the dense vine around the neck and the lotus petals on the body; Yongle-period blue-and-white porcelain was prized at the Tibetan court and often arrived as imperial gifts.",
+        "执壶有弯曲长流、高环形把手与鼓腹，通体以钴蓝绘缠枝花卉，腹部开光内绘大朵莲花。看颈部密缠的枝叶与腹部的莲瓣纹；明永乐青花瓷在西藏上层备受珍视，常以朝廷赏赐品传入高原。"
+      ]
+    },
+    {
+      "title": ["Qianlong Yellow-Ground Blue-and-White Bowl", "清乾隆黄地青花缠枝花卉碗"],
+      "creator": "China · Qing dynasty, Qianlong reign",
+      "date": "Qing dynasty, Qianlong period (1736–1795)",
+      "image": "tibet-qianlong-bowl.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Qing_Porcelain,_Qianlong_Reign_78.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The bowl's interior is flooded with lemon-yellow glaze, against which cobalt-blue flowers and scrolling leaves stand out sharply. Look at the thin double blue lines around the rim and the large blossoms in the centre; Qing imperial wares like this reached Tibet through court gifts and trade.",
+        "碗内壁施明亮的柠檬黄釉，钴蓝花卉与卷叶在黄地上格外醒目。看口沿细密的双蓝线，以及碗心的大朵花；这类清代御窑瓷器通过朝廷赏赐与贸易传入西藏。"
+      ]
+    }
+  ]
+}

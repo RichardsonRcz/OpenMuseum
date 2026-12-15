@@ -1,0 +1,54 @@
+{
+  "title": ["Galloping Horse, Chariots, and Painted Pottery", "铜奔马、车马与彩陶"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Bronze Galloping Horse", "铜奔马"],
+      "creator": "China · Eastern Han dynasty",
+      "date": "Eastern Han dynasty (25–220 CE)",
+      "image": "gansu-galloping-horse.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Galloping_Horse_(10095294965).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The horse gallops with three hooves in the air, balanced on a single hoof that rests on a flying bird. Look at the bird's turned head beneath the hoof and the horse's open mouth and lifted tail; cast in the Eastern Han period and unearthed in 1969 at the Leitai tomb in Wuwei, it became the prototype of China's tourism emblem.",
+        "奔马三足腾空，仅以一蹄踏在一只飞鸟背上；看蹄下回首惊顾的飞鸟，以及马张口的嘶鸣与扬起的尾巴。它铸于东汉，1969年出土于武威雷台汉墓，后来成为中国旅游标志的原型。"
+      ]
+    },
+    {
+      "title": ["Bronze Chariot and Horse Procession", "铜车马仪仗队"],
+      "creator": "China · Eastern Han dynasty",
+      "date": "Eastern Han dynasty (25–220 CE)",
+      "image": "gansu-chariot-procession.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Wagons_%26_Guard_(10094540144).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "A procession of bronze horses, chariots, drivers and guards stretches across the case. Look at the many-spoked wheels, the round canopies and the small figures standing beside the horses; the set comes from the same Leitai tomb as the galloping horse and recreates the retinue of a Han general.",
+        "成群的铜马、铜车、御手与武士俑排成一支仪仗队伍。看密辐的车轮、圆形车盖，以及立在马旁的小小驭者；这组器物与铜奔马同出武威雷台汉墓，再现了汉代将军的出行排场。"
+      ]
+    },
+    {
+      "title": ["Majiayao Painted Pottery Jar", "马家窑文化彩陶罐"],
+      "creator": "China · Majiayao culture",
+      "date": "Majiayao culture, c. 3300–2000 BCE",
+      "image": "gansu-majiayao-pottery.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Majiayao_Period_Pottery_(10096709006).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The jar has two small loop handles and a rounded body covered with bold, interlocking swirls in black and dark red. Step back to see the four-fold rhythm, then look closely at the fine cross-hatching inside each lobe; Majiayao potters painted these designs with astonishing control.",
+        "陶罐两侧有小环耳，鼓腹上布满黑彩与暗红彩绘出的粗壮旋涡纹。退后一步看四组图案的旋转节奏，再靠近看每个旋涡内部细密的网格纹；马家窑先民的彩绘控制力令人惊叹。"
+      ]
+    },
+    {
+      "title": ["Han Wooden Slip Listing Western Regions Envoys", "西域使者计簿木简"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "gansu-han-wood-slip.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Western_Han_Wood_Slip_(10095427235).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "A long, narrow wooden slip stands beside a transcription of its text. The ink characters record envoys and kingdoms of the Western Regions—among them Dayuezhi, Dayuan, Shule, Yutian, Shache, Qule and Jingjue—making this a rare Han-era document of Silk Road diplomacy.",
+        "一枚细长的木简立在释文旁，墨书文字记录西域诸国与使者往来，其中可辨大月氏、大宛、疏勒、于阗、莎车、渠勒、精绝等名；它是汉代丝绸之路外交的珍贵档案。"
+      ]
+    }
+  ]
+}
