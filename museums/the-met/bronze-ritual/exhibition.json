@@ -1,0 +1,30 @@
+{
+  "title": ["Cast for Ritual", "为礼而铸"],
+  "items": [
+    {
+      "title": ["Rectangular cauldron with footed cover", "带足盖方鼎"],
+      "text": [
+        "Turn the lid over: it becomes a small table. The same clan sign is cast inside the vessel and on the cover, linking the two pieces.",
+        "把器盖翻过来，它便成了一张小几。器内壁与盖面铸着同一个族徽，把两部分连在一起。"
+      ],
+      "creator": "China · Shang dynasty",
+      "date": "11th century BCE",
+      "image": "49384.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/49384",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": ["Wine beaker (gu)", "青铜觚"],
+      "text": [
+        "Start at the flared mouth and follow the waist down to the splayed foot. A single clan character is cast inside the base.",
+        "从外撇的口沿出发，沿细腰看到喇叭形的圈足。器底内铸着一个族徽文字。"
+      ],
+      "creator": "China · Shang dynasty",
+      "date": "13th century BCE",
+      "image": "44774.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/44774",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

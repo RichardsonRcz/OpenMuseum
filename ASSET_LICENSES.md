@@ -1,6 +1,6 @@
 # Image provenance
 
-The eight numerically named WebP reproductions in public/art are resized conversions of images marked public domain by [The Metropolitan Museum of Art Open Access](https://www.metmuseum.org/hubs/open-access). CC0-1.0 applies to these images. Each filename is the Met object ID. Find the original record at https://www.metmuseum.org/art/collection/search/ followed by that ID, or use the source field in the exhibition JSON.
+The fourteen numerically named WebP reproductions in public/art are resized conversions of images marked public domain by [The Metropolitan Museum of Art Open Access](https://www.metmuseum.org/hubs/open-access). CC0-1.0 applies to these images. Each filename is the Met object ID. Find the original record at https://www.metmuseum.org/art/collection/search/ followed by that ID, or use the source field in the exhibition JSON.
 
 The selections, short titles and viewing prompts are independent editorial work. No museum endorsement is implied. CC0 for images does not extend to the site code or original text. A project license is pending maintainer approval.
 
@@ -17,6 +17,10 @@ Medium Web3D derivatives were decoded, aligned using the Voyager scene transform
 ## Provincial digital galleries
 
 The `henan-museum`, `shandong-museum` and `shaanxi-history-museum` directories are independent digital galleries themed around Zhengzhou, Jinan and Xi'an. They reuse the CC0 images and models documented above. The named institutions do not hold, endorse or curate these objects; each work's `source` field and viewing text point to the actual Smithsonian record.
+
+## More Chinese objects from The Met
+
+The WebP files `44805`, `52573`, `50229`, `52681`, `49384` and `44774` are resized conversions of The Met Open Access images marked public domain (CC0). Each filename is the Met object ID; the exact record is linked in that work's `source` field. Titles, selection and viewing prompts are independent editorial work, not museum text.
 
 ## Imagined interiors
 

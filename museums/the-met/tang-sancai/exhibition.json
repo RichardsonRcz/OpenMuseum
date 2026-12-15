@@ -1,0 +1,30 @@
+{
+  "title": ["Colors of the Tang Court", "大唐的色彩"],
+  "items": [
+    {
+      "title": ["Horse and rider", "三彩骑马俑"],
+      "text": [
+        "Look at how the glaze runs down the horse's flank. Amber, green and cream are not painted lines but molten colour, pooled and flowing where the heat took it.",
+        "看釉色如何顺着马身流下。黄、绿与乳白并非描出的线条，而是在窑火中熔化、流淌后凝住的颜色。"
+      ],
+      "creator": "China · Tang dynasty",
+      "date": "early 8th century",
+      "image": "44805.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/44805",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": ["Dish with floral medallion", "三彩团花盘"],
+      "text": [
+        "Find the flower at the centre. The glaze stops just short of the rim, leaving a pale ring that keeps the colour inside the dish.",
+        "找到盘心的团花。釉色在盘沿前停住，留下一圈浅色边缘，把颜色收在盘中。"
+      ],
+      "creator": "China · Tang dynasty",
+      "date": "late 7th–8th century",
+      "image": "52573.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/52573",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}
