@@ -1,0 +1,42 @@
+{
+  "title": ["Color in Open Air", "户外的色彩"],
+  "theme": "nile",
+  "items": [
+    {
+      "title": ["Irises", "鸢尾花"],
+      "creator": "Vincent van Gogh",
+      "date": "1889",
+      "image": "getty-irises.webp",
+      "source": "https://www.getty.edu/art/collection/object/103JNH",
+      "license": "CC0-1.0",
+      "text": [
+        "Find the single white iris glowing among the blues and violets on the left. Look down at the foreground where broken strokes of terracotta red soil push between the curving green blades.",
+        "在左侧蓝紫色的花丛里寻找那一株独自发光的白鸢尾。再低头看前景，赭红色的泥土正从交错扭转的青绿叶片缝隙间透出来。"
+      ]
+    },
+    {
+      "title": ["Wheatstacks, Snow Effect, Morning", "雪晨干草堆"],
+      "creator": "Claude Monet",
+      "date": "1891",
+      "image": "getty-wheatstacks.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RK8",
+      "license": "CC0-1.0",
+      "text": [
+        "Look closely at the snow across the field: almost none of it is pure white. Morning light turns the frost into peach and rose, while the shadows cast by the stacks glow deep sky blue.",
+        "仔细看雪地上的颜色，几乎找不到纯粹的白。清晨的微光将积雪染成浅桃红与暖杏色，而草堆投下的影子却泛着清透的蓝与紫。"
+      ]
+    },
+    {
+      "title": ["Modern Rome — Campo Vaccino", "现代罗马——牛场遗址"],
+      "creator": "Joseph Mallord William Turner",
+      "date": "1839",
+      "image": "getty-rome.webp",
+      "source": "https://www.getty.edu/art/collection/object/103QTP",
+      "license": "CC0-1.0",
+      "text": [
+        "Search the pale sky above the distant Colosseum for a faint crescent moon. Down in the foreground mist, goats graze around fallen marble fragments beside three tall Corinthian columns.",
+        "在远方罗马斗兽场上方的淡蓝天际寻找一轮微弱的月影。视线落回前景薄雾，几只山羊正沿着三根高耸的科林斯柱遗址吃草。"
+      ]
+    }
+  ]
+}

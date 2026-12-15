@@ -1,0 +1,60 @@
+{
+  "title": ["Clouds, Pines, and Porcelain", "云山与青花"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Scholar Reclining and Watching Rising Clouds", "坐看云起图"],
+      "creator": "Ma Lin (马麟)",
+      "date": "c. 1256",
+      "image": "cma-rising-clouds.webp",
+      "source": "https://clevelandart.org/art/1961.421.1",
+      "license": "CC0-1.0",
+      "text": [
+        "Find the scholar leaning back on the grassy slope at bottom left, signed 'Chen Ma Lin' just below the rocks. Then look toward the upper right: through faint ink-drawn coils of mist, a lone peak emerges from the empty silk.",
+        "先在左下角青绿山坡上找到仰卧的高士，坡脚岩石旁写着“臣马麟”小楷款识。再望向右上角的留白，淡墨勾出的浮云之间，正隐隐露出一座孤峭山尖。"
+      ]
+    },
+    {
+      "title": ["Drinking in the Moonlight", "对月图"],
+      "creator": "Ma Yuan (马远)",
+      "date": "late 1100s–early 1200s",
+      "image": "cma-moonlight.webp",
+      "source": "https://clevelandart.org/art/1997.89",
+      "license": "CC0-1.0",
+      "text": [
+        "Trace the gnarled pine bough sweeping across the cliff, then follow the scholar’s gaze up through the plum branches near the top right—a pale round moon hides behind the twigs, while a wine cup and poem scroll wait on the stone table.",
+        "沿着悬崖伸出的苍劲松枝看去，再顺着左下高士仰望的目光追向右上梅枝——一轮淡圆月正藏在枝桠背后，石桌上摊着诗卷与酒樽。"
+      ]
+    },
+    {
+      "title": [
+        "The Thousand Acres of Clouds, Tiger Hill",
+        "虎丘十二景·千顷云"
+      ],
+      "creator": "Shen Zhou (沈周)",
+      "date": "after 1490",
+      "image": "cma-tiger-hill.webp",
+      "source": "https://clevelandart.org/art/1964.371.9",
+      "license": "CC0-1.0",
+      "text": [
+        "Zoom into the wooden pavilion tucked among bamboo and pines on the right. Two tiny figures lean over the railing, looking out across pale ink ridges and a broad sea of mist on the left.",
+        "放大右侧隐在竹叶与苍松间的山亭，长廊栏杆内站着两位小小的人影，正越过松梢望向左侧淡墨晕染的远山与千顷云海。"
+      ]
+    },
+    {
+      "title": [
+        "Bowl with Water Plants and Arabesques",
+        "明正德青花水藻莲花碗"
+      ],
+      "creator": "China · Ming dynasty, Jingdezhen",
+      "date": "1506–21",
+      "image": "cma-blue-white-bowl.webp",
+      "source": "https://clevelandart.org/art/1957.359",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the cobalt-blue water weeds swaying freely across the white porcelain wall as if moved by a current. Notice how the classic scroll border just beneath the rim keeps the whole composition grounded.",
+        "看白瓷外壁上用钴料绘出的水草与莲花，笔意仿佛随水流轻轻摇曳。再细看口沿下方一圈工整的缠枝卷草纹，收束出端庄的器型轮廓。"
+      ]
+    }
+  ]
+}

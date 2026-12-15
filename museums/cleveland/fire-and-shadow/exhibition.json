@@ -1,0 +1,45 @@
+{
+  "title": ["Fire, Water, and Shadow", "火光与夜影"],
+  "theme": "nile",
+  "items": [
+    {
+      "title": [
+        "The Burning of the Houses of Lords and Commons",
+        "燃烧的议会大厦"
+      ],
+      "creator": "Joseph Mallord William Turner",
+      "date": "1835",
+      "image": "cma-burning-parliament.webp",
+      "source": "https://clevelandart.org/art/1942.647",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the roaring column of flame straight down into the cold Thames reflection. Look along the left bank and across the low arches of Westminster Bridge—hundreds of tiny silhouettes gather to watch the fire.",
+        "顺着冲天的橘红火柱向下望进冰冷的泰晤士河倒影。再细看左岸堤旁与威斯敏斯特桥的拱孔上方，密密麻麻的人群正站在夜色里仰望大火。"
+      ]
+    },
+    {
+      "title": ["Water Lilies (Agapanthus)", "睡莲（百子莲）"],
+      "creator": "Claude Monet",
+      "date": "c. 1915–26",
+      "image": "cma-water-lilies.webp",
+      "source": "https://clevelandart.org/art/1960.81",
+      "license": "CC0-1.0",
+      "text": [
+        "Look for a horizon line—there is none. Monet removes the shore and sky completely, leaving only violet water, drifting lily pads and a few small bursts of warm blossom in the lower right corner.",
+        "试着在这幅画里找地平线——它被彻底抹去了。莫奈隐去岸边与天空，只留下紫绿交织的水面、浮动的睡莲，以及右下角几点温暖的红黄花影。"
+      ]
+    },
+    {
+      "title": ["The Crucifixion of Saint Andrew", "圣安德烈殉道"],
+      "creator": "Caravaggio",
+      "date": "1606–7",
+      "image": "cma-saint-andrew.webp",
+      "source": "https://clevelandart.org/art/1976.2",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the diagonal shaft of light slicing from top left across the aged saint’s chest. Look into the dark lower corners, where an elderly woman and a gleaming-armored official gaze up in tense silence.",
+        "顺着从左上角斜切而下的强光看老圣徒清瘦的身躯。再看向幽暗的底部四角，一位白发老妇人与身穿反光铠甲的官员正屏息仰望。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": ["Light in the Dutch Golden Age", "黄金时代的微光"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["The Night Watch", "夜巡"],
+      "creator": "Rembrandt van Rijn",
+      "date": "1642",
+      "image": "rijks-night-watch.webp",
+      "source": "https://www.rijksmuseum.nl/nl/collectie/object/SK-C-5--3137deb45cd7765f9a76084a16c99544",
+      "license": "CC0-1.0",
+      "text": [
+        "Spot the girl in pale gold rushing through the dark militia crowd with a white chicken tucked at her belt. Then look at the captain’s outstretched hand—its shadow falls right across his lieutenant’s yellow coat.",
+        "在幽暗的民兵队列左侧，寻找那位身着淡金色衣裙的小女孩，她腰间别着一只白鸡。再看队长向前伸出的手——掌影正落在副官明黄色的外套上。"
+      ]
+    },
+    {
+      "title": ["The Milkmaid", "倒牛奶的女仆"],
+      "creator": "Johannes Vermeer",
+      "date": "c. 1660",
+      "image": "rijks-milkmaid.webp",
+      "source": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-2344--42dd0e658c2979aec8e144d2357c55c0",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the thin white stream from the pitcher into the clay bowl. Look closely at the bread crust dotted with tiny beads of light, and check the blue Delft tiles tucked along the floor by the wooden foot warmer.",
+        "视线顺着陶罐倾泻而下的细细奶柱落入碗中。放大细看桌上面包皮上闪烁的颗粒状高光，再低头留意墙角暖脚炉旁一排蓝白代尔夫特瓷砖。"
+      ]
+    },
+    {
+      "title": ["The Little Street", "小街"],
+      "creator": "Johannes Vermeer",
+      "date": "c. 1658",
+      "image": "rijks-little-street.webp",
+      "source": "https://www.rijksmuseum.nl/nl/collectie/object/SK-A-2860--a7dbf937cbd6f7c30f66f8aca4a0207c",
+      "license": "CC0-1.0",
+      "text": [
+        "Trace the weathered red brick above the green shutters, then look down at the doorways: one woman sews in the shadow, another sweeps the bright courtyard passage, and two children kneel quietly in front.",
+        "先沿绿色百叶窗上方斑驳的红砖与灰缝向上看，再把视线移回门前：暗门里一位妇人低头缝纫，旁边窄巷里另一人正弯腰扫地，台阶前还蹲着两个安静玩耍的孩子。"
+      ]
+    }
+  ]
+}

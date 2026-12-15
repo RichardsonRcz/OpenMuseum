@@ -1,0 +1,45 @@
+{
+  "title": ["Stillness and Wind", "凝神与风起"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Ginevra de' Benci", "吉内薇拉·德·本奇"],
+      "creator": "Leonardo da Vinci",
+      "date": "c. 1474/1478",
+      "image": "nga-ginevra.webp",
+      "source": "https://www.nga.gov/collection/art-object-page.50724.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look behind her curls at the spiky dark juniper bush—in Italian, ginepro echoes her name. Follow the light softening across her cheek toward the misty riverside towers in the distance.",
+        "留意她卷发背后深密带刺的杜松树丛——意大利语中杜松（ginepro）正暗合她的名字。顺着她颊边柔和的晕涂光线，望向右侧薄雾中的远方水岸与塔尖。"
+      ]
+    },
+    {
+      "title": ["Woman Holding a Balance", "持天平的女子"],
+      "creator": "Johannes Vermeer",
+      "date": "c. 1664",
+      "image": "nga-balance.webp",
+      "source": "https://www.nga.gov/collection/art-object-page.1236.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Notice that the tiny silver scales between her fingers hold nothing at all. Look behind her raised hand at the gilded frame on the wall: a painting of the Last Judgment echoes the weighing of pearls and souls.",
+        "细看她指间提起的银质小天平——两侧托盘其实空无一物。再望向她手背后的镀金画框，墙上《最后的审判》正与桌上的珍珠静静呼应。"
+      ]
+    },
+    {
+      "title": [
+        "Woman with a Parasol — Madame Monet and Her Son",
+        "撑阳伞的女人"
+      ],
+      "creator": "Claude Monet",
+      "date": "1875",
+      "image": "nga-parasol.webp",
+      "source": "https://www.nga.gov/collection/art-object-page.61379.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Stand below the hillside and look up against the drifting clouds. Sunlight filters through the green lining of her parasol, tinting her white dress with violet, sky blue and reflected grass.",
+        "以仰望的视角从草坡下方看向云端。阳光穿透阳伞内侧的绿衬，把她白色的裙摆染上了紫罗兰、天蓝与青草的反光。"
+      ]
+    }
+  ]
+}
