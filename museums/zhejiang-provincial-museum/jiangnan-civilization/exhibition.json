@@ -1,0 +1,42 @@
+{
+  "title": ["Jade, Sword, and Pottery", "玉琮、越剑与陶钵"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Hemudu Pottery Basin with a Pig", "河姆渡猪纹陶钵"],
+      "creator": "China · Hemudu culture",
+      "date": "Neolithic, c. 5000–3500 BCE",
+      "image": "zhejiang-hemudu-pig.webp",
+      "source": "https://www.zhejiangmuseum.com/topic/ydbz/education02.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Find the pig scratched into the dark clay wall: a long snout, upright ears, a bristling back and four thin legs. The same image appears on both sides of the basin, so walk around it and compare how the lines were drawn.",
+        "在深色陶壁上寻找那头刻划的猪：长吻前突、竖耳、背部鬃毛竖起，四条细腿清晰可见。钵的两侧各有一头猪纹，绕到另一面比较一下线条的异同。"
+      ]
+    },
+    {
+      "title": ["Jade Cong King", "良渚玉琮王"],
+      "creator": "China · Liangzhu culture",
+      "date": "Neolithic, c. 3300–2300 BCE",
+      "image": "zhejiang-jade-cong.webp",
+      "source": "https://www.zhejiangmuseum.com/topic/ydbz/education03.html",
+      "license": "CC0-1.0",
+      "text": [
+        "This is a close-up of the 'divine emblem' carved into the cong: a figure wearing a feathered crown rides above a beast with round eyes and bared fangs. Look for the tiny circles of the beast's eyes and the fine incised lines that fill almost every empty space.",
+        "这是玉琮王上“神人兽面纹”的局部：头戴羽冠的神人骑跨在圆眼獠牙的神兽之上。细看神兽眼珠那两个小圆点，以及几乎填满所有空隙的细密阴刻线。"
+      ]
+    },
+    {
+      "title": ["Sword of the King of Yue", "越王者旨於睗剑"],
+      "creator": "China · Warring States period",
+      "date": "Warring States period (475–221 BCE)",
+      "image": "zhejiang-yue-sword.webp",
+      "source": "https://www.zhejiangmuseum.com/topic/ywsd/collection2-1-3.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the guard between the blade and the hilt: eight characters in bird-worm script are cast on both sides, once filled with turquoise. Then trace the dark hilt, still wrapped in silk cord, and imagine the black lacquer scabbard that once held the blade.",
+        "先看剑格——剑身与剑茎之间铸有八个双钩鸟虫书铭文，字口原本嵌着薄薄的绿松石。再看缠着丝线的剑茎，想象那具乌黑发亮的漆木剑鞘曾如何收住这道寒光。"
+      ]
+    }
+  ]
+}

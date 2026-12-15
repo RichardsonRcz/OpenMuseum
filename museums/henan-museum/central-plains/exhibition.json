@@ -1,0 +1,54 @@
+{
+  "title": ["From Bone Flute to Bronze", "从骨笛到青铜"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Jiahu Bone Flute", "贾湖骨笛"],
+      "creator": "China · Peiligang culture",
+      "date": "Neolithic, c. 7000 BCE",
+      "image": "henan-jiahu-flute.webp",
+      "source": "https://www.chnmus.net/sitesources/hnsbwy/page_pc/bwzl/yyhxzzjd/cpsx/articledeee3377fb384cc384be6d4643476be1.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Count the seven holes drilled along the slender crane bone, then notice how they are spaced unevenly—the maker adjusted each one to tune the scale. This small pipe is one of the earliest playable instruments ever found in China.",
+        "数一数这支细长鹤骨上钻出的七个音孔，再留意孔距并不平均——制作者逐孔校正，才调出了音阶。它是中国迄今发现最早的、仍可吹奏的乐器之一。"
+      ]
+    },
+    {
+      "title": ["Fu Hao Owl Zun", "妇好鸮尊"],
+      "creator": "China · Shang dynasty",
+      "date": "late Shang dynasty, c. 1200 BCE",
+      "image": "henan-fuhao-owl.webp",
+      "source": "https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zpjc/qtq/articled2ead74564964302a5b9024fc53da2ad.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the owl's round eyes, hooked beak and folded wings, then find the small bird and dragon standing on the lid. The two sturdy feet and the drooping tail form a three-point stand, while the two characters 'Fu Hao' are cast inside the rim.",
+        "先看鸮尊圆睁的双眼、宽喙与收拢的双翼，再找找器盖上站立的小鸟与小龙。两只粗壮的足与下垂的宽尾构成三点支撑，器口内壁还铸有“妇好”二字。"
+      ]
+    },
+    {
+      "title": ["Iron Sword with a Jade Handle", "玉柄铁剑"],
+      "creator": "China · Western Zhou",
+      "date": "late Western Zhou, c. 9th–8th century BCE",
+      "image": "henan-jade-sword.webp",
+      "source": "https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zpjc/qt/article8b287ea85edb444c87982f34bed431c6.html",
+      "license": "CC0-1.0",
+      "text": [
+        "The blade is dark and rusted, but follow the handle: pale green jade carved like bamboo joints, joined to the iron by a bronze core inlaid with turquoise. This small sword is one of the earliest iron objects ever found in China.",
+        "剑身已锈迹斑斑，但把目光移向剑柄：青白玉雕成竹节的样子，内里以铜芯连接铁质剑身，铜芯上还嵌着绿松石。这把短剑是中国目前发现最早的人工冶铁制品之一。"
+      ]
+    },
+    {
+      "title": ["Bronze Table with Cloud Patterns", "云纹铜禁"],
+      "creator": "China · Spring and Autumn period",
+      "date": "Spring and Autumn period, c. 6th century BCE",
+      "image": "henan-cloud-jin.webp",
+      "source": "https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zyzb/article492822bf0c494d6a80aa86ba5f7d74e6.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look through the openwork sides: layers of curling copper stems weave a cloud pattern around the tabletop. Count the small dragon-like beasts climbing up the sides and the tiger-shaped figures crouching underneath to carry the weight; the name jin recalls a warning against overdrinking.",
+        "透过镂空的器壁看去，粗细不一的铜梗层层盘绕成云纹，围住中央平整的台面。数一数攀附在四壁的龙形怪兽与伏在底部的虎形足；它用来承放酒器，名为“禁”，也带着周人戒酒的告诫。"
+      ]
+    }
+  ]
+}

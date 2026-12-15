@@ -1,0 +1,30 @@
+{
+  "title": ["Jade Suit and Incense Mountain", "玉衣与博山"],
+  "theme": "nile",
+  "items": [
+    {
+      "title": ["Liu Sheng's Jade Burial Suit", "刘胜金缕玉衣"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "hebei-jade-suit.webp",
+      "source": "https://apiwenwu.hebeimuseum.org.cn/news/show/id/151.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at how hundreds of small jade plaques are stitched with gold wire into a body-shaped suit. The chest pieces are greener while the legs fade to grey-white; follow the seams around the face and hands, where the plaques become very small.",
+        "看这成千上万枚玉片如何用金丝编缀成人体形状：胸前玉片偏青绿，下身则渐成灰白。把视线移到头罩与手套处，那里的玉片变得格外细小，接缝也最密。"
+      ]
+    },
+    {
+      "title": ["Gold-Inlaid Boshan Incense Burner", "错金铜博山炉"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "hebei-boshan-burner.webp",
+      "source": "https://hebeimuseum.org.cn/shida/shanlu.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Look up at the lid: cast peaks rise like a miniature mountain range, with tiny hunters, tigers and monkeys moving through the ridges. Then look at the stem below, where three dragons lift the bowl on their heads; gold wire traces curling clouds across the dark bronze.",
+        "先看炉盖：高低起伏的山峦间，藏着猎人、虎豹和蹲在峰顶的小猴。再往下看炉柄，三条镂空的龙昂首托起炉盘；细细的金丝在深色铜面上错出流动的云气纹。"
+      ]
+    }
+  ]
+}

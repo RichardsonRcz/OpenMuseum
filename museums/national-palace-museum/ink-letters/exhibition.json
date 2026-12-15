@@ -1,0 +1,42 @@
+{
+  "title": ["Three Letters in Ink", "墨迹三帖"],
+  "theme": "nile",
+  "items": [
+    {
+      "title": ["Clear Skies After Snow", "快雪时晴帖"],
+      "creator": "Wang Xizhi (王羲之), Tang dynasty copy",
+      "date": "4th-century letter, Tang copy",
+      "image": "npm-kuai-xue-shi-qing.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/19?dep=P",
+      "license": "CC0-1.0",
+      "text": [
+        "Read the four short columns from right to left: a brief note sent after snow clears. Notice how each character leans and breathes on its own, and look for the many seals and colophons added by later admirers around the original sheet.",
+        "从右向左读这短短四行——雪后放晴时写下的问候。留意每个字各自欹侧呼吸的姿态，再看看原纸四周层层叠叠的鉴藏印与题跋。"
+      ]
+    },
+    {
+      "title": ["Cold Food Observance", "黄州寒食诗卷"],
+      "creator": "Su Shi (苏轼)",
+      "date": "1082",
+      "image": "npm-su-shi-cold-food.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/14714?dep=P",
+      "license": "CC0-1.0",
+      "text": [
+        "Start with the smaller, steadier characters at the right, then watch the brush grow heavier and looser as the poem unfolds. By the later lines, ink and emotion seem to spill across the paper; find the moment where a single character suddenly swells in size.",
+        "从右端较工整的小字看起，随着诗句展开，笔势逐渐加重、放开。到后半段，墨迹与情绪几乎要溢出纸面——找找哪一个字突然放大，打破了整行的节奏。"
+      ]
+    },
+    {
+      "title": ["Autobiography", "自叙帖"],
+      "creator": "Huaisu (怀素)",
+      "date": "777",
+      "image": "npm-huai-su-autobiography.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/14901?dep=P",
+      "license": "CC0-1.0",
+      "text": [
+        "Let your eye run along the columns without stopping—this is cursive written at speed, with characters linked in long, unbroken trails of ink. Look for a few strokes that thin to a hair and then swell back to full black in an instant.",
+        "让视线顺着行气一路滑下去——这是疾书而成的狂草，字与字之间常以连绵的墨线相接。找找那些忽然细如发丝、又瞬间涨回浓墨的笔画。"
+      ]
+    }
+  ]
+}

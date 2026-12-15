@@ -85,6 +85,15 @@ export function normalizeSource(raw: string): string {
         return "rijks:" + code.toLowerCase();
       }
     }
+    if (host === "digitalarchive.npm.gov.tw") {
+      const detail = path.match(/^\/collection\/detail(?:\/(\d+))?$/i);
+      const id = detail?.[1] || u.searchParams.get("id");
+      if (id) return "npm:" + id;
+      if (/^\/antique\/content$/i.test(path)) {
+        const uid = u.searchParams.get("uid");
+        if (uid) return "npm:" + uid;
+      }
+    }
     const kept = [...u.searchParams.entries()]
       .filter(([k]) => {
         const lower = k.toLowerCase();

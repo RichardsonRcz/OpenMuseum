@@ -1,0 +1,42 @@
+{
+  "title": ["Birds and Dragons in Bronze", "晋地青铜鸟兽"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Dragon-Shaped Guang", "龙形觥"],
+      "creator": "China · Shang dynasty",
+      "date": "late Shang dynasty, c. 13th–11th century BCE",
+      "image": "shanxi-dragon-guang.webp",
+      "source": "https://www.shanximuseum.com.cn/index.php/cms/a/744.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Start at the open dragon mouth at the left—it serves as the pouring spout. Follow the lid where a long dragon body winds back from the head, then look along the belly for a rare crocodile pattern hidden among the spirals.",
+        "先看左端昂起的龙首，张开的嘴就是流口。沿着器盖向后看，龙身纹与龙首相接；再在腹部的涡纹之间寻找一种青铜器上少见的鼍纹——也就是鳄鱼纹。"
+      ]
+    },
+    {
+      "title": ["Beast-Shaped Guang", "兽形觥"],
+      "creator": "China · Shang dynasty",
+      "date": "late Shang dynasty, c. 13th–11th century BCE",
+      "image": "shanxi-beast-guang.webp",
+      "source": "https://www.shanximuseum.com.cn/index.php/cms/a/743.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Squat down to the beast's eye level: the lid's front forms a dragon head with raised horns and pointed ears, while a second animal face looks out from the back of the lid. Then trace the flanges down the belly that divide the dense patterns into three layers.",
+        "蹲下来与这只蹲兽平视：盖前端是龙首，粗角尖耳高高突起，盖后部又有一张兽面回望。再顺着器腹的扉棱向下看，三层花纹被中轴分成对称的两半。"
+      ]
+    },
+    {
+      "title": ["Bird-Shaped Zun of the Marquis of Jin", "晋侯鸟尊"],
+      "creator": "China · Western Zhou",
+      "date": "early Western Zhou, c. 11th–10th century BCE",
+      "image": "shanxi-bird-zun.webp",
+      "source": "https://www.shanximuseum.com.cn/cms/a/5424.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the bird's turned-back head to the small bird perched on the lid, as if the two are calling to each other. Then trace the long tail down: it curls into an elephant's head that, with the two legs, forms a stable three-point stand.",
+        "顺着大鸟回眸的视线，找到器盖上那只小鸟，一大一小仿佛正在对望。再沿长尾向下看：尾羽卷成象首，与双足一起构成稳定的三点支撑。"
+      ]
+    }
+  ]
+}

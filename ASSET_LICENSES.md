@@ -16,7 +16,7 @@ Medium Web3D derivatives were decoded, aligned using the Voyager scene transform
 
 ## Provincial digital galleries
 
-The `henan-museum`, `shandong-museum` and `shaanxi-history-museum` directories are independent digital galleries themed around Zhengzhou, Jinan and Xi'an. They reuse the CC0 images and models documented above. The named institutions do not hold, endorse or curate these objects; each work's `source` field and viewing text point to the actual Smithsonian record.
+The `shandong-museum` and `shaanxi-history-museum` directories are independent digital galleries themed around Jinan and Xi'an. They reuse the CC0 images and models documented above. The named institutions do not hold, endorse or curate these objects; each work's `source` field and viewing text point to the actual Smithsonian record.
 
 ## More Chinese objects from The Met
 
@@ -37,6 +37,47 @@ The `getty-*.webp` files (`103JNH`, `103RK8`, `103QTP`) are resized conversions 
 ## The Cleveland Museum of Art (Cleveland)
 
 The `cma-*.webp` files (`1942.647`, `1960.81`, `1976.2`, `1961.421.1`, `1997.89`, `1964.371.9`, `1957.359`) are resized conversions of images marked `CC0` in the [Cleveland Museum of Art Open Access API](https://openaccess-api.clevelandart.org/).
+
+## National Palace Museum (Taipei)
+
+The `npm-*.webp` files are resized conversions of images published through the National Palace Museum Open Data API (`https://odapi.npm.gov.tw/data/open/api/v1/digitalCollection/...`, listed on data.gov.tw datasets 169459, 169551, 169561, 169562 and 169550). Under the museum's Open Data image and text terms, low-resolution images are released under CC0 1.0 and mid-resolution images under CC BY 4.0. The exhibition selections and viewing prompts are independent editorial work; the museum does not endorse this project.
+
+Because the NPM image endpoint returned HTTP 403 from the build environment, files were retrieved from Wikimedia Commons copies whose source fields point to the same NPM records; each file's Commons license (CC0 1.0 or CC BY 4.0) and NPM source record were checked. `npm-li-tang-wind-pines.webp`, `npm-kuai-xue-shi-qing.webp`, `npm-su-shi-cold-food.webp` and `npm-huai-su-autobiography.webp` are cropped to remove museum colour targets, labels or display borders; all files are resized. `npm-mao-gong-ding.webp` is CC BY 4.0 and carries the attribution "The National Palace Museum, Taipei, CC BY 4.0 @ www.npm.gov.tw".
+
+- [宋范寬谿山行旅圖 軸](https://digitalarchive.npm.gov.tw/Collection/Detail/1195?dep=P) (故畫00082600000) · `npm-fan-kuan-travelers.webp` · CC0 1.0
+- [宋郭熙早春圖 軸](https://digitalarchive.npm.gov.tw/Collection/Detail/47?dep=P) (故畫00005300000) · `npm-guo-xi-early-spring.webp` · CC0 1.0
+- [宋李唐萬壑松風圖 軸](https://digitalarchive.npm.gov.tw/Collection/Detail/33?dep=P) (故畫00089600000) · `npm-li-tang-wind-pines.webp` · CC0 1.0
+- [翠玉白菜](https://digitalarchive.npm.gov.tw/Collection/Detail/3?dep=U) (故玉002103N000000000) · `npm-jadeite-cabbage.webp` · CC0 1.0
+- [毛公鼎](https://digitalarchive.npm.gov.tw/Collection/Detail/1438?dep=U) (中銅000651N000000000) · `npm-mao-gong-ding.webp` · CC BY 4.0
+- [頌壺](https://digitalarchive.npm.gov.tw/Collection/Detail/1458?dep=U) (中銅001888N000000000) · `npm-song-hu.webp` · CC0 1.0
+- [汝窯 青瓷蓮花式溫碗](https://digitalarchive.npm.gov.tw/Collection/Detail/35?dep=U) (故瓷016929N000000000) · `npm-ru-lotus-bowl.webp` · CC0 1.0
+- [汝窯 青瓷無紋水仙盆](https://digitalarchive.npm.gov.tw/Collection/Detail/34?dep=U) (故瓷017851N000000000) · `npm-ru-narcissus-basin.webp` · CC0 1.0
+- [晉王羲之快雪時晴帖 冊](https://digitalarchive.npm.gov.tw/Collection/Detail/19?dep=P) (故書00014100000) · `npm-kuai-xue-shi-qing.webp` · CC0 1.0
+- [北宋蘇東坡書黃州寒食詩 卷](https://digitalarchive.npm.gov.tw/Collection/Detail/14714?dep=P) (購書00100100000) · `npm-su-shi-cold-food.webp` · CC0 1.0
+- [唐懷素自敘帖 卷](https://digitalarchive.npm.gov.tw/Collection/Detail/14901?dep=P) (故書00006200000) · `npm-huai-su-autobiography.webp` · CC0 1.0
+
+Other Chinese institutions checked during this update (the Palace Museum in Beijing, the National Museum of China, Digital Dunhuang, and M+ in Hong Kong) do not provide CC0 or CC-BY museum image APIs; M+'s CC0 dataset explicitly excludes images. Henan Museum, Shanxi Museum, Hebei Museum and Zhejiang Provincial Museum also lack open CC0/CC-BY image APIs. For those four museums, the works added in `henan-museum`, `shanxi-museum`, `hebei-museum` and `zhejiang-provincial-museum` use CC0 photographs from Wikimedia Commons, and each `source` field points to the official museum collection page. The official sites publish their own photographs under all-rights-reserved terms, so those were not downloaded or reused. The Changxin Palace Lamp (长信宫灯) of Hebei Museum was not included because only CC BY-SA or CC BY 3.0 photographs were available, which do not meet the project's CC0/CC BY 4.0 policy. The Shandong and Shaanxi "digital gallery" entries remain independent thematic galleries rather than official museum collections.
+
+## Henan, Shanxi, Hebei and Zhejiang museums
+
+The `henan-*.webp`, `shanxi-*.webp`, `hebei-*.webp` and `zhejiang-*.webp` files are resized conversions of CC0 photographs from Wikimedia Commons, all by Gary Todd (Gary Lee Todd, Ph.D.). CC0 requires no attribution; the photographer and Commons file pages are listed here for provenance. Selections and viewing prompts are independent editorial work; the museums do not endorse this project.
+
+- Henan Museum:
+  - [贾湖骨笛](https://www.chnmus.net/sitesources/hnsbwy/page_pc/bwzl/yyhxzzjd/cpsx/articledeee3377fb384cc384be6d4643476be1.html) · `henan-jiahu-flute.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Early_Peiligang_Culture_Bone_Flute,_Wuyang.jpg) · CC0 1.0
+  - [妇好鸮尊](https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zpjc/qtq/articled2ead74564964302a5b9024fc53da2ad.html) · `henan-fuhao-owl.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Owl_Zun,_Fuhao_Tomb.jpg) · CC0 1.0
+  - [玉柄铁剑](https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zpjc/qt/article8b287ea85edb444c87982f34bed431c6.html) · `henan-jade-sword.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Zhou_Iron_Sword_with_Jade_Handle.jpg) · CC0 1.0
+  - [云纹铜禁](https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zyzb/article492822bf0c494d6a80aa86ba5f7d74e6.html) · `henan-cloud-jin.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Spring_%26_Autumn_Bronze_Jin.jpg) · CC0 1.0
+- Shanxi Museum:
+  - [龙形觥](https://www.shanximuseum.com.cn/index.php/cms/a/744.html) · `shanxi-dragon-guang.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Dragon-shaped_Guang_(State_Treasure)_01.jpg) · CC0 1.0
+  - [兽形觥](https://www.shanximuseum.com.cn/index.php/cms/a/743.html) · `shanxi-beast-guang.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Guang_01a.jpg) · CC0 1.0
+  - [晋侯鸟尊](https://www.shanximuseum.com.cn/cms/a/5424.html) · `shanxi-bird-zun.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Bird-shaped_Zun_a.jpg) · CC0 1.0
+- Hebei Museum:
+  - [刘胜金缕玉衣](https://apiwenwu.hebeimuseum.org.cn/news/show/id/151.html) · `hebei-jade-suit.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Han_Jade_Burial_Suit_of_Liu_Sheng_-_a.jpg) · CC0 1.0
+  - [错金铜博山炉](https://hebeimuseum.org.cn/shida/shanlu.html) · `hebei-boshan-burner.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Han_Gilt_Inlay_Bronze_Incense_Burner_(11867462003).jpg) · CC0 1.0
+- Zhejiang Provincial Museum:
+  - [河姆渡猪纹陶钵](https://www.zhejiangmuseum.com/topic/ydbz/education02.html) · `zhejiang-hemudu-pig.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Hemudu_Culture_Pottery_with_Pig_(16457841673).jpg) · CC0 1.0
+  - [良渚玉琮王](https://www.zhejiangmuseum.com/topic/ydbz/education03.html) · `zhejiang-jade-cong.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Ornament_(Jade_Cong)_Zhejiang_Provincial_Museum,_Wulin_Branch,_West_Lake_Cultural_Square,_Hangzhou,_China.jpg) · CC0 1.0
+  - [越王者旨於睗剑](https://www.zhejiangmuseum.com/topic/ywsd/collection2-1-3.html) · `zhejiang-yue-sword.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Yuyue_People-_Warring_States_Bronze_Sword_of_Zhu_Ji_Yu_Shi,_King_of_the_Yue_越王者旨於睗剑_浙江博物馆.jpg) · CC0 1.0
 
 ## Imagined interiors
 

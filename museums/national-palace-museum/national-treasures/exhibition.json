@@ -1,0 +1,67 @@
+{
+  "title": ["Jade, Bronze, and Sky-Blue Glaze", "翠玉、青铜与天青"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Jadeite Cabbage", "翠玉白菜"],
+      "creator": "China · Qing dynasty",
+      "date": "Qing dynasty (1644–1911)",
+      "image": "npm-jadeite-cabbage.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/3?dep=U",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the color as it shifts from the milky stalk to the green leaf tips. Look along the folded leaves for two small insects carved almost flush with the surface, their long antennae easy to miss until you lean in.",
+        "沿着乳白梗部到青绿叶尖的天然色泽变化看去。在层层翻卷的叶片上寻找两只几乎与叶面齐平的小虫，细长的触须不凑近很容易错过。"
+      ]
+    },
+    {
+      "title": ["Duke Mao's Tripod", "毛公鼎"],
+      "creator": "China · Late Western Zhou",
+      "date": "Late Western Zhou, c. 9th–8th century BCE",
+      "image": "npm-mao-gong-ding.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/1438?dep=U",
+      "license": "CC-BY-4.0",
+      "attribution": "The National Palace Museum, Taipei, CC BY 4.0 @ www.npm.gov.tw",
+      "text": [
+        "Step back to see the round belly resting on three hoof-shaped legs, then imagine looking inside: the inner wall carries a long cast inscription of hundreds of characters recording a royal charge to Duke Mao. The surface stays plain so that the words, not ornament, hold the center.",
+        "先退后一步看圆腹与三只蹄形足稳稳落地，再想象俯看器内：内壁铸有数百字长篇铭文，记录周王册命毛公的辞命。器表朴素无华，让文字而不是纹饰成为主角。"
+      ]
+    },
+    {
+      "title": ["The Song Hu Vessel", "颂壶"],
+      "creator": "China · Late Western Zhou",
+      "date": "Late Western Zhou, c. 9th–8th century BCE",
+      "image": "npm-song-hu.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/1458?dep=U",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the two beast-head handles with their loose rings, then let your eye travel across the belly where interlaced dragons coil. Both the lid and the inside of the vessel repeat the same 152-character inscription, so the text travels with the vessel.",
+        "先看两侧兽首衔环的耳，再把目光移向腹部盘绕交缠的龙纹。壶盖内侧与器身内壁铸有内容相同的 152 字铭文，文字随器身一同流传。"
+      ]
+    },
+    {
+      "title": ["Ru Ware Lotus Bowl", "汝窑青瓷莲花式温碗"],
+      "creator": "China · Northern Song, Ru kiln",
+      "date": "Northern Song dynasty (960–1127)",
+      "image": "npm-ru-lotus-bowl.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/35?dep=U",
+      "license": "CC0-1.0",
+      "text": [
+        "Count the ten petal-like lobes around the rim, then notice how the glaze gathers deeper blue in each groove. The thin wall curves down to a tall foot ring, so the whole bowl seems to open like a lotus at dawn.",
+        "数一数口沿十瓣如莲花般展开的曲线，再看釉色在瓣棱凹处积得更深。薄薄的碗壁向下收束至高圈足，整件器物像一朵刚刚绽开的莲花。"
+      ]
+    },
+    {
+      "title": ["Ru Ware Narcissus Basin", "汝窑青瓷无纹水仙盆"],
+      "creator": "China · Northern Song, Ru kiln",
+      "date": "Northern Song dynasty (960–1127)",
+      "image": "npm-ru-narcissus-basin.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/34?dep=U",
+      "license": "CC0-1.0",
+      "text": [
+        "Look for the four cloud-shaped feet lifting the oval basin off the table. The glaze is famously smooth and uncracked, a quiet sky-blue; if you could turn it over, you would find six tiny spur marks on the base.",
+        "注意盆底四只云头形小足把椭圆盆身轻轻托起。釉面匀净无开片，像一片安静的天青；若能翻看底部，还会发现六枚细小的支钉痕。"
+      ]
+    }
+  ]
+}

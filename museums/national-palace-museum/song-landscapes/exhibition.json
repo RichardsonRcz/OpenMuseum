@@ -1,0 +1,42 @@
+{
+  "title": ["Three Mountains of the Northern Song", "北宋山水三峰"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Travelers Among Mountains and Streams", "谿山行旅图"],
+      "creator": "Fan Kuan (范宽)",
+      "date": "early 11th century",
+      "image": "npm-fan-kuan-travelers.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/1195?dep=P",
+      "license": "CC0-1.0",
+      "text": [
+        "Start with the tiny mule train in the lower right, then let your eye climb the wall of rock above it. Somewhere in the foliage near the travelers, a signature is hidden almost out of sight; the huge central peak seems to lean forward over the path.",
+        "先从右下角那一小队驮队出发，再让视线沿着岩壁向上攀升。驮队附近的树丛里藏着一处几乎看不见的落款；巨大的主峰仿佛正俯身压向山道。"
+      ]
+    },
+    {
+      "title": ["Early Spring", "早春图"],
+      "creator": "Guo Xi (郭熙)",
+      "date": "1072",
+      "image": "npm-guo-xi-early-spring.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/47?dep=P",
+      "license": "CC0-1.0",
+      "text": [
+        "Find the small inscription at the upper left, then follow the winding central ridge upward. The foreground rocks and pines still look bare, while pale mist opens a gap between them and the peaks that seem to rise and fall like breathing.",
+        "先找到左上角的小字款识，再沿着画面中央蜿蜒的山脊向上看。近景的岩石与松树仍带着寒意，山腰的薄雾在它们与主峰之间留出一道空隙，山势仿佛在呼吸般起伏。"
+      ]
+    },
+    {
+      "title": ["Wind in Pines Among a Myriad Valleys", "万壑松风图"],
+      "creator": "Li Tang (李唐)",
+      "date": "1124",
+      "image": "npm-li-tang-wind-pines.webp",
+      "source": "https://digitalarchive.npm.gov.tw/Collection/Detail/33?dep=P",
+      "license": "CC0-1.0",
+      "text": [
+        "Listen with your eyes: the foreground pines lean together as if a single gust is passing through the whole valley. Look behind the dark needles for a pale waterfall and a small signature tucked onto the distant rock face.",
+        "用眼睛去听：前景的松林齐齐倾斜，仿佛一阵风正穿过整座山谷。透过浓黑的针叶寻找一线淡白飞瀑，再看远处山壁上那处小小的款识。"
+      ]
+    }
+  ]
+}
