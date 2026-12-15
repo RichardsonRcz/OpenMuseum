@@ -1,0 +1,42 @@
+{
+  "title": ["Oxen, Tigers, and Bronze Drums", "牛虎与铜鼓"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Ox and Tiger Bronze Table", "牛虎铜案"],
+      "creator": "China · Dian culture, Warring States period",
+      "date": "Warring States period (475–221 BCE)",
+      "image": "yunnan-ox-tiger-table.webp",
+      "source": "https://www.ynmuseum.org/detail/922.html",
+      "license": "CC0-1.0",
+      "text": [
+        "A powerful ox forms the table: its four legs support the frame while its arched back makes the flat top. A tiger clings to the tail and bites it, while a small calf stands beneath the ox's belly; find how the three animals balance the whole composition.",
+        "一头壮牛构成整张案几：四足为案足，反弓的牛背作椭圆形案面。一只猛虎攀住牛尾张口咬住，大牛腹下还站着一头小牛；看看这三者如何把重量平衡在一起。"
+      ]
+    },
+    {
+      "title": ["Cowrie Container with Four Oxen and a Gilt Rider", "四牛鎏金骑士铜贮贝器"],
+      "creator": "China · Dian culture, Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "yunnan-cowrie-container.webp",
+      "source": "https://ynmuseum.org/detail/1260.html",
+      "license": "CC0-1.0",
+      "text": [
+        "This vessel once held cowrie shells, the currency of the Dian kingdom. Look up at the lid: four strong oxen circle a horse and a rider covered in gold, while two tigers climb the sides as handles; find the contrast between the dull bronze and the shining gilt figure.",
+        "这件器物曾用来盛放海贝——古滇国的货币。抬头看器盖：四头壮牛环绕着一匹骏马与通体鎏金的骑士，器身两侧还有猛虎攀附成耳；留意暗绿铜色与耀眼鎏金之间的对比。"
+      ]
+    },
+    {
+      "title": ["Dian Bronze Drum", "古滇铜鼓"],
+      "creator": "China · Dian culture, Warring States period",
+      "date": "Warring States period (475–221 BCE)",
+      "image": "yunnan-bronze-drum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Warring_States_Dian_Bronze_Drum_(9965069574).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the drumhead: a central sunburst is surrounded by rings of geometric patterns, while the swollen body is divided into panels. Drums like this were symbols of wealth and power in the Dian kingdom and were used in rituals and feasts.",
+        "先看鼓面：中央太阳纹向四周放射，外圈环绕层层几何纹带；鼓身则被分成多个纹饰区。这类铜鼓在古滇国是财富与权力的象征，用于祭祀和宴飨。"
+      ]
+    }
+  ]
+}

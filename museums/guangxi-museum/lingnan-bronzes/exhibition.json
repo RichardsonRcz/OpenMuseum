@@ -1,0 +1,42 @@
+{
+  "title": ["Phoenix Lamp, Drum, and Ding", "凤灯、铜鼓与鼎"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Bronze Phoenix-Shaped Lamp with Feather Pattern", "羽纹铜凤灯"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "guangxi-phoenix-lamp.webp",
+      "source": "https://www.gxmuseum.cn/About/News/MuseumNews/5660?detailpage=8",
+      "license": "CC0-1.0",
+      "text": [
+        "The phoenix turns its head back while its long tail touches the ground, joining its two feet to hold the body steady. A lamp pan sits on its back, and smoke from the flame was drawn through the neck into water inside the hollow belly; look for the fine feather pattern incised across the bronze.",
+        "凤鸟回首顾盼，长尾垂地，与双足共同稳住器身。凤背上托着灯盏，点燃后的油烟经颈部导入中空的腹腔、溶于清水；细看通体錾刻的羽纹。"
+      ]
+    },
+    {
+      "title": ["Western Han Bronze Drum", "西汉铜鼓"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "guangxi-bronze-drum.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Western_Han_Bronze_Drum_2b.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the panels around the drum's body: long-necked birds fly in rings while tiny feather-crowned figures row boats and dance. The drumhead centers on a sunburst, and the whole vessel was a symbol of status and a sacred instrument in the Lingnan region.",
+        "看鼓身上的纹饰区：长颈鹭鸟成圈飞翔，戴羽冠的小人划船、起舞。鼓面中心是放射状太阳纹；这类铜鼓在岭南既是身份重器，也是祭祀与节庆中的神圣乐器。"
+      ]
+    },
+    {
+      "title": ["Warring States Bronze Ding", "战国铜鼎"],
+      "creator": "China · Warring States period",
+      "date": "Warring States period (475–221 BCE)",
+      "image": "guangxi-bronze-ding.webp",
+      "source": "https://www.gxmuseum.cn/About/News/Notice/2326?detailpage=8",
+      "license": "CC0-1.0",
+      "text": [
+        "The ding has a rounded body, three sturdy legs and two upright handles, with a lid resting on top. Look at the smooth curve from the belly to the legs and the small knob on the lid; such bronze vessels were used in ritual feasts and burials.",
+        "这件铜鼎器身圆鼓、三足稳健，口沿上立着两只方耳，盖上还有小钮。看从腹部到三足流畅的弧线；这类青铜鼎用于祭祀宴飨，也常随葬于贵族墓中。"
+      ]
+    }
+  ]
+}

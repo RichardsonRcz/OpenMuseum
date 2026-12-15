@@ -1,0 +1,42 @@
+{
+  "title": ["Dancer, Brocade, and Qin", "陶舞、蜀锦与古琴"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Han Dynasty Pottery Dancer", "东汉陶舞俑"],
+      "creator": "China · Eastern Han dynasty",
+      "date": "Eastern Han dynasty (25–220 CE)",
+      "image": "sichuan-pottery-dancer.webp",
+      "source": "https://www.scmuseum.cn/Visit/Exhibition/ExhibitiomReview/06f19873f9bccc77a9d62f1ca606e051",
+      "license": "CC0-1.0",
+      "text": [
+        "The dancer lifts one wide sleeve and holds the hem of her skirt with the other hand, her body turning slightly as if caught mid-step. Look at the long, flowing lines of the robe and the small smile on her face—Han potters made clay seem light and moving.",
+        "舞俑一手扬起宽袖，另一手轻提裙摆，身体微微侧转，像被定格在舞步之间。细看长袍流畅的衣纹与嘴角浅浅的笑意——汉代陶工让坚硬的陶土显得轻盈而灵动。"
+      ]
+    },
+    {
+      "title": ["Shu Brocade (Maohua Brocade)", "蜀锦（茂花锦）"],
+      "creator": "China · Shu brocade",
+      "date": "collected by the museum in 1965",
+      "image": "sichuan-shu-brocade.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sichuan_(Shu)_Brocade_(9958396875).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The fabric is covered with rows of small rosettes and linked circles, woven in soft red, cream and gold. Step back to see the repeating rhythm, then look closely at how each motif is built from tiny warp and weft threads.",
+        "织物上布满成排的小团花与相连的圆圈，以柔和的朱红、米白与金色织成。退后一步看纹样重复的节奏，再靠近细看每个团花如何由细密的经纬线织出。"
+      ]
+    },
+    {
+      "title": ["Song Dynasty Qin", "宋琴"],
+      "creator": "China · Song dynasty",
+      "date": "Song dynasty (960–1279)",
+      "image": "sichuan-song-qin.webp",
+      "source": "https://www.scmuseum.cn/About/News/Common/6479?titlesearch=undefined",
+      "license": "CC0-1.0",
+      "text": [
+        "The guqin lies on a wooden table like a long, dark bridge. Look at the lacquer surface with its fine crackle, the seven strings stretched over it, and the small white markers along the edge that guide the player's fingers.",
+        "这张古琴横放在木桌上，像一座深色的长桥。看漆面上细密的断纹、横贯琴面的七根弦，以及琴边引导按弦的白色小徽位。"
+      ]
+    }
+  ]
+}
