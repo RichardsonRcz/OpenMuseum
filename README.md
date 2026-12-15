@@ -4,9 +4,11 @@
 
 For every exhibition you missed, and every museum you have yet to visit.
 
+Live site: https://richardsonrcz.github.io/OpenMuseum/
+
 I missed an exhibition of ancient Egyptian civilization in Shanghai. What if exhibitions could stay open after the objects go home?
 
-Visit four independent exhibitions across two collections. See how the Smithsonian’s bronze ewer fits together, study the carved back of a limestone Buddha, or follow a wave into The Met’s wheat fields.
+Visit exhibitions across nine independent digital galleries—including masterpieces from The Met, Smithsonian National Museum of Asian Art, Rijksmuseum, National Gallery of Art, The J. Paul Getty Museum, and The Cleveland Museum of Art. See how the Smithsonian’s bronze ewer fits together, inspect Vermeer and Rembrandt in Amsterdam, or trace Song-dynasty clouds alongside Turner and Monet.
 
 ![The Great Wave, Katsushika Hokusai, The Metropolitan Museum of Art, CC0](public/art/45434.webp)
 
