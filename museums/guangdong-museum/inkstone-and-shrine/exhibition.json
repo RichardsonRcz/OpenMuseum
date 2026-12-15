@@ -1,0 +1,30 @@
+{
+  "title": ["An Inkstone and a Golden Shrine", "千金砚与金漆神龛"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Qianjin Monkey King Inkstone", "千金猴王砚"],
+      "creator": "China · Qing dynasty, Guangxu reign",
+      "date": "Qing dynasty, Guangxu period (1875–1908)",
+      "image": "guangdong-inkstone.webp",
+      "source": "https://www.gdmuseum.org.cn/cn/col49/148231",
+      "license": "CC0-1.0",
+      "text": [
+        "The inkstone is cut from dark Duan stone, its surface smoothed for grinding ink while the sides are carved with rolling clouds and waves. On the long side, four large characters read 'Qianjin Houwang Yan'—the Thousand-Gold Monkey King Inkstone; look for the smaller inscription beside them and the dense cloud carving around the edge.",
+        "这方砚台以深色端石制成，砚面平整供研墨，侧边雕出翻卷的云涛。长侧面上刻四个大字“千金猴王砚”，旁有数行小字题记；细看云纹的层叠与石质的温润。"
+      ]
+    },
+    {
+      "title": ["Gold-Lacquered Wooden Shrine", "金漆木雕大神龛"],
+      "creator": "China · Chaoshan, Guangdong",
+      "date": "1935 (Republic of China)",
+      "image": "guangdong-shrine.webp",
+      "source": "https://www.gdmuseum.com/wwzscb/col717/index",
+      "license": "CC0-1.0",
+      "text": [
+        "The shrine rises like a small temple, topped by a black plaque with three gold characters reading 'Yongqing Hall'. Its doors, panels and canopy are covered with openwork carvings of figures, birds, flowers and pavilions, all picked out in gold against dark lacquer; look at the tiny scenes and how the layers build depth. It was completed in 1935 in the Chaoshan region and is the largest shrine of its kind found in China.",
+        "神龛像一座小殿堂，顶部黑匾上三个金字“永庆堂”。龛门、围屏与龛楣满布镂通雕的人物、花鸟、博古与亭台，以金漆点染在深色漆地上；细看层层叠叠的戏出场景与透雕的纵深。它于1935年在潮汕地区制作完成，是国内已发现的最大神龛。"
+      ]
+    }
+  ]
+}

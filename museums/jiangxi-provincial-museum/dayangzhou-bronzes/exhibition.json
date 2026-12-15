@@ -1,0 +1,42 @@
+{
+  "title": ["Bronzes from Dayangzhou", "大洋洲青铜"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Bronze Tiger with Two Tails and a Bird on Its Back", "伏鸟双尾青铜虎"],
+      "creator": "China · Shang dynasty, Dayangzhou culture",
+      "date": "Shang dynasty (c. 1600–1046 BCE)",
+      "image": "jiangxi-two-tail-tiger.webp",
+      "source": "https://www.jxmuseum.cn/collection/ztsc/qtq/12dae6435192788a8cf3799a557337a3/35aa3682eff5494aa24fd5b56518e24f",
+      "license": "CC0-1.0",
+      "text": [
+        "The tiger crouches with its head turned toward us, a small bird perched on its back and two tails curling behind. Dense scrolls and animal masks cover its body, and its open mouth shows teeth; at 53.5 cm long it is the largest surviving pre-Qin bronze tiger, unearthed in 1989 from the Dayangzhou tomb in Xingan.",
+        "猛虎伏蹲，虎首转向观者，背上立着一只小鸟，身后两条尾巴卷起。通体布满卷云纹与兽面纹，张口中露出利齿；它通长 53.5 厘米，是现存最大的先秦青铜虎，1989 年出土于新干大洋洲商墓。"
+      ]
+    },
+    {
+      "title": ["Double-Faced Bronze Divine Head", "双面神人青铜头像"],
+      "creator": "China · Shang dynasty, Dayangzhou culture",
+      "date": "Shang dynasty (c. 1600–1046 BCE)",
+      "image": "jiangxi-double-faced-head.webp",
+      "source": "https://www.jxmuseum.cn/Collection/Details/66e42b29-6d72-46aa-b26d-23d87e83a6d8",
+      "license": "CC0-1.0",
+      "text": [
+        "The head is hollow and flat, with two identical faces back to back: bulging eyes pierced by holes, a broad nose, exposed teeth and curling side teeth. A round tube rises from the crown and a square socket descends below, allowing a wooden shaft and feathers to be fitted—a shamanic image linking heaven and earth.",
+        "头像中空扁体，两面对称：眼球圆凸并开孔，鼻梁宽大，张口露齿、侧牙卷曲。头顶立圆管可插羽冠，下部方銎可装木柄——圆管方銎暗合天圆地方，象征神人贯通天地。"
+      ]
+    },
+    {
+      "title": ["Goose-and-Fish Bronze Lamp", "雁鱼青铜釭灯"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "jiangxi-goose-fish-lamp.webp",
+      "source": "https://www.jxmuseum.cn/news/snews/8fb677ad94ab46ad84bb6ee0d9116623",
+      "license": "CC0-1.0",
+      "text": [
+        "The goose stretches its long neck and turns its head back to hold a fish in its beak. A lamp pan and cylindrical shade sit beneath the fish, and smoke from the flame was drawn through the hollow fish and neck into water inside the goose's belly; the four parts can be taken apart for cleaning. It comes from the tomb of Liu He, the Marquis of Haihun.",
+        "大雁伸长脖颈回首，口中衔鱼。鱼身下托着灯盘与圆筒形灯罩，点燃后的油烟经中空的鱼身与雁颈导入雁腹清水；整盏灯由雁首、雁体、灯盘、灯罩四部分套合，可拆卸清洗。它出土于南昌西汉海昏侯刘贺墓。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "title": ["Buddha, Inscription, and Royal Chariot", "佛像、铭文与王家葬礼车"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Phra Phuttha Sihing", "帕佛钦佛像"],
+      "creator": "Thailand · Sukhothai–Lan Na style",
+      "date": "15th century CE",
+      "image": "bangkok-buddha-sihing.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Phra_Phuttha_Sihing,_Bangkok.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Supanut Arunoprayote, CC BY 4.0",
+      "text": [
+        "The Buddha sits cross-legged in the earth-touching gesture, his right hand reaching down over the knee and his left resting in his lap. The bronze image is gilded and set on a tiered pedestal inside the Phutthaisawan Hall, framed by gold and dark blue curtains; look at the calm face and the flame-like finial above the head.",
+        "佛陀结跏趺坐，右手垂于膝前作触地印，左手平放腹前。这尊鎏金铜佛供奉在佛塔沙旺殿内，层叠台座两侧垂下金色与深蓝帷幕；看面容的宁静与头顶火焰形肉髻。"
+      ]
+    },
+    {
+      "title": ["Ram Khamhaeng Inscription", "兰甘亨碑铭"],
+      "creator": "Thailand · Sukhothai Kingdom",
+      "date": "traditionally c. 1292 CE (13th century)",
+      "image": "bangkok-ram-khamhaeng.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(006).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The stele is a four-sided block of pale stone, its upper faces covered with rows of Sukhothai script. Traditionally attributed to King Ram Khamhaeng in the late 13th century, the inscription describes the kingdom of Sukhothai, its ruler and Buddhist practice; look at the rounded top and the dense, regular lines of text.",
+        "石碑呈四面方柱，上部数面刻满素可泰文。铭文传统上归于13世纪末的兰甘亨国王，记述素可泰王国的社会、王权与佛教；看碑顶收拢的弧面与一行行细密规整的刻文。"
+      ]
+    },
+    {
+      "title": ["Thai Royal Funeral Chariot", "泰国王家葬礼车"],
+      "creator": "Thailand · Rattanakosin period",
+      "date": "Rattanakosin period (18th–20th century)",
+      "image": "bangkok-funeral-chariot.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_2018-12-21_(30).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The chariot rises like a tiered golden pavilion on large red wheels. Its base is crowded with carved garudas and heavenly beings, and a tall spire crowns the canopy; royal funeral chariots like this carried the urn of a king in elaborate processions.",
+        "这辆葬礼车像一座层叠的金色殿阁，架在巨大的红色车轮上。底座布满迦楼罗与天神浮雕，顶部高耸尖塔；这类王家葬礼车用于运送国王的灵柩，是泰国宫廷仪式的核心重器。"
+      ]
+    }
+  ]
+}

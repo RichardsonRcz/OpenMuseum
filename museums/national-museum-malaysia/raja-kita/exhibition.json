@@ -1,0 +1,42 @@
+{
+  "title": ["Raja Kita: Royal Regalia and Nobat", "Raja Kita：王室礼器与宫廷乐器"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Nobat Gong", "诺巴特宫廷铜锣"],
+      "creator": "Malaysia · Malay royal regalia",
+      "date": "traditional; exhibited 2024",
+      "image": "malaysia-nobat-gong.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gong_(for_nobat)_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124223.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "This large bronze gong hangs in a wooden frame with a padded mallet beside it. It belongs to a nobat ensemble, the royal orchestra played at installations and court ceremonies in the Malay sultanates; strike the central boss to hear its deep, sustained tone. It was displayed in the 2024 Raja Kita exhibition at the Department of Museums Malaysia.",
+        "这面大铜锣悬挂在木架上，旁边放着裹布锣槌。它属于诺巴特（nobat）宫廷乐队——在马来各苏丹国的即位与宫廷仪式上演奏；敲击中央凸起的锣心，会发出深沉而绵长的声音。它曾于2024年在马来西亚博物馆局举办的“Raja Kita”展览中展出。"
+      ]
+    },
+    {
+      "title": ["Cogan Alam (Sceptre of the Universe)", "宇宙权杖（Cogan Alam）"],
+      "creator": "Malaysia · royal regalia",
+      "date": "traditional; exhibited 2024",
+      "image": "malaysia-cogan-alam.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Sceptre_of_The_Universe_(cogan_alam)_of_Yang_di-Pertuan_Agong_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124042.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The silver-gilt sceptre ends in an orb topped by a crescent and an eleven-pointed star. Look at the engraved coat of arms on the orb and the winged figures supporting the shaft; the cogan alam is one of the ceremonial regalia displayed for the Yang di-Pertuan Agong in the 2024 Raja Kita exhibition.",
+        "这柄银鎏金权杖顶端托着圆球，球上立着新月与十一角星。看球面的盾徽纹章与承托杖身的翼兽；Cogan Alam 是2024年“Raja Kita”展览中展出的最高元首礼仪权杖之一。"
+      ]
+    },
+    {
+      "title": ["Cokmar (Ceremonial Maces)", "仪仗权杖（Cokmar）"],
+      "creator": "Malaysia · royal regalia",
+      "date": "traditional; exhibited 2024",
+      "image": "malaysia-cokmar.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Maces_(cokmar)_of_Yang_di-Pertuan_Agong_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124145.jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "Two silver maces lie crossed in a glass case, each with a ribbed spherical head and a twisted shaft. Known as cokmar, they are carried in royal ceremonies as emblems of authority; look at the fine fluting that catches the light.",
+        "两支银质权杖交叉陈列在玻璃柜中，杖头呈瓜棱状圆球，杖身扭索纹。它们称为 Cokmar，在王室仪式中作为权威的象征；细看瓜棱在灯光下闪出的银光。"
+      ]
+    }
+  ]
+}
