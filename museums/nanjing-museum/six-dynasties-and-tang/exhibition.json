@@ -1,0 +1,42 @@
+{
+  "title": ["Seven Sages, a Fish Vase, and a Gold Book", "七贤、双鱼瓶与金册"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Seven Sages of the Bamboo Grove Brick Relief", "竹林七贤与荣启期砖画"],
+      "creator": "China · Southern Dynasties",
+      "date": "Southern Dynasties, 5th century CE",
+      "image": "nanjing-seven-sages-brick.webp",
+      "source": "https://www.njmuseum.org.cn/zh/newsDetails?id=337869",
+      "license": "CC0-1.0",
+      "text": [
+        "The mural is assembled from hundreds of bricks, with scholars seated beneath tall trees and their names carved beside them. Look at the sweeping branches above the figures and the fine lines incised into the bricks; this section comes from a larger cycle of the Seven Sages of the Bamboo Grove and the hermit Rong Qiqi.",
+        "这幅壁画由数百块砖拼嵌而成，高士们坐在高大的树木下，身旁刻着姓名。看人物上方舒展的树枝，以及砖面上细密的阴刻线条；这只是《竹林七贤与荣启期》大型砖画中的一段。"
+      ]
+    },
+    {
+      "title": ["Tang Sancai Double-Fish Vase", "唐三彩双鱼瓶"],
+      "creator": "China · Tang dynasty",
+      "date": "Tang dynasty (618–907 CE)",
+      "image": "nanjing-sancai-fish-vase.webp",
+      "source": "https://www.njmuseum.org.cn/en/collectionDetails?id=433",
+      "license": "CC0-1.0",
+      "text": [
+        "Two fish are joined belly to belly to make a vase: their open mouths form the rim, their tails meet at the base, and small loops on their backs could hold a cord. Look at the round eyes and incised scales under the green, yellow and brown glaze.",
+        "两条鱼腹对腹合成一只瓶：张开的鱼口作瓶口，鱼尾相接成瓶底，鱼背间的小孔可以穿绳。看釉下圆凸的鱼眼与刻出的鳞片，绿、黄、褐三色在表面交融。"
+      ]
+    },
+    {
+      "title": ["Gold Book Conferring the Title Prince Zhi", "清嘉庆十八年赐和硕智亲王金册"],
+      "creator": "China · Qing dynasty, Jiaqing reign",
+      "date": "1813 (Jiaqing 18)",
+      "image": "nanjing-gold-book.webp",
+      "source": "https://www.njmuseum.com/zh/collectionDetails?id=211",
+      "license": "CC0-1.0",
+      "text": [
+        "Four thin gold pages are joined edge to edge and opened like a folding screen. Two pages carry Manchu and two carry Chinese, formally conferring the title 'Prince Zhi' on Minning in 1813—the prince who later became the Daoguang Emperor. Look at the fine engraved strokes and the hinges between the pages.",
+        "四页薄金片连成折屏式册页，两页写满文、两页写汉文，是嘉庆十八年（1813）册封旻宁为“和硕智亲王”的金册——旻宁后来成为道光帝。细看錾刻的笔画与页间的连接件。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": ["Tanshishan Pottery and Min Kingdom Treasures", "昙石山陶器与闽国珍宝"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Neolithic Pottery Gui", "新石器时代陶簋"],
+      "creator": "China · Tanshishan culture",
+      "date": "Neolithic, c. 3500–2000 BCE",
+      "image": "fujian-neolithic-gui.webp",
+      "source": "https://www.fjbwy.com/collect/detail?id=8352",
+      "license": "CC0-1.0",
+      "text": [
+        "The small grey vessel has a wide flared rim, a gently rounded body and a short flared foot. Look for the faint horizontal grooves around the shoulder; it was excavated at the Tanshishan site near Minhou and represents the Neolithic pottery tradition of coastal Fujian.",
+        "这件灰陶簋口沿外侈、腹部微鼓、下承矮圈足。细看肩部几道浅浅的凹弦纹；它出土于闽侯昙石山遗址，是福建沿海新石器时代陶器传统的代表。"
+      ]
+    },
+    {
+      "title": ["Min Kingdom Pottery Figure from Liu Hua's Tomb", "五代闽国刘华墓陶俑"],
+      "creator": "China · Min Kingdom, Five Dynasties",
+      "date": "930 CE (Later Tang Changxing 1)",
+      "image": "fujian-min-figurine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Min_Kingdom_Pottery_Figure,_Liuhua_Tomb,_930_AD_(33294121210).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "The figure wears a tall cap and a long robe, hands folded respectfully at the chest, with traces of pigment on the clay. It comes from the tomb of Liu Hua, wife of the Min Kingdom ruler Wang Yanjun, and is one of dozens of pottery attendants and guardian figures buried with her in 930 CE.",
+        "陶俑头戴高冠、身着长袍，双手拱于胸前，陶胎上还残留彩绘。它出土于闽国君主王延钧之妻刘华的墓中；公元 930 年下葬时，墓内随葬了数十件侍从与神煞陶俑。"
+      ]
+    },
+    {
+      "title": ["Gilt Bronze Lion Incense Burner of Wang Yanhan", "五代闽国铜鎏金王延翰狮子炉"],
+      "creator": "China · Min Kingdom, Five Dynasties",
+      "date": "907 CE (Tang Tianyou 4)",
+      "image": "fujian-lion-incense-burner.webp",
+      "source": "https://www.fjbwy.com/collect/detail?id=8388",
+      "license": "CC0-1.0",
+      "text": [
+        "A small lion sits on the domed lid of this gilt bronze burner, its mouth open so incense smoke could drift out. Five beast-shaped feet support the bowl, and a long inscription around the rim records that Wang Yanhan, son of the Min Kingdom's founder, had it made in 907 for his father's blessing.",
+        "炉盖顶端蹲着一只张口的小狮，香烟可从狮口袅袅散出；炉身下承五只兽面足。口沿一周的铭文记载，闽国创建者王审知之长子王延翰于天祐四年（907）铸此炉，为父亲祈福。"
+      ]
+    }
+  ]
+}

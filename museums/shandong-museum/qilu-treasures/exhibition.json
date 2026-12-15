@@ -1,0 +1,42 @@
+{
+  "title": ["Mural, Oracle Bone, and a Ming Prince", "汉画、甲骨与鲁王"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Dongping Han Tomb Mural", "东平汉墓壁画"],
+      "creator": "China · Western Han–Xin dynasty",
+      "date": "late Western Han to Xin dynasty, 1st century BCE–1st century CE",
+      "image": "shandong-dongping-mural.webp",
+      "source": "https://www.sdmuseum.com/art/2022/8/22/art_271703_286.html",
+      "license": "CC0-1.0",
+      "text": [
+        "The mural is painted across several stone slabs, with rows of robed figures, attendants, animals and birds arranged like a scroll. Look at the tall figure in blue at the top and the smaller figures below, then find the dog and rooster near the bottom; the scenes may depict a tomb owner's journey and afterlife.",
+        "壁画绘在多块石板上，身穿长袍的人物、侍从、走兽与禽鸟分层排列，像一卷展开的画。看上方身着蓝衣的高大人物与下方较小的侍从，再找找底部的犬与鸡；这些场景可能描绘墓主人的出行与死后世界。"
+      ]
+    },
+    {
+      "title": ["Shang Oracle Bone", "商代甲骨"],
+      "creator": "China · Shang dynasty",
+      "date": "late Shang dynasty, c. 13th–11th century BCE",
+      "image": "shandong-oracle-bone.webp",
+      "source": "https://www.sdmuseum.com/col/col271703/index.html",
+      "license": "CC0-1.0",
+      "text": [
+        "This fragment of bone carries several rows of carved signs, some still recognizable as early Chinese characters. Look for the small hollows and the cracks running through the surface; Shang diviners heated the bone and read the cracks as answers from ancestors.",
+        "这片甲骨上刻着数行符号，其中一些仍能看出早期汉字的模样。找找骨面上的小圆坑与裂纹；商代占卜者灼烧甲骨，再根据裂纹判断祖先的回应。"
+      ]
+    },
+    {
+      "title": ["Wooden Figurine from the Tomb of Prince Zhu Tan", "明鲁王朱檀墓木俑"],
+      "creator": "China · Ming dynasty",
+      "date": "Ming dynasty, Hongwu period (late 14th century)",
+      "image": "shandong-ming-prince-figurine.webp",
+      "source": "https://www.sdmuseum.com/art/2022/8/29/art_283022_164.html",
+      "license": "CC0-1.0",
+      "text": [
+        "The figure stands stiffly in a tall hat and long robe, hands clasped before the chest, with traces of pigment still clinging to the wood. It is one of hundreds of wooden attendants and guards buried with Prince Zhu Tan, the tenth son of the Ming founder, to recreate his princely procession in the afterlife.",
+        "这件木俑头戴高帽、身着长袍，双手拱于胸前，木胎上还残留着彩绘痕迹。它是明太祖第十子鲁王朱檀墓中数百件木俑仪仗之一，用来在死后世界重现亲王的出行排场。"
+      ]
+    }
+  ]
+}

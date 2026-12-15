@@ -1,0 +1,42 @@
+{
+  "title": ["Bronze, Jade, and a Magic Mirror", "青铜、玉器与透光镜"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Mother Gui Steamer (Yan)", "母癸甗"],
+      "creator": "China · Early Western Zhou",
+      "date": "early Western Zhou dynasty, c. 11th–10th century BCE",
+      "image": "shanghai-mu-gui-yan.webp",
+      "source": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000578",
+      "license": "CC0-1.0",
+      "text": [
+        "This yan is a steamer: grain sat in the upper bowl while water boiled in the lower tripod, with a perforated divider between them. Look for the dense dragons and animal masks on the neck and the inscription inside the rim, which records that the vessel was made to sacrifice to Mother Gui.",
+        "这是一件蒸食器：上半部甑放粮食，下半部鬲盛水，中间以带孔的箅隔开。看颈部密布的龙纹与兽面纹，以及器口内壁的铭文——它记录了这件礼器是为祭祀母亲“癸”而铸。"
+      ]
+    },
+    {
+      "title": ["Jia Gui", "甲簋"],
+      "creator": "China · Early Western Zhou",
+      "date": "early Western Zhou dynasty, c. 11th–10th century BCE",
+      "image": "shanghai-jia-gui.webp",
+      "source": "https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00000545",
+      "license": "CC0-1.0",
+      "text": [
+        "The gui sits on a square base and bristles with sharp nipple studs across its belly. Look at the handles—each is an animal head swallowing a bird—and at the different phoenix patterns around the neck, foot and base; a single character 'Jia' is cast inside.",
+        "这件簋下承方形座，腹部布满尖长的乳钉，像一圈小刺。看两侧的耳：兽首吞食凤鸟，下接垂珥；颈、圈足与方座四面又饰有各不相同的凤鸟纹，器内底只铸一个“甲”字。"
+      ]
+    },
+    {
+      "title": ["'See the Sun' Transparent Mirror", "见日之光镜"],
+      "creator": "China · Western Han dynasty",
+      "date": "Western Han dynasty (206 BCE–9 CE)",
+      "image": "shanghai-ri-guang-mirror.webp",
+      "source": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000342",
+      "license": "CC0-1.0",
+      "text": [
+        "This small bronze mirror seems ordinary, but when sunlight strikes its polished face, the pattern on the back appears as a bright image on the wall. Look at the mirror in its stand and the faint ring of light behind it; the inscription reads 'When the sun is seen, all under heaven is bright.'",
+        "这面小铜镜看似普通，但当阳光照在磨光的镜面上，镜背的纹饰会化作一圈光影投在墙上。看展架上的铜镜与后方淡淡的光环；镜背铭文写着“见日之光，天下大明”。"
+      ]
+    }
+  ]
+}
