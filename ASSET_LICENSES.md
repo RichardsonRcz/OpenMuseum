@@ -1,5 +1,19 @@
 # Image provenance
 
-The eight WebP reproductions in public/art are resized conversions of images marked public domain by [The Metropolitan Museum of Art Open Access](https://www.metmuseum.org/hubs/open-access). CC0-1.0 applies to these images. Each filename is the Met object ID. Find the original record at https://www.metmuseum.org/art/collection/search/ followed by that ID, or use the source field in the exhibition JSON.
+The eight numerically named WebP reproductions in public/art are resized conversions of images marked public domain by [The Metropolitan Museum of Art Open Access](https://www.metmuseum.org/hubs/open-access). CC0-1.0 applies to these images. Each filename is the Met object ID. Find the original record at https://www.metmuseum.org/art/collection/search/ followed by that ID, or use the source field in the exhibition JSON.
 
 The selections, short titles and viewing prompts are independent editorial work. No museum endorsement is implied. CC0 for images does not extend to the site code or original text. A project license is pending maintainer approval.
+
+## Smithsonian 3D
+
+The GLB files and corresponding transparent WebP renders are derivatives of [Smithsonian Open Access](https://www.si.edu/openaccess/faq) 3D materials (CC0), National Museum of Asian Art, Freer Gallery of Art. The [Smithsonian 3D API](https://3d-api.si.edu/api-docs/) identifies its file search results as part of Open Access. These assets are also available in the Smithsonian public Open Access bucket. The linked museum pages are for research. Their text and exhibition photography are not included.
+
+- [F1961.33a-b](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1961.33a-b/) · guang · [GLB 1](https://smithsonian-open-access.s3.amazonaws.com/3d/d8c646aa-4ebc-11ea-b77f-2e728ce88125/f1961_33-part_01-laser-ortery_texture-150k-2048-medium.glb) / [GLB 2](https://smithsonian-open-access.s3.amazonaws.com/3d/d8c646aa-4ebc-11ea-b77f-2e728ce88125/f1961_33-part_02-x_pol-ort_texture-150k-2048-medium.glb)
+- [F1930.54a-b](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1930.54a-b/) · fangyi · [GLB 1](https://smithsonian-open-access.s3.amazonaws.com/3d/d8c62f94-4ebc-11ea-b77f-2e728ce88125/f1930_54-part_01-smartscan-fixed-textured-150k-2048-medium.glb) / [GLB 2](https://smithsonian-open-access.s3.amazonaws.com/3d/d8c62f94-4ebc-11ea-b77f-2e728ce88125/f1930_54-part_02-smartscan-fixed-textured-150k-2048-medium.glb)
+- [F1923.15](https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1923.15/) · cosmic · [GLB 1](https://smithsonian-open-access.s3.amazonaws.com/3d/d8c62be8-4ebc-11ea-b77f-2e728ce88125/cosmic-buddha-laser-scan-150k-2048-medium.glb)
+
+Medium Web3D derivatives were decoded, aligned using the Voyager scene transforms, scaled to meters and repacked with glTF Transform and Meshopt. The separately scanned lid and body share one GLB for each bronze. Display scale is normalized for viewing. Previews are Three.js renders.
+
+## Imagined interiors
+
+The jade, Nile and salon backdrops in public/rooms are original AI-generated settings made using OpenAI image generation for OpenMuseum. They do not document actual galleries. The museum CC0 notices do not apply to the backdrops.

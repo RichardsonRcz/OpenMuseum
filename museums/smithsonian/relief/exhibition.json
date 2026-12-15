@@ -1,0 +1,51 @@
+{
+  "theme": "jade",
+  "title": ["Stories in Relief", "浮雕里的世界"],
+  "items": [
+    {
+      "title": ["A bronze menagerie", "兽形青铜觥"],
+      "creator": "China · Bronze",
+      "date": "c. 1100–1050 BCE",
+      "image": "guang.webp",
+      "method": "scan",
+      "model": "guang.glb",
+      "yaw": -145,
+      "source": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1961.33a-b/",
+      "license": "CC0-1.0",
+      "text": [
+        "Start with the curling horns. Follow the ridge of the cover past the eyes and ears. Turn the vessel towards its handle and look for a second face hiding among the smaller creatures.",
+        "从卷曲的角开始，沿器盖的脊线找到兽眼与双耳。再转向把手，看看密密的小动物之间，还藏着哪一张面孔。"
+      ]
+    },
+    {
+      "title": ["A house for wine", "兽面纹方彝"],
+      "creator": "China · Bronze",
+      "date": "c. 1050–975 BCE",
+      "image": "fangyi.webp",
+      "method": "scan",
+      "model": "fangyi.glb",
+      "yaw": 25,
+      "source": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1930.54a-b/",
+      "license": "CC0-1.0",
+      "text": [
+        "The lid looks like a roof with a smaller roof on top. Isolate the body, then look down inside. An inscription cast into the vessel also appears under its cover.",
+        "器盖如同一座屋顶，顶端又立着一座更小的屋顶。单独显示器身，转到上方俯看。器内铸有铭文，盖内也有相应的文字。"
+      ]
+    },
+    {
+      "title": ["The Cosmic Buddha", "毗卢遮那佛立像"],
+      "creator": "China · Limestone",
+      "date": "550–577 CE",
+      "image": "cosmic.webp",
+      "method": "scan",
+      "model": "cosmic.glb",
+      "yaw": -12,
+      "source": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm%3Afsg_F1923.15/",
+      "license": "CC0-1.0",
+      "text": [
+        "The robe is a landscape in stone. Zoom in on the faint lines, then turn the sculpture around. The carved scenes continue across the back.",
+        "这件袈裟展开了一幅石上的世界。放大细看浅浅的刻线，然后绕到身后。衣纹之间的场景延伸到了背面。"
+      ]
+    }
+  ]
+}

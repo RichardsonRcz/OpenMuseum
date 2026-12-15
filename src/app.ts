@@ -1,31 +1,46 @@
+import { openHall, leaveHall, stepWork } from "./hall";
+import type { Exhibition } from "./catalog";
 import "./style.css";
+import "./hall.css";
 const $ = (id: string) => document.getElementById(id)!;
-const catalog = JSON.parse(document.body.dataset.catalog!);
+const catalog: Exhibition[] = JSON.parse(document.body.dataset.catalog!);
 let lang = Number(
   (localStorage.language || navigator.language).startsWith("zh"),
 );
 let slide = 0,
-  current = -1,
-  pos = 0,
-  rev = 0;
-let stop = () => {};
+  current = -1;
 const image = (item: any) => import.meta.env.BASE_URL + "art/" + item.image;
 const t = (a: string, b: string) => (lang ? b : a);
 const txt = (id: string, s: string) => ($(id).textContent = s);
 const link = (i: number, n = 0) => "#/" + catalog[i].id + "/" + n;
 const random = () => {
   let n = Math.floor(Math.random() * catalog.length);
-  location.hash = link(n === current ? (n + 1) % catalog.length : n);
+  const url = link(n === current ? (n + 1) % catalog.length : n);
+  if (location.hash === "#random") location.replace(url);
+  else location.hash = url;
 };
 function feature(step = 0) {
   slide = (slide + step + catalog.length) % catalog.length;
-  const obj = catalog[slide].items[0];
-  $("hero").style.backgroundImage = 'url("' + image(obj) + '")';
+  const e = catalog[slide],
+    obj = e.items[0];
+  const hero = $("heroScan") as HTMLImageElement;
+  $("heroLink").hidden = !obj.model;
+  $("heroLink").setAttribute("href", link(slide));
+  hero.src = image(obj);
+  hero.alt = obj.title[lang];
+
+  $("hero").style.backgroundImage =
+    'url("' +
+    (obj.model
+      ? import.meta.env.BASE_URL + "rooms/" + e.theme + ".webp"
+      : image(obj)) +
+    '")';
   txt("featured", obj.title[lang] + "　↗");
   $("featured").setAttribute("href", link(slide));
 }
 function home() {
   document.documentElement.lang = t("en", "zh-CN");
+  txt("studioLink", t("Create", "我要策展"));
   txt("explore", t("Exhibitions", "全部展览"));
   txt("git", t("Contribute ↗", "参与共建 ↗"));
   txt("lang", t("中文", "EN"));
@@ -54,6 +69,7 @@ function home() {
     let card = document.createElement("a");
     card.href = link(i);
     card.className = "card";
+    if (e.items[0].model) card.dataset.scan = "3D";
     card.innerHTML = '<div><img alt=""></div><small></small><h3></h3>';
     card.querySelector("img")!.src = image(e.items[0]);
     card.querySelector("small")!.textContent =
@@ -74,106 +90,53 @@ function home() {
         : t("Next", "下一件"),
     );
 }
-async function view(kind: string) {
-  const key = ++rev;
-  stop();
-  stop = () => {};
-  const vid = document.querySelector("video")!,
-    photo = $("photo")!,
-    mount = $("mount")!;
-  vid.srcObject = null;
-  mount.replaceChildren();
-  photo.hidden = false;
-  for (const b of document.querySelectorAll("#tools button"))
-    b.classList.toggle("on", b.id === kind);
-  txt(
-    "hint",
-    kind === "flat"
-      ? t(
-          "Choose 3D for a framed print. AR uses your camera locally.",
-          "选择 3D 旋转装框图片，AR 仅在本机使用摄像头。",
-        )
-      : t("Loading…", "载入中…"),
-  );
-  if (kind === "flat") return;
-  try {
-    if (kind === "camera") {
-      const stream = await navigator.mediaDevices.getUserMedia({
-        video: { facingMode: { ideal: "environment" } },
-        audio: false,
-      });
-      const close = () => stream.getTracks().forEach((t) => t.stop());
-      if (key !== rev) {
-        close();
-        return;
-      }
-      stop = close;
-      vid.srcObject = stream;
-      await vid.play();
-    }
-    const { display } = await import("./viewer");
-    if (key !== rev) return;
-    const done = display(mount, photo.src);
-    const old = stop;
-    stop = () => {
-      old();
-      done();
-    };
-    photo.hidden = true;
-    txt(
-      "hint",
-      t(
-        "Drag to turn the frame. Pinch or scroll to zoom. This is a framed reproduction.",
-        "拖动旋转画框，双指或滚轮缩放。展示的是装框复制图。",
-      ),
-    );
-  } catch {
-    if (key !== rev) return;
-    view("flat");
-    txt(
-      "hint",
-      t(
-        "Camera or WebGL unavailable. Showing image.",
-        "相机或 WebGL 不可用，已切回图片。",
-      ),
-    );
-  }
-}
-function route() {
+let version = 0;
+let closeStudio: (() => void) | undefined;
+async function route() {
+  const stamp = ++version;
+  closeStudio?.();
+  closeStudio = undefined;
   const hash = location.hash;
   if (hash === "#random") {
     random();
     return;
   }
+  const editor = hash === "#studio",
+    preview = hash.startsWith("#preview/");
   current = catalog.findIndex((e) => hash.startsWith("#/" + e.id + "/"));
-  document.querySelector("main")!.hidden = current >= 0;
-  document.querySelector("article")!.hidden = current < 0;
-  view("flat");
-  if (current < 0) {
+  let pos = Number(hash.split("/").pop());
+  const gallery = current >= 0 || preview;
+  const front = !gallery && !editor;
+  if (!gallery) leaveHall();
+  document.querySelector("main")!.hidden = !front;
+  document.querySelector("footer")!.hidden = !front;
+  $("studio").hidden = !editor;
+  document.body.classList.toggle("visiting", gallery);
+  document.body.classList.toggle("editing", editor);
+  if (front) {
     if (hash === "#explore") $("shelf").scrollIntoView();
     else scrollTo(0, 0);
     return;
   }
-  const e = catalog[current];
-  pos = Number(hash.split("/").pop());
-  if (!Number.isInteger(pos) || !e.items[pos]) pos = 0;
-  const o = e.items[pos];
-  txt("back", t("← All exhibitions", "← 全部展览"));
-  txt("flat", t("Photo", "图片"));
-  txt("work", o.title[lang]);
-  txt("show", e.title[lang] + " · " + e.m.name[lang]);
-  txt("meta", o.creator + " · " + o.date);
-  document.querySelector("aside p")!.textContent = o.text[lang];
-  Object.assign($("photo"), { src: image(o), alt: o.title[lang] });
-  $("source").setAttribute("href", o.source);
-  txt("source", t("Collection record", "馆藏档案") + " · CC0 ↗");
-  txt("index", pos + 1 + " / " + e.items.length);
   scrollTo(0, 0);
-}
-function step(n: number) {
-  if (current < 0) return feature(n);
-  const total = catalog[current].items.length;
-  location.hash = link(current, (pos + total + n) % total);
+  if (editor || preview) {
+    const studio = await import("./studio");
+    await studio.restore(catalog);
+    if (stamp !== version) return;
+    if (editor) {
+      closeStudio = studio.edit($("studio"), catalog, lang);
+      return;
+    }
+    const draft = studio.preview();
+    if (!draft) {
+      location.replace("#studio");
+      return;
+    }
+    openHall(draft.e, draft.e.items[pos] ? pos : 0, lang, draft.files);
+    return;
+  }
+  const show = catalog[current];
+  openHall(show, show.items[pos] ? pos : 0, lang);
 }
 $("lang").onclick = () => {
   lang = 1 - lang;
@@ -182,19 +145,25 @@ $("lang").onclick = () => {
   route();
 };
 $("random").onclick = random;
-$("back").onclick = () => (location.hash = "explore");
-$("left").onclick = $("prev").onclick = () => step(-1);
-$("right").onclick = $("next").onclick = () => step(1);
-for (let id of ["flat", "model", "camera"]) $(id).onclick = () => view(id);
+$("prev").onclick = () => feature(-1);
+$("next").onclick = () => feature(1);
 onhashchange = route;
 onkeydown = (e) => {
-  if (e.key === "ArrowLeft") step(-1);
-  if (e.key === "ArrowRight") step(1);
-  if (e.key === "Escape") location.hash = "explore";
-};
-addEventListener("pagehide", () => view("flat"));
-document.onvisibilitychange = () => {
-  if (document.hidden && $("camera").classList.contains("on")) view("flat");
+  if (
+    e.target instanceof HTMLSelectElement ||
+    e.altKey ||
+    e.ctrlKey ||
+    e.metaKey ||
+    location.hash === "#studio"
+  )
+    return;
+  const hall = !$("hall").hidden;
+  if (e.key === "Escape" && hall) {
+    if (!$("hall").classList.contains("detail")) $("back").click();
+    else $("expand").click();
+  }
+  if (e.key === "ArrowLeft" || e.key === "ArrowRight")
+    (hall ? stepWork : feature)(e.key === "ArrowLeft" ? -1 : 1);
 };
 home();
 route();

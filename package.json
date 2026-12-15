@@ -1,19 +1,25 @@
 {
   "name": "openmuseum",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check": "tsc --noEmit --skipLibCheck",
+    "test": "node tests/visit.mjs"
   },
   "dependencies": {
     "astro": "5.18.2",
+    "fflate": "^0.8.4",
     "three": "0.187.0"
   },
   "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright": "^1.66.0",
     "prettier": "^3.5.0",
-    "prettier-plugin-astro": "^0.14.1"
+    "prettier-plugin-astro": "^0.14.1",
+    "typescript": "^5.9.3"
   }
 }

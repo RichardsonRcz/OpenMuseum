@@ -1,44 +1,32 @@
 ---
-import { existsSync } from "node:fs";
-const museums = import.meta.glob("../../museums/*/museum.json", {
+import { existsSync, readFileSync } from "node:fs";
+import { checkGLB, validate, type Museum, type Exhibition } from "../catalog";
+const museums = import.meta.glob<Museum>("../../museums/*/museum.json", {
   eager: true,
   import: "default",
 });
-const exhibitions = import.meta.glob("../../museums/*/*/exhibition.json", {
-  eager: true,
-  import: "default",
-});
+const exhibitions = import.meta.glob<Exhibition>(
+  "../../museums/*/*/exhibition.json",
+  { eager: true, import: "default" },
+);
 const catalog = Object.entries(exhibitions)
-  .map(([path, e]: [string, any]) => {
+  .map(([path, e]) => {
     const [, , , museum, slug] = path.split("/");
-    const m: any = museums["../../museums/" + museum + "/museum.json"];
-    const pair = (x: any) =>
-      Array.isArray(x) &&
-      x.length === 2 &&
-      x.every((t) => typeof t === "string" && t.trim());
-    if (
-      !pair(m?.name) ||
-      !pair(m.city) ||
-      !pair(e.title) ||
-      !e.items?.length ||
-      !/^[a-z0-9-]+\/[a-z0-9-]+$/.test(museum + "/" + slug)
-    )
-      throw Error(path);
-    for (const a of e.items)
-      if (
-        !pair(a.title) ||
-        !pair(a.text) ||
-        !a.creator ||
-        !a.date ||
-        !/^https:\/\//.test(a.source) ||
-        a.license !== "CC0-1.0" ||
-        !/^[a-zA-Z0-9_-]+\.webp$/.test(a.image) ||
-        !existsSync("public/art/" + a.image)
-      )
-        throw Error("Invalid object in " + path);
-    return { ...e, m, id: museum + "/" + slug };
+    const m = museums["../../museums/" + museum + "/museum.json"];
+    const show = { ...e, m, id: museum + "/" + slug };
+    validate(show, (path) => existsSync("public/" + path));
+    for (const { model } of show.items)
+      if (model)
+        checkGLB(
+          Uint8Array.from(readFileSync("public/models/" + model)).buffer,
+        );
+    return show;
   })
-  .sort((a, b) => b.id.localeCompare(a.id));
+  .sort(
+    (a, b) =>
+      Number(!!b.items[0].model) - Number(!!a.items[0].model) ||
+      b.id.localeCompare(a.id),
+  );
 ---
 
 <!doctype html>
@@ -56,7 +44,8 @@ const catalog = Object.entries(exhibitions)
     <header>
       <a class="brand" href="#"
         ><img src={import.meta.env.BASE_URL + "mark.svg"} alt="" />OpenMuseum</a
-      ><a href="#explore" id="explore"></a><a
+      ><a href="#explore" id="explore"></a><a href="#studio" id="studioLink"
+      ></a><a
         target="_blank"
         rel="noopener"
         href="https://github.com/RichardsonRcz/OpenMuseum"
@@ -64,7 +53,7 @@ const catalog = Object.entries(exhibitions)
     </header>
     <main>
       <section id="hero">
-        <div class="text">
+        <a id="heroLink"><img id="heroScan" alt="" /></a><div class="text">
           <div class="tag" id="label"></div><h1></h1><button
             class="red"
             id="random"
@@ -78,11 +67,13 @@ const catalog = Object.entries(exhibitions)
               ><path
                 d="M3 6h3C11 6 13 18 18 18h3m-4-4 4 4-4 4M3 18h3c2 0 3-2 4-3m4-6c1-2 2-3 4-3h3m-4-4 4 4-4 4"
               ></path></svg
-            ><span></span></button>
+            ><span></span></button
+          >
         </div>
         <div class="credit">
           <a id="featured"></a><button id="prev">←</button><button id="next"
-            >→</button>
+            >→</button
+          >
         </div>
       </section>
       <section id="shelf">
@@ -90,28 +81,65 @@ const catalog = Object.entries(exhibitions)
         </div>
       </section>
     </main>
-    <article hidden>
-      <button id="back"></button><div id="room">
-        <div id="stage">
-          <video playsinline muted autoplay></video><img
-            alt=""
-            id="photo"
-          /><div id="mount"></div><div id="tools">
-            <button id="flat"></button><button id="model">3D</button><button
-              id="camera">AR</button>
-          </div>
+    <article id="hall" hidden>
+      <div class="room-bar">
+        <button id="back"></button><select id="theme"></select>
+      </div>
+      <div id="stage">
+        <video playsinline muted autoplay></video>
+        <div id="pedestal"></div>
+        <div id="mount"></div>
+        <img alt="" id="photo" />
+        <div id="tools">
+          <button id="flat"></button><button id="model">3D</button><button
+            id="camera">AR</button>
         </div>
-        <aside>
-          <div class="tag" id="show"></div><h2 id="work"></h2><div id="meta">
-          </div><p></p><a id="source" rel="noopener" target="_blank"></a><div
-            class="row"
+        <div id="adjust">
+          <button id="spin" aria-pressed="false"
+            ><svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linejoin="round"
+              ><path d="M3 12a9 9 0 1 1 3 6M3 6v6h6m1-4 6 4-6 4z"></path></svg
+            ></button
           >
-            <button id="left">←</button><span id="index"></span><button
-              id="right">→</button>
-          </div><small id="hint" role="status"></small>
-        </aside>
+          <button id="reset">↺</button>
+          <button id="expand"
+            ><svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              ><path d="M3 10V3h7m4 0h7v7m0 4v7h-7m-4 0H3v-7"></path></svg
+            ></button
+          >
+        </div>
+      </div>
+      <aside>
+        <div class="tag" id="show"></div><h2 id="work"></h2><div id="meta">
+        </div><p></p>
+        <div id="parts" hidden>
+          <button data-part="both"></button><button data-part="body"
+          ></button><button data-part="lid"></button>
+        </div>
+        <a id="source" rel="noopener" target="_blank"></a>
+      </aside>
+      <div id="dock">
+        <small id="hint" role="status"></small>
+        <div id="stepper">
+          <button id="left">←</button><div id="strip"></div><button id="right"
+            >→</button>
+        </div>
+        <span id="index"></span>
       </div>
     </article>
+    <section id="studio" hidden></section>
     <footer></footer>
     <script>
       import "../app";

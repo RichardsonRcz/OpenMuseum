@@ -21,6 +21,16 @@
 
 首版从大都会艺术博物馆馆藏中精选八件作品，组成《万物有声》《尼罗河的颜色》《凝视之间》三场社区策展。方向键切换作品，地址栏可复制单件链接。
 
-3D 模式展示立体画框。AR 在 HTTPS 或 localhost 下将画框叠加到相机画面，视频仅在本机处理。目前未提供平面定位、文物扫描模型或 VR 漫游。
+## 参观 0.2 版
+
+[浮雕里的世界](http://localhost:4321/OpenMuseum/#/smithsonian/relief/0) 新增史密森尼国立亚洲艺术博物馆的三件三维扫描。点击“器身”后从上方俯看青铜容器，或单独翻转器盖。佛像可旋转到背面观察。其他图片展品提供装框展示。展厅右上角可切换青山墨韵、尼罗落日、绛红画廊三种想象场景。
+
+AR 通过 HTTPS 或 localhost 在相机画面叠加模型，仅在本机处理，不含空间定位和头显 VR。没有摄像头或无法使用 WebGL 时仍可查看静帧。
+
+## 参与策展
+
+在[策展工作台](http://localhost:4321/OpenMuseum/#studio)选择博物馆，点击馆藏添加作品，或导入有授权的图片和模型。浏览器本地保留一个草稿。预览满意后导出 ZIP，详见[贡献指南](CONTRIBUTING.md)。
+
+运行 `npm run check` 检查 TypeScript。构建后，首次安装浏览器 `npx playwright install chromium`，再执行 `npm test` 进行浏览器测试。
 
 运行 `npm run build` 生成静态网站。GitHub Pages 部署见英文 README。素材使用范围见 [ASSET_LICENSES.md](ASSET_LICENSES.md)。

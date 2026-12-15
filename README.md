@@ -6,7 +6,7 @@ For every exhibition you missed, and every museum you have yet to visit.
 
 I missed an exhibition of ancient Egyptian civilization in Shanghai. What if exhibitions could stay open after the objects go home?
 
-Explore eight works from The Met in three community-curated exhibitions. Follow a wave into the wheat fields of Provence, meet a blue hippo or study two very different portraits.
+Visit four independent exhibitions across two collections. See how the Smithsonian’s bronze ewer fits together, study the carved back of a limestone Buddha, or follow a wave into The Met’s wheat fields.
 
 ![The Great Wave, Katsushika Hokusai, The Metropolitan Museum of Art, CC0](public/art/45434.webp)
 
@@ -19,7 +19,15 @@ Use Node.js 22.12+ and npm.
 
 Open http://localhost:4321/OpenMuseum/ or append #random for a surprise. Switch languages with the header button and use arrow keys to move between works. Copy a work's URL to share it.
 
-3D displays a framed reproduction. AR overlays the frame on a local camera feed over HTTPS or localhost. No image upload, spatial tracking or VR headset is required. Sculpture scans and VR rooms are future work.
+## Visit and curate
+
+- [Stories in Relief](http://localhost:4321/OpenMuseum/#/smithsonian/relief/0) uses three Smithsonian scans. Select Body or Lid for the two bronzes. Drag to rotate, scroll or pinch to zoom. Use the room selector to try three imagined settings. Other galleries present framed reproductions.
+- AR overlays the object on a camera feed over HTTPS or localhost. It does not perform spatial tracking or headset VR. Denying camera permission leaves the still image available.
+- [Create](http://localhost:4321/OpenMuseum/#studio) a show without code. Choose a museum, select works, reorder them, then preview or export a contribution ZIP. Drafts are local to the browser. See [the studio guide](CONTRIBUTING.md).
+
+## Test
+
+Run `npm run check` and `npm run build`. For the browser smoke test, install Chromium once with `npx playwright install chromium` and run `npm test`. The test starts its own preview server for the latest build and uses a simulated camera.
 
 ## Publish
 
