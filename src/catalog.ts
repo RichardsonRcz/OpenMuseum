@@ -1,5 +1,6 @@
 export type Pair = [string, string];
 export const themes = {
+  canopy: ["Canopy and stone", "丛林与石阶"],
   jade: ["Jade mountains", "青山墨韵"],
   nile: ["Nile sunset", "尼罗落日"],
   salon: ["Velvet salon", "绛红画廊"],

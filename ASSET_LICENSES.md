@@ -3628,3 +3628,20 @@ The following `pd-anhui-museum-NNN.webp` files are compressed WebP thumbnails de
 - `pd-anhui-museum-028.webp` · [https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2807_of_24%29.jpg](https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2807_of_24%29.jpg) · `PUBLIC-DOMAIN`
 - `pd-anhui-museum-029.webp` · [https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2819_of_24%29.jpg](https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2819_of_24%29.jpg) · `PUBLIC-DOMAIN`
 - `pd-anhui-museum-030.webp` · [https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2821_of_24%29.jpg](https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2821_of_24%29.jpg) · `PUBLIC-DOMAIN`
+
+## Community re-curations inspired by Shanghai Museum
+
+The Pyramid and World Tree galleries are independent curatorial selections. The six added WebP files are converted from The Met Open Access images. The Met API returned `isPublicDomain: true` for each record below. The labels and viewing prompts are original.
+
+- [Qebehsenuef canopic jar](https://www.metmuseum.org/art/collection/search/552595) and [wooden shabti](https://www.metmuseum.org/art/collection/search/546974).
+- [Seated lord vessel](https://www.metmuseum.org/art/collection/search/316711), [mythological vessel](https://www.metmuseum.org/art/collection/search/310364), [Moche portrait bottle](https://www.metmuseum.org/art/collection/search/309489) and [Chimú ornamental disk](https://www.metmuseum.org/art/collection/search/312254).
+
+The backdrop in `public/rooms/canopy.webp` is the original AI-generated empty gallery from OpenMuseum's precursor World Tree project. It depicts an imagined setting and contains no embedded museum photographs.
+
+### Expanded Met Open Access sets (Pyramid & World Tree)
+
+Extended the two Shanghai Museum–inspired independent curations using verified `CC0-1.0` (`isPublicDomain: true`) records from The Met Open Access API:
+
+- `museums/the-met/egypt` (_At the Summit of the Pyramids_ / 金字塔之巅): added 1000 works (total 1005).
+- `museums/the-met/ancient-americas` (_At the Summit of the World Tree_ / 世界树之巅): added 1001 works (total 1005).
+- All numerically named `<objectID>.webp` files map directly to `https://www.metmuseum.org/art/collection/search/<objectID>` (`CC0-1.0`).

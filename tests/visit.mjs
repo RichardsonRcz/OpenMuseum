@@ -89,7 +89,7 @@ try {
   assert.equal(await p.locator("#library button").count(), 1);
   await p.fill("#librarySearch", "");
   await p.click("#up");
-  await p.click(".themes button:nth-child(3)");
+  await p.click(".themes button:nth-child(4)");
   await p.waitForFunction(() =>
     document.getElementById("status").textContent.includes("本地草稿"),
   );
