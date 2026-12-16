@@ -23,6 +23,7 @@ import io
 import json
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -78,7 +79,7 @@ def is_valid_https(url: str) -> bool:
         return False
 
 
-def http_get_bytes(url: str, timeout: int = 25, method: str = "GET") -> bytes:
+def http_get_bytes(url: str, timeout: int = 25, method: str = "GET", retries: int = 2) -> bytes:
     req = urllib.request.Request(
         url,
         method=method,
@@ -87,8 +88,17 @@ def http_get_bytes(url: str, timeout: int = 25, method: str = "GET") -> bytes:
             "Accept": "application/ld+json, application/json, image/*, */*",
         },
     )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        return resp.read()
+    for attempt in range(retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return resp.read()
+        except urllib.error.HTTPError:
+            raise
+        except (urllib.error.URLError, TimeoutError, OSError):
+            if attempt >= retries:
+                raise
+            time.sleep(1.0 * (attempt + 1))
+    raise RuntimeError("unreachable")
 
 
 def http_get_json(url: str, timeout: int = 20) -> Any:
@@ -372,7 +382,7 @@ def rijksmuseum_search(query: str, limit: int) -> list[Candidate]:
     return out
 
 
-def getty_from_hit(x: dict[str, Any]) -> Candidate:
+def getty_from_hit(x: dict[str, Any], upgrade_image: bool = True) -> Candidate:
     man = x.get("manifest") or {}
     if not man.get("license", "").endswith("zero/1.0/") or not man.get("thumbUuid"):
         raise ValueError(f"getty:{x.get('object_number')} is not CC0 with IIIF image")
@@ -381,6 +391,9 @@ def getty_from_hit(x: dict[str, Any]) -> Candidate:
     slug_path = x.get("slug_with_path") or ""
     obj_num = x.get("object_number") or x.get("id_manager_slug") or "work"
     title = (x.get("primary_name") or obj_num).strip()
+    img_url = f"https://media.getty.edu/iiif/image/{man['thumbUuid']}/full/1800,/0/default.jpg"
+    if upgrade_image and not url_ok(img_url):
+        img_url = f"https://media.getty.edu/iiif/image/{man['thumbUuid']}/full/full/0/default.jpg"
     return Candidate(
         provider="getty",
         ref_id=obj_num,
@@ -391,7 +404,7 @@ def getty_from_hit(x: dict[str, Any]) -> Candidate:
         source="https://www.getty.edu/art/collection" + slug_path,
         license="CC0-1.0",
         attribution=None,
-        image_url=f"https://media.getty.edu/iiif/image/{man['thumbUuid']}/full/1800,/0/default.jpg",
+        image_url=img_url,
         image_slug=f"getty-{to_slug(x.get('id_manager_slug') or obj_num)}",
     )
 
@@ -422,7 +435,7 @@ def getty_search(query: str, limit: int) -> list[Candidate]:
         if len(out) >= limit:
             break
         try:
-            out.append(getty_from_hit(x))
+            out.append(getty_from_hit(x, upgrade_image=False))
         except Exception:
             continue
     return out
@@ -433,14 +446,20 @@ def colbase_from_hit(hit: dict[str, Any], upgrade_image: bool = True) -> Candida
     rights = (c.get("contentsRightsType") or "").lower()
     if rights not in {"ccby", "cc0", "pdm"}:
         raise ValueError(f"colbase:{c.get('id')} rightsType={rights!r} unsupported")
-    urls = c.get("contentsUrl") or c.get("thumbnailUrl") or []
+    urls = (c.get("contentsUrl") or []) + (c.get("thumbnailUrl") or [])
     if not urls:
         raise ValueError(f"colbase:{c.get('id')} has no image URL")
     img_url = urls[0]
-    if upgrade_image and "/image/slideshow_s/" in img_url:
-        large = img_url.replace("/image/slideshow_s/", "/image/slideshow_l/")
-        if url_ok(large):
-            img_url = large
+    if upgrade_image:
+        candidates: list[str] = []
+        for raw_u in urls:
+            if "/image/slideshow_s/" in raw_u:
+                candidates.append(raw_u.replace("/image/slideshow_s/", "/image/slideshow_l/"))
+            candidates.append(raw_u)
+        picked = next((u for u in candidates if url_ok(u)), None)
+        if not picked:
+            raise ValueError(f"colbase:{c.get('id')} image URLs unreachable")
+        img_url = picked
 
     link_url = c.get("linkUrl") or f"https://jpsearch.go.jp/item/{c.get('id')}"
     title_zh_jp = html.unescape((c.get("title") or "").strip())
@@ -456,7 +475,8 @@ def colbase_from_hit(hit: dict[str, Any], upgrade_image: bool = True) -> Candida
     is_cc0 = rights in {"cc0", "pdm"}
     license_id = "CC0-1.0" if is_cc0 else "CC-BY-4.0"
     attribution = None if is_cc0 else f"Source: ColBase ({link_url})"
-    provider_code = c.get("provider", "nich")
+    m_prov = re.search(r"/collection_items/([^/]+)/", link_url)
+    provider_code = m_prov.group(1).lower() if m_prov else to_slug(c.get("provider", "nich"), fallback="nich")
     return Candidate(
         provider="colbase",
         ref_id=f"{provider_code}/{item_code}",
@@ -725,119 +745,126 @@ def cmd_fetch(args: argparse.Namespace) -> int:
     license_notes: list[str] = []
 
     for spec in specs:
-        manual = bool((spec.get("image_url") or spec.get("local_file")) and spec.get("source"))
-        if manual:
-            cand = candidate_from_manual(spec, museum_slug=args.museum)
-            ref_label = str(spec.get("ref") or cand.ref_id)
-        else:
-            provider, ref_id = parse_ref(spec["ref"])
-            _, resolve_fn = PROVIDERS[provider]
-            cand = resolve_fn(ref_id)
-            ref_label = spec["ref"]
-
-        attribution = str(spec.get("attribution") or cand.attribution or "").strip() or None
-        rights = str(spec.get("rights") or cand.rights or "").strip() or None
-        if cand.license != "CC0-1.0" and not attribution:
-            raise ValueError(f"{ref_label}: {cand.license} requires attribution")
-        if rights and not is_valid_https(rights):
-            raise ValueError(f"{ref_label}: rights/terms URL must be HTTPS")
-        if cand.license == "MUSEUM-TERMS" and not rights:
-            raise ValueError(f"{ref_label}: MUSEUM-TERMS requires a rights/terms URL")
-
-        norm = normalize_source(cand.source)
-        if norm in existing_sources:
-            print(f"[skip] {ref_label} already in {args.museum}/{args.exhibition}")
-            continue
-
-        if norm in known_sources:
-            hit = known_sources[norm]
-            if not args.reuse:
-                print(
-                    f"[dup]  {ref_label} already exists in {hit['exhibition']} "
-                    f"({hit['item']['image']}). Pass --reuse to link it without re-downloading."
-                )
-                continue
-            item = dict(hit["item"])
-            print(f"[reuse] {ref_label} -> {item['image']} (from {hit['exhibition']})")
-        else:
-            if args.dry_run:
-                ext = "webp"
-                note_mode = cand.license
-                if cand.license == "MUSEUM-TERMS":
-                    src_path = cand.local_file or urllib.parse.urlsplit(cand.image_url).path
-                    url_ext = Path(src_path).suffix.lower().lstrip(".")
-                    ext = url_ext if url_ext in ORIGINAL_EXTS else "<original>"
-                    note_mode = f"{cand.license} (original bytes preserved)"
-                filename = f"{cand.image_slug}.{ext}"
-                print(f"[dry-run] {ref_label} -> {filename} | {note_mode} | {cand.title_en}")
-                continue
-
-            if cand.license == "MUSEUM-TERMS":
-                if cand.local_file:
-                    raw, ext, size = load_local_original(cand.local_file)
-                else:
-                    raw, ext, size = fetch_original(cand.image_url)
-                digest = hashlib.sha256(raw).hexdigest()
-                filename = ensure_unique_filename(cand.image_slug, ext, digest)
-                if digest in known_hashes and known_hashes[digest] != filename:
-                    print(
-                        f"[dup-bytes] {ref_label} matches existing image {known_hashes[digest]} (skipped {filename})."
-                    )
-                    continue
-                dest = ART_DIR / filename
-                dest.parent.mkdir(parents=True, exist_ok=True)
-                dest.write_bytes(raw)
-                kb = round(len(raw) / 1024, 1)
-                known_hashes[digest] = filename
-                print(f"[saved] {filename} ({size[0]}x{size[1]}, {kb} KB) | {cand.license} · original bytes")
+        ref_label = str(spec.get("ref") or spec.get("source") or "entry")
+        try:
+            manual = bool((spec.get("image_url") or spec.get("local_file")) and spec.get("source"))
+            if manual:
+                cand = candidate_from_manual(spec, museum_slug=args.museum)
+                ref_label = str(spec.get("ref") or cand.ref_id)
             else:
-                if cand.local_file:
-                    raw, _, _ = load_local_original(cand.local_file)
-                    saved_name, dupe_name, digest, size, kb = save_webp_from_bytes(
-                        raw, cand.image_slug, known_hashes, args.max_dim, args.quality
-                    )
-                else:
-                    saved_name, dupe_name, digest, size, kb = download_webp(
-                        cand.image_url, cand.image_slug, known_hashes, args.max_dim, args.quality
-                    )
-                if saved_name is None:
+                provider, ref_id = parse_ref(spec["ref"])
+                _, resolve_fn = PROVIDERS[provider]
+                cand = resolve_fn(ref_id)
+                ref_label = spec["ref"]
+
+            attribution = str(spec.get("attribution") or cand.attribution or "").strip() or None
+            rights = str(spec.get("rights") or cand.rights or "").strip() or None
+            if cand.license != "CC0-1.0" and not attribution:
+                raise ValueError(f"{ref_label}: {cand.license} requires attribution")
+            if rights and not is_valid_https(rights):
+                raise ValueError(f"{ref_label}: rights/terms URL must be HTTPS")
+            if cand.license == "MUSEUM-TERMS" and not rights:
+                raise ValueError(f"{ref_label}: MUSEUM-TERMS requires a rights/terms URL")
+
+            norm = normalize_source(cand.source)
+            if norm in existing_sources:
+                print(f"[skip] {ref_label} already in {args.museum}/{args.exhibition}")
+                continue
+
+            if norm in known_sources:
+                hit = known_sources[norm]
+                if not args.reuse:
                     print(
-                        f"[dup-bytes] {ref_label} matches existing image {known_hashes[digest]} (skipped {dupe_name})."
+                        f"[dup]  {ref_label} already exists in {hit['exhibition']} "
+                        f"({hit['item']['image']}). Pass --reuse to link it without re-downloading."
                     )
                     continue
-                filename = saved_name
-                known_hashes[digest] = filename
-                print(f"[saved] {filename} ({size[0]}x{size[1]}, {kb} KB) | {cand.license}")
+                item = dict(hit["item"])
+                print(f"[reuse] {ref_label} -> {item['image']} (from {hit['exhibition']})")
+            else:
+                if args.dry_run:
+                    ext = "webp"
+                    note_mode = cand.license
+                    if cand.license == "MUSEUM-TERMS":
+                        src_path = cand.local_file or urllib.parse.urlsplit(cand.image_url).path
+                        url_ext = Path(src_path).suffix.lower().lstrip(".")
+                        ext = url_ext if url_ext in ORIGINAL_EXTS else "<original>"
+                        note_mode = f"{cand.license} (original bytes preserved)"
+                    filename = f"{cand.image_slug}.{ext}"
+                    print(f"[dry-run] {ref_label} -> {filename} | {note_mode} | {cand.title_en}")
+                    continue
 
-            item = {
-                "title": [
-                    spec.get("title_en") or cand.title_en,
-                    spec.get("title_zh") or cand.title_zh,
-                ],
-                "creator": spec.get("creator") or cand.creator,
-                "date": spec.get("date") or cand.date,
-                "image": filename,
-                "source": cand.source,
-                "license": cand.license,
-                "text": [
-                    spec.get("text_en") or "TODO: Add a 2-3 sentence viewing prompt.",
-                    spec.get("text_zh") or "TODO：请看图补充 2–3 句引导观察局部细节的导览词。",
-                ],
-            }
-            if attribution:
-                item["attribution"] = attribution
-            if rights:
-                item["rights"] = rights
-            note = f"- `{filename}` · {cand.license} · {cand.source}"
-            if attribution:
-                note += f" · attribution: {attribution}"
-            if rights:
-                note += f" · rights: {rights}"
-            license_notes.append(note)
+                if cand.license == "MUSEUM-TERMS":
+                    if cand.local_file:
+                        raw, ext, size = load_local_original(cand.local_file)
+                    else:
+                        raw, ext, size = fetch_original(cand.image_url)
+                    digest = hashlib.sha256(raw).hexdigest()
+                    filename = ensure_unique_filename(cand.image_slug, ext, digest)
+                    if digest in known_hashes and known_hashes[digest] != filename:
+                        print(
+                            f"[dup-bytes] {ref_label} matches existing image {known_hashes[digest]} (skipped {filename})."
+                        )
+                        continue
+                    dest = ART_DIR / filename
+                    dest.parent.mkdir(parents=True, exist_ok=True)
+                    dest.write_bytes(raw)
+                    kb = round(len(raw) / 1024, 1)
+                    known_hashes[digest] = filename
+                    print(f"[saved] {filename} ({size[0]}x{size[1]}, {kb} KB) | {cand.license} · original bytes")
+                else:
+                    if cand.local_file:
+                        raw, _, _ = load_local_original(cand.local_file)
+                        saved_name, dupe_name, digest, size, kb = save_webp_from_bytes(
+                            raw, cand.image_slug, known_hashes, args.max_dim, args.quality
+                        )
+                    else:
+                        saved_name, dupe_name, digest, size, kb = download_webp(
+                            cand.image_url, cand.image_slug, known_hashes, args.max_dim, args.quality
+                        )
+                    if saved_name is None:
+                        print(
+                            f"[dup-bytes] {ref_label} matches existing image {known_hashes[digest]} (skipped {dupe_name})."
+                        )
+                        continue
+                    filename = saved_name
+                    known_hashes[digest] = filename
+                    print(f"[saved] {filename} ({size[0]}x{size[1]}, {kb} KB) | {cand.license}")
 
-        existing_sources.add(norm)
-        added_items.append(item)
-        known_sources[norm] = {"exhibition": f"{args.museum}/{args.exhibition}", "item": item}
+                item = {
+                    "title": [
+                        spec.get("title_en") or cand.title_en,
+                        spec.get("title_zh") or cand.title_zh,
+                    ],
+                    "creator": spec.get("creator") or cand.creator,
+                    "date": spec.get("date") or cand.date,
+                    "image": filename,
+                    "source": cand.source,
+                    "license": cand.license,
+                    "text": [
+                        spec.get("text_en") or "TODO: Add a 2-3 sentence viewing prompt.",
+                        spec.get("text_zh") or "TODO：请看图补充 2–3 句引导观察局部细节的导览词。",
+                    ],
+                }
+                if attribution:
+                    item["attribution"] = attribution
+                if rights:
+                    item["rights"] = rights
+                note = f"- `{filename}` · {cand.license} · {cand.source}"
+                if attribution:
+                    note += f" · attribution: {attribution}"
+                if rights:
+                    note += f" · rights: {rights}"
+                license_notes.append(note)
+
+            existing_sources.add(norm)
+            added_items.append(item)
+            known_sources[norm] = {"exhibition": f"{args.museum}/{args.exhibition}", "item": item}
+        except Exception as exc:
+            if not args.skip_errors:
+                raise
+            print(f"[err]  {ref_label}: {exc}")
+            continue
 
     if args.dry_run or not added_items:
         return 0
@@ -907,6 +934,7 @@ def main() -> int:
     p_fetch.add_argument("--max-dim", type=int, default=1800, help="Max dimension for WebP conversion (ignored for MUSEUM-TERMS)")
     p_fetch.add_argument("--quality", type=int, default=88, help="WebP quality (ignored for MUSEUM-TERMS)")
     p_fetch.add_argument("--reuse", action="store_true", help="Reuse existing catalog assets when source already exists")
+    p_fetch.add_argument("--skip-errors", action="store_true", help="Continue processing batch items if one item fails to resolve/download")
     p_fetch.add_argument("--dry-run", action="store_true", help="Verify metadata & licenses without writing files")
     p_fetch.set_defaults(func=cmd_fetch)
 
