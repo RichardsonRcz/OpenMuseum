@@ -1,34 +1,6 @@
 ---
-import { existsSync, readFileSync } from "node:fs";
-import { checkGLB, validate, type Museum, type Exhibition } from "../catalog";
-import { checkAssets } from "../dedupe";
-const museums = import.meta.glob<Museum>("../../museums/*/museum.json", {
-  eager: true,
-  import: "default",
-});
-const exhibitions = import.meta.glob<Exhibition>(
-  "../../museums/*/*/exhibition.json",
-  { eager: true, import: "default" },
-);
-const catalog = Object.entries(exhibitions)
-  .map(([path, e]) => {
-    const [, , , museum, slug] = path.split("/");
-    const m = museums["../../museums/" + museum + "/museum.json"];
-    const show = { ...e, m, id: museum + "/" + slug };
-    validate(show, (path) => existsSync("public/" + path));
-    for (const { model } of show.items)
-      if (model)
-        checkGLB(
-          Uint8Array.from(readFileSync("public/models/" + model)).buffer,
-        );
-    return show;
-  })
-  .sort(
-    (a, b) =>
-      Number(!!b.items[0].model) - Number(!!a.items[0].model) ||
-      b.id.localeCompare(a.id),
-  );
-await checkAssets(catalog, (path) => readFileSync("public/" + path));
+import { getCatalog, summarizeCatalog } from "../server/catalog-data";
+const catalog = summarizeCatalog(await getCatalog());
 ---
 
 <!doctype html>

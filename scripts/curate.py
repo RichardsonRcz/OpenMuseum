@@ -8,15 +8,16 @@
 # ///
 """Unified local curation CLI for OpenMuseum.
 
-Fetch verified open-access (CC0-1.0 / CC-BY-4.0 / MUSEUM-TERMS) artworks from
-world museums, resize & convert CC0/CC-BY images to WebP, preserve original
-bytes for MUSEUM-TERMS, check duplicates, and scaffold/update
-museums/<museum>/<exhibition>/exhibition.json.
+Fetch verified open-access (CC0-1.0 / CC-BY-4.0 / MUSEUM-TERMS / PUBLIC-DOMAIN)
+artworks from world museums, resize & convert CC0/CC-BY images to WebP, preserve
+original bytes for MUSEUM-TERMS and PUBLIC-DOMAIN, check duplicates, and
+scaffold/update museums/<museum>/<exhibition>/exhibition.json.
 """
 
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import html
 import io
@@ -44,11 +45,12 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parent.parent
 MUSEUMS_DIR = ROOT / "museums"
 ART_DIR = ROOT / "public" / "art"
+THUMBS_DIR = ROOT / "public" / "thumbs"
 UA = "OpenMuseum-Curator/0.2 (+https://github.com/RichardsonRcz/OpenMuseum)"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 THEMES = ("jade", "nile", "salon")
 TRACKING_PARAMS = {"fbclid", "gclid", "searchfield", "ft", "offset", "pos", "rpp"}
-ALLOWED_LICENSES = {"CC0-1.0", "CC-BY-4.0", "MUSEUM-TERMS"}
+ALLOWED_LICENSES = {"CC0-1.0", "CC-BY-4.0", "MUSEUM-TERMS", "PUBLIC-DOMAIN"}
 ORIGINAL_EXTS = {"webp", "jpg", "jpeg", "png"}
 MAX_ORIGINAL_BYTES = 20 * 1024 * 1024
 SI_API_KEY: str | None = None
@@ -72,7 +74,7 @@ class Candidate:
     creator: str
     date: str
     source: str
-    license: str  # "CC0-1.0" | "CC-BY-4.0" | "MUSEUM-TERMS"
+    license: str  # "CC0-1.0" | "CC-BY-4.0" | "MUSEUM-TERMS" | "PUBLIC-DOMAIN"
     attribution: str | None
     image_url: str = ""
     image_slug: str = "item"
@@ -714,6 +716,21 @@ def ensure_unique_filename(stem: str, ext: str, digest: str) -> str:
     return candidate
 
 
+def save_thumb(raw: bytes, image_filename: str, max_dim: int = 480, quality: int = 76) -> Path:
+    """Create a lightweight 480px WebP thumbnail under public/thumbs/ without altering art/ bytes."""
+    im = ImageOps.exif_transpose(Image.open(io.BytesIO(raw)))
+    im = im.convert("RGBA" if "A" in im.getbands() else "RGB")
+    w, h = im.size
+    if max(w, h) > max_dim:
+        scale = max_dim / max(w, h)
+        im = im.resize((max(1, round(w * scale)), max(1, round(h * scale))), Image.Resampling.LANCZOS)
+    stem = Path(image_filename).stem
+    dest = THUMBS_DIR / f"{stem}.webp"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    im.save(dest, "WEBP", quality=quality, method=6)
+    return dest
+
+
 def save_webp_from_bytes(
     raw: bytes, slug_stem: str, known_hashes: dict[str, str], max_dim: int, quality: int
 ) -> tuple[str | None, str, str, tuple[int, int], float]:
@@ -893,8 +910,8 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                 raise ValueError(f"{ref_label}: {cand.license} requires attribution")
             if rights and not is_valid_https(rights):
                 raise ValueError(f"{ref_label}: rights/terms URL must be HTTPS")
-            if cand.license == "MUSEUM-TERMS" and not rights:
-                raise ValueError(f"{ref_label}: MUSEUM-TERMS requires a rights/terms URL")
+            if cand.license in {"MUSEUM-TERMS", "PUBLIC-DOMAIN"} and not rights:
+                raise ValueError(f"{ref_label}: {cand.license} requires a rights/evidence URL")
 
             norm = normalize_source(cand.source)
             if norm in existing_sources:
@@ -915,7 +932,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                 if args.dry_run:
                     ext = "webp"
                     note_mode = cand.license
-                    if cand.license == "MUSEUM-TERMS":
+                    if cand.license in {"MUSEUM-TERMS", "PUBLIC-DOMAIN"}:
                         src_path = cand.local_file or urllib.parse.urlsplit(cand.image_url).path
                         url_ext = Path(src_path).suffix.lower().lstrip(".")
                         ext = url_ext if url_ext in ORIGINAL_EXTS else "<original>"
@@ -924,7 +941,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                     print(f"[dry-run] {ref_label} -> {filename} | {note_mode} | {cand.title_en}")
                     continue
 
-                if cand.license == "MUSEUM-TERMS":
+                if cand.license in {"MUSEUM-TERMS", "PUBLIC-DOMAIN"}:
                     if cand.local_file:
                         raw, ext, size = load_local_original(cand.local_file)
                     else:
@@ -939,6 +956,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                     dest = ART_DIR / filename
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     dest.write_bytes(raw)
+                    save_thumb(raw, filename)
                     kb = round(len(raw) / 1024, 1)
                     known_hashes[digest] = filename
                     print(f"[saved] {filename} ({size[0]}x{size[1]}, {kb} KB) | {cand.license} · original bytes")
@@ -958,6 +976,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                         )
                         continue
                     filename = saved_name
+                    save_thumb((ART_DIR / filename).read_bytes(), filename)
                     known_hashes[digest] = filename
                     print(f"[saved] {filename} ({size[0]}x{size[1]}, {kb} KB) | {cand.license}")
 
@@ -1020,6 +1039,80 @@ def cmd_fetch(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_thumbs(args: argparse.Namespace) -> int:
+    if not ART_DIR.exists():
+        print("public/art does not exist.", file=sys.stderr)
+        return 1
+    created = 0
+    skipped = 0
+    total_bytes = 0
+    for src in sorted(ART_DIR.iterdir()):
+        if not src.is_file() or src.suffix.lower().lstrip(".") not in ORIGINAL_EXTS:
+            continue
+        dest = THUMBS_DIR / f"{src.stem}.webp"
+        if dest.exists() and not args.force:
+            skipped += 1
+            total_bytes += dest.stat().st_size
+            continue
+        save_thumb(src.read_bytes(), src.name, max_dim=args.max_dim, quality=args.quality)
+        created += 1
+        total_bytes += dest.stat().st_size
+    print(f"Thumbnails complete: created={created}, existing={skipped}, total_mb={total_bytes / 1048576:.2f}")
+    return 0
+
+
+def cmd_met_csv(args: argparse.Namespace) -> int:
+    csv_path = Path(args.csv).expanduser()
+    if args.download and not csv_path.exists():
+        print("Downloading MetObjects.csv (~300 MB) from media.githubusercontent.com...")
+        csv_path.parent.mkdir(parents=True, exist_ok=True)
+        url = "https://media.githubusercontent.com/media/metmuseum/openaccess/master/MetObjects.csv"
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=180) as resp, csv_path.open("wb") as fh:
+            while chunk := resp.read(1024 * 256):
+                fh.write(chunk)
+    if not csv_path.is_file():
+        print(f"MetObjects.csv not found at {csv_path}. Pass --download or download it first.", file=sys.stderr)
+        return 2
+
+    known_sources, _ = load_catalog_index()
+    matches: list[str] = []
+    with csv_path.open("r", encoding="utf-8-sig", newline="") as fh:
+        for row in csv.DictReader(fh):
+            if (row.get("Is Public Domain") or "").strip().lower() != "true":
+                continue
+            oid = (row.get("Object ID") or "").strip()
+            if not oid:
+                continue
+            if args.exclude_existing and f"met:{oid}" in known_sources:
+                continue
+            if args.culture and args.culture.lower() not in (row.get("Culture") or "").lower():
+                continue
+            if args.classification and args.classification.lower() not in (row.get("Classification") or "").lower():
+                continue
+            if args.department and args.department.lower() not in (row.get("Department") or "").lower():
+                continue
+            if args.medium and args.medium.lower() not in (row.get("Medium") or "").lower():
+                continue
+            if args.query:
+                hay = " ".join(row.get(k) or "" for k in ("Title", "Object Name", "Artist Display Name", "Tags", "Period")).lower()
+                if args.query.lower() not in hay:
+                    continue
+            matches.append(f"met:{oid}")
+            if len(matches) >= args.limit:
+                break
+
+    if args.out:
+        out_path = Path(args.out).expanduser()
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        out_path.write_text(json.dumps(matches, indent=2) + "\n", encoding="utf-8")
+        print(f"Wrote {len(matches)} met refs to {out_path}")
+    else:
+        for ref in matches:
+            print(ref)
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="OpenMuseum local curation CLI")
     sub = parser.add_subparsers(dest="cmd", required=True)
@@ -1038,8 +1131,8 @@ def main() -> int:
         help=(
             "JSON file containing a list of refs or objects. Manual objects may "
             "provide image_url, source, license, title_en, title_zh, creator, "
-            "date, attribution, rights and image_slug; MUSEUM-TERMS requires "
-            "attribution and an HTTPS rights URL."
+            "date, attribution, rights and image_slug; MUSEUM-TERMS and "
+            "PUBLIC-DOMAIN require attribution and an HTTPS rights/evidence URL."
         ),
     )
     p_fetch.add_argument("--museum", required=True, help="Target museum slug (e.g. tokyo-national-museum)")
@@ -1055,20 +1148,39 @@ def main() -> int:
     p_fetch.add_argument("--local-file", help="Local unmodified image file path (preserves exact bytes for MUSEUM-TERMS)")
     p_fetch.add_argument("--source", help="Collection record HTTPS URL (with --image-url or --local-file)")
     p_fetch.add_argument("--license", choices=sorted(ALLOWED_LICENSES), help="License for manual entry")
-    p_fetch.add_argument("--attribution", help="Attribution text (required for CC-BY-4.0 / MUSEUM-TERMS)")
-    p_fetch.add_argument("--rights", help="Rights/terms HTTPS URL (required for MUSEUM-TERMS)")
+    p_fetch.add_argument("--attribution", help="Attribution text (required for non-CC0 works)")
+    p_fetch.add_argument("--rights", help="Rights/evidence HTTPS URL (required for MUSEUM-TERMS / PUBLIC-DOMAIN)")
     p_fetch.add_argument("--creator")
     p_fetch.add_argument("--date")
     p_fetch.add_argument("--text-en")
     p_fetch.add_argument("--text-zh")
     p_fetch.add_argument("--image-slug")
-    p_fetch.add_argument("--max-dim", type=int, default=1800, help="Max dimension for WebP conversion (ignored for MUSEUM-TERMS)")
-    p_fetch.add_argument("--quality", type=int, default=88, help="WebP quality (ignored for MUSEUM-TERMS)")
+    p_fetch.add_argument("--max-dim", type=int, default=1800, help="Max dimension for WebP conversion (ignored for MUSEUM-TERMS / PUBLIC-DOMAIN)")
+    p_fetch.add_argument("--quality", type=int, default=88, help="WebP quality (ignored for MUSEUM-TERMS / PUBLIC-DOMAIN)")
     p_fetch.add_argument("--reuse", action="store_true", help="Reuse existing catalog assets when source already exists")
     p_fetch.add_argument("--skip-errors", action="store_true", help="Continue processing batch items if one item fails to resolve/download")
     p_fetch.add_argument("--si-key", help="Optional api.data.gov key for Smithsonian Open Access (defaults to SMITHSONIAN_API_KEY env or DEMO_KEY)")
     p_fetch.add_argument("--dry-run", action="store_true", help="Verify metadata & licenses without writing files")
     p_fetch.set_defaults(func=cmd_fetch)
+
+    p_thumbs = sub.add_parser("thumbs", help="Generate missing 480px WebP thumbnails in public/thumbs/")
+    p_thumbs.add_argument("--max-dim", type=int, default=480)
+    p_thumbs.add_argument("--quality", type=int, default=76)
+    p_thumbs.add_argument("--force", action="store_true", help="Regenerate existing thumbnails")
+    p_thumbs.set_defaults(func=cmd_thumbs)
+
+    p_met = sub.add_parser("met-csv", help="Filter public-domain Object IDs from offline MetObjects.csv")
+    p_met.add_argument("--csv", required=True, help="Path to local MetObjects.csv")
+    p_met.add_argument("--download", action="store_true", help="Download MetObjects.csv (~300 MB) if missing")
+    p_met.add_argument("--culture")
+    p_met.add_argument("--classification")
+    p_met.add_argument("--department")
+    p_met.add_argument("--medium")
+    p_met.add_argument("--query")
+    p_met.add_argument("--limit", type=int, default=30)
+    p_met.add_argument("--exclude-existing", action="store_true", help="Skip met:<id> already in OpenMuseum")
+    p_met.add_argument("--out", help="Write matching refs JSON file for `curate.py fetch --batch`")
+    p_met.set_defaults(func=cmd_met_csv)
 
     args = parser.parse_args()
     global SI_API_KEY

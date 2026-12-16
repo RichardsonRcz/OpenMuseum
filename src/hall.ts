@@ -1,4 +1,10 @@
-import { asset, themes, type Exhibition, type Theme } from "./catalog";
+import {
+  asset,
+  setThumb,
+  themes,
+  type Exhibition,
+  type Theme,
+} from "./catalog";
 type Viewer = ReturnType<typeof import("./viewer").display>;
 type Mode = "flat" | "model" | "camera";
 const $ = (id: string) => document.getElementById(id)!;
@@ -167,7 +173,9 @@ export function openHall(
       ? "CC0"
       : work.license === "CC-BY-4.0"
         ? "CC BY 4.0"
-        : t("Museum terms", "馆方条款");
+        : work.license === "MUSEUM-TERMS"
+          ? t("Museum terms", "馆方条款")
+          : t("Public domain", "公有领域");
   $("source").textContent =
     t("Collection record", "馆藏档案") + "　·　" + badge + " ↗";
   const credit = $("credit");
@@ -218,7 +226,7 @@ export function openHall(
       b.href = href(n);
       b.title = pic.alt = o.title[l];
       b.setAttribute("aria-current", String(n === i));
-      pic.src = asset("art/" + o.image, files);
+      setThumb(pic, o.image, files);
       b.append(pic);
       return b;
     }),

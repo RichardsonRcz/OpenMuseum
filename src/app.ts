@@ -1,15 +1,44 @@
 import { openHall, leaveHall, stepWork } from "./hall";
-import type { Exhibition } from "./catalog";
+import { setThumb, type Exhibition, type ExhibitionSummary } from "./catalog";
 import "./style.css";
 import "./hall.css";
 const $ = (id: string) => document.getElementById(id)!;
-const catalog: Exhibition[] = JSON.parse(document.body.dataset.catalog!);
+const catalog: ExhibitionSummary[] = JSON.parse(document.body.dataset.catalog!);
+const shows = new Map<string, Exhibition>();
+let libraryPromise: Promise<Exhibition[]> | undefined;
 let lang = Number(
   (localStorage.language || navigator.language).startsWith("zh"),
 );
 let slide = 0,
   current = -1;
-const image = (item: any) => import.meta.env.BASE_URL + "art/" + item.image;
+const image = (item: Pick<ExhibitionSummary["cover"], "image">) =>
+  import.meta.env.BASE_URL + "art/" + item.image;
+async function loadExhibition(id: string) {
+  const hit = shows.get(id);
+  if (hit) return hit;
+  const r = await fetch(import.meta.env.BASE_URL + "catalog/" + id + ".json");
+  if (!r.ok) throw Error(String(r.status));
+  const show = (await r.json()) as Exhibition;
+  shows.set(id, show);
+  return show;
+}
+function loadLibrary() {
+  return (libraryPromise ??= fetch(
+    import.meta.env.BASE_URL + "catalog/all.json",
+  )
+    .then((r) => {
+      if (!r.ok) throw Error(String(r.status));
+      return r.json() as Promise<Exhibition[]>;
+    })
+    .then((all) => {
+      for (const e of all) shows.set(e.id, e);
+      return all;
+    })
+    .catch((err) => {
+      libraryPromise = undefined;
+      throw err;
+    }));
+}
 const t = (a: string, b: string) => (lang ? b : a);
 const txt = (id: string, s: string) => ($(id).textContent = s);
 const link = (i: number, n = 0) => "#/" + catalog[i].id + "/" + n;
@@ -22,7 +51,7 @@ const random = () => {
 function feature(step = 0) {
   slide = (slide + step + catalog.length) % catalog.length;
   const e = catalog[slide],
-    obj = e.items[0];
+    obj = e.cover;
   const hero = $("heroScan") as HTMLImageElement;
   $("heroLink").hidden = !obj.model;
   $("heroLink").setAttribute("href", link(slide));
@@ -61,7 +90,7 @@ function home() {
     "count",
     catalog.length +
       t(" exhibitions · ", " 场展览 · ") +
-      catalog.reduce((n, e) => n + e.items.length, 0) +
+      catalog.reduce((n, e) => n + e.count, 0) +
       t(" works", " 件作品"),
   );
   $("grid").replaceChildren();
@@ -69,9 +98,9 @@ function home() {
     let card = document.createElement("a");
     card.href = link(i);
     card.className = "card";
-    if (e.items[0].model) card.dataset.scan = "3D";
+    if (e.cover.model) card.dataset.scan = "3D";
     card.innerHTML = '<div><img alt=""></div><small></small><h3></h3>';
-    card.querySelector("img")!.src = image(e.items[0]);
+    setThumb(card.querySelector("img")!, e.cover.image);
     card.querySelector("small")!.textContent =
       e.m.name[lang] + " · " + e.m.city[lang];
     card.querySelector("h3")!.textContent = e.title[lang];
@@ -120,11 +149,14 @@ async function route() {
   }
   scrollTo(0, 0);
   if (editor || preview) {
-    const studio = await import("./studio");
-    await studio.restore(catalog);
+    const [studio, fullCatalog] = await Promise.all([
+      import("./studio"),
+      loadLibrary(),
+    ]);
+    await studio.restore(fullCatalog);
     if (stamp !== version) return;
     if (editor) {
-      closeStudio = studio.edit($("studio"), catalog, lang);
+      closeStudio = studio.edit($("studio"), fullCatalog, lang);
       return;
     }
     const draft = studio.preview();
@@ -135,7 +167,8 @@ async function route() {
     openHall(draft.e, draft.e.items[pos] ? pos : 0, lang, draft.files);
     return;
   }
-  const show = catalog[current];
+  const show = await loadExhibition(catalog[current].id);
+  if (stamp !== version) return;
   openHall(show, show.items[pos] ? pos : 0, lang);
 }
 $("lang").onclick = () => {

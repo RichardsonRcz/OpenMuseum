@@ -8,7 +8,11 @@ export type Theme = keyof typeof themes;
 export const licenses = {
   "CC0-1.0": ["CC0 1.0 · Public Domain", "CC0 1.0 · 公共领域"],
   "CC-BY-4.0": ["CC BY 4.0 · Attribution", "CC BY 4.0 · 署名授权"],
-  "MUSEUM-TERMS": ["Museum terms · attribution required", "馆方条款 · 需注明出处"],
+  "MUSEUM-TERMS": [
+    "Museum terms · attribution required",
+    "馆方条款 · 需注明出处",
+  ],
+  "PUBLIC-DOMAIN": ["Public domain · verified", "公有领域 · 已核实"],
 } satisfies Record<string, Pair>;
 export type License = keyof typeof licenses;
 export interface Work {
@@ -35,6 +39,14 @@ export interface Exhibition {
   title: Pair;
   theme: Theme;
   items: Work[];
+}
+export interface ExhibitionSummary {
+  id: string;
+  m: Museum;
+  title: Pair;
+  theme: Theme;
+  count: number;
+  cover: Pick<Work, "title" | "image" | "model">;
 }
 export const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const validLink = (s: string) => {
@@ -141,7 +153,8 @@ export function validate(e: Exhibition, has: (path: string) => boolean) {
       (a.rights !== undefined &&
         (typeof a.rights !== "string" || !validLink(a.rights))) ||
       (a.license !== "CC0-1.0" && !a.attribution?.trim()) ||
-      (a.license === "MUSEUM-TERMS" && !a.rights?.trim()) ||
+      ((a.license === "MUSEUM-TERMS" || a.license === "PUBLIC-DOMAIN") &&
+        !a.rights?.trim()) ||
       !/^[a-zA-Z0-9_-]+\.(webp|jpe?g|png)$/i.test(a.image) ||
       !has("art/" + a.image) ||
       (a.model !== undefined &&
@@ -193,6 +206,26 @@ export function checkGLB(data: ArrayBuffer) {
       256 * 1024 * 1024
   )
     throw Error("Unsupported GLB");
+}
+export const thumbPath = (image: string) =>
+  "thumbs/" + image.replace(/\.(webp|jpe?g|png)$/i, ".webp");
+export function thumbAsset(image: string, files?: Map<string, string>) {
+  return (
+    files?.get("art/" + image) ?? import.meta.env.BASE_URL + thumbPath(image)
+  );
+}
+export function setThumb(
+  img: HTMLImageElement,
+  image: string,
+  files?: Map<string, string>,
+) {
+  img.loading = "lazy";
+  img.decoding = "async";
+  img.onerror = () => {
+    img.onerror = null;
+    img.src = asset("art/" + image, files);
+  };
+  img.src = thumbAsset(image, files);
 }
 export function asset(path: string, files?: Map<string, string>) {
   return files?.get(path) ?? import.meta.env.BASE_URL + path;

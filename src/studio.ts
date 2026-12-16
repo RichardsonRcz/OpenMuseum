@@ -4,6 +4,7 @@ import {
   checkGLB,
   licenses,
   normalizeSource,
+  setThumb,
   slug,
   themes,
   validLink,
@@ -95,7 +96,8 @@ export function preview() {
         !a.image ||
         !validLink(a.source) ||
         (a.license !== "CC0-1.0" && !a.attribution?.trim()) ||
-        (a.license === "MUSEUM-TERMS" && !validLink(a.rights ?? "")),
+        ((a.license === "MUSEUM-TERMS" || a.license === "PUBLIC-DOMAIN") &&
+          !validLink(a.rights ?? "")),
     )
   )
     return;
@@ -333,12 +335,15 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
           prefix +
           t("Add attribution for non-CC0 works.", "非 CC0 作品请填写署名信息。")
         );
-      if (o.license === "MUSEUM-TERMS" && !validLink(o.rights ?? ""))
+      if (
+        (o.license === "MUSEUM-TERMS" || o.license === "PUBLIC-DOMAIN") &&
+        !validLink(o.rights ?? "")
+      )
         return (
           prefix +
           t(
-            "Add an HTTPS rights or terms link for museum-terms works.",
-            "馆方条款作品请填写 HTTPS 条款或许可链接。",
+            "Add an HTTPS rights or evidence link for museum-terms or public-domain works.",
+            "馆方条款或公有领域作品请填写 HTTPS 条款或授权依据链接。",
           )
         );
       if ([...o.title, ...o.text, o.creator, o.date].some((v) => !v.trim()))
@@ -418,7 +423,7 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
         if (o.image) {
           let img = new Image();
           img.alt = "";
-          img.src = asset("art/" + o.image, urls);
+          setThumb(img, o.image, urls);
           b.prepend(img);
         }
         b.onclick = () => selectWork(i);
@@ -475,7 +480,7 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
             })
             .catch(() => {});
       };
-      img.src = asset("art/" + w.image);
+      setThumb(img, w.image);
       b.append(img);
       b.onclick = () => add(w);
       libEl.append(b);
@@ -513,7 +518,7 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
  <div id="dupNotice" class="dup-notice" hidden></div>
  <div class="commands"><label class="file">${t("Choose image", "选择图片")}<input id="photoFile" type="file" accept="image/jpeg,image/webp,image/png"></label><label class="file">${t("Attach GLB", "添加 GLB")}<input type="file" id="modelFile" accept=".glb"></label><button id="detach">${t("Remove model", "移除模型")}</button></div>
  <p id="format"></p></section>
- <p>${t("One local draft per browser. Export a ZIP before switching devices. It includes new assets and links to existing collection files. Submit CC0, properly attributed CC BY 4.0, or museum-terms assets with attribution and a rights link.", "每个浏览器保留一个本地草稿。换设备前请导出 ZIP。包内含新增素材，已有馆藏沿用站点文件。支持 CC0、规范署名的 CC BY 4.0，或带署名与条款链接的馆方条款素材。")}</p>
+ <p>${t("One local draft per browser. Export a ZIP before switching devices. It includes new assets and links to existing collection files. Submit CC0, properly attributed CC BY 4.0, museum-terms assets with attribution and a rights link, or verified public-domain material with a rights/evidence link.", "每个浏览器保留一个本地草稿。换设备前请导出 ZIP。包内含新增素材，已有馆藏沿用站点文件。支持 CC0、规范署名的 CC BY 4.0、带署名与条款链接的馆方条款素材，以及带授权依据链接的已核实公有领域素材。")}</p>
  </div></div>`;
     note(saved(), !storage);
     const picker = get("museum") as HTMLSelectElement;
@@ -660,8 +665,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       const rightsInput = field(
         licRow,
         t(
-          "Rights / terms URL (required for museum terms)",
-          "条款或许可链接（馆方条款必填）",
+          "Rights / evidence URL (required for museum terms or public domain)",
+          "条款或授权依据链接（馆方条款/公有领域必填）",
         ),
         cur.rights ?? "",
         (s) => {
@@ -673,16 +678,21 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       const rightsLabel = rightsInput.parentElement!;
       const syncAttrVisibility = () => {
         attrLabel.hidden = cur.license === "CC0-1.0";
-        rightsLabel.hidden = cur.license !== "MUSEUM-TERMS";
+        rightsLabel.hidden =
+          cur.license !== "MUSEUM-TERMS" && cur.license !== "PUBLIC-DOMAIN";
       };
       syncAttrVisibility();
       licSelect.onchange = () => {
         const prev = cur.license;
         const next = licSelect.value as License;
         const artKey = cur.image ? "art/" + cur.image : "";
+        const prevNeedsOriginal =
+          prev === "MUSEUM-TERMS" || prev === "PUBLIC-DOMAIN";
+        const nextNeedsOriginal =
+          next === "MUSEUM-TERMS" || next === "PUBLIC-DOMAIN";
         if (
-          prev !== "MUSEUM-TERMS" &&
-          next === "MUSEUM-TERMS" &&
+          !prevNeedsOriginal &&
+          nextNeedsOriginal &&
           !cur.model &&
           artKey &&
           draft.assets.has(artKey)
@@ -690,8 +700,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
           if (
             !confirm(
               t(
-                "Switching to Museum terms will clear the previously uploaded/converted image so you can upload the unmodified original file. Continue?",
-                "切换为“馆方条款”将清除此前已上传或转码的本地图片，请在切换后重新上传未经修改的原始图片文件（JPG / PNG / WebP）。是否继续？",
+                "Switching to Museum terms or Public domain will clear the previously uploaded/converted image so you can upload the unmodified original file. Continue?",
+                "切换为“馆方条款”或“公有领域”将清除此前已上传或转码的本地图片，请在切换后重新上传未经修改的原始图片文件（JPG / PNG / WebP）。是否继续？",
               ),
             )
           ) {
@@ -755,8 +765,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       get("format").textContent =
         (cur.model ? "3D · " + cur.model + "　" : "") +
         t(
-          "PNG, JPEG or WebP up to 20 MB. Museum-terms works keep the original file unchanged; other works are resized to WebP. Optional self-contained GLB (plain or Meshopt). Total new files up to 48 MB.",
-          "PNG、JPEG 或 WebP 不超过 20 MB。馆方条款作品保留原文件不改动，其余作品会缩放转为 WebP。可选内嵌纹理的 GLB（无压缩或 Meshopt），新增素材共限 48 MB。",
+          "PNG, JPEG or WebP up to 20 MB. Museum-terms and public-domain works keep the original file unchanged; other works are resized to WebP. Optional self-contained GLB (plain or Meshopt). Total new files up to 48 MB.",
+          "PNG、JPEG 或 WebP 不超过 20 MB。馆方条款和公有领域作品保留原文件不改动，其余作品会缩放转为 WebP。可选内嵌纹理的 GLB（无压缩或 Meshopt），新增素材共限 48 MB。",
         );
       for (const isModel of [false, true]) {
         const file = input(isModel ? "modelFile" : "photoFile");
@@ -774,6 +784,7 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
               ext = ".glb";
             } else if (
               cur.license === "MUSEUM-TERMS" ||
+              cur.license === "PUBLIC-DOMAIN" ||
               chosen.type === "image/webp"
             ) {
               const sniffed = sniffImage(
@@ -841,8 +852,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       if (!preview()) {
         note(
           t(
-            "Add works with images, HTTPS sources, attribution for non-CC0 works, and a rights link for museum terms.",
-            "请先添加展品，填写图片与 HTTPS 来源（非 CC0 需署名，馆方条款需条款链接）。",
+            "Add works with images, HTTPS sources, attribution for non-CC0 works, and a rights/evidence link for museum terms or public domain.",
+            "请先添加展品，填写图片与 HTTPS 来源（非 CC0 需署名，馆方条款和公有领域需条款或授权依据链接）。",
           ),
           true,
         );
@@ -869,8 +880,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
         draft.assets.size &&
         !confirm(
           t(
-            "I have verified that all new images and models are CC0, properly attributed CC BY 4.0, or museum-terms material with attribution and a rights link.",
-            "我已确认新增的图片和模型均为 CC0、已规范署名的 CC BY 4.0，或带署名与条款链接的馆方条款素材。",
+            "I have verified that all new images and models are CC0, properly attributed CC BY 4.0, museum-terms material with attribution and a rights link, or verified public-domain material with an evidence link.",
+            "我已确认新增的图片和模型均为 CC0、已规范署名的 CC BY 4.0、带署名与条款链接的馆方条款素材，或带授权依据链接的已核实公有领域素材。",
           ),
         )
       )
