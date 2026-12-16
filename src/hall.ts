@@ -3,6 +3,7 @@ import {
   setThumb,
   themes,
   type Exhibition,
+  type License,
   type Theme,
 } from "./catalog";
 type Viewer = ReturnType<typeof import("./viewer").display>;
@@ -18,6 +19,7 @@ let show: Exhibition,
   files: Map<string, string> | undefined;
 let stripKey = "",
   activeStripPos = -1,
+  anglePos = 0,
   drawerPage = 0,
   drawerChapter = "",
   drawerQuery = "";
@@ -276,6 +278,62 @@ function setTheme() {
   hall.style.backgroundImage =
     'url("' + asset("rooms/" + theme.value + ".webp") + '")';
 }
+function showProvenance(
+  src: string,
+  lic: License,
+  attr?: string,
+  rights?: string,
+) {
+  $("source").setAttribute("href", src);
+  const badge =
+    lic === "CC0-1.0"
+      ? "CC0"
+      : lic === "CC-BY-4.0"
+        ? "CC BY 4.0"
+        : lic === "MUSEUM-TERMS"
+          ? t("Museum terms", "馆方条款")
+          : t("Public domain", "公有领域");
+  $("source").textContent =
+    t("Collection record", "馆藏档案") + "　·　" + badge + " ↗";
+  const credit = $("credit");
+  const a = attr?.trim();
+  const r = rights?.trim();
+  credit.hidden = !a && !r;
+  credit.replaceChildren();
+  if (a) credit.append(t("Attribution · ", "署名 · ") + a);
+  if (r) {
+    if (a) credit.append("　·　");
+    const link = document.createElement("a");
+    link.href = r;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = t("Rights terms ↗", "许可条款 ↗");
+    credit.append(link);
+  }
+}
+function applyAngle(n: number) {
+  const work = show.items[pos];
+  const views = work.views;
+  anglePos = views?.length ? Math.max(0, Math.min(n, views.length - 1)) : 0;
+  const v = views?.[anglePos];
+  const img = v?.image ?? work.image;
+  photo.src = asset("art/" + img, files);
+  photo.alt =
+    work.title[lang] + (v ? " · " + (v.label[lang] || v.label[1 - lang]) : "");
+  showProvenance(
+    v?.source ?? work.source,
+    v?.license ?? work.license,
+    v?.attribution ?? work.attribution,
+    v?.rights ?? work.rights,
+  );
+  for (const b of $("angles").querySelectorAll<HTMLElement>("button"))
+    b.setAttribute(
+      "aria-pressed",
+      String(Number(b.dataset.angle) === anglePos),
+    );
+  if (!work.model && hall.dataset.mode && hall.dataset.mode !== "flat")
+    view(hall.dataset.mode as Mode);
+}
 export function openHall(
   e: Exhibition,
   i: number,
@@ -314,32 +372,24 @@ export function openHall(
     work.date +
     (work.review === "pending" ? "　·　" + t("Pending review", "待处理") : "");
   hall.querySelector("aside p")!.textContent = work.text[l];
-  $("source").setAttribute("href", work.source);
-  const badge =
-    work.license === "CC0-1.0"
-      ? "CC0"
-      : work.license === "CC-BY-4.0"
-        ? "CC BY 4.0"
-        : work.license === "MUSEUM-TERMS"
-          ? t("Museum terms", "馆方条款")
-          : t("Public domain", "公有领域");
-  $("source").textContent =
-    t("Collection record", "馆藏档案") + "　·　" + badge + " ↗";
-  const credit = $("credit");
-  const attr = work.attribution?.trim();
-  const rights = work.rights?.trim();
-  credit.hidden = !attr && !rights;
-  credit.replaceChildren();
-  if (attr) credit.append(t("Attribution · ", "署名 · ") + attr);
-  if (rights) {
-    if (attr) credit.append("　·　");
-    const link = document.createElement("a");
-    link.href = rights;
-    link.target = "_blank";
-    link.rel = "noopener";
-    link.textContent = t("Rights terms ↗", "许可条款 ↗");
-    credit.append(link);
+  const anglesBox = $("angles");
+  if (work.views && work.views.length > 1) {
+    anglesBox.hidden = false;
+    anglesBox.replaceChildren(
+      ...work.views.map((v, n) => {
+        const b = document.createElement("button");
+        b.type = "button";
+        b.dataset.angle = String(n);
+        b.textContent = v.label[l] || v.label[1 - l];
+        b.onclick = () => applyAngle(n);
+        return b;
+      }),
+    );
+  } else {
+    anglesBox.hidden = true;
+    anglesBox.replaceChildren();
   }
+  applyAngle(0);
   $("flat").textContent = work.model ? t("Still", "静帧") : t("Photo", "原图");
   title("spin", t("Auto rotate", "自动旋转"));
   title("reset", t("Reset view", "重置视角"));
@@ -399,8 +449,6 @@ export function openHall(
     "index",
     t("Browse exhibition catalog & jump", "打开展品目录筛选与跳号"),
   );
-  photo.src = asset("art/" + work.image, files);
-  photo.alt = work.title[l];
   $("stepper").hidden = e.items.length === 1;
   $("spin").hidden = !work.model;
   view("model");

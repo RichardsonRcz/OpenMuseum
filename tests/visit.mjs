@@ -31,10 +31,18 @@ try {
   assert.equal(allRes.status, 200);
   const allCatalog = await allRes.json();
   const checks = [];
+  const seenCheck = new Set();
   for (const exh of allCatalog) {
     for (const item of exh.items) {
-      const thumbName = item.image.replace(/\.(webp|jpe?g|png)$/i, ".webp");
-      checks.push([item.image, thumbName]);
+      for (const img of [
+        item.image,
+        ...(item.views ?? []).map((v) => v.image),
+      ]) {
+        if (seenCheck.has(img)) continue;
+        seenCheck.add(img);
+        const thumbName = img.replace(/\.(webp|jpe?g|png)$/i, ".webp");
+        checks.push([img, thumbName]);
+      }
     }
   }
   for (let i = 0; i < checks.length; i += 32) {
@@ -80,6 +88,19 @@ try {
       document.querySelector("#hint").textContent.includes("3D scan"),
   );
   assert(await p.locator("#parts").isHidden());
+  await p.goto(home + "#/national-treasures-195/prohibited-from-export/2");
+  await p.waitForSelector("#angles:visible button");
+  assert((await p.locator("#angles button").count()) >= 2);
+  const firstSrc = await p.locator("#photo").getAttribute("src");
+  await p.locator("#angles button").nth(1).click();
+  await p.waitForFunction(
+    (prev) =>
+      document.querySelector("#photo")?.getAttribute("src") !== prev &&
+      document
+        .querySelectorAll("#angles button")[1]
+        ?.getAttribute("aria-pressed") === "true",
+    firstSrc,
+  );
   await p.goto(home + "#/the-met/egypt/0");
   await p.waitForFunction(() =>
     document.querySelector("#index")?.textContent?.includes("1005"),

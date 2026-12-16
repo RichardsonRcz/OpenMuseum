@@ -16,6 +16,14 @@ export const licenses = {
   "PUBLIC-DOMAIN": ["Public domain · verified", "公有领域 · 已核实"],
 } satisfies Record<string, Pair>;
 export type License = keyof typeof licenses;
+export interface WorkView {
+  image: string;
+  label: Pair;
+  source?: string;
+  license?: License;
+  attribution?: string;
+  rights?: string;
+}
 export interface Work {
   title: Pair;
   creator: string;
@@ -29,6 +37,7 @@ export interface Work {
   license: License;
   attribution?: string;
   rights?: string;
+  views?: WorkView[];
   review?: "pending";
 }
 export interface Museum {
@@ -164,6 +173,29 @@ export function validate(e: Exhibition, has: (path: string) => boolean) {
           !has("models/" + a.model))) ||
       (a.method !== undefined && !["scan", "model"].includes(a.method)) ||
       (a.yaw !== undefined && !Number.isFinite(a.yaw)) ||
+      (a.views !== undefined &&
+        (!Array.isArray(a.views) ||
+          a.views.length < 2 ||
+          a.views[0]?.image !== a.image ||
+          !a.views.every((v) => {
+            const lic = v.license ?? a.license;
+            const attr = v.attribution ?? a.attribution;
+            const rts = v.rights ?? a.rights;
+            return (
+              pair(v.label) &&
+              /^[a-zA-Z0-9_-]+\.(webp|jpe?g|png)$/i.test(v.image) &&
+              has("art/" + v.image) &&
+              (v.source === undefined || validLink(v.source)) &&
+              (v.license === undefined || Object.hasOwn(licenses, v.license)) &&
+              (v.attribution === undefined ||
+                typeof v.attribution === "string") &&
+              (v.rights === undefined ||
+                (typeof v.rights === "string" && validLink(v.rights))) &&
+              (lic === "CC0-1.0" || !!attr?.trim()) &&
+              ((lic !== "MUSEUM-TERMS" && lic !== "PUBLIC-DOMAIN") ||
+                !!rts?.trim())
+            );
+          }))) ||
       (a.review !== undefined && a.review !== "pending")
     )
       throw Error("Invalid work " + (i + 1) + " in " + e.id);

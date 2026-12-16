@@ -196,12 +196,14 @@ aside p {
   max-width: 30em;
   white-space: pre-line;
 }
+#angles,
 #parts {
   display: flex;
   gap: 10px;
   margin: 0 0 3vh;
   flex-wrap: wrap;
 }
+#angles button,
 #parts button,
 #adjust button,
 #stepper button {
@@ -213,6 +215,11 @@ aside p {
   text-shadow: none;
   display: grid;
   place-items: center;
+}
+#angles button {
+  padding: 0 14px;
+  height: 34px;
+  font-size: 13px;
 }
 #parts button {
   padding: 0 19px;
@@ -285,6 +292,7 @@ aside p {
   font-size: 14px;
 }
 #hall [aria-pressed="true"],
+#hall #angles button[aria-pressed="true"],
 #hall #parts button[aria-pressed="true"],
 #hall #adjust button[aria-pressed="true"] {
   background: var(--accent);
@@ -687,6 +695,7 @@ body:has(.detail) {
   #hint {
     text-align: center;
   }
+  #angles,
   #parts {
     margin-bottom: 19px;
   }
