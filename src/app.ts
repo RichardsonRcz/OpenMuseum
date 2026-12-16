@@ -48,7 +48,7 @@ const t = (a: string, b: string) => (lang ? b : a);
 const txt = (id: string, s: string) => ($(id).textContent = s);
 const link = (i: number, n = 0) => "#/" + catalog[i].id + "/" + n;
 
-type BrowseView = "exhibitions" | "museums";
+type BrowseView = "exhibitions" | "trails" | "museums";
 interface MuseumShow {
   index: number;
   id: string;
@@ -115,6 +115,8 @@ const filteredExhibitions = () => {
   return catalog
     .map((e, i) => ({ e, i }))
     .filter(({ e }) => {
+      if (browse.view === "trails" && !e.id.startsWith("openmuseum-trails/"))
+        return false;
       if (browse.museum && e.id.split("/")[0] !== browse.museum) return false;
       if (browse.theme && e.theme !== browse.theme) return false;
       if (!q) return true;
@@ -157,13 +159,17 @@ const makeExhibitionCard = (e: ExhibitionSummary, i: number) => {
   card.className = "card";
   if (e.cover.model) card.dataset.scan = "3D";
   card.innerHTML = '<div><img alt=""></div><small></small><h3></h3>';
+  if (e.id.startsWith("openmuseum-trails/"))
+    card.querySelector("div")!.dataset.trail = t("Trail", "跨馆路线");
   setThumb(card.querySelector("img")!, e.cover.image);
   card.querySelector("small")!.textContent =
     e.m.name[lang] + " · " + e.m.city[lang];
   card.querySelector("h3")!.textContent = e.title[lang];
   return card;
 };
-const renderExhibitionGrid = (entries: { e: ExhibitionSummary; i: number }[]) => {
+const renderExhibitionGrid = (
+  entries: { e: ExhibitionSummary; i: number }[],
+) => {
   const grid = $("grid");
   grid.replaceChildren();
   if (!entries.length) {
@@ -257,6 +263,7 @@ const syncBrowseControls = () => {
   txt("themeFilterLabel", t("Space theme", "空间主题"));
   txt("clearFilters", t("Clear", "清空"));
   txt("tabExhibitions", t("Exhibitions", "展览"));
+  txt("tabTrails", t("Cross-museum trails", "跨馆主题路线"));
   txt("tabMuseums", t("Museum directory", "博物馆目录"));
   search.value = browse.query;
 
@@ -294,6 +301,7 @@ const syncBrowseControls = () => {
 
   for (const [id, view] of [
     ["tabExhibitions", "exhibitions"],
+    ["tabTrails", "trails"],
     ["tabMuseums", "museums"],
   ] as const) {
     const button = $(id);
@@ -305,7 +313,7 @@ const syncBrowseControls = () => {
 const renderBrowse = () => {
   const exhibitions = filteredExhibitions();
   const museums = sortedGroups(filteredMuseums());
-  const exhibitionsView = browse.view === "exhibitions";
+  const exhibitionsView = browse.view !== "museums";
   $("grid").hidden = !exhibitionsView;
   $("museumGrid").hidden = exhibitionsView;
   if (exhibitionsView) {
@@ -380,6 +388,12 @@ const bindBrowseControls = () => {
   };
   $("tabExhibitions").onclick = () => {
     browse.view = "exhibitions";
+    syncBrowseControls();
+    renderBrowse();
+  };
+  $("tabTrails").onclick = () => {
+    browse.view = "trails";
+    browse.museum = "";
     syncBrowseControls();
     renderBrowse();
   };

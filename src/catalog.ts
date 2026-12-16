@@ -29,6 +29,7 @@ export interface Work {
   license: License;
   attribution?: string;
   rights?: string;
+  review?: "pending";
 }
 export interface Museum {
   name: Pair;
@@ -162,7 +163,8 @@ export function validate(e: Exhibition, has: (path: string) => boolean) {
         (!/^[a-zA-Z0-9_-]+\.glb$/.test(a.model) ||
           !has("models/" + a.model))) ||
       (a.method !== undefined && !["scan", "model"].includes(a.method)) ||
-      (a.yaw !== undefined && !Number.isFinite(a.yaw))
+      (a.yaw !== undefined && !Number.isFinite(a.yaw)) ||
+      (a.review !== undefined && a.review !== "pending")
     )
       throw Error("Invalid work " + (i + 1) + " in " + e.id);
   });

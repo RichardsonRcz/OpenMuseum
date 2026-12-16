@@ -16,6 +16,12 @@ let show: Exhibition,
   pos: number,
   lang: number,
   files: Map<string, string> | undefined;
+let stripKey = "",
+  activeStripPos = -1,
+  drawerPage = 0,
+  drawerChapter = "",
+  drawerQuery = "";
+const PAGE_SIZE = 48;
 let viewer: Viewer | undefined,
   rev = 0,
   listener: AbortController | undefined;
@@ -41,9 +47,146 @@ function stop() {
 }
 export function leaveHall() {
   stop();
+  closeDrawer();
   hall.classList.remove("detail");
   hall.hidden = true;
   files = undefined;
+}
+function closeDrawer() {
+  const drawer = $("catalogDrawer");
+  if (!drawer.hidden) {
+    drawer.hidden = true;
+    $("index").setAttribute("aria-expanded", "false");
+  }
+}
+function itemChapter(text: string): string {
+  const m = text.match(/^([^·｜\n]{2,26}?)\s*[·｜]/);
+  return m ? m[1].trim() : "";
+}
+function renderDrawer() {
+  const drawer = $("catalogDrawer");
+  if (drawer.hidden || !show) return;
+  const searchEl = $("catalogSearch") as HTMLInputElement;
+  const jumpEl = $("jumpNumber") as HTMLInputElement;
+  $("catalogDrawerTitle").textContent =
+    (show.title[lang] || show.title[1 - lang]) +
+    " · " +
+    t(`${show.items.length} works`, `共 ${show.items.length} 件`);
+  searchEl.placeholder = t(
+    "Search title, creator, date, or chapter…",
+    "搜索展品名称、年代、文化或导览关键词…",
+  );
+  jumpEl.max = String(show.items.length);
+  jumpEl.placeholder = t(
+    "#1–" + show.items.length,
+    "序号 1–" + show.items.length,
+  );
+  $("jumpGo").textContent = t("Go", "跳转");
+  $("catalogPrev").textContent = t("← Prev", "← 上一页");
+  $("catalogNext").textContent = t("Next →", "下一页 →");
+
+  // Extract chapter pills when meaningful recurring chapters exist (>= 2 chapters with >= 2 items)
+  const counts = new Map<string, number>();
+  for (const w of show.items) {
+    const ch = itemChapter(w.text[lang] || w.text[1 - lang]);
+    if (ch) counts.set(ch, (counts.get(ch) ?? 0) + 1);
+  }
+  const chapters = [...counts.entries()]
+    .filter(([, n]) => n >= 2)
+    .map(([k]) => k);
+  const pillsBox = $("chapterPills");
+  if (chapters.length >= 2) {
+    pillsBox.hidden = false;
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.textContent = t("All", "全部");
+    allBtn.setAttribute("aria-pressed", String(!drawerChapter));
+    allBtn.onclick = () => {
+      drawerChapter = "";
+      drawerPage = 0;
+      renderDrawer();
+    };
+    const btns = [allBtn];
+    for (const ch of chapters) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.textContent = `${ch} (${counts.get(ch)})`;
+      b.setAttribute("aria-pressed", String(drawerChapter === ch));
+      b.onclick = () => {
+        drawerChapter = ch;
+        drawerPage = 0;
+        renderDrawer();
+      };
+      btns.push(b);
+    }
+    pillsBox.replaceChildren(...btns);
+  } else {
+    pillsBox.hidden = true;
+    pillsBox.replaceChildren();
+    drawerChapter = "";
+  }
+
+  const q = drawerQuery.trim().toLowerCase();
+  const matched: { item: (typeof show.items)[number]; idx: number }[] = [];
+  show.items.forEach((item, idx) => {
+    const ch = itemChapter(item.text[lang] || item.text[1 - lang]);
+    if (drawerChapter && ch !== drawerChapter) return;
+    if (q) {
+      const hay =
+        `${idx + 1} ${item.title[0]} ${item.title[1]} ${item.creator} ${item.date} ${item.text[lang] || ""}`.toLowerCase();
+      if (!hay.includes(q)) return;
+    }
+    matched.push({ item, idx });
+  });
+
+  const totalPages = Math.max(1, Math.ceil(matched.length / PAGE_SIZE));
+  if (drawerPage >= totalPages) drawerPage = totalPages - 1;
+  const start = drawerPage * PAGE_SIZE;
+  const slice = matched.slice(start, start + PAGE_SIZE);
+  $("catalogSummary").textContent = t(
+    `Showing ${matched.length ? start + 1 : 0}–${start + slice.length} of ${matched.length} matching works`,
+    `显示第 ${matched.length ? start + 1 : 0}–${start + slice.length} 件（共匹配 ${matched.length} 件）`,
+  );
+
+  const href = (n: number) =>
+    files ? "#preview/" + n : "#/" + show.id + "/" + n;
+  const cards = slice.map(({ item, idx }) => {
+    const a = document.createElement("a");
+    a.className = "catalog-card";
+    a.href = href(idx);
+    a.setAttribute("aria-current", String(idx === pos));
+    const pic = new Image();
+    pic.alt = item.title[lang] || item.title[1 - lang];
+    setThumb(pic, item.image, files);
+    const num = document.createElement("small");
+    num.textContent =
+      "#" + String(idx + 1).padStart(show.items.length >= 1000 ? 4 : 2, "0");
+    const ttl = document.createElement("span");
+    ttl.textContent = item.title[lang] || item.title[1 - lang];
+    a.append(pic, num, ttl);
+    a.onclick = () => closeDrawer();
+    return a;
+  });
+  $("catalogGrid").replaceChildren(...cards);
+
+  const pager = $("catalogPager");
+  pager.hidden = totalPages <= 1;
+  $("catalogPageInfo").textContent = `${drawerPage + 1} / ${totalPages}`;
+  ($("catalogPrev") as HTMLButtonElement).disabled = drawerPage === 0;
+  ($("catalogNext") as HTMLButtonElement).disabled =
+    drawerPage >= totalPages - 1;
+}
+function openDrawer() {
+  if (!show) return;
+  drawerChapter = "";
+  drawerQuery = "";
+  ($("catalogSearch") as HTMLInputElement).value = "";
+  ($("jumpNumber") as HTMLInputElement).value = "";
+  drawerPage = Math.floor(pos / PAGE_SIZE);
+  $("catalogDrawer").hidden = false;
+  $("index").setAttribute("aria-expanded", "true");
+  renderDrawer();
+  $("catalogSearch").focus();
 }
 function usePart(which: "both" | "body" | "lid") {
   viewer?.part(which);
@@ -165,7 +308,11 @@ export function openHall(
   setTheme();
   $("show").textContent = e.title[l] + "　/　" + e.m.name[l];
   $("work").textContent = work.title[l];
-  $("meta").textContent = work.creator + "　·　" + work.date;
+  $("meta").textContent =
+    work.creator +
+    "　·　" +
+    work.date +
+    (work.review === "pending" ? "　·　" + t("Pending review", "待处理") : "");
   hall.querySelector("aside p")!.textContent = work.text[l];
   $("source").setAttribute("href", work.source);
   const badge =
@@ -194,10 +341,6 @@ export function openHall(
     credit.append(link);
   }
   $("flat").textContent = work.model ? t("Still", "静帧") : t("Photo", "原图");
-  $("index").textContent =
-    String(i + 1).padStart(2, "0") +
-    "　/　" +
-    String(e.items.length).padStart(2, "0");
   title("spin", t("Auto rotate", "自动旋转"));
   title("reset", t("Reset view", "重置视角"));
   title("expand", t("Toggle close-up", "切换近观模式"));
@@ -218,21 +361,44 @@ export function openHall(
           t("Lid", "器盖"),
         ][k]),
     );
+  const nextStripKey = `${e.id}|${l}|${previewFiles ? "p" : "c"}|${e.items.length}`;
   const strip = $("strip");
-  strip.replaceChildren(
-    ...e.items.map((o, n) => {
-      const b = document.createElement("a"),
-        pic = new Image();
-      b.href = href(n);
-      b.title = pic.alt = o.title[l];
-      b.setAttribute("aria-current", String(n === i));
-      setThumb(pic, o.image, files);
-      b.append(pic);
-      return b;
-    }),
-  );
+  if (
+    !keep ||
+    stripKey !== nextStripKey ||
+    strip.children.length !== e.items.length
+  ) {
+    strip.replaceChildren(
+      ...e.items.map((o, n) => {
+        const b = document.createElement("a"),
+          pic = new Image();
+        b.href = href(n);
+        b.title = pic.alt = o.title[l];
+        b.setAttribute("aria-current", String(n === i));
+        setThumb(pic, o.image, files);
+        b.append(pic);
+        return b;
+      }),
+    );
+    stripKey = nextStripKey;
+  } else {
+    if (activeStripPos >= 0 && activeStripPos < strip.children.length)
+      strip.children[activeStripPos].setAttribute("aria-current", "false");
+    strip.children[i]?.setAttribute("aria-current", "true");
+  }
+  activeStripPos = i;
   strip.scrollLeft =
     (strip.children[i] as HTMLElement).offsetLeft - strip.clientWidth / 2 + 28;
+  const idxBtn = $("index");
+  idxBtn.textContent =
+    String(i + 1).padStart(e.items.length >= 1000 ? 4 : 2, "0") +
+    " / " +
+    String(e.items.length).padStart(e.items.length >= 1000 ? 4 : 2, "0") +
+    " ▾";
+  title(
+    "index",
+    t("Browse exhibition catalog & jump", "打开展品目录筛选与跳号"),
+  );
   photo.src = asset("art/" + work.image, files);
   photo.alt = work.title[l];
   $("stepper").hidden = e.items.length === 1;
@@ -272,6 +438,42 @@ document.addEventListener("visibilitychange", () => {
     spin(false);
     if (hall.dataset.mode === "camera") view("flat");
   }
+});
+$("index").onclick = () =>
+  $("catalogDrawer").hidden ? openDrawer() : closeDrawer();
+$("closeCatalog").onclick = closeDrawer;
+$("catalogDrawer").onclick = (ev) => {
+  if (ev.target === $("catalogDrawer")) closeDrawer();
+};
+$("catalogSearch").oninput = () => {
+  drawerQuery = ($("catalogSearch") as HTMLInputElement).value;
+  drawerPage = 0;
+  renderDrawer();
+};
+$("catalogPrev").onclick = () => {
+  if (drawerPage > 0) {
+    drawerPage--;
+    renderDrawer();
+  }
+};
+$("catalogNext").onclick = () => {
+  drawerPage++;
+  renderDrawer();
+};
+$("jumpForm").onsubmit = (ev) => {
+  ev.preventDefault();
+  if (!show) return;
+  const raw = Number(($("jumpNumber") as HTMLInputElement).value);
+  if (!Number.isFinite(raw)) return;
+  const target = Math.max(
+    0,
+    Math.min(show.items.length - 1, Math.round(raw) - 1),
+  );
+  closeDrawer();
+  location.hash = files ? "preview/" + target : "/" + show.id + "/" + target;
+};
+document.addEventListener("keydown", (ev) => {
+  if (ev.key === "Escape" && !$("catalogDrawer").hidden) closeDrawer();
 });
 window.addEventListener("pagehide", () => {
   if (!hall.hidden) view("flat");

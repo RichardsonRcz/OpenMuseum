@@ -55,6 +55,7 @@ const catalog = summarizeCatalog(await getCatalog());
         <div id="browseTools" class="browse-tools">
           <div id="viewTabs" class="view-tabs" role="tablist">
             <button type="button" id="tabExhibitions" role="tab" aria-selected="true"></button>
+            <button type="button" id="tabTrails" role="tab" aria-selected="false"></button>
             <button type="button" id="tabMuseums" role="tab" aria-selected="false"></button>
           </div>
           <div id="filters" class="filters" role="search">
@@ -136,7 +137,36 @@ const catalog = summarizeCatalog(await getCatalog());
             >→</button
           >
         </div>
-        <span id="index"></span>
+        <span id="indexWrap"><button type="button" id="index" aria-expanded="false" aria-controls="catalogDrawer"></button></span>
+      </div>
+      <div
+        id="catalogDrawer"
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="catalogDrawerTitle"
+      >
+        <div class="drawer-panel">
+          <div class="drawer-head">
+            <h3 id="catalogDrawerTitle"></h3>
+            <button type="button" id="closeCatalog" aria-label="Close">✕</button>
+          </div>
+          <div class="drawer-controls">
+            <input id="catalogSearch" type="search" autocomplete="off" />
+            <form id="jumpForm" class="jump-box">
+              <input id="jumpNumber" type="number" min="1" inputmode="numeric" />
+              <button type="submit" id="jumpGo"></button>
+            </form>
+          </div>
+          <div id="chapterPills" class="chapter-pills" hidden></div>
+          <div id="catalogSummary" class="drawer-summary"></div>
+          <div id="catalogGrid" class="catalog-grid"></div>
+          <div id="catalogPager" class="drawer-pager" hidden>
+            <button type="button" id="catalogPrev"></button>
+            <span id="catalogPageInfo"></span>
+            <button type="button" id="catalogNext"></button>
+          </div>
+        </div>
       </div>
     </article>
     <section id="studio" hidden></section>

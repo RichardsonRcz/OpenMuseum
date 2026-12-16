@@ -24,6 +24,9 @@ try {
   await p.goto(home);
   const thumbSrc = await p.locator("#grid img").first().getAttribute("src");
   assert(thumbSrc?.includes("/thumbs/"), "Grid card should load thumbnail");
+  await p.click("#tabTrails");
+  assert.equal(await p.locator("#grid .card").count(), 5);
+  await p.click("#tabExhibitions");
   const allRes = await fetch(home + "catalog/all.json");
   assert.equal(allRes.status, 200);
   const allCatalog = await allRes.json();
@@ -77,6 +80,30 @@ try {
       document.querySelector("#hint").textContent.includes("3D scan"),
   );
   assert(await p.locator("#parts").isHidden());
+  await p.goto(home + "#/the-met/egypt/0");
+  await p.waitForFunction(() =>
+    document.querySelector("#index")?.textContent?.includes("1005"),
+  );
+  await p.evaluate(() => {
+    window.__stripRef = document.querySelector("#strip a");
+  });
+  await p.click("#right");
+  await p.waitForFunction(
+    () =>
+      location.hash === "#/the-met/egypt/1" &&
+      document.querySelector("#index")?.textContent?.includes("0002 / 1005"),
+  );
+  assert(
+    await p.evaluate(
+      () => window.__stripRef === document.querySelector("#strip a"),
+    ),
+    "Strip DOM nodes should be reused across steps within same exhibition",
+  );
+  await p.click("#index");
+  await p.waitForSelector("#catalogDrawer:visible");
+  await p.fill("#jumpNumber", "500");
+  await p.click("#jumpGo");
+  await p.waitForFunction(() => location.hash === "#/the-met/egypt/499");
   await p.goto(home + "#random");
   await p.waitForFunction(() => location.hash.startsWith("#/"));
   await p.click("#lang");

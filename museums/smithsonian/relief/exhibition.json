@@ -46,6 +46,21 @@
         "The robe is a landscape in stone. Zoom in on the faint lines, then turn the sculpture around. The carved scenes continue across the back.",
         "这件袈裟展开了一幅石上的世界。放大细看浅浅的刻线，然后绕到身后。衣纹之间的场景延伸到了背面。"
       ]
+    },
+    {
+      "title": ["Kneeling winged monster", "石灰岩跪姿翼兽（天禄/辟邪）"],
+      "creator": "Smithsonian · FSG",
+      "date": "550–577 CE",
+      "image": "si3d-fsg-kneeling-winged-monster.webp",
+      "method": "scan",
+      "model": "si3d-fsg-kneeling-winged-monster.glb",
+      "yaw": 0,
+      "source": "https://asia.si.edu/object/F1916.345/",
+      "license": "CC0-1.0",
+      "text": [
+        "3D scan of a Northern Qi limestone winged guardian creature. Rotate to inspect the coiled wing feathers, chest muscle carving, and crouching posture.",
+        "北齐石灰岩跪姿翼兽高精度 3D 扫描模型。拖动可全方位旋转，细致观察翼羽卷曲纹路、胸前肌肉刻画与蹲伏神态。"
+      ]
     }
   ]
 }

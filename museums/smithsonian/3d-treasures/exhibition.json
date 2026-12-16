@@ -1,0 +1,306 @@
+{
+  "title": ["Smithsonian 3D Treasures", "史密森尼三维立体馆藏精选"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Model of the Greek Slave", "《希腊女奴》石膏原模"],
+      "creator": "Smithsonian · SAAM",
+      "date": "1843",
+      "image": "si3d-saam-model-of-the-greek-slave.webp",
+      "method": "scan",
+      "model": "si3d-saam-model-of-the-greek-slave.glb",
+      "yaw": 0,
+      "source": "https://americanart.si.edu/collections/search/artwork/?id=20060",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Model of the Greek Slave. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "Hiram Powers 为六尊大理石《希腊女奴》打造的 1843 年石膏原模，表面保留真实定位铜钉与草图标记，可 360° 旋转细察。"
+      ]
+    },
+    {
+      "title": ["George Washington", "乔治·华盛顿大理石像模型"],
+      "creator": "Smithsonian · SAAM",
+      "date": "1840",
+      "image": "si3d-saam-george-washington.webp",
+      "method": "scan",
+      "model": "si3d-saam-george-washington.glb",
+      "yaw": 0,
+      "source": "https://americanart.si.edu/collections/search/artwork/?id=9575",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of George Washington. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "格里诺作乔治·华盛顿坐像三维扫描模型，结合古典英雄式披袍与新古典主义雕塑结构。"
+      ]
+    },
+    {
+      "title": [
+        "Life Cast of Left Forearm and Hand (fragment, study for \"The Greek Slave\")",
+        "《希腊女奴》左臂与手部石膏习作"
+      ],
+      "creator": "Smithsonian · SAAM",
+      "date": "ca. 1843",
+      "image": "si3d-saam-life-cast-of-left-forearm-and-ha.webp",
+      "method": "scan",
+      "model": "si3d-saam-life-cast-of-left-forearm-and-ha.glb",
+      "yaw": 0,
+      "source": "https://americanart.si.edu/collections/search/artwork/?id=20049",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Life Cast of Left Forearm and Hand (fragment, study for \"The Greek Slave\"). Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "雕塑家以真人翻模制作的局部石膏研究稿，指节与腕部肌理清晰可辨。"
+      ]
+    },
+    {
+      "title": ["Side Chair", "洛可可雕花靠背椅"],
+      "creator": "Smithsonian · CHNDM",
+      "date": "1750–60",
+      "image": "si3d-chndm-side-chair.webp",
+      "method": "scan",
+      "model": "si3d-chndm-side-chair.glb",
+      "yaw": 0,
+      "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/228546",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Side Chair. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "18 世纪中期古典木椅 3D 扫描，可旋转查看镂空背板、弧形椅腿与比例转折。"
+      ]
+    },
+    {
+      "title": ["Kylix", "古希腊基里克斯双耳浅杯"],
+      "creator": "Smithsonian · CHNDM",
+      "date": "ca. 800 BC",
+      "image": "si3d-chndm-kylix.webp",
+      "method": "scan",
+      "model": "si3d-chndm-kylix.glb",
+      "yaw": 0,
+      "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/147728",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Kylix. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "公元前约 800 年古典饮酒浅杯，薄胎浅盘与对称双耳结构在三维视角下一览无余。"
+      ]
+    },
+    {
+      "title": ["Armchair with slip seat", "帝国风格活面扶手椅"],
+      "creator": "Smithsonian · CHNDM",
+      "date": "ca. 1820",
+      "image": "si3d-chndm-armchair-with-slip-seat.webp",
+      "method": "scan",
+      "model": "si3d-chndm-armchair-with-slip-seat.glb",
+      "yaw": 0,
+      "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/59271",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Armchair with slip seat. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "约 1820 年经典扶手椅 3D 模型，可绕看扶手曲线与框架榫卯比例。"
+      ]
+    },
+    {
+      "title": ["Panel for a cabinet door", "文艺复兴细木镶嵌柜门饰板"],
+      "creator": "Smithsonian · CHNDM",
+      "date": "late 16th–early 17th century",
+      "image": "si3d-chndm-panel-for-a-cabinet-door.webp",
+      "method": "scan",
+      "model": "si3d-chndm-panel-for-a-cabinet-door.glb",
+      "yaw": 0,
+      "source": "https://collection.cooperhewitt.org/view/objects/asitem/id/122727",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Panel for a cabinet door. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "16–17 世纪交接时期精雕细木饰板，旋转光源下可凸显浅浮雕建筑透视。"
+      ]
+    },
+    {
+      "title": [
+        "Cassiopeia A Supernova Remnant",
+        "仙后座 A 超新星遗迹三维结构"
+      ],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-cassiopeia-a-supernova-rem.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-cassiopeia-a-supernova-rem.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/123-1580492962881-1580492968342-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Cassiopeia A Supernova Remnant. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "依据钱德拉与斯皮策望远镜观测重构的三维爆炸残骸模型，不同色带映射化学元素抛射层。"
+      ]
+    },
+    {
+      "title": ["Tycho Supernova Remnant", "第谷超新星遗迹三维演化模型"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-tycho-supernova-remnant.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-tycho-supernova-remnant.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1620124231687-1620138633225-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Tycho Supernova Remnant. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "模拟 1572 年白矮星热核爆发数百年后的壳层结构与湍流外缘。"
+      ]
+    },
+    {
+      "title": ["Mantis shrimp", "雀尾螳螂虾 3D 标本"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-mantis-shrimp.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-mantis-shrimp.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1593513032533-1594131465087-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Mantis shrimp. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "高精度生物形态三维扫描，近观可辨复合眼柄、掠足镰刀节段与甲壳分节。"
+      ]
+    },
+    {
+      "title": [
+        "Fossil whale excavation site MPC 678",
+        "智利阿塔卡马鲸鱼化石遗址（MPC 678）"
+      ],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-fossil-whale-excavation-si.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-fossil-whale-excavation-si.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/123-1580492962881-1580492969713-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Fossil whale excavation site MPC 678. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "约 700–900 万年前中新世晚期海相地层原位化石扫描，清晰呈现完整椎骨与颅骨排列。"
+      ]
+    },
+    {
+      "title": ["V745 SCO", "天蝎座 V745 再发新星双星模型"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-v745-sco.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-v745-sco.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1620124231687-1620138780515-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of V745 SCO. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "红巨星与白矮星引力相互作用及冲击波抛射三维科学可视化模型。"
+      ]
+    },
+    {
+      "title": [
+        "Fossil whale excavation site MPC 675",
+        "智利阿塔卡马鲸鱼化石遗址（MPC 675）"
+      ],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-fossil-whale-excavation-si-2.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-fossil-whale-excavation-si-2.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/123-1580492962881-1580492969811-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Fossil whale excavation site MPC 675. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "同一层位原位保存的古鲸骨骼群三维测绘档案，可俯瞰多具个体相对埋藏方位。"
+      ]
+    },
+    {
+      "title": ["Chandra X-ray Observatory", "钱德拉 X 射线空间望远镜模型"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-chandra-x-ray-observatory.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-chandra-x-ray-observatory.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1620124231687-1620137436899-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Chandra X-ray Observatory. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "高轨道 X 射线望远镜三维结构模型，清晰展现太阳能翼展、遮阳挡板与嵌套反射镜筒。"
+      ]
+    },
+    {
+      "title": ["DG Tau", "金牛座 DG 原恒星双极喷流模型"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-dg-tau.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-dg-tau.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1620124231687-1620138249211-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of DG Tau. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "年轻恒星从吸积盘磁极喷射高速激波物质的三维天体物理结构模型。"
+      ]
+    },
+    {
+      "title": ["Crab Nebula", "蟹状星云脉冲星三维模型"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-crab-nebula.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-crab-nebula.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1613475080495-1614355738114-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Crab Nebula. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "以脉冲星与环状高能辐射盘为核心的 1054 年超新星遗迹立体透视模型。"
+      ]
+    },
+    {
+      "title": ["IC 443", "水母星云 IC 443 超新星遗迹"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-ic-443.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-ic-443.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1620124231687-1620150333404-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of IC 443. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "爆发约 8400 年后的星际冲击波与致密分子云碰撞三维重构模型。"
+      ]
+    },
+    {
+      "title": ["U Scorpii", "天蝎座 U 再发新星爆发前 18 小时模型"],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-u-scorpii.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-u-scorpii.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/con-1613475080495-1614357088467-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of U Scorpii. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "周期性新星爆发初期抛射包层与双星激波的三维动态模拟结构。"
+      ]
+    },
+    {
+      "title": [
+        "Fossil whale excavation site MPC 677",
+        "智利阿塔卡马鲸鱼化石遗址（MPC 677）"
+      ],
+      "creator": "Smithsonian · OCIO_DPO3D",
+      "date": "Open Access 3D",
+      "image": "si3d-ocio-dpo3d-fossil-whale-excavation-si-2-2.webp",
+      "method": "scan",
+      "model": "si3d-ocio-dpo3d-fossil-whale-excavation-si-2-2.glb",
+      "yaw": 0,
+      "source": "https://www.si.edu/object/123-1580492962881-1580492968870-0",
+      "license": "CC0-1.0",
+      "text": [
+        "3D digitization scan of Fossil whale excavation site MPC 677. Rotate to inspect surface geometry, proportions, and craftsmanship from every angle.",
+        "原位激光扫描的中新世古鲸化石遗址样本，清晰展现肋骨与下颌骨关节关联度。"
+      ]
+    }
+  ]
+}

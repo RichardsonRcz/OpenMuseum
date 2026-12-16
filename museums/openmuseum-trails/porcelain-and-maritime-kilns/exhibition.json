@@ -1,0 +1,216 @@
+{
+  "title": [
+    "Porcelain Road: Imperial & Export Kilns (Cross-Museum Trail)",
+    "万里瓷路：南北名窑与海丝回响（跨馆路线）"
+  ],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Hemudu Pottery Basin with a Pig", "河姆渡猪纹陶钵"],
+      "creator": "China · Hemudu culture",
+      "date": "Neolithic, c. 5000–3500 BCE",
+      "image": "zhejiang-hemudu-pig.webp",
+      "source": "https://www.zhejiangmuseum.com/topic/ydbz/education02.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Yue & Longquan Celadon · Find the pig scratched into the dark clay wall: a long snout, upright ears, a bristling back and four thin legs. The same image appears on both sides of the basin, so walk around it and compare how the lines were drawn.",
+        "越窑龙泉青瓷｜在深色陶壁上寻找那头刻划的猪：长吻前突、竖耳、背部鬃毛竖起，四条细腿清晰可见。钵的两侧各有一头猪纹，绕到另一面比较一下线条的异同。"
+      ]
+    },
+    {
+      "title": ["Jade Cong King", "良渚玉琮王"],
+      "creator": "China · Liangzhu culture",
+      "date": "Neolithic, c. 3300–2300 BCE",
+      "image": "zhejiang-jade-cong.webp",
+      "source": "https://www.zhejiangmuseum.com/topic/ydbz/education03.html",
+      "license": "CC0-1.0",
+      "text": [
+        "Yue & Longquan Celadon · This is a close-up of the 'divine emblem' carved into the cong: a figure wearing a feathered crown rides above a beast with round eyes and bared fangs. Look for the tiny circles of the beast's eyes and the fine incised lines that fill almost every empty space.",
+        "越窑龙泉青瓷｜这是玉琮王上“神人兽面纹”的局部：头戴羽冠的神人骑跨在圆眼獠牙的神兽之上。细看神兽眼珠那两个小圆点，以及几乎填满所有空隙的细密阴刻线。"
+      ]
+    },
+    {
+      "title": ["Neolithic Pottery Gui", "新石器时代陶簋"],
+      "creator": "China · Tanshishan culture",
+      "date": "Neolithic, c. 3500–2000 BCE",
+      "image": "fujian-neolithic-gui.webp",
+      "source": "https://www.fjbwy.com/collect/detail?id=8352",
+      "license": "CC0-1.0",
+      "text": [
+        "Min Ports & Kilns · The small grey vessel has a wide flared rim, a gently rounded body and a short flared foot. Look for the faint horizontal grooves around the shoulder; it was excavated at the Tanshishan site near Minhou and represents the Neolithic pottery tradition of coastal Fujian.",
+        "闽海帆影与窑火｜这件灰陶簋口沿外侈、腹部微鼓、下承矮圈足。细看肩部几道浅浅的凹弦纹；它出土于闽侯昙石山遗址，是福建沿海新石器时代陶器传统的代表。"
+      ]
+    },
+    {
+      "title": [
+        "Min Kingdom Pottery Figure from Liu Hua's Tomb",
+        "五代闽国刘华墓陶俑"
+      ],
+      "creator": "China · Min Kingdom, Five Dynasties",
+      "date": "930 CE (Later Tang Changxing 1)",
+      "image": "fujian-min-figurine.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Min_Kingdom_Pottery_Figure,_Liuhua_Tomb,_930_AD_(33294121210).jpg",
+      "license": "CC0-1.0",
+      "text": [
+        "Min Ports & Kilns · The figure wears a tall cap and a long robe, hands folded respectfully at the chest, with traces of pigment on the clay. It comes from the tomb of Liu Hua, wife of the Min Kingdom ruler Wang Yanjun, and is one of dozens of pottery attendants and guardian figures buried with her in 930 CE.",
+        "闽海帆影与窑火｜陶俑头戴高冠、身着长袍，双手拱于胸前，陶胎上还残留彩绘。它出土于闽国君主王延钧之妻刘华的墓中；公元 930 年下葬时，墓内随葬了数十件侍从与神煞陶俑。"
+      ]
+    },
+    {
+      "title": ["Horse and rider", "三彩骑马俑"],
+      "text": [
+        "Tang Sancai Trade · Look at how the glaze runs down the horse's flank. Amber, green and cream are not painted lines but molten colour, pooled and flowing where the heat took it.",
+        "盛唐三彩｜看釉色如何顺着马身流下。黄、绿与乳白并非描出的线条，而是在窑火中熔化、流淌后凝住的颜色。"
+      ],
+      "creator": "China · Tang dynasty",
+      "date": "early 8th century",
+      "image": "44805.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/44805",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": ["Dish with floral medallion", "三彩团花盘"],
+      "text": [
+        "Tang Sancai Trade · Find the flower at the centre. The glaze stops just short of the rim, leaving a pale ring that keeps the colour inside the dish.",
+        "盛唐三彩｜找到盘心的团花。釉色在盘沿前停住，留下一圈浅色边缘，把颜色收在盘中。"
+      ],
+      "creator": "China · Tang dynasty",
+      "date": "late 7th–8th century",
+      "image": "52573.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/52573",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": ["Jar, Ding ware", "定窑白瓷罐"],
+      "text": [
+        "Song Aesthetic · Follow the light across the ivory glaze. The body turns without a break, so the shadow at the foot is the only strong line.",
+        "两宋名窑｜让目光沿着象牙白的釉面移动。器身一气呵成，只有足部的阴影勾出一道清晰的线。"
+      ],
+      "creator": "China · Northern Song dynasty",
+      "date": "10th–11th century",
+      "image": "50229.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/50229",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": ["Vase, Guan ware", "官窑青瓷瓶"],
+      "text": [
+        "Song Aesthetic · The crackles are not cracks. Look closely at the blue-grey surface: the fine network formed as the glaze cooled, turning every curve into a map.",
+        "两宋名窑｜这些开片并不是破损。细看灰蓝的釉面：细密的网络在冷却时形成，把每一道弧线都变成了一张地图。"
+      ],
+      "creator": "China · Southern Song dynasty",
+      "date": "12th–13th century",
+      "image": "52681.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/52681",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": ["Scholar Reclining and Watching Rising Clouds", "坐看云起图"],
+      "creator": "Ma Lin (马麟)",
+      "date": "c. 1256",
+      "image": "cma-rising-clouds.webp",
+      "source": "https://clevelandart.org/art/1961.421.1",
+      "license": "CC0-1.0",
+      "text": [
+        "Glaze & Kiln Craft · Find the scholar leaning back on the grassy slope at bottom left, signed 'Chen Ma Lin' just below the rocks. Then look toward the upper right: through faint ink-drawn coils of mist, a lone peak emerges from the empty silk.",
+        "宋元釉色｜先在左下角青绿山坡上找到仰卧的高士，坡脚岩石旁写着“臣马麟”小楷款识。再望向右上角的留白，淡墨勾出的浮云之间，正隐隐露出一座孤峭山尖。"
+      ]
+    },
+    {
+      "title": ["Drinking in the Moonlight", "对月图"],
+      "creator": "Ma Yuan (马远)",
+      "date": "late 1100s–early 1200s",
+      "image": "cma-moonlight.webp",
+      "source": "https://clevelandart.org/art/1997.89",
+      "license": "CC0-1.0",
+      "text": [
+        "Glaze & Kiln Craft · Trace the gnarled pine bough sweeping across the cliff, then follow the scholar’s gaze up through the plum branches near the top right—a pale round moon hides behind the twigs, while a wine cup and poem scroll wait on the stone table.",
+        "宋元釉色｜沿着悬崖伸出的苍劲松枝看去，再顺着左下高士仰望的目光追向右上梅枝——一轮淡圆月正藏在枝桠背后，石桌上摊着诗卷与酒樽。"
+      ]
+    },
+    {
+      "title": [
+        "The Thousand Acres of Clouds, Tiger Hill",
+        "虎丘十二景·千顷云"
+      ],
+      "creator": "Shen Zhou (沈周)",
+      "date": "after 1490",
+      "image": "cma-tiger-hill.webp",
+      "source": "https://clevelandart.org/art/1964.371.9",
+      "license": "CC0-1.0",
+      "text": [
+        "Glaze & Kiln Craft · Zoom into the wooden pavilion tucked among bamboo and pines on the right. Two tiny figures lean over the railing, looking out across pale ink ridges and a broad sea of mist on the left.",
+        "宋元釉色｜放大右侧隐在竹叶与苍松间的山亭，长廊栏杆内站着两位小小的人影，正越过松梢望向左侧淡墨晕染的远山与千顷云海。"
+      ]
+    },
+    {
+      "title": ["Porcelain Fragments (Excavated)", "平安时代瓷器残片"],
+      "creator": "Unknown",
+      "date": "Heian period, 12th century",
+      "image": "colbase-tnm-j-37235.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/J-37235",
+      "license": "CC-BY-4.0",
+      "text": [
+        "East Asian Tea & Kilns · Compare the pale celadon and white-glazed rims across these excavated shards. Even in fragments, the crisp foot rings and wheel-throwing marks show how imported continental stoneware shaped Heian tablewares.",
+        "东亚陶瓷流变｜对比这组考古出土瓷片上的青釉与白釉口沿，即使残缺成片，规整的圈足与拉坯旋纹仍清晰透露出平安时代对大陆名窑瓷器的珍视与学习。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/J-37235)"
+    },
+    {
+      "title": [
+        "Karatsu Square Dish with Dragon in Iron Slip",
+        "唐津窑铁绘龙纹四方钵"
+      ],
+      "creator": "Unknown",
+      "date": "Edo period, 17th century",
+      "image": "colbase-tnm-g-621.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/G-621",
+      "license": "CC-BY-4.0",
+      "text": [
+        "East Asian Tea & Kilns · Look inside the folded square rim at the sweeping iron-brown brushwork coiling around the center. The gritty pale slip and spontaneous dragon tail show classic 17th-century Karatsu vigor.",
+        "东亚陶瓷流变｜顺着四方折沿往钵心看，褐黑色铁彩如游龙盘旋，粗犷的浅胎化妆土与豪放的用笔极具十七世纪唐津烧的朴拙气象。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-621)"
+    },
+    {
+      "title": [
+        "Dish with Hibiscus in Cobalt on Iron Ground",
+        "铁地青花芙蓉纹钵"
+      ],
+      "creator": "Unknown",
+      "date": "Edo period, 19th century",
+      "image": "colbase-tnm-g-999.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/G-999",
+      "license": "CC-BY-4.0",
+      "text": [
+        "East Asian Tea & Kilns · Notice how dark iron glaze frames the reserved white and cobalt-blue hibiscus blossoms in the basin. The contrast between warm roasted brown and crisp underglaze blue gives the shallow bowl its quiet depth.",
+        "东亚陶瓷流变｜深褐铁釉地与中心留白渲染的青花芙蓉花叶形成鲜明对照，暖褐沉稳而青花清雅，衬出浅钵沉静温润的层次。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-999)"
+    },
+    {
+      "title": ["Minbar for Sultan Qa'itbay", "苏丹卡伊特贝的宣礼台"],
+      "text": [
+        "European Collections · Look at the geometric star patterns and ivory inlays that cover the wooden steps; every panel is a masterclass in Mamluk joinery.",
+        "欧洲宫廷珍藏｜细看覆盖木阶的几何星纹与象牙镶嵌：每一块镶板都是马穆鲁克木作的典范。"
+      ],
+      "image": "vam-minbar-qaitbay.webp",
+      "creator": "Unknown Mamluk craftsmen, Cairo",
+      "date": "late 15th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Minbar_for_Sultan_Qa'itbay%2C_V%26A_South_Kensington_03.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": ["Battle Scene", "战斗场景"],
+      "text": [
+        "European Collections · Find the riders emerging from the smoky skirmish; the tiny figures are built from quick, flickering strokes.",
+        "欧洲宫廷珍藏｜在烟雾弥漫的交战中找到骑兵；微小的人物由迅捷跳动的笔触构成。"
+      ],
+      "image": "vam-battle-scene.webp",
+      "creator": "Jan Martszen de Jonge",
+      "date": "1630 or 1636",
+      "source": "https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_099_-_Battle_Scene_by_Jan_Martszen_de_Jonge.jpg",
+      "license": "CC0-1.0"
+    }
+  ]
+}
