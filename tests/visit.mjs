@@ -22,6 +22,22 @@ try {
   p.on("dialog", (d) => d.accept());
   const home = "http://127.0.0.1:" + server.port + "/OpenMuseum/";
   await p.goto(home);
+  const thumbSrc = await p.locator("#grid img").first().getAttribute("src");
+  assert(thumbSrc?.includes("/thumbs/"), "Grid card should load thumbnail");
+  const allRes = await fetch(home + "catalog/all.json");
+  assert.equal(allRes.status, 200);
+  const allCatalog = await allRes.json();
+  for (const exh of allCatalog) {
+    for (const item of exh.items) {
+      const thumbName = item.image.replace(/\.(webp|jpe?g|png)$/i, ".webp");
+      const [artHead, thumbHead] = await Promise.all([
+        fetch(home + "art/" + item.image, { method: "HEAD" }),
+        fetch(home + "thumbs/" + thumbName, { method: "HEAD" }),
+      ]);
+      assert.equal(artHead.status, 200, `Missing art asset: ${item.image}`);
+      assert.equal(thumbHead.status, 200, `Missing thumb asset: ${thumbName}`);
+    }
+  }
   await p.click('a[href="#/smithsonian/relief/0"].card');
   await p.waitForSelector("#parts:visible");
   await p.click("[data-part=lid]");
@@ -116,6 +132,14 @@ try {
   await p.click("#export");
   await p.waitForSelector("#status.error");
   await p.fill("#attributionInput", "Test Museum, CC BY 4.0");
+  await p.setInputFiles("#photoFile", "public/art/45434.webp");
+  await p.waitForSelector('#sample[src^="blob:"]:visible');
+  await p.selectOption("#licenseSelect", "MUSEUM-TERMS");
+  await p.waitForFunction(() => document.getElementById("sample").hidden);
+  await p.click("#export");
+  await p.waitForSelector("#status.error");
+  await p.fill("#rightsInput", "https://asia.si.edu/rights");
+  await p.selectOption("#licenseSelect", "CC-BY-4.0");
   await p.setInputFiles("#modelFile", "public/models/cosmic.glb");
   await p.waitForSelector('#sample[src^="blob:"]:visible');
   const downloaded = p.waitForEvent("download");
