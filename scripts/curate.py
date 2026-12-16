@@ -9,8 +9,8 @@
 """Unified local curation CLI for OpenMuseum.
 
 Fetch verified open-access (CC0-1.0 / CC-BY-4.0 / MUSEUM-TERMS / PUBLIC-DOMAIN)
-artworks from world museums, resize & convert CC0/CC-BY images to WebP, preserve
-original bytes for MUSEUM-TERMS and PUBLIC-DOMAIN, check duplicates, and
+artworks from world museums, resize & convert CC0/CC-BY and PUBLIC-DOMAIN images
+to WebP, preserve original bytes for MUSEUM-TERMS, check duplicates, and
 scaffold/update museums/<museum>/<exhibition>/exhibition.json.
 """
 
@@ -932,7 +932,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                 if args.dry_run:
                     ext = "webp"
                     note_mode = cand.license
-                    if cand.license in {"MUSEUM-TERMS", "PUBLIC-DOMAIN"}:
+                    if cand.license == "MUSEUM-TERMS":
                         src_path = cand.local_file or urllib.parse.urlsplit(cand.image_url).path
                         url_ext = Path(src_path).suffix.lower().lstrip(".")
                         ext = url_ext if url_ext in ORIGINAL_EXTS else "<original>"
@@ -941,7 +941,7 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                     print(f"[dry-run] {ref_label} -> {filename} | {note_mode} | {cand.title_en}")
                     continue
 
-                if cand.license in {"MUSEUM-TERMS", "PUBLIC-DOMAIN"}:
+                if cand.license == "MUSEUM-TERMS":
                     if cand.local_file:
                         raw, ext, size = load_local_original(cand.local_file)
                     else:
@@ -1155,8 +1155,8 @@ def main() -> int:
     p_fetch.add_argument("--text-en")
     p_fetch.add_argument("--text-zh")
     p_fetch.add_argument("--image-slug")
-    p_fetch.add_argument("--max-dim", type=int, default=1800, help="Max dimension for WebP conversion (ignored for MUSEUM-TERMS / PUBLIC-DOMAIN)")
-    p_fetch.add_argument("--quality", type=int, default=88, help="WebP quality (ignored for MUSEUM-TERMS / PUBLIC-DOMAIN)")
+    p_fetch.add_argument("--max-dim", type=int, default=1800, help="Max dimension for WebP conversion (ignored for MUSEUM-TERMS)")
+    p_fetch.add_argument("--quality", type=int, default=88, help="WebP quality (ignored for MUSEUM-TERMS)")
     p_fetch.add_argument("--reuse", action="store_true", help="Reuse existing catalog assets when source already exists")
     p_fetch.add_argument("--skip-errors", action="store_true", help="Continue processing batch items if one item fails to resolve/download")
     p_fetch.add_argument("--si-key", help="Optional api.data.gov key for Smithsonian Open Access (defaults to SMITHSONIAN_API_KEY env or DEMO_KEY)")

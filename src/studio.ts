@@ -686,10 +686,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
         const prev = cur.license;
         const next = licSelect.value as License;
         const artKey = cur.image ? "art/" + cur.image : "";
-        const prevNeedsOriginal =
-          prev === "MUSEUM-TERMS" || prev === "PUBLIC-DOMAIN";
-        const nextNeedsOriginal =
-          next === "MUSEUM-TERMS" || next === "PUBLIC-DOMAIN";
+        const prevNeedsOriginal = prev === "MUSEUM-TERMS";
+        const nextNeedsOriginal = next === "MUSEUM-TERMS";
         if (
           !prevNeedsOriginal &&
           nextNeedsOriginal &&
@@ -700,8 +698,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
           if (
             !confirm(
               t(
-                "Switching to Museum terms or Public domain will clear the previously uploaded/converted image so you can upload the unmodified original file. Continue?",
-                "切换为“馆方条款”或“公有领域”将清除此前已上传或转码的本地图片，请在切换后重新上传未经修改的原始图片文件（JPG / PNG / WebP）。是否继续？",
+                "Switching to Museum terms will clear the previously uploaded/converted image so you can upload the unmodified original file. Continue?",
+                "切换为“馆方条款”将清除此前已上传或转码的本地图片，请在切换后重新上传未经修改的原始图片文件（JPG / PNG / WebP）。是否继续？",
               ),
             )
           ) {
@@ -765,8 +763,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
       get("format").textContent =
         (cur.model ? "3D · " + cur.model + "　" : "") +
         t(
-          "PNG, JPEG or WebP up to 20 MB. Museum-terms and public-domain works keep the original file unchanged; other works are resized to WebP. Optional self-contained GLB (plain or Meshopt). Total new files up to 48 MB.",
-          "PNG、JPEG 或 WebP 不超过 20 MB。馆方条款和公有领域作品保留原文件不改动，其余作品会缩放转为 WebP。可选内嵌纹理的 GLB（无压缩或 Meshopt），新增素材共限 48 MB。",
+          "PNG, JPEG or WebP up to 20 MB. Museum-terms works keep the original file unchanged; other works (including public-domain) are resized to WebP. Optional self-contained GLB (plain or Meshopt). Total new files up to 48 MB.",
+          "PNG、JPEG 或 WebP 不超过 20 MB。馆方条款作品保留原文件不改动，其余作品（含公有领域）会缩放转为 WebP。可选内嵌纹理的 GLB（无压缩或 Meshopt），新增素材共限 48 MB。",
         );
       for (const isModel of [false, true]) {
         const file = input(isModel ? "modelFile" : "photoFile");
@@ -784,7 +782,6 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
               ext = ".glb";
             } else if (
               cur.license === "MUSEUM-TERMS" ||
-              cur.license === "PUBLIC-DOMAIN" ||
               chosen.type === "image/webp"
             ) {
               const sniffed = sniffImage(
