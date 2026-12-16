@@ -1,14 +1,11 @@
 {
   "title": [
-    "The Golden Temple, Kunming",
-    "昆明金殿"
+    "The Golden Temple, Kunming (Independent PD)",
+    "昆明金殿（独立策展·非馆藏）"
   ],
   "items": [
     {
-      "title": [
-        "The Golden Temple, Kunming",
-        "昆明金殿"
-      ],
+      "title": ["The Golden Temple, Kunming", "昆明金殿"],
       "creator": "William Edgar Geil",
       "date": "1911",
       "image": "pd-yunnan-provincial-museum.jpg",
@@ -90,10 +87,7 @@
       ]
     },
     {
-      "title": [
-        "The Taihegong temple in Kunming",
-        "云南历史影像"
-      ],
+      "title": ["The Taihegong temple in Kunming", "云南历史影像"],
       "creator": "Unknown author Unknown author",
       "date": "between 1920 and 1922",
       "image": "pd-yunnan-provincial-museum-06.webp",
@@ -124,10 +118,7 @@
       ]
     },
     {
-      "title": [
-        "The Pagoda of the Hongsheng Temple in 1930s",
-        "云南历史影像"
-      ],
+      "title": ["The Pagoda of the Hongsheng Temple in 1930s", "云南历史影像"],
       "creator": "不详",
       "date": "1930s",
       "image": "pd-yunnan-provincial-museum-08.webp",
@@ -141,10 +132,7 @@
       ]
     },
     {
-      "title": [
-        "NO.20 — YUNNAN — UNE RUE DE MONGTZÉ",
-        "云南历史影像"
-      ],
+      "title": ["NO.20 — YUNNAN — UNE RUE DE MONGTZÉ", "云南历史影像"],
       "creator": "Unknown author Unknown author",
       "date": "before 1912",
       "image": "pd-yunnan-provincial-museum-09.webp",
@@ -328,10 +316,7 @@
       ]
     },
     {
-      "title": [
-        "Parrot's Beak Mountain, 1911",
-        "云南历史影像"
-      ],
+      "title": ["Parrot's Beak Mountain, 1911", "云南历史影像"],
       "creator": "William Edgar Geil",
       "date": "1911",
       "image": "pd-yunnan-provincial-museum-20.webp",
@@ -461,6 +446,1054 @@
       "text": [
         "This historical image, dated c. 1908, shows HSA 0010-02-023-AL. Bridge at kilometer 102.35. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": ["Tengyue 1868", "云南历史风光旧影（1868）"],
+      "creator": "Unknown author Unknown author",
+      "date": "1876",
+      "image": "pd-yunnan-provincial-museum-028.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tengyue_1868.png",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Tengyue_1868.png",
+      "text": [
+        "Public-domain historical record depicting Tengyue 1868 (1876, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1868）」（1876，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "195 cartes postales d'Inde, Birmanie, Indochine vers 1906, don Collin de Plancy en 1928",
+        "云南历史风光旧影（1906）"
+      ],
+      "creator": "Historical Archive",
+      "date": "1906",
+      "image": "pd-yunnan-provincial-museum-029.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:195_cartes_postales_d%27Inde%2C_Birmanie%2C_Indochine_vers_1906%2C_don_Collin_de_Plancy_en_1928_-_btv1b53216123p_%28369_of_382%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:195_cartes_postales_d%27Inde%2C_Birmanie%2C_Indochine_vers_1906%2C_don_Collin_de_Plancy_en_1928_-_btv1b53216123p_%28369_of_382%29.jpg",
+      "text": [
+        "Public-domain historical record depicting 195 cartes postales d'Inde, Birmanie, Indochine vers 1906, don Collin de Plancy en 1928 (1906, Historical Archive). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1906）」（1906，Historical Archive）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Tour de la Victoire, Dali (1900)", "大理明信片旧影（1900）"],
+      "creator": "Unlisted author.",
+      "date": "1912",
+      "image": "pd-yunnan-provincial-museum-030.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tour_de_la_Victoire%2C_Dali_%281900%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Tour_de_la_Victoire%2C_Dali_%281900%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Tour de la Victoire, Dali (1900) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「大理明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Yunnam - Femme de la Région de Kai-Wa (1908)",
+        "云南明信片旧影（1908）"
+      ],
+      "creator": "Unlisted author.",
+      "date": "1912",
+      "image": "pd-yunnan-provincial-museum-031.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_de_la_R%C3%A9gion_de_Kai-Wa_%281908%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_de_la_R%C3%A9gion_de_Kai-Wa_%281908%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Yunnam - Femme de la Région de Kai-Wa (1908) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南明信片旧影（1908）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Yunnam - Femme Pou-La en Costume de Fête (1908)",
+        "云南明信片旧影（1908）"
+      ],
+      "creator": "Unlisted author.",
+      "date": "1912",
+      "image": "pd-yunnan-provincial-museum-032.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_Pou-La_en_Costume_de_F%C3%AAte_%281908%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_Pou-La_en_Costume_de_F%C3%AAte_%281908%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Yunnam - Femme Pou-La en Costume de Fête (1908) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南明信片旧影（1908）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Yunnam - Femmes Lo-Lo de la Région de Lou-Lan (1908)",
+        "云南明信片旧影（1908）"
+      ],
+      "creator": "Unlisted author.",
+      "date": "1912",
+      "image": "pd-yunnan-provincial-museum-033.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femmes_Lo-Lo_de_la_R%C3%A9gion_de_Lou-Lan_%281908%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femmes_Lo-Lo_de_la_R%C3%A9gion_de_Lou-Lan_%281908%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Yunnam - Femmes Lo-Lo de la Région de Lou-Lan (1908) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南明信片旧影（1908）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["YUNNAN-Notable de Posi", "不明身份的云南男子"],
+      "creator": "Unknown author Unknown author",
+      "date": "1949",
+      "image": "pd-yunnan-provincial-museum-034.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:YUNNAN-Notable_de_Posi.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:YUNNAN-Notable_de_Posi.jpg",
+      "text": [
+        "Public-domain historical record depicting YUNNAN-Notable de Posi (1949, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「不明身份的云南男子」（1949，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Yao girl in Hekou, Yunnan (1935)", "云南历史风光旧影（1935）"],
+      "creator": "史语所，摄于1935年左右",
+      "date": "1935",
+      "image": "pd-yunnan-provincial-museum-035.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yao_girl_in_Hekou%2C_Yunnan_%281935%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "史语所，摄于1935年左右 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Yao_girl_in_Hekou%2C_Yunnan_%281935%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Yao girl in Hekou, Yunnan (1935) (1935, 史语所，摄于1935年左右). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1935）」（1935，史语所，摄于1935年左右）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["1947 经正书院旧址", "经正书院旧址"],
+      "creator": "《五华》",
+      "date": "1947",
+      "image": "pd-yunnan-provincial-museum-036.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:1947_%E7%BB%8F%E6%AD%A3%E4%B9%A6%E9%99%A2%E6%97%A7%E5%9D%80.png",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "《五华》 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:1947_%E7%BB%8F%E6%AD%A3%E4%B9%A6%E9%99%A2%E6%97%A7%E5%9D%80.png",
+      "text": [
+        "Public-domain historical record depicting 1947 经正书院旧址 (1947, 《五华》). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「经正书院旧址」（1947，《五华》）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["A Wayfarer in China fp 22b", "云南城墙旧影（1913）"],
+      "creator": "Elizabeth Kimball Kendall",
+      "date": "1913",
+      "image": "pd-yunnan-provincial-museum-037.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_22b.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_22b.jpg",
+      "text": [
+        "Public-domain historical record depicting A Wayfarer in China fp 22b (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南城墙旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["A Wayfarer in China fp 32b", "云南历史风光旧影（1913）"],
+      "creator": "Elizabeth Kimball Kendall",
+      "date": "1913",
+      "image": "pd-yunnan-provincial-museum-038.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_32b.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_32b.jpg",
+      "text": [
+        "Public-domain historical record depicting A Wayfarer in China fp 32b (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 02",
+        "昆明城墙旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-039.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_02.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_02.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 02 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明城墙旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 03",
+        "云南历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-040.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_03.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_03.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 03 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 11",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-041.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_11.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_11.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 11 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 13",
+        "云南历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-042.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_13.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_13.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 13 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 14",
+        "昆明舟楫旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-043.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_14.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_14.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 14 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明舟楫旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 16",
+        "云南历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-044.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_16.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_16.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 16 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 17",
+        "云南湖泊旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-045.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_17.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_17.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 17 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南湖泊旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 18",
+        "云南历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-046.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_18.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_18.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 18 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 19",
+        "云南舟楫湖泊旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-047.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_19.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_19.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 19 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南舟楫湖泊旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 20",
+        "昆明城门旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-048.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_20.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_20.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 20 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明城门旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 23",
+        "云南历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-049.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_23.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_23.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 23 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 24",
+        "昆明湖泊旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-050.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_24.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_24.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 24 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明湖泊旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 25",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-051.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_25.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_25.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 25 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 26",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-052.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_26.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_26.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 26 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 27",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-053.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_27.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_27.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 27 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 28",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-054.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_28.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_28.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 28 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 29",
+        "云南历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-055.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_29.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 29 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 31",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-056.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_31.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_31.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 31 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 32",
+        "云南历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-057.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_32.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_32.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 32 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 33",
+        "昆明城墙旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944-1945",
+      "image": "pd-yunnan-provincial-museum-058.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_33.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_33.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 33 (1944-1945, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明城墙旧影（1944）」（1944-1945，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 34",
+        "云南街景旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-059.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_34.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_34.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 34 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南街景旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 35",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-060.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_35.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_35.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 35 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 37",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-061.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_37.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_37.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 37 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 40",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-062.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_40.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_40.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 40 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 41",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-063.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_41.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_41.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 41 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 42",
+        "昆明港口驻防旧影旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-064.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_42.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_42.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 42 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明港口驻防旧影旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 43",
+        "昆明街道市井旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-065.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_43.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_43.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 43 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明街道市井旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 44",
+        "昆明街景旧影（1944）"
+      ],
+      "creator": "William L. Dibble",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-066.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_44.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William L. Dibble · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_44.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 44 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明街景旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "China from the Eyes of the Flying Tigers 1944-1945 45",
+        "昆明历史风光旧影（1944）"
+      ],
+      "creator": "Allen Larsen",
+      "date": "1944",
+      "image": "pd-yunnan-provincial-museum-067.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_45.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Allen Larsen · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:China_from_the_Eyes_of_the_Flying_Tigers_1944-1945_45.jpg",
+      "text": [
+        "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 45 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Flying Tiger P-40 Kunming", "昆明历史风光旧影（1941）"],
+      "creator": "USAF",
+      "date": "1941",
+      "image": "pd-yunnan-provincial-museum-068.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Flying_Tiger_P-40_Kunming.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "USAF · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Flying_Tiger_P-40_Kunming.jpg",
+      "text": [
+        "Public-domain historical record depicting Flying Tiger P-40 Kunming (1941, USAF). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1941）」（1941，USAF）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Gu Fangzhou in 1959", "昆明历史风光旧影（1959）"],
+      "creator": "Unknown author Unknown author",
+      "date": "1959",
+      "image": "pd-yunnan-provincial-museum-069.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gu_Fangzhou_in_1959.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Gu_Fangzhou_in_1959.jpg",
+      "text": [
+        "Public-domain historical record depicting Gu Fangzhou in 1959 (1959, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1959）」（1959，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Inauguration de la ligne du Yunnan. Vues de la gare de Yunnanfou",
+        "云南历史风光旧影（1910）"
+      ],
+      "creator": "Historical Archive",
+      "date": "1910",
+      "image": "pd-yunnan-provincial-museum-070.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Inauguration_de_la_ligne_du_Yunnan._Vues_de_la_gare_de_Yunnanfou_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._362%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Inauguration_de_la_ligne_du_Yunnan._Vues_de_la_gare_de_Yunnanfou_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._362%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Inauguration de la ligne du Yunnan. Vues de la gare de Yunnanfou (1910, Historical Archive). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1910）」（1910，Historical Archive）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Merlin-Indochine-1924", "云南历史风光旧影（1924）"],
+      "creator": "unknown (no credits)",
+      "date": "1924",
+      "image": "pd-yunnan-provincial-museum-071.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Merlin-Indochine-1924.JPG",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "unknown (no credits) · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Merlin-Indochine-1924.JPG",
+      "text": [
+        "Public-domain historical record depicting Merlin-Indochine-1924 (1924, unknown (no credits)). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南历史风光旧影（1924）」（1924，unknown (no credits)）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Tsinghua wireless electrical research institute, Kunming, c. 1938",
+        "昆明历史风光旧影（1938）"
+      ],
+      "creator": "Unknown author Unknown author",
+      "date": "1938",
+      "image": "pd-yunnan-provincial-museum-072.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tsinghua_wireless_electrical_research_institute%2C_Kunming%2C_c._1938.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Tsinghua_wireless_electrical_research_institute%2C_Kunming%2C_c._1938.jpg",
+      "text": [
+        "Public-domain historical record depicting Tsinghua wireless electrical research institute, Kunming, c. 1938 (1938, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明历史风光旧影（1938）」（1938，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "U.S. soldier admires one of the two guardian Gods of the temple in the Western Hills, Hua Thing Sze.",
+        "云南寺庙驻防旧影旧影"
+      ],
+      "creator": "Unknown author Unknown author or not provided",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-073.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:U.S._soldier_admires_one_of_the_two_guardian_Gods_of_the_temple_in_the_Western_Hills%2C_Hua_Thing_Sze._-_NARA_-_196227.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author or not provided · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:U.S._soldier_admires_one_of_the_two_guardian_Gods_of_the_temple_in_the_Western_Hills%2C_Hua_Thing_Sze._-_NARA_-_196227.jpg",
+      "text": [
+        "Public-domain historical record depicting U.S. soldier admires one of the two guardian Gods of the temple in the Western Hills, Hua Thing Sze. (Early 20th century, Unknown author Unknown author or not provided). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南寺庙驻防旧影旧影」（Early 20th century，Unknown author Unknown author or not provided）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Vues de Yunnanfou (Tour de la Victoire) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 2)",
+        "东西寺塔"
+      ],
+      "creator": "M. le Docteur LAGUESSE",
+      "date": "1900",
+      "image": "pd-yunnan-provincial-museum-074.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Tour_de_la_Victoire%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_2%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "M. le Docteur LAGUESSE · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Tour_de_la_Victoire%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_2%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Vues de Yunnanfou (Tour de la Victoire) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 2) (1900, M. le Docteur LAGUESSE). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「东西寺塔」（1900，M. le Docteur LAGUESSE）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Vues de Yunnanfou (Une des rues principales) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 3)",
+        "云南府街道"
+      ],
+      "creator": "M. le Comte G. VITALI",
+      "date": "1900",
+      "image": "pd-yunnan-provincial-museum-075.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Une_des_rues_principales%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_3%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "M. le Comte G. VITALI · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Une_des_rues_principales%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_3%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Vues de Yunnanfou (Une des rues principales) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 3) (1900, M. le Comte G. VITALI). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南府街道」（1900，M. le Comte G. VITALI）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Yunnanfou - Une Porte (1900)", "云南港口明信片旧影（1900）"],
+      "creator": "Unlisted author.",
+      "date": "1912",
+      "image": "pd-yunnan-provincial-museum-076.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Yunnanfou_-_Une_Porte_%281900%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Yunnanfou_-_Une_Porte_%281900%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Yunnanfou - Une Porte (1900) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南港口明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["云南府城墙和集市", "云南府城墙和集市"],
+      "creator": "M.le Docteur LAGUESSE; M. CRÉPIN",
+      "date": "1910",
+      "image": "pd-yunnan-provincial-museum-077.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E5%9F%8E%E5%A2%99%E5%92%8C%E9%9B%86%E5%B8%82.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "M.le Docteur LAGUESSE; M. CRÉPIN · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E5%9F%8E%E5%A2%99%E5%92%8C%E9%9B%86%E5%B8%82.jpg",
+      "text": [
+        "Public-domain historical record depicting 云南府城墙和集市 (1910, M.le Docteur LAGUESSE; M. CRÉPIN). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南府城墙和集市」（1910，M.le Docteur LAGUESSE; M. CRÉPIN）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["云南府景象", "云南府景象"],
+      "creator": "M. le Comte G. VITALI",
+      "date": "1900",
+      "image": "pd-yunnan-provincial-museum-078.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E6%99%AF%E8%B1%A1.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "M. le Comte G. VITALI · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E6%99%AF%E8%B1%A1.jpg",
+      "text": [
+        "Public-domain historical record depicting 云南府景象 (1900, M. le Comte G. VITALI). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南府景象」（1900，M. le Comte G. VITALI）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "亜東印画輯 03 118 \"■（竹に豕）塘水道（雲南省城郊外）\"",
+        "豕）塘水道（雲南省城郊外"
+      ],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-079.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_118_%22%E2%96%A0%EF%BC%88%E7%AB%B9%E3%81%AB%E8%B1%95%EF%BC%89%E5%A1%98%E6%B0%B4%E9%81%93%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_118_%22%E2%96%A0%EF%BC%88%E7%AB%B9%E3%81%AB%E8%B1%95%EF%BC%89%E5%A1%98%E6%B0%B4%E9%81%93%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 118 \"■（竹に豕）塘水道（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「豕）塘水道（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["亜東印画輯 03 119 \"雲南省城（雲南省）\"", "雲南省城（雲南省"],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-080.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_119_%22%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_119_%22%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 119 \"雲南省城（雲南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「雲南省城（雲南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "亜東印画輯 03 120 \"西山（雲南省城郊外）\"",
+        "西山（雲南省城郊外"
+      ],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-081.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_120_%22%E8%A5%BF%E5%B1%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_120_%22%E8%A5%BF%E5%B1%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 120 \"西山（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西山（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["亜東印画輯 03 121 \"古幢（雲南省城）\"", "古幢（雲南省城"],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-082.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_121_%22%E5%8F%A4%E5%B9%A2%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_121_%22%E5%8F%A4%E5%B9%A2%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 121 \"古幢（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「古幢（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "亜東印画輯 03 122 \"露天市場（雲南省城）\"",
+        "露天市場（雲南省城"
+      ],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-083.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_122_%22%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%A0%B4%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_122_%22%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%A0%B4%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 122 \"露天市場（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「露天市場（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "亜東印画輯 03 123 \"昆明湖（雲南省城郊外）\"",
+        "昆明湖（雲南省城郊外"
+      ],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-084.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_123_%22%E6%98%86%E6%98%8E%E6%B9%96%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_123_%22%E6%98%86%E6%98%8E%E6%B9%96%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 123 \"昆明湖（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明湖（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["亜東印画輯 03 124 \"白芥子の花（雲南省城）\"", "花（雲南省城"],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-085.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_124_%22%E7%99%BD%E8%8A%A5%E5%AD%90%E3%81%AE%E8%8A%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_124_%22%E7%99%BD%E8%8A%A5%E5%AD%90%E3%81%AE%E8%8A%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 124 \"白芥子の花（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「花（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "亜東印画輯 03 125 \"雲南商埠地（雲南省城）\"",
+        "雲南商埠地（雲南省城"
+      ],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-086.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_125_%22%E9%9B%B2%E5%8D%97%E5%95%86%E5%9F%A0%E5%9C%B0%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_125_%22%E9%9B%B2%E5%8D%97%E5%95%86%E5%9F%A0%E5%9C%B0%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 125 \"雲南商埠地（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「雲南商埠地（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["亜東印画輯 03 126 \"洗面屋（雲南省城）\"", "洗面屋（雲南省城"],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-087.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_126_%22%E6%B4%97%E9%9D%A2%E5%B1%8B%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_126_%22%E6%B4%97%E9%9D%A2%E5%B1%8B%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 126 \"洗面屋（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「洗面屋（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "亜東印画輯 03 127 \"俯瞰したる昆明（雲南省城郊外）\"",
+        "昆明（雲南省城郊外"
+      ],
+      "creator": "亜東印画協会",
+      "date": "Early 20th century",
+      "image": "pd-yunnan-provincial-museum-088.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_127_%22%E4%BF%AF%E7%9E%B0%E3%81%97%E3%81%9F%E3%82%8B%E6%98%86%E6%98%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_127_%22%E4%BF%AF%E7%9E%B0%E3%81%97%E3%81%9F%E3%82%8B%E6%98%86%E6%98%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜東印画輯 03 127 \"俯瞰したる昆明（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「昆明（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "史迪威公路-车队首次驶至昆明之热烈情况",
+        "车队首次驶至昆明之热烈情况"
+      ],
+      "creator": "Unknown author Unknown author",
+      "date": "1947",
+      "image": "pd-yunnan-provincial-museum-089.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8F%B2%E8%BF%AA%E5%A8%81%E5%85%AC%E8%B7%AF-%E8%BD%A6%E9%98%9F%E9%A6%96%E6%AC%A1%E9%A9%B6%E8%87%B3%E6%98%86%E6%98%8E%E4%B9%8B%E7%83%AD%E7%83%88%E6%83%85%E5%86%B5.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%8F%B2%E8%BF%AA%E5%A8%81%E5%85%AC%E8%B7%AF-%E8%BD%A6%E9%98%9F%E9%A6%96%E6%AC%A1%E9%A9%B6%E8%87%B3%E6%98%86%E6%98%8E%E4%B9%8B%E7%83%AD%E7%83%88%E6%83%85%E5%86%B5.jpg",
+      "text": [
+        "Public-domain historical record depicting 史迪威公路-车队首次驶至昆明之热烈情况 (1947, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「车队首次驶至昆明之热烈情况」（1947，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "A wandering student in the Far East vol.1 - A main road in Yun-nan",
+        "云南街景旧影（1908）"
+      ],
+      "creator": "Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961)",
+      "date": "1908",
+      "image": "pd-yunnan-provincial-museum-090.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_wandering_student_in_the_Far_East_vol.1_-_A_main_road_in_Yun-nan.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961) · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:A_wandering_student_in_the_Far_East_vol.1_-_A_main_road_in_Yun-nan.jpg",
+      "text": [
+        "Public-domain historical record depicting A wandering student in the Far East vol.1 - A main road in Yun-nan (1908, Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961)). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南街景旧影（1908）」（1908，Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961)）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["A Wayfarer in China fp 44a", "云南街景旧影（1913）"],
+      "creator": "Elizabeth Kimball Kendall",
+      "date": "1913",
+      "image": "pd-yunnan-provincial-museum-091.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44a.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44a.jpg",
+      "text": [
+        "Public-domain historical record depicting A Wayfarer in China fp 44a (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南街景旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["A Wayfarer in China fp 44b", "云南街景旧影（1913）"],
+      "creator": "Elizabeth Kimball Kendall",
+      "date": "1913",
+      "image": "pd-yunnan-provincial-museum-092.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44b.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44b.jpg",
+      "text": [
+        "Public-domain historical record depicting A Wayfarer in China fp 44b (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「云南街景旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
       ]
     }
   ],

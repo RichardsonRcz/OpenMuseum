@@ -27,16 +27,28 @@ try {
   const allRes = await fetch(home + "catalog/all.json");
   assert.equal(allRes.status, 200);
   const allCatalog = await allRes.json();
+  const checks = [];
   for (const exh of allCatalog) {
     for (const item of exh.items) {
       const thumbName = item.image.replace(/\.(webp|jpe?g|png)$/i, ".webp");
-      const [artHead, thumbHead] = await Promise.all([
-        fetch(home + "art/" + item.image, { method: "HEAD" }),
-        fetch(home + "thumbs/" + thumbName, { method: "HEAD" }),
-      ]);
-      assert.equal(artHead.status, 200, `Missing art asset: ${item.image}`);
-      assert.equal(thumbHead.status, 200, `Missing thumb asset: ${thumbName}`);
+      checks.push([item.image, thumbName]);
     }
+  }
+  for (let i = 0; i < checks.length; i += 32) {
+    await Promise.all(
+      checks.slice(i, i + 32).map(async ([img, thumbName]) => {
+        const [artHead, thumbHead] = await Promise.all([
+          fetch(home + "art/" + img, { method: "HEAD" }),
+          fetch(home + "thumbs/" + thumbName, { method: "HEAD" }),
+        ]);
+        assert.equal(artHead.status, 200, `Missing art asset: ${img}`);
+        assert.equal(
+          thumbHead.status,
+          200,
+          `Missing thumb asset: ${thumbName}`,
+        );
+      }),
+    );
   }
   await p.click('a[href="#/smithsonian/relief/0"].card');
   await p.waitForSelector("#parts:visible");

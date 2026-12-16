@@ -1,14 +1,11 @@
 {
   "title": [
-    "Henan in 1908",
-    "河南旧影（1908）"
+    "Henan in 1908 (Independent PD)",
+    "河南旧影（1908）（独立策展·非馆藏）"
   ],
   "items": [
     {
-      "title": [
-        "Temple and Canal in Honan",
-        "河南寺庙与运河"
-      ],
+      "title": ["Temple and Canal in Honan", "河南寺庙与运河"],
       "creator": "Arnold Wright (The Chinese Empire, 1908)",
       "date": "1908",
       "image": "pd-henan-museum.jpg",
@@ -22,10 +19,7 @@
       ]
     },
     {
-      "title": [
-        "Broomhall-The-baptism-of-a-Chinese-Moslem",
-        "河南历史影像"
-      ],
+      "title": ["Broomhall-The-baptism-of-a-Chinese-Moslem", "河南历史影像"],
       "creator": "Photo by Rev. W.W. Lawton (as per the caption)",
       "date": "Photo taken no earlier than 1908; published in 1",
       "image": "pd-henan-museum-02.webp",
@@ -260,10 +254,7 @@
       ]
     },
     {
-      "title": [
-        "East Market street, Kaifeng-1-",
-        "河南历史影像"
-      ],
+      "title": ["East Market street, Kaifeng-1-", "河南历史影像"],
       "creator": "Unknown author Unknown author",
       "date": "1910",
       "image": "pd-henan-museum-16.webp",
@@ -362,10 +353,7 @@
       ]
     },
     {
-      "title": [
-        "Map of Henan Province by Tōjō Kindai",
-        "河南历史影像"
-      ],
+      "title": ["Map of Henan Province by Tōjō Kindai", "河南历史影像"],
       "creator": "Tōjō Kindai",
       "date": "1848",
       "image": "pd-henan-museum-22.webp",
@@ -379,10 +367,7 @@
       ]
     },
     {
-      "title": [
-        "Henan quan tu LOC 96685909",
-        "河南历史影像"
-      ],
+      "title": ["Henan quan tu LOC 96685909", "河南历史影像"],
       "creator": "Hubei Official Press",
       "date": "1864",
       "image": "pd-henan-museum-23.webp",
@@ -396,10 +381,7 @@
       ]
     },
     {
-      "title": [
-        "邓州州治",
-        "邓州州治"
-      ],
+      "title": ["邓州州治", "邓州州治"],
       "creator": "神的邻居",
       "date": "1700",
       "image": "pd-henan-museum-24.webp",
@@ -444,6 +426,336 @@
       "text": [
         "This historical image, dated 1936, shows 亚新地学社1936年《袖珍中华全图》--20河南省. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了亚新地学社1936年《袖珍中华全图》--20河南省（1936）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Archaeologists excavating YH127 pit in Yinxu, 1936",
+        "安阳历史风光旧影（1936）"
+      ],
+      "creator": "Unknown author Unknown author",
+      "date": "1936",
+      "image": "pd-henan-museum-027.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Archaeologists_excavating_YH127_pit_in_Yinxu%2C_1936.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Archaeologists_excavating_YH127_pit_in_Yinxu%2C_1936.jpg",
+      "text": [
+        "Public-domain historical record depicting Archaeologists excavating YH127 pit in Yinxu, 1936 (1936, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「安阳历史风光旧影（1936）」（1936，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Celebrating the foundation of Pingyuan province",
+        "河南历史风光旧影（1949）"
+      ],
+      "creator": "Unknown author Unknown author",
+      "date": "1949",
+      "image": "pd-henan-museum-028.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Celebrating_the_foundation_of_Pingyuan_province.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Celebrating_the_foundation_of_Pingyuan_province.jpg",
+      "text": [
+        "Public-domain historical record depicting Celebrating the foundation of Pingyuan province (1949, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南历史风光旧影（1949）」（1949，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Kaifeng 114.34853E 34.80060N", "开封历史风光旧影"],
+      "creator": "Historical Archive",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-029.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaifeng_114.34853E_34.80060N.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Kaifeng_114.34853E_34.80060N.jpg",
+      "text": [
+        "Public-domain historical record depicting Kaifeng 114.34853E 34.80060N (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「开封历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Eastern han husband and wife banquet mural BM2 Zhucun Luoyang 洛阳朱村东汉墓BM2夫妇宴饮图",
+        "洛阳朱村东汉墓"
+      ],
+      "creator": "马学曾",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-030.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Eastern_han_husband_and_wife_banquet_mural_BM2_Zhucun_Luoyang_%E6%B4%9B%E9%98%B3%E6%9C%B1%E6%9D%91%E4%B8%9C%E6%B1%89%E5%A2%93BM2%E5%A4%AB%E5%A6%87%E5%AE%B4%E9%A5%AE%E5%9B%BE.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "马学曾 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Eastern_han_husband_and_wife_banquet_mural_BM2_Zhucun_Luoyang_%E6%B4%9B%E9%98%B3%E6%9C%B1%E6%9D%91%E4%B8%9C%E6%B1%89%E5%A2%93BM2%E5%A4%AB%E5%A6%87%E5%AE%B4%E9%A5%AE%E5%9B%BE.jpg",
+      "text": [
+        "Public-domain historical record depicting Eastern han husband and wife banquet mural BM2 Zhucun Luoyang 洛阳朱村东汉墓BM2夫妇宴饮图 (Early 20th century, 马学曾). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「洛阳朱村东汉墓」（Early 20th century，马学曾）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Luoyang 112.47124E 34.66579N", "洛阳历史风光旧影"],
+      "creator": "Historical Archive",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-031.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Luoyang_112.47124E_34.66579N.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Luoyang_112.47124E_34.66579N.jpg",
+      "text": [
+        "Public-domain historical record depicting Luoyang 112.47124E 34.66579N (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「洛阳历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Guang Yutu 1558 Vol 1 Pg 26 Henan 2",
+        "西安历史舆图古地图旧影"
+      ],
+      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-032.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_26_Henan_2.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_26_Henan_2.jpg",
+      "text": [
+        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 26 Henan 2 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Guang Yutu 1558 Vol 1 Pg 27 Henan 3",
+        "西安历史舆图古地图旧影"
+      ],
+      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-033.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_27_Henan_3.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_27_Henan_3.jpg",
+      "text": [
+        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 27 Henan 3 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Guang Yutu 1558 Vol 1 Pg 28 Henan 4",
+        "西安历史舆图古地图旧影"
+      ],
+      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-034.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_28_Henan_4.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_28_Henan_4.jpg",
+      "text": [
+        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 28 Henan 4 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["1925年 开封中州大学东一斋", "开封中州大学东一斋"],
+      "creator": "《教育杂志》 1925",
+      "date": "1925",
+      "image": "pd-henan-museum-035.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:1925%E5%B9%B4_%E5%BC%80%E5%B0%81%E4%B8%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E4%B8%9C%E4%B8%80%E6%96%8B.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "《教育杂志》 1925 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:1925%E5%B9%B4_%E5%BC%80%E5%B0%81%E4%B8%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E4%B8%9C%E4%B8%80%E6%96%8B.jpg",
+      "text": [
+        "Public-domain historical record depicting 1925年 开封中州大学东一斋 (1925, 《教育杂志》 1925). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「开封中州大学东一斋」（1925，《教育杂志》 1925）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["亜細亜大観 09 051 \"陝州城門 （河南省陝縣）\"", "河南省陝縣"],
+      "creator": "Black Dragon Society",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-036.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_051_%22%E9%99%9D%E5%B7%9E%E5%9F%8E%E9%96%80_%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%E9%99%9D%E7%B8%A3%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_051_%22%E9%99%9D%E5%B7%9E%E5%9F%8E%E9%96%80_%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%E9%99%9D%E7%B8%A3%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜細亜大観 09 051 \"陝州城門 （河南省陝縣）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南省陝縣」（Early 20th century，Black Dragon Society）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "亜細亜大観 09 055 \"省境金陡關 （陝西河南省境）\"",
+        "陝西河南省境"
+      ],
+      "creator": "Black Dragon Society",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-037.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_055_%22%E7%9C%81%E5%A2%83%E9%87%91%E9%99%A1%E9%97%9C_%EF%BC%88%E9%99%9D%E8%A5%BF%E6%B2%B3%E5%8D%97%E7%9C%81%E5%A2%83%EF%BC%89%22.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_055_%22%E7%9C%81%E5%A2%83%E9%87%91%E9%99%A1%E9%97%9C_%EF%BC%88%E9%99%9D%E8%A5%BF%E6%B2%B3%E5%8D%97%E7%9C%81%E5%A2%83%EF%BC%89%22.jpg",
+      "text": [
+        "Public-domain historical record depicting 亜細亜大観 09 055 \"省境金陡關 （陝西河南省境）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「陝西河南省境」（Early 20th century，Black Dragon Society）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["大中日报19470502 汤阴保卫战", "大中日报19470502"],
+      "creator": "《大中日報》（河南）",
+      "date": "1947",
+      "image": "pd-henan-museum-038.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%AD%E6%97%A5%E6%8A%A519470502_%E6%B1%A4%E9%98%B4%E4%BF%9D%E5%8D%AB%E6%88%98.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "《大中日報》（河南） · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%AD%E6%97%A5%E6%8A%A519470502_%E6%B1%A4%E9%98%B4%E4%BF%9D%E5%8D%AB%E6%88%98.jpg",
+      "text": [
+        "Public-domain historical record depicting 大中日报19470502 汤阴保卫战 (1947, 《大中日報》（河南）). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「大中日报19470502」（1947，《大中日報》（河南））。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["大中日报19470508", "大中日报19470508"],
+      "creator": "《大中日報》（河南）",
+      "date": "1947",
+      "image": "pd-henan-museum-039.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%AD%E6%97%A5%E6%8A%A519470508.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "《大中日報》（河南） · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%B8%AD%E6%97%A5%E6%8A%A519470508.jpg",
+      "text": [
+        "Public-domain historical record depicting 大中日报19470508 (1947, 《大中日報》（河南）). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「大中日报19470508」（1947，《大中日報》（河南））。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Figure Driving a Dragon", "河南历史风光旧影"],
+      "creator": "Historical Archive",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-040.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Figure_Driving_a_Dragon_-_Google_Art_Project.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Figure_Driving_a_Dragon_-_Google_Art_Project.jpg",
+      "text": [
+        "Public-domain historical record depicting Figure Driving a Dragon (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Comprehensive Mirror to Aid in Government",
+        "河南历史风光旧影"
+      ],
+      "creator": "Sima, Guang, 1019-1086",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-041.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Comprehensive_Mirror_to_Aid_in_Government_WDL11381.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Sima, Guang, 1019-1086 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Comprehensive_Mirror_to_Aid_in_Government_WDL11381.jpg",
+      "text": [
+        "Public-domain historical record depicting Comprehensive Mirror to Aid in Government (Early 20th century, Sima, Guang, 1019-1086). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南历史风光旧影」（Early 20th century，Sima, Guang, 1019-1086）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Fanli", "河南历史风光旧影"],
+      "creator": "Unknown author Unknown author",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-042.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Fanli.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Fanli.jpg",
+      "text": [
+        "Public-domain historical record depicting Fanli (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\"",
+        "洛阳历史风光旧影"
+      ],
+      "creator": "Historical Archive",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-043.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Chinesischer_Maler_des_3._Jahrhunderts_v._Chr._001.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Chinesischer_Maler_des_3._Jahrhunderts_v._Chr._001.jpg",
+      "text": [
+        "Public-domain historical record depicting Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\" (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「洛阳历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\"",
+        "洛阳历史风光旧影"
+      ],
+      "creator": "Historical Archive",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-044.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gentlemen_in_conversation%2C_Eastern_Han_Dynasty.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Gentlemen_in_conversation%2C_Eastern_Han_Dynasty.jpg",
+      "text": [
+        "Public-domain historical record depicting Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\" (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「洛阳历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Blatt Honan. Tafel 19. Situationszeichmung nach den originalen des Verfassers und anderen Quellen von...",
+        "河南港口江河旧影"
+      ],
+      "creator": "Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold",
+      "date": "Early 20th century",
+      "image": "pd-henan-museum-045.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Blatt_Honan._Tafel_19._Situationszeichmung_nach_den_originalen_des_Verfassers_und_anderen_Quellen_von_Richard_Kiepert_%28IA_dr_blatt-honan-tafel-19-situationszeichmung-nach-den-originalen-des-verfasse-13032026%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Blatt_Honan._Tafel_19._Situationszeichmung_nach_den_originalen_des_Verfassers_und_anderen_Quellen_von_Richard_Kiepert_%28IA_dr_blatt-honan-tafel-19-situationszeichmung-nach-den-originalen-des-verfasse-13032026%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Blatt Honan. Tafel 19. Situationszeichmung nach den originalen des Verfassers und anderen Quellen von... (Early 20th century, Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南港口江河旧影」（Early 20th century，Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Honan imperii sinarum provincia quinta / [tiré du P. Martini]",
+        "河南历史风光旧影（1655）"
+      ],
+      "creator": "Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É",
+      "date": "1655",
+      "image": "pd-henan-museum-046.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Honan_imperii_sinarum_provincia_quinta_-_tir%C3%A9_du_P._Martini_-_btv1b10101756p.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Honan_imperii_sinarum_provincia_quinta_-_tir%C3%A9_du_P._Martini_-_btv1b10101756p.jpg",
+      "text": [
+        "Public-domain historical record depicting Honan imperii sinarum provincia quinta / [tiré du P. Martini] (1655, Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南历史风光旧影（1655）」（1655，Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Trädgårdspallar, 2 st.", "河南历史风光旧影（1800）"],
+      "creator": "Unknown author Unknown author",
+      "date": "1850",
+      "image": "pd-henan-museum-047.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Tr%C3%A4dg%C3%A5rdspallar_fr%C3%A5n_Honan_i_Kina%2C_1800-tal_-_Hallwylska_museet_-_99442.tif",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Tr%C3%A4dg%C3%A5rdspallar_fr%C3%A5n_Honan_i_Kina%2C_1800-tal_-_Hallwylska_museet_-_99442.tif",
+      "text": [
+        "Public-domain historical record depicting Trädgårdspallar, 2 st. (1850, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「河南历史风光旧影（1800）」（1850，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
       ]
     }
   ],

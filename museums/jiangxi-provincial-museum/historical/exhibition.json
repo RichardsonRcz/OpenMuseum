@@ -1,14 +1,11 @@
 {
   "title": [
-    "Kiukiang Wharf",
-    "九江码头旧影"
+    "Kiukiang Wharf (Independent PD)",
+    "九江码头旧影（独立策展·非馆藏）"
   ],
   "items": [
     {
-      "title": [
-        "Kiukiang Wharf",
-        "九江码头"
-      ],
+      "title": ["Kiukiang Wharf", "九江码头"],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum.jpg",
@@ -39,10 +36,7 @@
       ]
     },
     {
-      "title": [
-        "KIU-KIANG",
-        "江西历史影像"
-      ],
+      "title": ["KIU-KIANG", "江西历史影像"],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum-03.webp",
@@ -56,10 +50,7 @@
       ]
     },
     {
-      "title": [
-        "STREET GROUPS, KIU-KIANG",
-        "江西历史影像"
-      ],
+      "title": ["STREET GROUPS, KIU-KIANG", "江西历史影像"],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum-04.webp",
@@ -90,10 +81,7 @@
       ]
     },
     {
-      "title": [
-        "PSM V67 D532 A view of the college halls",
-        "江西历史影像"
-      ],
+      "title": ["PSM V67 D532 A view of the college halls", "江西历史影像"],
       "creator": "Unknown author Unknown author",
       "date": "1905",
       "image": "pd-jiangxi-provincial-museum-06.webp",
@@ -107,10 +95,7 @@
       ]
     },
     {
-      "title": [
-        "PSM V67 D525 View on ascending kuling pass",
-        "江西历史影像"
-      ],
+      "title": ["PSM V67 D525 View on ascending kuling pass", "江西历史影像"],
       "creator": "Unknown author Unknown author",
       "date": "1905",
       "image": "pd-jiangxi-provincial-museum-07.webp",
@@ -141,10 +126,7 @@
       ]
     },
     {
-      "title": [
-        "Tcitp d707 landmark at kiukiang",
-        "江西历史影像"
-      ],
+      "title": ["Tcitp d707 landmark at kiukiang", "江西历史影像"],
       "creator": "Arnold Wright",
       "date": "1908",
       "image": "pd-jiangxi-provincial-museum-09.webp",
@@ -158,10 +140,7 @@
       ]
     },
     {
-      "title": [
-        "Tai-ping-koong",
-        "江西历史影像"
-      ],
+      "title": ["Tai-ping-koong", "江西历史影像"],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum-10.webp",
@@ -192,10 +171,7 @@
       ]
     },
     {
-      "title": [
-        "光绪泰和城池",
-        "光绪泰和城池"
-      ],
+      "title": ["光绪泰和城池", "光绪泰和城池"],
       "creator": "泰和县志",
       "date": "1878",
       "image": "pd-jiangxi-provincial-museum-12.webp",
@@ -243,10 +219,7 @@
       ]
     },
     {
-      "title": [
-        "PSM V67 D520 White deer college",
-        "江西历史影像"
-      ],
+      "title": ["PSM V67 D520 White deer college", "江西历史影像"],
       "creator": "Unknown author Unknown author",
       "date": "1905",
       "image": "pd-jiangxi-provincial-museum-15.webp",
@@ -461,6 +434,391 @@
       "text": [
         "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": ["0964.a", "江西教堂旧影"],
+      "creator": "Unknown author Unknown author",
+      "date": "Early 20th century",
+      "image": "pd-jiangxi-provincial-museum-028.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:0964.a.2194.tif",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2194.tif",
+      "text": [
+        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「江西教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes...",
+        "广州历史风光旧影（1930）"
+      ],
+      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
+      "date": "1930",
+      "image": "pd-jiangxi-provincial-museum-029.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2812_of_40%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2812_of_40%29.jpg",
+      "text": [
+        "Public-domain historical record depicting 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes... (1930, Mouillesaux de Bernières, Auguste (18..-19..?). Photographe). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「广州历史风光旧影（1930）」（1930，Mouillesaux de Bernières, Auguste (18..-19..?). Photographe）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "1935 怀玉山之战后被俘的红军将领刘畴西 方志敏 王如痴",
+        "怀玉山之战后被俘的红军将领刘畴西"
+      ],
+      "creator": "《中华(上海)》 1935",
+      "date": "1935",
+      "image": "pd-jiangxi-provincial-museum-030.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:1935_%E6%80%80%E7%8E%89%E5%B1%B1%E4%B9%8B%E6%88%98%E5%90%8E%E8%A2%AB%E4%BF%98%E7%9A%84%E7%BA%A2%E5%86%9B%E5%B0%86%E9%A2%86%E5%88%98%E7%95%B4%E8%A5%BF_%E6%96%B9%E5%BF%97%E6%95%8F_%E7%8E%8B%E5%A6%82%E7%97%B4.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "《中华(上海)》 1935 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:1935_%E6%80%80%E7%8E%89%E5%B1%B1%E4%B9%8B%E6%88%98%E5%90%8E%E8%A2%AB%E4%BF%98%E7%9A%84%E7%BA%A2%E5%86%9B%E5%B0%86%E9%A2%86%E5%88%98%E7%95%B4%E8%A5%BF_%E6%96%B9%E5%BF%97%E6%95%8F_%E7%8E%8B%E5%A6%82%E7%97%B4.jpg",
+      "text": [
+        "Public-domain historical record depicting 1935 怀玉山之战后被俘的红军将领刘畴西 方志敏 王如痴 (1935, 《中华(上海)》 1935). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「怀玉山之战后被俘的红军将领刘畴西」（1935，《中华(上海)》 1935）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "President Chiang Kai-shek celebrated his sixty-first birthday 03",
+        "美國國務卿馬歇爾夫婦特自華府致電蔣主席暨夫人表示祝"
+      ],
+      "creator": "Hu Chung-hsien",
+      "date": "1947",
+      "image": "pd-jiangxi-provincial-museum-031.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Chiang_Kai-shek_celebrated_his_sixty-first_birthday_03.png",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Hu Chung-hsien · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:President_Chiang_Kai-shek_celebrated_his_sixty-first_birthday_03.png",
+      "text": [
+        "Public-domain historical record depicting President Chiang Kai-shek celebrated his sixty-first birthday 03 (1947, Hu Chung-hsien). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「美國國務卿馬歇爾夫婦特自華府致電蔣主席暨夫人表示祝」（1947，Hu Chung-hsien）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["Gannan 1940s 9", "江西历史风光旧影（1939）"],
+      "creator": "Unknown author Unknown author",
+      "date": "1939",
+      "image": "pd-jiangxi-provincial-museum-032.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Gannan_1940s_9.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Gannan_1940s_9.jpg",
+      "text": [
+        "Public-domain historical record depicting Gannan 1940s 9 (1939, Unknown author Unknown author). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「江西历史风光旧影（1939）」（1939，Unknown author Unknown author）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Guang Yutu 1558 Vol 1 Pg 33 Jiangxi 2",
+        "西安历史舆图古地图旧影"
+      ],
+      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "date": "Early 20th century",
+      "image": "pd-jiangxi-provincial-museum-033.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_33_Jiangxi_2.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_33_Jiangxi_2.jpg",
+      "text": [
+        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 33 Jiangxi 2 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Guang Yutu 1558 Vol 1 Pg 34 Jiangxi 3",
+        "西安历史舆图古地图旧影"
+      ],
+      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "date": "Early 20th century",
+      "image": "pd-jiangxi-provincial-museum-034.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_34_Jiangxi_3.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_34_Jiangxi_3.jpg",
+      "text": [
+        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 34 Jiangxi 3 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Nieuhof-Ambassade-vers-la-Chine-1665 0769",
+        "西安古塔江河旧影（1665）"
+      ],
+      "creator": "Jacob van Meurs",
+      "date": "1665",
+      "image": "pd-jiangxi-provincial-museum-035.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0769.tif",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Jacob van Meurs · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0769.tif",
+      "text": [
+        "Public-domain historical record depicting Nieuhof-Ambassade-vers-la-Chine-1665 0769 (1665, Jacob van Meurs). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西安古塔江河旧影（1665）」（1665，Jacob van Meurs）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Crew 16 of the Doolittle Raid in Nanchang following capture by Japanese (1942)",
+        "南昌历史风光旧影（1942）"
+      ],
+      "creator": "unknown Japanese military photographer",
+      "date": "1942",
+      "image": "pd-jiangxi-provincial-museum-036.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Crew_16_of_the_Doolittle_Raid_in_Nanchang_following_capture_by_Japanese_%281942%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "unknown Japanese military photographer · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Crew_16_of_the_Doolittle_Raid_in_Nanchang_following_capture_by_Japanese_%281942%29.jpg",
+      "text": [
+        "Public-domain historical record depicting Crew 16 of the Doolittle Raid in Nanchang following capture by Japanese (1942) (1942, unknown Japanese military photographer). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「南昌历史风光旧影（1942）」（1942，unknown Japanese military photographer）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["九江府圖 江西通志 1683", "九江府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-037.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 九江府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「九江府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["南安府圖 江西通志 1683", "南安府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-038.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 南安府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「南安府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["吉安府圖 江西通志 1683", "吉安府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-039.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 吉安府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「吉安府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["廣信府圖 江西通志 1683", "廣信府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-040.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E4%BF%A1%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E4%BF%A1%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 廣信府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「廣信府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["廬山之圖 江西通志 1683", "廬山之圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-041.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%AC%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%BB%AC%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 廬山之圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「廬山之圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["建昌府圖 江西通志 1683", "建昌府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-042.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%BA%E6%98%8C%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%BB%BA%E6%98%8C%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 建昌府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「建昌府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["彭蠡之圖 江西通志 1683", "彭蠡之圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-043.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E8%A0%A1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E8%A0%A1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 彭蠡之圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「彭蠡之圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["撫州府圖 江西通志 1683", "撫州府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-044.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%92%AB%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E6%92%AB%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 撫州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「撫州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["江西郡縣圖 江西通志 1683", "江西郡縣圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-045.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%A5%BF%E9%83%A1%E7%B8%A3%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%A5%BF%E9%83%A1%E7%B8%A3%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 江西郡縣圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「江西郡縣圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["滕王閣章江圖 江西通志 1683", "滕王閣章江圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-046.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%95%E7%8E%8B%E9%96%A3%E7%AB%A0%E6%B1%9F%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E6%BB%95%E7%8E%8B%E9%96%A3%E7%AB%A0%E6%B1%9F%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 滕王閣章江圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「滕王閣章江圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["瑞州府圖 江西通志 1683", "瑞州府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-047.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 瑞州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「瑞州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["臨江府圖 江西通志 1683", "臨江府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-048.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%87%A8%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E8%87%A8%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 臨江府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「臨江府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["袁州府圖 江西通志 1683", "袁州府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-049.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 袁州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「袁州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["西山之圖 江西通志 1683", "西山之圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-050.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 西山之圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「西山之圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["贛州府圖 江西通志 1683", "贛州府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-051.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%B4%9B%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E8%B4%9B%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 贛州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「贛州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["饒州府圖 江西通志 1683", "饒州府圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-052.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%A5%92%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E9%A5%92%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 饒州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「饒州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": ["龍虎山圖 江西通志 1683", "龍虎山圖"],
+      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "date": "1683",
+      "image": "pd-jiangxi-provincial-museum-053.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E8%99%8E%E5%B1%B1%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E8%99%8E%E5%B1%B1%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
+      "text": [
+        "Public-domain historical record depicting 龍虎山圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
+        "公有领域历史文献影像，呈现「龍虎山圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
       ]
     }
   ],
