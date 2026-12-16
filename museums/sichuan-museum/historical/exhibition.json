@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Chengdu's East Gate",
+    "成都东门旧影"
+  ],
+  "items": [
+    {
+      "title": [
+        "East Gate of Chengdu",
+        "成都东门"
+      ],
+      "creator": "Wilson Edward Manly",
+      "date": "1900–1920",
+      "image": "pd-sichuan-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:East_Gate_of_Chengdu%27s_City_Wall.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Wilson Edward Manly · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:East_Gate_of_Chengdu%27s_City_Wall.jpg",
+      "text": [
+        "This photograph shows Yinghui Gate, the east gate of Chengdu's city wall, in the early twentieth century. Look at the gate tower above the wall and the street passing through it.",
+        "这张照片记录了20世纪初成都城墙的迎晖门。观察城墙上方高耸的门楼，以及从城门下穿行的街道。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

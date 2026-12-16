@@ -1,0 +1,26 @@
+{
+  "title": [
+    "The Old City of Shanghai",
+    "上海老城厢"
+  ],
+  "items": [
+    {
+      "title": [
+        "Huxinting Teahouse",
+        "湖心亭"
+      ],
+      "creator": "Unknown photographer",
+      "date": "1905 (from an 1895 photograph)",
+      "image": "pd-shanghai-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Huxinting_or_Woo_Sing_Ding_%28%E6%B9%96%E5%BF%83%E4%BA%AD%29%2C_Old_City%2C_Shanghai.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Huxinting_or_Woo_Sing_Ding_%28%E6%B9%96%E5%BF%83%E4%BA%AD%29%2C_Old_City%2C_Shanghai.jpg",
+      "text": [
+        "Huxinting rises over the water in Shanghai's old city. Foreign visitors called it the 'Willow Pattern Tea House' because its pavilion reminded them of the blue-and-white porcelain design; find the roof, the bridge and the reflections.",
+        "湖心亭立在上海老城厢的水面上。外国游客称它为“柳树图案茶馆”，因为这座亭子让他们想起青花瓷上的图样。找一找亭顶、桥和水中倒影。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

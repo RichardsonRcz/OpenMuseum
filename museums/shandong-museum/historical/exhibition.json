@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Qingdao in the 1920s",
+    "青岛街景"
+  ],
+  "items": [
+    {
+      "title": [
+        "Zhongshan Road and Hubei Road",
+        "中山路与湖北路路口"
+      ],
+      "creator": "Unknown author",
+      "date": "1920s",
+      "image": "pd-shandong-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%B9%96%E5%8C%97%E8%B7%AF%E8%B7%AF%E5%8F%A31920%E5%B9%B4%E4%BB%A3.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E4%B8%AD%E5%B1%B1%E8%B7%AF%E6%B9%96%E5%8C%97%E8%B7%AF%E8%B7%AF%E5%8F%A31920%E5%B9%B4%E4%BB%A3.jpg",
+      "text": [
+        "This 1920s view shows the corner of Zhongshan Road and Hubei Road in Qingdao. Look at the shopfronts, signs and people at the crossing, and notice the commercial street life of the period.",
+        "这张1920年代的照片展示了青岛中山路与湖北路的路口。观察街角的店铺、招牌与行人，感受当时青岛的商业街景。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

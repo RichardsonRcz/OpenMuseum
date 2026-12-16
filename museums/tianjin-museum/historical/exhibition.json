@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Hai River Postcard",
+    "海河旧影"
+  ],
+  "items": [
+    {
+      "title": [
+        "Peiho River and Austrian Bridge",
+        "海河与奥匈桥"
+      ],
+      "creator": "Anonymous photographer",
+      "date": "c. 1910",
+      "image": "pd-tianjin-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tientsin._Peiho_River_and_Austrian_Bridge%2C_c._1910.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Anonymous photographer · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Tientsin._Peiho_River_and_Austrian_Bridge%2C_c._1910.jpg",
+      "text": [
+        "This postcard looks along the Hai River towards the bridge of the Austro-Hungarian Concession. Find the bridge, the boats and the low buildings along the bank, and imagine the busy port around them.",
+        "这张明信片沿天津海河望向奥匈帝国租界的大桥。找到桥、河上的船只和岸边低矮的建筑，想象当时繁忙的码头景象。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

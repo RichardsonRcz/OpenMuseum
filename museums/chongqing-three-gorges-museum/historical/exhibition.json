@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Wanzhou and the Gorges",
+    "万州与三峡"
+  ],
+  "items": [
+    {
+      "title": [
+        "Mennie Bridge at Wan-Hsien",
+        "万州孟尼桥"
+      ],
+      "creator": "Donald Mennie (The Grandeur of the Gorges, 1926)",
+      "date": "before 1926",
+      "image": "pd-chongqing-three-gorges-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mennie_Bridge_at_Wan-Hsien.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Donald Mennie (The Grandeur of the Gorges, 1926) · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Mennie_Bridge_at_Wan-Hsien.jpg",
+      "text": [
+        "This photogravure from Donald Mennie's The Grandeur of the Gorges shows a bridge at Wan-Hsien, today's Wanzhou. Find the bridge, the river and the buildings on the slope.",
+        "这幅铜版照相插图出自唐纳德·曼尼《三峡壮丽》，描绘了万县（今万州）的一座桥。找到桥、江水以及山坡上的房舍。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

@@ -1,0 +1,26 @@
+{
+  "title": [
+    "West Lake and Liuhe Pagoda",
+    "西湖与六和塔"
+  ],
+  "items": [
+    {
+      "title": [
+        "Liuhe Pagoda, Hangzhou",
+        "杭州六和塔"
+      ],
+      "creator": "Erwoxuan Photo Studio (杭州二我轩照相馆)",
+      "date": "c. 1910",
+      "image": "pd-zhejiang-provincial-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Liuhe_Pagoda_taken_by_Erwoxuan_Photo_Studio.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Erwoxuan Photo Studio (杭州二我轩照相馆) · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Liuhe_Pagoda_taken_by_Erwoxuan_Photo_Studio.jpg",
+      "text": [
+        "The Erwoxuan studio photographed Liuhe Pagoda for an album of West Lake views around 1910. Count the storeys of the pagoda and look at the hillside and river beyond it.",
+        "1910年前后，杭州二我轩照相馆为《西湖风景》影集拍摄了六和塔。数一数塔的层数，再看看塔后的山坡与江面。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

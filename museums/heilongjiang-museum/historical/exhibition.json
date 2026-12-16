@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Harbin on the River",
+    "松花江畔"
+  ],
+  "items": [
+    {
+      "title": [
+        "Boats on the Songhua River",
+        "松花江上的船只"
+      ],
+      "creator": "Unknown author",
+      "date": "1904",
+      "image": "pd-heilongjiang-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Boats_on_the_river%2C_Harbin_%281904%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Boats_on_the_river%2C_Harbin_%281904%29.jpg",
+      "text": [
+        "Boats crowd the Songhua River at Harbin in 1904. Count the masts and hulls, and look at the low bank behind them.",
+        "1904年，哈尔滨的松花江上停泊着许多船只。数一数桅杆与船身，再看看它们身后低矮的江岸。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

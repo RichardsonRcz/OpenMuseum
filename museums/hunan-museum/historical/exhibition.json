@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Terraced Fields of Hunan",
+    "湖南梯田"
+  ],
+  "items": [
+    {
+      "title": [
+        "Terraced Rice Fields in Hunan",
+        "湖南山谷梯田"
+      ],
+      "creator": "Underwood & Underwood (published 1911)",
+      "date": "published 1911",
+      "image": "pd-hunan-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Valley_of_terraced_rice_fields_-_Hunan_province_-_China.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Underwood & Underwood (published 1911) · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Valley_of_terraced_rice_fields_-_Hunan_province_-_China.jpg",
+      "text": [
+        "Terraced rice fields climb the valley in Hunan in this photograph published in 1911. Trace each terrace and notice how flooded paddies catch the light like steps.",
+        "这张1911年出版的照片展示了湖南山谷中层层上升的梯田。沿着每一级田埂看去，留意蓄水的稻田如何像台阶一样接住光线。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

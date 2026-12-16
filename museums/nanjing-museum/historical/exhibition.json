@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Golden Hill on the Yangtze",
+    "江山如画·金山"
+  ],
+  "items": [
+    {
+      "title": [
+        "Golden Hill Temple and Pagoda",
+        "金山寺与慈寿塔"
+      ],
+      "creator": "Unlisted author",
+      "date": "1910",
+      "image": "pd-nanjing-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_temple_of_Golden_Hill_with_pagoda%2C_Chinkiang_%281910%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unlisted author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:The_temple_of_Golden_Hill_with_pagoda%2C_Chinkiang_%281910%29.jpg",
+      "text": [
+        "This 1910 postcard shows the temple and pagoda of Golden Hill (Jinshan) at Zhenjiang, beside the Yangtze. Find the pagoda above the temple roofs and trace the hill down to the water.",
+        "这张1910年的明信片描绘了镇江长江边的金山寺与宝塔。找到寺屋顶上的塔，再沿着山势看到江边。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

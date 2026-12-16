@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Xi'an in 1911",
+    "西安旧影（1911）"
+  ],
+  "items": [
+    {
+      "title": [
+        "Giant Wild Goose Pagoda",
+        "大雁塔"
+      ],
+      "creator": "William Edgar Geil",
+      "date": "1911",
+      "image": "pd-shaanxi-history-official.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E5%BA%9C%E5%A4%A7%E9%9B%81%E5%A1%94.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "William Edgar Geil · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E5%BA%9C%E5%A4%A7%E9%9B%81%E5%A1%94.jpg",
+      "text": [
+        "This 1911 photograph shows the Giant Wild Goose Pagoda outside the old city of Xi'an. Follow the seven storeys upward and look at the low buildings around its base.",
+        "这张1911年的照片展示了西安旧城外的大雁塔。沿着七层塔身向上看，再看看塔基周围低矮的建筑。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

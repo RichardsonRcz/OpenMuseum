@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Lanzhou in 1875",
+    "兰州旧影（1875）"
+  ],
+  "items": [
+    {
+      "title": [
+        "West Gate of Lanzhou",
+        "兰州西门"
+      ],
+      "creator": "Adolf Nikolay Boyarsky (Russian expedition)",
+      "date": "1875",
+      "image": "pd-gansu-provincial-museum.png",
+      "source": "https://commons.wikimedia.org/wiki/File:West_Gate_of_City_Wall_of_Lanzhou%2C_Gansu_Province%2C_China%2C_1875_WDL2082.png",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Adolf Nikolay Boyarsky (Russian expedition) · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:West_Gate_of_City_Wall_of_Lanzhou%2C_Gansu_Province%2C_China%2C_1875_WDL2082.png",
+      "text": [
+        "This 1875 photograph from a Russian expedition shows the west gate of Lanzhou's city wall. Look at the gate tower above the wall and the small figures below it.",
+        "这张1875年的照片出自一次俄国考察，记录了兰州城墙的西门。观察城墙上的门楼，以及城下的小小人影。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

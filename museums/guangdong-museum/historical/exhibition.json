@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Pearl River and Canton",
+    "珠江与广州"
+  ],
+  "items": [
+    {
+      "title": [
+        "Junks on the Pearl River",
+        "珠江帆船"
+      ],
+      "creator": "Chinese School, early 19th century",
+      "date": "early 19th century",
+      "image": "pd-guangdong-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Junks_and_Sampans_on_the_Pearl_River%2C_with_the_Dutch_Folly_Fort_and_Canton_beyond_CSK_2011.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Chinese School, early 19th century · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Junks_and_Sampans_on_the_Pearl_River%2C_with_the_Dutch_Folly_Fort_and_Canton_beyond_CSK_2011.jpg",
+      "text": [
+        "This early nineteenth-century painting looks across the Pearl River towards Canton (Guangzhou). Count the junks and sampans, and find the Dutch Folly Fort and the city beyond.",
+        "这幅19世纪早期的画作越过珠江望向广州。数一数帆船与小艇，再找找远处的荷兰炮台和广州城。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

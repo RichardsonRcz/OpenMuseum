@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Kashgar in 1915",
+    "喀什旧影（1915）"
+  ],
+  "items": [
+    {
+      "title": [
+        "City Wall of Kashgar",
+        "喀什城墙"
+      ],
+      "creator": "Sir Percy Sykes",
+      "date": "1915",
+      "image": "pd-xinjiang-regional-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_City_Wall_of_Kashgar.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Sir Percy Sykes · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:The_City_Wall_of_Kashgar.jpg",
+      "text": [
+        "Sir Percy Sykes photographed the city wall of Kashgar in 1915. Follow the earthen wall across the landscape and find the figures near the gate.",
+        "珀西·赛克斯爵士于1915年拍摄了喀什城墙。沿着横贯画面的土墙看去，找一找城门附近的人物。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

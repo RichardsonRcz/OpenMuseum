@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Kiukiang Wharf",
+    "九江码头旧影"
+  ],
+  "items": [
+    {
+      "title": [
+        "Kiukiang Wharf",
+        "九江码头"
+      ],
+      "creator": "John Thomson",
+      "date": "before 1898",
+      "image": "pd-jiangxi-provincial-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:KIU-KIANG_WHARF.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:KIU-KIANG_WHARF.jpg",
+      "text": [
+        "John Thomson photographed the wharf at Kiukiang (Jiujiang) in the late nineteenth century. Follow the wharf into the distance and look at the boats along the river.",
+        "约翰·汤姆逊在19世纪晚期拍摄了九江码头。沿着码头向远处望去，看看江边停泊的船只。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

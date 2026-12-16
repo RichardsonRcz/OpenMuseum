@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Jehol in 1906",
+    "热河旧影"
+  ],
+  "items": [
+    {
+      "title": [
+        "Postcard of Jehol",
+        "热河明信片"
+      ],
+      "creator": "Unlisted author",
+      "date": "1906",
+      "image": "pd-hebei-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jehol_postcard_from_1906_%28ChinaZeug.de%29_01.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unlisted author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Jehol_postcard_from_1906_%28ChinaZeug.de%29_01.jpg",
+      "text": [
+        "A postcard issued in Hebei shows Jehol, today's Chengde. Look at the roofs, walls and landscape in the picture and notice how the postcard framed the old imperial city for travellers.",
+        "一张在河北发行的明信片描绘了热河，也就是今天的承德。观察画面中的屋顶、城墙与山水，留意明信片如何向当时的旅行者呈现这座旧时的皇城。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

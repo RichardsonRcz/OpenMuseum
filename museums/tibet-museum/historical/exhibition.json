@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Lhasa in 1900",
+    "1900年的拉萨"
+  ],
+  "items": [
+    {
+      "title": [
+        "Potala Palace, Lhasa",
+        "拉萨布达拉宫"
+      ],
+      "creator": "Gombojab Tsybikov",
+      "date": "1900",
+      "image": "pd-tibet-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Potala_Palace_from_the_West-Northwest_side%2C_Tsybikov-Smithsonian-1905-Plate-5.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Gombojab Tsybikov · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Potala_Palace_from_the_West-Northwest_side%2C_Tsybikov-Smithsonian-1905-Plate-5.jpg",
+      "text": [
+        "Gombojab Tsybikov photographed the Potala Palace from the west-northwest in 1900; the image was published in 1905. Trace the white walls rising up the hill to the red central palace.",
+        "贡博扎布·齐比科夫于1900年从西北方向拍摄了布达拉宫，图像于1905年出版。沿着山坡上的白色宫墙看去，一直看到中央的红宫。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

@@ -1,0 +1,26 @@
+{
+  "title": [
+    "Tainan before 1945",
+    "台南旧影"
+  ],
+  "items": [
+    {
+      "title": [
+        "South Gate of Tainan",
+        "台南大南门"
+      ],
+      "creator": "Unknown author",
+      "date": "before 1945",
+      "image": "pd-national-palace-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:City_Gate_Tainan.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:City_Gate_Tainan.jpg",
+      "text": [
+        "This photograph from before 1945 shows the South Gate (Nan Da Men) of old Tainan. Look at the gate tower and the city wall around it.",
+        "这张1945年以前的照片展示了旧台南的南大门。观察城门楼以及环绕它的城墙。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}

@@ -1,0 +1,26 @@
+{
+  "title": [
+    "The Nine-Dragon Wall",
+    "九龙壁"
+  ],
+  "items": [
+    {
+      "title": [
+        "Nine-Dragon Wall, Datong",
+        "大同九龙壁"
+      ],
+      "creator": "Anonymous (postcard, 1939)",
+      "date": "1939",
+      "image": "pd-shanxi-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nine-Dragon_Wall_on_Heyang_Street%2C_Datong.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Anonymous (postcard, 1939) · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Nine-Dragon_Wall_on_Heyang_Street%2C_Datong.jpg",
+      "text": [
+        "Find the dragons moving across the glazed screen of the Nine-Dragon Wall in Datong. This 1939 postcard shows the wall beside Heyang Street before the surrounding streets changed.",
+        "在大同九龙壁的琉璃照壁上寻找翻腾的龙纹。这张1939年的明信片记录了和阳街旁九龙壁的样子，那时周边街巷还没有今天的变化。"
+      ]
+    }
+  ],
+  "theme": "jade"
+}
