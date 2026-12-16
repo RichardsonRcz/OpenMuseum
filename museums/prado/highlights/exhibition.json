@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Devotion and Power",
+    "虔敬与权力"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Fountain of Grace",
+        "恩典之泉"
+      ],
+      "text": [
+        "Look at the tiny figures around the fountain and the jewel-like gold and jewels; the painting was probably a diplomatic gift.",
+        "细看喷泉周围微小的人物与宝石般的金饰；这幅画很可能是一件外交礼物。"
+      ],
+      "image": "prado-fountain-of-grace.webp",
+      "creator": "Workshop of Jan van Eyck",
+      "date": "1454",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Fuente_de_la_Gracia.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Philip II of Spain",
+        "西班牙国王腓力二世"
+      ],
+      "text": [
+        "Notice the polished bronze armor and the calm, distant gaze; the life-size figure turns royal portraiture into sculpture.",
+        "留意打磨光亮的青铜甲胄与平静疏离的目光；等身人像把王室肖像变成了雕塑。"
+      ],
+      "image": "prado-philip-ii-bronze.webp",
+      "creator": "Leone Leoni and Pompeo Leoni",
+      "date": "1551–1553",
+      "source": "https://commons.wikimedia.org/wiki/File:Felipe_II_-_Leone_Leoni_y_Pompeo_Leoni_-_Museo_del_Prado_(3).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Ink and Clay",
+    "水墨与陶土"
+  ],
+  "items": [
+    {
+      "title": [
+        "Li Bai Viewing the Waterfall",
+        "李白观瀑"
+      ],
+      "text": [
+        "Follow the thin ink lines of the waterfall and the tiny figure of the poet; the scroll invites slow, vertical reading.",
+        "沿着瀑布的细墨线与诗人的微小身影看；这幅挂轴邀请人自上而下慢慢阅读。"
+      ],
+      "image": "asian-art-sf-li-bai-waterfall.webp",
+      "creator": "Sōami",
+      "date": "c. 1500–1525",
+      "source": "https://commons.wikimedia.org/wiki/File:Li_Bai_viewing_the_waterfall_at_Mr._Lu%2C_by_Soami_(d._1525)%2C_Japan%2C_Muromachi_period%2C_approx._1500-1525%2C_hanging_scroll%2C_ink_on_paper_-_Asian_Art_Museum_of_San_Francisco_-_DSC01478.JPG",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Yixing Teapot in the Shape of a Bamboo Boat",
+        "竹舟形宜兴陶壶"
+      ],
+      "text": [
+        "Look at how the Yixing clay teapot is shaped like a bamboo boat; the everyday object becomes a miniature sculpture.",
+        "看宜兴陶壶如何被塑成竹舟；日常器物由此成为微型雕塑。"
+      ],
+      "image": "asian-art-sf-yixing-teapot.webp",
+      "creator": "Lu Wenxia and Lu Jianxing",
+      "date": "Contemporary",
+      "source": "https://commons.wikimedia.org/wiki/File:Teapot_in_the_shape_of_a_bamboo_boat%2C_by_Lu_Wenxia_and_Lu_Jianxing%2C_Yixing_ware%2C_China%2C_earthenware_-_Asian_Art_Museum_-_San_Francisco%2C_CA_-_DSC07325.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

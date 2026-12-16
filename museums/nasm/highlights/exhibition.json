@@ -1,0 +1,39 @@
+{
+  "title": [
+    "First Flights",
+    "最初的飞行"
+  ],
+  "items": [
+    {
+      "title": [
+        "1903 Wright Flyer",
+        "1903年莱特飞行者"
+      ],
+      "text": [
+        "Look at the fragile spruce struts and fabric wings; the first powered airplane was built by trial, feel, and careful observation.",
+        "看脆弱的云杉支柱与布翼；第一架动力飞机靠试验、手感与细致观察制成。"
+      ],
+      "image": "nasm-1903-wright-flyer.webp",
+      "creator": "Wright brothers",
+      "date": "1903",
+      "source": "https://n2t.net/ark:/65665/nv9aa91e7c2-85b2-4904-aff0-d990694b6f1d",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Spirit of St. Louis",
+        "圣路易斯精神号"
+      ],
+      "text": [
+        "Notice the compact silver fuselage and single engine; this small plane crossed the Atlantic nonstop.",
+        "留意紧凑的银色机身与单台发动机；这架小飞机完成了不着陆跨越大西洋的飞行。"
+      ],
+      "image": "nasm-spirit-of-st-louis.webp",
+      "creator": "Ryan Airlines / Charles Lindbergh",
+      "date": "1927",
+      "source": "https://n2t.net/ark:/65665/nv902b19e41-7d71-4e71-999a-957595426799",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

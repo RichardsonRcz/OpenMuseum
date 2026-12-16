@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Mexican Landscape and Modernity",
+    "墨西哥风景与现代性"
+  ],
+  "items": [
+    {
+      "title": [
+        "Quarries and Crag of Atzacoalco Hill",
+        "阿察夸尔科山的采石场与岩壁"
+      ],
+      "text": [
+        "Look at the precise geological formations and the vast valley; Velasco turned Mexican landscape into a scientific and patriotic subject.",
+        "看精确的地质构造与辽阔山谷；贝拉斯科把墨西哥风景变成了科学与爱国主题。"
+      ],
+      "image": "munal-velasco-atzacoalco.webp",
+      "creator": "José María Velasco",
+      "date": "1873",
+      "source": "https://commons.wikimedia.org/wiki/File:Canteras_y_Pe%C3%B1asco_del_cerro_de_Atzacoalco.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "El café de nadie",
+        "无人咖啡馆"
+      ],
+      "text": [
+        "Look at the fragmented, energetic composition of the café; the painting belongs to the Stridentist movement's radical urban vision.",
+        "看咖啡馆画面碎裂而充满能量的构图；这幅画体现了“尖叫主义”激进的城市想象。"
+      ],
+      "image": "munal-cafe-de-nadie.webp",
+      "creator": "Ramón Alva de la Canal",
+      "date": "1930",
+      "source": "https://commons.wikimedia.org/wiki/File:El_caf%C3%A9_de_nadie.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

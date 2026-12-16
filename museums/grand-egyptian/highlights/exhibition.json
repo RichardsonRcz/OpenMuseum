@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Khufu's Boat and Ancient Stone",
+    "胡夫之船与远古石材"
+  ],
+  "items": [
+    {
+      "title": [
+        "Khufu's Solar Barque",
+        "胡夫太阳船"
+      ],
+      "text": [
+        "Look at the cedar planks and long oars of the solar barque; the ship was buried beside Khufu's pyramid to carry the king across the sky.",
+        "看雪松木板与长桨；这艘太阳船埋在胡夫金字塔旁，意在载着法老穿越天空。"
+      ],
+      "image": "grand-egyptian-khufu-boat.webp",
+      "creator": "Unknown Egyptian shipwrights",
+      "date": "c. 2500 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:GEM_Khufus_Boat_front_2025.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Broken Obelisk",
+        "残断方尖碑"
+      ],
+      "text": [
+        "Look at the worn carved faces of the fragment; the broken obelisk stands at the museum's forecourt as a fragment of ancient monumental stone.",
+        "看残片表面磨损的雕刻痕迹；这座残断方尖碑立于博物馆前庭，是古代巨型石碑的残片。"
+      ],
+      "image": "grand-egyptian-broken-obelisk.webp",
+      "creator": "Unknown ancient Egyptian sculptor",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Broken_Obelisk%2C_Grand_Egyptian_Museum%2C_Giza%2C_GG%2C_EGY_(47850510902).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Sculpted Presence",
+    "雕塑的存在感"
+  ],
+  "items": [
+    {
+      "title": [
+        "Albert Einstein",
+        "阿尔伯特·爱因斯坦"
+      ],
+      "text": [
+        "Look at the rough, chiselled surface of the bronze face; the marks of the sculptor's tools give Einstein a weathered, monumental presence.",
+        "观察青铜面部粗粝的凿痕：雕塑家的刀痕让爱因斯坦显得饱经风霜、如同纪念碑一般。"
+      ],
+      "image": "tate-britain-einstein.webp",
+      "creator": "Jacob Epstein",
+      "date": "1933",
+      "source": "https://commons.wikimedia.org/wiki/File:Albert_Einstein_by_Jacob_Epstein%2C_Tate_Britain_02.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Kneeling Figure",
+        "跪坐的人像"
+      ],
+      "text": [
+        "Notice how the terracotta body folds into itself, the pose both grounded and quietly monumental.",
+        "留意赤陶身体如何向内折叠，姿态既贴近地面又安静而庄重。"
+      ],
+      "image": "tate-britain-kneeling-figure.webp",
+      "creator": "Frank Dobson",
+      "date": "1935",
+      "source": "https://commons.wikimedia.org/wiki/File:Kneeling_Figure_by_Frank_Dobson%2C_Tate_Britain_01.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

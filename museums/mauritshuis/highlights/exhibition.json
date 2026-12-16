@@ -1,0 +1,25 @@
+{
+  "title": [
+    "A Sudden Glance",
+    "骤然回眸"
+  ],
+  "items": [
+    {
+      "title": [
+        "Girl with a Pearl Earring",
+        "戴珍珠耳环的少女"
+      ],
+      "text": [
+        "Follow the light from the pearl to her lips and eyes; the dark background makes her turned glance feel sudden and alive.",
+        "从珍珠高光移向她的嘴唇与眼睛；深色背景让这回眸一瞥显得突然而鲜活。"
+      ],
+      "image": "mauritshuis-girl-pearl-earring.webp",
+      "creator": "Johannes Vermeer",
+      "date": "c. 1665",
+      "source": "https://commons.wikimedia.org/wiki/File:Meisje_met_de_Parel_(Johannes_Vermeer%2C_1665).jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Brian92828, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

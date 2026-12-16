@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Neolithic and Arctic Masks",
+    "新石器时代与北极面具"
+  ],
+  "items": [
+    {
+      "title": [
+        "Statue from Ain Ghazal",
+        "艾因加扎勒雕像"
+      ],
+      "text": [
+        "Look at the simplified human form and the traces of lime plaster; it is one of the oldest large-scale human figures known.",
+        "看简化的人形与石灰灰泥的痕迹；它是已知最早的大型人像之一。"
+      ],
+      "image": "louvre-abu-dhabi-ain-ghazal-statue.webp",
+      "creator": "Unknown Neolithic sculptor, Ain Ghazal",
+      "date": "c. 6500–6200 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Statue_from_Ain_Ghazal_in_Louvre_Abu_Dhabi.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Artem.G, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Yupik Dance Mask",
+        "尤皮克舞蹈面具"
+      ],
+      "text": [
+        "Look at the expressive features of the Yupik dance mask; masks were used in winter ceremonies to dramatize stories and spirits.",
+        "看尤皮克舞蹈面具丰富的表情；面具在冬季仪式中用来演绎故事与神灵。"
+      ],
+      "image": "louvre-abu-dhabi-yupik-mask.webp",
+      "creator": "Yupik artisan, Alaska",
+      "date": "19th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Yupik_dance_mask_in_Louvre_Abu_Dhabi.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Artem.G, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

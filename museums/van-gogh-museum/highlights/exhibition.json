@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Portraits and Flowers",
+    "肖像与花束"
+  ],
+  "items": [
+    {
+      "title": [
+        "Self-Portrait as a Painter",
+        "画家自画像"
+      ],
+      "text": [
+        "Look at the artist's intense stare and the palette of cool blues and warm browns; the brushwork seems to vibrate around his face.",
+        "观察画家专注的目光与冷蓝、暖棕的色彩；脸部周围的笔触仿佛在颤动。"
+      ],
+      "image": "van-gogh-self-portrait-painter.webp",
+      "creator": "Vincent van Gogh",
+      "date": "1888",
+      "source": "https://commons.wikimedia.org/wiki/File:Self_portrait_as_a_painter_-_Vincent_van_Gogh.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "GoldenArtists, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Vase with Chinese Asters and Gladioli",
+        "中国翠菊与唐菖蒲花瓶"
+      ],
+      "text": [
+        "Notice the wild burst of flowers against the pale ground; the bouquet feels both festive and slightly unruly.",
+        "留意浅色背景前奔放绽放的花束；这束花既热烈又带点不受拘束的野气。"
+      ],
+      "image": "van-gogh-asters-gladioli.webp",
+      "creator": "Vincent van Gogh",
+      "date": "1890",
+      "source": "https://commons.wikimedia.org/wiki/File:Vase_with_Chinese_asters_and_gladioli_-_Vincent_van_Gogh.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "GoldenArtists, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

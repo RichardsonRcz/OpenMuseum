@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Bronzes of the Forbidden City",
+    "紫禁城青铜器"
+  ],
+  "items": [
+    {
+      "title": [
+        "Shang Bronze Ding",
+        "商代青铜鼎"
+      ],
+      "text": [
+        "Look at the three sturdy legs and the taotie masks cast on the body; the ding was a ritual vessel for food offerings.",
+        "看稳固的三足与器身上铸造的饕餮纹；鼎是盛放祭品的礼器。"
+      ],
+      "image": "palace-museum-shang-ding.webp",
+      "creator": "Unknown Shang bronze caster",
+      "date": "Shang dynasty, c. 13th–11th century BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Shang_Bronze_Ding%2C_Palace_Museum%2C_Beijing.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Western Zhou Bronze Gui",
+        "西周青铜簋"
+      ],
+      "text": [
+        "Trace the loop handles and vertical fluting; the gui served grain at ancestral rites.",
+        "沿着环形双耳与竖直的扉棱看；簋在祭祀祖先时用来盛放谷物。"
+      ],
+      "image": "palace-museum-western-zhou-gui.webp",
+      "creator": "Unknown Western Zhou bronze caster",
+      "date": "Western Zhou dynasty, c. 11th–10th century BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Gui%2C_Palace_Museum%2C_Beijing.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

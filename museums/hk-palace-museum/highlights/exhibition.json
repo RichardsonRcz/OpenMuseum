@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Assyria in Hong Kong",
+    "香港的亚述珍宝"
+  ],
+  "items": [
+    {
+      "title": [
+        "Relief of the Gardens of Nineveh",
+        "尼尼微花园浮雕"
+      ],
+      "text": [
+        "Look at the dense garden and the king's presence; the relief comes from the North Palace at Nineveh and was shown in Hong Kong on loan from the British Museum.",
+        "看繁密的花园与其中的君王；这件浮雕出自尼尼微北宫，由大英博物馆借展于香港。"
+      ],
+      "image": "hk-palace-museum-nineveh-gardens.webp",
+      "creator": "Unknown Assyrian sculptor",
+      "date": "645–635 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Gypsum_Relief_of_Gardens_of_Nineveh%2C_North_Palace%2C_Nineveh%2C_Iraq%2C_645-635_BC.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Glazed Tile from Nimrud",
+        "尼姆鲁德釉面砖"
+      ],
+      "text": [
+        "Notice the vivid glaze on this tile from the Northwest Palace at Nimrud; color once covered the palace walls.",
+        "留意这块来自尼姆鲁德西北宫的鲜艳釉面砖；宫殿墙面曾经色彩斑斓。"
+      ],
+      "image": "hk-palace-museum-nimrud-tile.webp",
+      "creator": "Unknown Assyrian craftsman",
+      "date": "c. 850–845 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Glazed_Tile%2C_Northwest_Palace%2C_Nimrud%2C_850-845_BC.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

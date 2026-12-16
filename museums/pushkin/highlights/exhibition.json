@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Bronze and Marble",
+    "青铜与大理石"
+  ],
+  "items": [
+    {
+      "title": [
+        "Eve",
+        "夏娃"
+      ],
+      "text": [
+        "Look at how Eve's arms wrap around her body; the marble surface still carries the weight of the pose.",
+        "看夏娃环抱身体的双臂；大理石的表面仍承载着姿态的重量。"
+      ],
+      "image": "pushkin-rodin-eve.webp",
+      "creator": "Auguste Rodin",
+      "date": "1881",
+      "source": "https://commons.wikimedia.org/wiki/File:'Eve'_by_Auguste_Rodin%2C_1881%2C_marble%2C_Pushkin_Museum.JPG",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Dance with Veil",
+        "持纱之舞"
+      ],
+      "text": [
+        "Follow the sweep of the veil through the bronze; the figure seems caught between movement and stability.",
+        "沿青铜中舞巾的弧线移动；人物仿佛悬在运动与稳定之间。"
+      ],
+      "image": "pushkin-bourdelle-dance-veil.webp",
+      "creator": "Émile-Antoine Bourdelle",
+      "date": "1909",
+      "source": "https://commons.wikimedia.org/wiki/File:'Dance_with_Veil'_by_%C3%89mile-Antoine_Bourdelle%2C_Pushkin_Museum.JPG",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

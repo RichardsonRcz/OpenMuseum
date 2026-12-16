@@ -1,0 +1,24 @@
+{
+  "title": [
+    "A Wedding Procession in Clay",
+    "陶瓶上的婚礼队伍"
+  ],
+  "items": [
+    {
+      "title": [
+        "Attic Black-Figure Amphora",
+        "阿提卡黑绘双耳细颈瓶"
+      ],
+      "text": [
+        "Look at the wedding procession circling the amphora; the black-figure technique sets dark silhouettes against the orange clay.",
+        "看环绕双耳细颈瓶的婚礼队伍；黑绘技法让深色剪影与陶土橙色形成对比。"
+      ],
+      "image": "ngv-attic-amphora.webp",
+      "creator": "Group of London B 174 (attributed)",
+      "date": "c. 540 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Attic_black-figure_amphora_ca_540_bce_cc0_pub_dom_from_NGV_collection_online_Ba000030.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

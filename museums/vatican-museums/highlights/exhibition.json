@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Masks and the Afterlife",
+    "面具与来世"
+  ],
+  "items": [
+    {
+      "title": [
+        "Ancient Roman Theatre Mask",
+        "古罗马戏剧面具"
+      ],
+      "text": [
+        "Look at the exaggerated open mouth and hollow eyes of this marble theatre mask, carved to project expression across an ancient stage.",
+        "观察这尊大理石戏剧面具夸张的张嘴与空洞双眼，它们为在古老舞台上放大表情而雕成。"
+      ],
+      "image": "vatican-museums-theatre-mask.webp",
+      "creator": "Unknown Roman sculptor",
+      "date": "Roman period",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_mask%2C_Pio_Clementino_Museum%2C_Vatican_Museums.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Quentin Lowagie / Klow, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Sarcophagus of Sennedjem",
+        "森内杰姆石棺内板"
+      ],
+      "text": [
+        "Read the painted interior like a map of the afterlife: figures, spells, and offerings travel with the deceased.",
+        "把彩绘的内壁当作来世地图来读：人物、咒语与供品陪伴着逝者启程。"
+      ],
+      "image": "vatican-museums-sennedjem-panel.webp",
+      "creator": "Unknown Egyptian artisan, New Kingdom",
+      "date": "c. 1290–1213 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Sarcophagus_of_Sennedjem_-_painted_interior_panel_-_Vatican_Museums.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

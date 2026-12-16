@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Mesopotamia in Berlin",
+    "柏林的古美索不达米亚"
+  ],
+  "items": [
+    {
+      "title": [
+        "Head of Puzur-Ishtar (detail)",
+        "普祖尔-伊什塔尔头像（局部）"
+      ],
+      "text": [
+        "Look closely at the drilled curls and the polished diorite; the fragment preserves the grandeur of a ruler's beard.",
+        "细看钻孔卷曲的胡须与打磨光亮的闪长岩；残片仍保留着统治者胡须的威严。"
+      ],
+      "image": "smb-puzur-ishtar-beard.webp",
+      "creator": "Unknown Mesopotamian sculptor",
+      "date": "late 3rd millennium BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Beard_curls_of_the_head_of_Puzur-Ishtar%2C_prince_or_governor_of_Mari%2C_late_3rd_millennium_BC%2C_diorite%2C_VA_8748%2C_from_Babylon%2C_Pergamon_Museum%2C_Berlin.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Relief of Ashurnasirpal II",
+        "阿淑尔纳西尔帕二世浮雕"
+      ],
+      "text": [
+        "Notice the muscular arms and carefully ordered curls; the alabaster relief was originally painted and set into a palace wall.",
+        "留意结实的手臂与整齐的卷发；这块雪花石膏浮雕原曾上彩，镶嵌在宫殿墙上。"
+      ],
+      "image": "smb-ashurnasirpal-relief.webp",
+      "creator": "Unknown Assyrian sculptor",
+      "date": "9th century BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Detail_of_a_relief_with_Ashurnasirpal_II%2C_favorite_of_the_gods%2C_9th_century_BC%2C_alabaster%2C_from_Kalhu_aka_Nimrud_(Iraq)%2C_purchase_1855%2C_VA_950%2C_Pergamon_Museum_(01).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

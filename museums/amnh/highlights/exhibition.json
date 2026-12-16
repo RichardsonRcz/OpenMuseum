@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Creatures and Cultures",
+    "造物与文明"
+  ],
+  "items": [
+    {
+      "title": [
+        "Moche Bottle in Snail Form",
+        "莫切文化蜗牛形陶瓶"
+      ],
+      "text": [
+        "Look at how the vessel's spout and handle grow out of the snail's shell; the pot is both container and creature.",
+        "看壶嘴与把手如何从蜗牛壳中长出；这件陶器既是容器也是生物。"
+      ],
+      "image": "amnh-moche-snail-bottle.webp",
+      "creator": "Moche culture, Peru",
+      "date": "c. 100–700 CE",
+      "source": "https://commons.wikimedia.org/wiki/File:Bottle_in_snail_form_-_Moche_pottery_in_the_American_Museum_of_Natural_History_-.JPG",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Feathered Cape from Hawaiʻi",
+        "夏威夷羽毛披风"
+      ],
+      "text": [
+        "Notice the tiny feathers layered like scales; such capes were symbols of rank and ceremony in Hawaiʻi.",
+        "留意像鳞片一样层叠的细小羽毛；这类披风在夏威夷是身份与仪式的象征。"
+      ],
+      "image": "amnh-hawaiian-feathered-cape.webp",
+      "creator": "Hawaiian artisans",
+      "date": "19th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Feathered_cape_from_Hawaii%2C_19th_century%2C_American_Museum_of_Natural_History.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

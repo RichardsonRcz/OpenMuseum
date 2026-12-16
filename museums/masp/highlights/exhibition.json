@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Retirantes and the Open Square",
+    "移民与开放广场"
+  ],
+  "items": [
+    {
+      "title": [
+        "Retirantes",
+        "逃荒者"
+      ],
+      "text": [
+        "Look at the gaunt figures walking through the dry landscape; Portinari gave monumental scale to the lives of Brazil's rural poor.",
+        "看瘦削的身影穿过干旱大地；波尔蒂纳里以纪念碑般的尺度描绘巴西乡村穷人的生活。"
+      ],
+      "image": "masp-portinari-retirantes.webp",
+      "creator": "Candido Portinari",
+      "date": "1944",
+      "source": "https://commons.wikimedia.org/wiki/File:Candido_Portinari_-_Retirantes_(MASP).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "MASP Building",
+        "MASP 美术馆建筑"
+      ],
+      "text": [
+        "Look at the red concrete columns and the open plaza below the glass box; Lina Bo Bardi lifted the museum into the air to create a free public square.",
+        "看红色混凝土柱与玻璃盒下方开放的广场；丽娜·博·巴迪把博物馆架空，创造出一处自由的公共广场。"
+      ],
+      "image": "masp-museum-building.webp",
+      "creator": "Lina Bo Bardi (architect); photograph by Pribruder",
+      "date": "1968",
+      "source": "https://commons.wikimedia.org/wiki/File:MASP_-_Museu_de_Arte_de_S%C3%A3o_Paulo_(2022).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

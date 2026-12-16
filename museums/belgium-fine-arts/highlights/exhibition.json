@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Old Masters in Brussels",
+    "布鲁塞尔的古典大师"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Open-Air Picnic",
+        "露天野餐"
+      ],
+      "text": [
+        "Look at the small figures gathered around the picnic; the scene captures the casual elegance of an outdoor meal.",
+        "看野餐旁聚拢的小人物；画面捕捉了户外用餐的闲适优雅。"
+      ],
+      "image": "belgium-open-air-picnic.webp",
+      "creator": "Hieronymus van der Meij (attributed)",
+      "date": "18th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Hieronymus_van_der_Meij_(attr.)%2C_The_Open-Air_Picnic.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Cavalry Combat Between Christians and Turks",
+        "基督徒与土耳其人的骑兵战"
+      ],
+      "text": [
+        "Follow the clash of horses and riders; the battle is compressed into a churning knot of motion.",
+        "沿着战马与骑手的冲突看；战斗被压缩成一团翻腾的运动。"
+      ],
+      "image": "belgium-cavalry-combat.webp",
+      "creator": "Dirk Stoop",
+      "date": "17th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Dirk_Stoop%2C_Cavalry_Combat_Between_Christians_and_Turks.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

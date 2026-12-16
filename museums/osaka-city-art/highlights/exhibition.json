@@ -1,0 +1,24 @@
+{
+  "title": [
+    "The Central Hall",
+    "中央大厅"
+  ],
+  "items": [
+    {
+      "title": [
+        "Central Hall of the Osaka City Museum of Fine Arts",
+        "大阪市立美术馆中央大厅"
+      ],
+      "text": [
+        "Look at the domed central hall with its decorative ceiling; the museum combines Western Beaux-Arts planning with Japanese ornament.",
+        "看带装饰天花的穹顶中央大厅；博物馆把西方学院派构图与日本装饰结合起来。"
+      ],
+      "image": "osaka-city-art-central-hall.webp",
+      "creator": "Ito Chuta (architect); photograph by Daderot",
+      "date": "1936",
+      "source": "https://commons.wikimedia.org/wiki/File:Osaka_Municipal_Museum_of_Art_-_central_hall_-_DSC05819.JPG",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

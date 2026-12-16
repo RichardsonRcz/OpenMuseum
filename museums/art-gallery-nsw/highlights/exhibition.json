@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Two Modern Sculptures",
+    "两件现代雕塑"
+  ],
+  "items": [
+    {
+      "title": [
+        "Helmet Head No. 2",
+        "头盔头像第二号"
+      ],
+      "text": [
+        "Look at the hollow face inside the helmet-like form; Moore's bronze explores the tension between protection and vulnerability.",
+        "看头盔状外形中的空洞面孔；摩尔的青铜雕塑探讨保护与脆弱之间的张力。"
+      ],
+      "image": "art-gallery-nsw-helmet-head.webp",
+      "creator": "Henry Moore",
+      "date": "1955",
+      "source": "https://commons.wikimedia.org/wiki/File:'Helmet_Head_No._2'%2C_bronze_sculpture_by_Henry_Moore%2C_1955%2C_Art_Gallery_of_New_South_Wales.JPG",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Woman of Venice VII",
+        "威尼斯女人第七号"
+      ],
+      "text": [
+        "Look at the elongated, slender figure; Giacometti's walking women seem to exist in a space shaped by distance and time.",
+        "看被拉长的纤细身影；贾科梅蒂的“威尼斯女人”仿佛存在于由距离与时间塑造的空间里。"
+      ],
+      "image": "art-gallery-nsw-woman-of-venice-vii.webp",
+      "creator": "Alberto Giacometti",
+      "date": "1956",
+      "source": "https://commons.wikimedia.org/wiki/File:'Woman_of_Venice_VII'%2C_bronze_sculpture_by_Alberto_Giacometti%2C_1956%2C_Art_Gallery_of_New_South_Wales.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Assyrian Stones",
+    "亚述石碑"
+  ],
+  "items": [
+    {
+      "title": [
+        "Cuneiform Stele of Sennacherib",
+        "辛那赫里布楔形文字石碑"
+      ],
+      "text": [
+        "Read the cuneiform inscription around the stele; it records the building projects and campaigns of King Sennacherib.",
+        "读石碑上的楔形铭文；它记录了国王辛那赫里布的建筑工程与征战。"
+      ],
+      "image": "istanbul-archaeology-sennacherib-stele.webp",
+      "creator": "Unknown Assyrian sculptor",
+      "date": "c. 705–681 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_Stele_of_Sennacherib_Istanbul_Archaeology_Museums.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Assyrian Soldiers with Mace and Spear",
+        "持锤矛与长矛的亚述士兵"
+      ],
+      "text": [
+        "Look at the marching soldiers with maces and spears; the relief once decorated an Assyrian palace wall.",
+        "看手持锤矛与长矛行进的士兵；浮雕原装饰于亚述宫殿墙面。"
+      ],
+      "image": "istanbul-archaeology-assyrian-soldiers.webp",
+      "creator": "Unknown Assyrian sculptor",
+      "date": "8th century BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Assyrian_Soldiers_with_Mace_and_Spear_Relief_from_Reign_of_Tiglath-Pileser_III_Istanbul_Archaeology_Museums.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

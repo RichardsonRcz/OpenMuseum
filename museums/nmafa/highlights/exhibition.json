@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Cloth and Pavilion",
+    "织物与展馆"
+  ],
+  "items": [
+    {
+      "title": [
+        "Moroccan Kaftan",
+        "摩洛哥长袍"
+      ],
+      "text": [
+        "Look at the embroidered panels and flowing silhouette of the kaftan; the garment carries both everyday elegance and ceremonial display.",
+        "看长袍的刺绣饰片与飘逸轮廓；这件衣服兼具日常优雅与仪式展示。"
+      ],
+      "image": "nmafa-moroccan-kaftan.webp",
+      "creator": "Moroccan artisan",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Moroccan_Kaftan%2C_National_Museum_of_African_Art_(1).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "National Museum of African Art",
+        "非洲艺术博物馆"
+      ],
+      "text": [
+        "Look at the garden entrance and low pavilion; the museum sits beside the Smithsonian Castle on the National Mall.",
+        "看花园入口与低矮展馆；博物馆坐落在国家广场的史密森尼城堡旁。"
+      ],
+      "image": "nmafa-museum-building.webp",
+      "creator": "National Museum of African Art (building); photograph by APK",
+      "date": "1987",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_African_Art_-_Washington%2C_D.C.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "APK, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

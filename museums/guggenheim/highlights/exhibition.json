@@ -1,0 +1,25 @@
+{
+  "title": [
+    "A Spiral for Looking",
+    "为观看而生的螺旋"
+  ],
+  "items": [
+    {
+      "title": [
+        "Solomon R. Guggenheim Museum",
+        "所罗门·R·古根海姆博物馆"
+      ],
+      "text": [
+        "Follow the spiral ramp as it coils upward; Wright designed the museum so that paintings would be seen along one continuous curve.",
+        "沿着向上盘旋的坡道看；赖特让绘画沿着一条连续的曲线被观看。"
+      ],
+      "image": "guggenheim-building.webp",
+      "creator": "Frank Lloyd Wright (architect); photograph by Bmzuckerman",
+      "date": "1959",
+      "source": "https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_(A).jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Bmzuckerman, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

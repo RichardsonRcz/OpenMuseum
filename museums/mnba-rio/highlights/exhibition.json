@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Colonial Devotion in Rio",
+    "里约的殖民时期虔敬"
+  ],
+  "items": [
+    {
+      "title": [
+        "Our Lady of Help",
+        "救难圣母"
+      ],
+      "text": [
+        "Look at the crowned Virgin and the dark background; the painting shows the fusion of Catholic devotion and colonial Brazilian painting.",
+        "看加冕的圣母与深色背景；画作体现了天主教信仰与巴西殖民时期绘画的融合。"
+      ],
+      "image": "mnba-rio-our-lady-of-help.webp",
+      "creator": "Unknown Brazilian painter",
+      "date": "c. 1680–1750",
+      "source": "https://commons.wikimedia.org/wiki/File:Our_Lady_of_Help%2C_by_an_unknown_painter%2C_Museu_Nacional_de_Belas_Artes%2C_Rio_de_Janeiro.JPG",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Oratory of Saint Dominic and Saint Gonçalo do Amarante",
+        "圣多明我与圣贡萨洛家宅神龛"
+      ],
+      "text": [
+        "Look at the polychrome oratory and its painted panels; such domestic shrines brought sacred images into private homes.",
+        "看彩绘小祭坛及其画板；这类家庭神龛把神圣图像带入私人住宅。"
+      ],
+      "image": "mnba-rio-oratory-saints.webp",
+      "creator": "Unknown Brazilian artisan",
+      "date": "1701–1800",
+      "source": "https://commons.wikimedia.org/wiki/File:Oratory_Saint_Dominic_and_Saint_Goncalo_do_Amarante%2C_1701-1800%2C_Museu_Nacional_de_Belas_Artes%2C_Rio_de_Janeiro.JPG",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

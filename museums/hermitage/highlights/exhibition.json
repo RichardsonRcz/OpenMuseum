@@ -1,0 +1,41 @@
+{
+  "title": [
+    "The Green Stone Rooms",
+    "绿色石头宫殿"
+  ],
+  "items": [
+    {
+      "title": [
+        "Malachite Vase",
+        "孔雀石花瓶"
+      ],
+      "text": [
+        "Look at the swirling bands of green malachite; the polished stone turns a functional vase into a monument of the mineral wealth of the Urals.",
+        "观察孔雀石旋转的绿色纹带；打磨光亮的石材把实用花瓶变成了乌拉尔矿产的纪念碑。"
+      ],
+      "image": "hermitage-malachite-vase.webp",
+      "creator": "Unknown Ural lapidary workshop",
+      "date": "19th century",
+      "source": "https://commons.wikimedia.org/wiki/File:030526-SaintPetersburg-IMG_0342-2.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Safa.daneshvar, CC BY 4.0"
+    },
+    {
+      "title": [
+        "The Malachite Room",
+        "孔雀石厅"
+      ],
+      "text": [
+        "Look at the columns wrapped in malachite and the gilded ceiling; the room itself is the exhibit.",
+        "看包裹孔雀石的立柱与镀金天花板；这个房间本身就是展品。"
+      ],
+      "image": "hermitage-malachite-room.webp",
+      "creator": "Andrei Stackenschneider (interior)",
+      "date": "1830s–1840s",
+      "source": "https://commons.wikimedia.org/wiki/File:030526-SaintPetersburg-IMG_0411-2.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Safa.daneshvar, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

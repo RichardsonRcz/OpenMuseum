@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Metalwork and Armour",
+    "金属工艺与甲胄"
+  ],
+  "items": [
+    {
+      "title": [
+        "Tray Stand with Blazon of Polo Sticks",
+        "饰马球杖徽记的托盘架"
+      ],
+      "text": [
+        "Look at the inlaid brass tray stand and its blazon of polo sticks; such stands supported large serving trays in Mamluk and Ilkhanid courts.",
+        "看嵌错黄铜托盘架与马球杖徽记；这类托架在马穆鲁克与伊儿汗宫廷中托举大托盘。"
+      ],
+      "image": "mia-qatar-tray-stand.webp",
+      "creator": "Unknown Egyptian or Syrian metalworker",
+      "date": "14th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Tray_stand_with_blazon_of_polo_sticks_-_Egypt_or_Syria_-14th_century_-_Doha_Museum_of_Islamic_ART_-_Inv._number_MW.225.2002.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Ottoman Cavalry Armour",
+        "奥斯曼骑兵甲胄"
+      ],
+      "text": [
+        "Look at the polished steel plates and mail; the armor was made for elite cavalry in the Ottoman army.",
+        "看打磨发亮的钢板与锁子甲；这套甲胄为奥斯曼精锐骑兵打造。"
+      ],
+      "image": "mia-qatar-ottoman-cavalry-armour.webp",
+      "creator": "Unknown Ottoman armorers",
+      "date": "15th–16th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Cavalry_Armour_Ottoman_period_15th-16th_century_CE_-_Museum_of_Islamic_Art%2C_Doha_-_54726438135.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Ninara, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

@@ -1,0 +1,39 @@
+{
+  "title": [
+    "A Castle for Swiss History",
+    "瑞士历史的城堡"
+  ],
+  "items": [
+    {
+      "title": [
+        "Swiss National Museum by the Limmat",
+        "利马特河畔的瑞士国立博物馆"
+      ],
+      "text": [
+        "Look at the castle-like tower and steep roofs rising beside the river; Gustav Gull's building was designed as a storybook image of Swiss history.",
+        "看河畔城堡般的塔楼与陡峭屋顶；古斯塔夫·古尔的建筑被设计成一幅瑞士历史的童话图景。"
+      ],
+      "image": "swiss-national-museum-building.webp",
+      "creator": "Gustav Gull (architect); photograph by Leonhard Lenz",
+      "date": "1898",
+      "source": "https://commons.wikimedia.org/wiki/File:Landesmuseum_Z%C3%BCrich_from_Neum%C3%BChlequai_Z%C3%BCrich_2022-09-24_01.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Globe of St. Gall (detail)",
+        "圣加仑地球仪（局部）"
+      ],
+      "text": [
+        "Look at the painted figure and fine degree scales on this detail of the globe; early modern globes combined astronomy, geography, and art.",
+        "看地球仪局部上的彩绘人物与精细刻度；早期现代地球仪融合了天文、地理与艺术。"
+      ],
+      "image": "swiss-national-museum-st-gallen-globe.webp",
+      "creator": "Unknown globe maker",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:St._Galler_Globus_-_Landesmuseum_Zurich_8.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

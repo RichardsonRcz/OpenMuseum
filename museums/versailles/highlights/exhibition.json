@@ -1,0 +1,41 @@
+{
+  "title": [
+    "The Sun King at Home",
+    "太阳王的宫廷"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Moroccan Ambassadors at Versailles",
+        "凡尔赛宫的摩洛哥使节"
+      ],
+      "text": [
+        "Look at the ambassadors' robes and the courtiers around Louis XIV: the painting records a diplomatic encounter through posture, fabric, and glances.",
+        "观察使节的袍服与路易十四周围廷臣的姿态：画家用身姿、织物与目光记录了一场外交会面。"
+      ],
+      "image": "versailles-moroccan-ambassadors.webp",
+      "creator": "Antoine Coypel",
+      "date": "late 17th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_ambassadeurs_marocains_Mohammed_Temim_Titouani_et_Ali_Maaninou_-_Peinture_d'Antoine_Coypel_au_Ch%C3%A2teau_de_Versailles.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Ismael zniber, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Louis XIV Chandelier",
+        "路易十四枝形吊灯"
+      ],
+      "text": [
+        "Count the gilded arms and look for royal sun motifs; the chandelier turns candlelight into a display of kingship.",
+        "数一数镀金的灯臂，寻找太阳王纹饰：枝形吊灯把烛光变成了王权的展示。"
+      ],
+      "image": "versailles-louis-xiv-chandelier.webp",
+      "creator": "Anonymous French bronzier",
+      "date": "1860–1880",
+      "source": "https://commons.wikimedia.org/wiki/File:0_Versailles_mus%C3%A9e_de_l'Histoire_de_France_-_Lustre_Louis_XIV_-_Salle_des_gardes.JPG",
+      "license": "CC-BY-4.0",
+      "attribution": "Jean-Pol GRANDMONT, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

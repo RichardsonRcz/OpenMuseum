@@ -1,0 +1,41 @@
+{
+  "title": [
+    "The Museum in Print",
+    "版画中的博物馆"
+  ],
+  "items": [
+    {
+      "title": [
+        "Imperial Museum of Fine Arts, Exterior",
+        "皇家美术学院博物馆外观"
+      ],
+      "text": [
+        "Look at the neo-classical palace façade in this 19th-century wood engraving; it shows the museum when it was still called the Imperial Museum of Fine Arts.",
+        "细看这幅19世纪木口木刻中的新古典主义宫殿立面；它展示了博物馆仍名为“皇家美术学院博物馆”时的模样。"
+      ],
+      "image": "russian-museum-engraving-exterior.webp",
+      "creator": "C. J. Laing after Leo von Klenze",
+      "date": "1851",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_Museum_of_Fine_Arts%2C_St._Petersburg%2C_Russia._Wood_e_Wellcome_V0012816.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Wellcome Collection, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Imperial Museum of Fine Arts, Interior",
+        "皇家美术学院博物馆内景"
+      ],
+      "text": [
+        "Peer into the long gallery with its ranks of paintings; the print captures how 19th-century visitors were invited to look.",
+        "望向挂满画作的长廊；这幅版画记录了19世纪观众被引导观看的方式。"
+      ],
+      "image": "russian-museum-engraving-interior.webp",
+      "creator": "C. J. Laing after Leo von Klenze",
+      "date": "1851",
+      "source": "https://commons.wikimedia.org/wiki/File:Imperial_Museum_of_Fine_Arts%2C_St._Petersburg%2C_Russia%3B_interi_Wellcome_V0012817.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Wellcome Collection, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

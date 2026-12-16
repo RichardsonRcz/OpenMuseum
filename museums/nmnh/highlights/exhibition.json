@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Gems and Giants",
+    "宝石与巨兽"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Hope Diamond",
+        "希望蓝钻"
+      ],
+      "text": [
+        "Look into the deep blue stone and its surrounding halo of white diamonds; the gem's color comes from trace boron.",
+        "看深蓝色宝石与周围一圈白钻；它的蓝色来自微量的硼。"
+      ],
+      "image": "nmnh-hope-diamond.webp",
+      "creator": "Unknown Indian cutter (later re-cut)",
+      "date": "17th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Hope_Diamond%2C_45.52_Carats%2C_South_Africa_(10436497285).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Tyrannosaurus rex",
+        "霸王龙"
+      ],
+      "text": [
+        "Follow the massive skull and tiny arms; the fossil reveals a predator built for crushing bone.",
+        "看巨大的头骨与短小的前肢；化石揭示了以咬碎骨骼为特征的掠食者。"
+      ],
+      "image": "nmnh-tyrannosaurus-rex.webp",
+      "creator": "Unknown fossil; mounted at NMNH",
+      "date": "Late Cretaceous, c. 68–66 million years ago",
+      "source": "https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_at_the_Smithsonian_NMNH.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

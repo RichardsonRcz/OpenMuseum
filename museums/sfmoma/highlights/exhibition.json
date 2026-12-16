@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Painted Room, Taxidermy Cat",
+    "画中房间与标本猫"
+  ],
+  "items": [
+    {
+      "title": [
+        "Soho Morning",
+        "苏豪的早晨"
+      ],
+      "text": [
+        "Look at the flat blocks of light and shadow across the room; Katz crops the scene so that pattern and mood dominate.",
+        "看房间里平涂的光影色块；卡茨裁切场景，让图案与情绪占据主导。"
+      ],
+      "image": "sfmoma-soho-morning.webp",
+      "creator": "Alex Katz",
+      "date": "1987",
+      "source": "https://commons.wikimedia.org/wiki/File:Soho_Morning%2C_1987.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Ceiling Cat",
+        "天花板上的猫"
+      ],
+      "text": [
+        "Look up at the taxidermy cat and the hole it peeks from; the work plays with surveillance, curiosity, and the gallery ceiling.",
+        "抬头看那只标本猫与它探出的洞口；作品拿监视、窥视与展厅天花板开玩笑。"
+      ],
+      "image": "sfmoma-ceiling-cat.webp",
+      "creator": "Eva & Franco Mattes",
+      "date": "2016",
+      "source": "https://commons.wikimedia.org/wiki/File:Eva_and_Franco_Mattes%2C_Ceiling_Cat.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

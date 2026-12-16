@@ -1,0 +1,39 @@
+{
+  "title": [
+    "European Masters in Buenos Aires",
+    "布宜诺斯艾利斯的欧洲名作"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Hebrews Gathering Manna in the Desert",
+        "希伯来人在旷野拾取吗哪"
+      ],
+      "text": [
+        "Look at the loose, luminous brushwork of this sketch for a larger ceiling; Tiepolo's oil bozzetto captures a heavenly crowd in motion.",
+        "看这幅天顶画草图中轻快明亮的笔触；提埃波罗的油画小草图捕捉到天界人群的动势。"
+      ],
+      "image": "bellas-artes-argentina-tiepolo-sketch.webp",
+      "creator": "Giovanni Battista Tiepolo",
+      "date": "c. 1740",
+      "source": "https://commons.wikimedia.org/wiki/File:Los_hebreos_recogiendo_el_man%C3%A1_en_el_desierto.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Portrait of Joseph Farington, R.A.",
+        "约瑟夫·法灵顿肖像"
+      ],
+      "text": [
+        "Look at the confident brushwork of the face and the dark coat; Lawrence was one of Regency Britain's most celebrated portraitists.",
+        "看面部自信的笔触与深色外套；劳伦斯是英国摄政时期最负盛名的肖像画家之一。"
+      ],
+      "image": "bellas-artes-argentina-lawrence-farington.webp",
+      "creator": "Thomas Lawrence",
+      "date": "1807",
+      "source": "https://commons.wikimedia.org/wiki/File:Retrato_de_Joseph_Farington_R.A.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Gupta Stone and Indus Sea",
+    "笈多石刻与印度河之海"
+  ],
+  "items": [
+    {
+      "title": [
+        "Door Keeper (Dvarapala)",
+        "门卫（陀罗帕拉）"
+      ],
+      "text": [
+        "Look at the guardian's firm stance and carved jewelry; the door keeper once stood at a temple entrance in Nachna Kuthara.",
+        "看守卫坚定的姿态与雕刻饰物；这尊门卫曾立于纳奇纳库塔拉的一座神庙入口。"
+      ],
+      "image": "india-national-gupta-doorkeeper.webp",
+      "creator": "Unknown Gupta sculptor",
+      "date": "5th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Door_keeper._Gupta%2C_5th_cent._Nachna_Kuthara%2C_Madhya_Pradesh.NM_New_Delhi.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Boat with Direction-Finding Birds",
+        "引航鸟舟"
+      ],
+      "text": [
+        "Look at the boat with birds and a seal motif; the display connects a Mohenjo-Daro seal to early maritime trade.",
+        "看带有飞鸟与印章纹样的船模；展品把摩亨佐-达罗印章与早期海上贸易联系起来。"
+      ],
+      "image": "india-national-indus-boat.webp",
+      "creator": "Unknown Indus Valley artisan (model)",
+      "date": "c. 3000 BCE (model)",
+      "source": "https://commons.wikimedia.org/wiki/File:Disha_Kaka_Boat_with_Direction_Finding_Birds%2C_model_of_Mohenjo-Daro_seal%2C_3000_BCE.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

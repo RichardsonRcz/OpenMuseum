@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Meroe and the New Library",
+    "麦罗埃与新图书馆"
+  ],
+  "items": [
+    {
+      "title": [
+        "Ba-Statue from Gebel Adda",
+        "盖贝勒阿达的巴雕像"
+      ],
+      "text": [
+        "Look at the bird-like wings and human face; such Ba-statues were placed in Lower Nubian tombs.",
+        "看鸟翼与人面；这类巴雕像被放入下努比亚墓葬。"
+      ],
+      "image": "bibliotheca-alexandrina-ba-statue.webp",
+      "creator": "Unknown Meroitic sculptor",
+      "date": "AD 200–300",
+      "source": "https://commons.wikimedia.org/wiki/File:Ba-statue_from_Gebel_Adda.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Bibliotheca Alexandrina",
+        "亚历山大图书馆"
+      ],
+      "text": [
+        "Look at the tilted glass roof and granite wall; the library's disc-like form evokes both a rising sun and a new scroll.",
+        "看倾斜的玻璃屋顶与花岗岩墙；图书馆的圆盘形体既像初升的太阳，也像一卷新的书轴。"
+      ],
+      "image": "bibliotheca-alexandrina-library-building.webp",
+      "creator": "Snøhetta (architect); photograph by Vyacheslav Argenberg",
+      "date": "2002",
+      "source": "https://commons.wikimedia.org/wiki/File:Egypt%2C_Alexandria%2C_Bibliotheca_Alexandrina.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Vyacheslav Argenberg, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

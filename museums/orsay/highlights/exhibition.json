@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Light and the Modern City",
+    "光与现代城市"
+  ],
+  "items": [
+    {
+      "title": [
+        "Bal du moulin de la Galette",
+        "煎饼磨坊的舞会"
+      ],
+      "text": [
+        "Find the patches of sunlight on the dancers' shoulders and straw hats, then notice how the brushstrokes dissolve the crowd into shimmering movement.",
+        "寻找舞者肩头与草帽上的阳光斑块，再看笔触如何把人群融成闪烁的律动。"
+      ],
+      "image": "orsay-moulin-galette.webp",
+      "creator": "Pierre-Auguste Renoir",
+      "date": "1876",
+      "source": "https://commons.wikimedia.org/wiki/File:Bal_du_moulin_de_la_Galette_(Pierre-Auguste_Renoir)-WUS-07490.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "The Painter's Studio",
+        "画室"
+      ],
+      "text": [
+        "Look at the painter in the center turning away from his canvas: the whole room gathers around his act of looking.",
+        "注意画面中央背对画布作画的画家：整个房间都围绕着他的观看行为展开。"
+      ],
+      "image": "orsay-painters-studio.webp",
+      "creator": "Gustave Courbet",
+      "date": "1855",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Painter's_Studio_(Gustave_Courbet)_(Mus%C3%A9e_d'Orsay)-WUS-07447.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

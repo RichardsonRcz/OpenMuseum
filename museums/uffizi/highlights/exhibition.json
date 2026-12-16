@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Light on Dark Grounds",
+    "暗色底上的光"
+  ],
+  "items": [
+    {
+      "title": [
+        "Judith Beheading Holofernes",
+        "朱迪斯斩杀荷罗孚尼"
+      ],
+      "text": [
+        "Notice how Judith and her maid work together, their sleeves rolled up and arms tense; the scene is lit like a dark stage.",
+        "留意朱迪斯与女仆如何协力，卷起的袖子与绷紧的手臂充满力量；场景像黑暗舞台般被照亮。"
+      ],
+      "image": "uffizi-judith-hoofernes.webp",
+      "creator": "Artemisia Gentileschi",
+      "date": "c. 1620",
+      "source": "https://commons.wikimedia.org/wiki/File:Judith_decapitando_a_Holofernes%2C_Artemisia_Gentileschi.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Beata Umiltà Altarpiece",
+        "真福乌米塔祭坛画"
+      ],
+      "text": [
+        "Look at the gold ground and the careful architecture of the altarpiece; small scenes unfold around the central figure.",
+        "观察金色底子与祭坛画精心的建筑结构；中央人物周围展开着细小场景。"
+      ],
+      "image": "uffizi-beata-umilta-altarpiece.webp",
+      "creator": "Pietro Lorenzetti",
+      "date": "c. 1316–1320",
+      "source": "https://commons.wikimedia.org/wiki/File:Lorenzetti%2C_Pietro_-_Beata_Umilt%C3%A0_Altarpiece.jpeg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

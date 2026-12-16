@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Audience and Kitchen",
+    "议事厅与御膳房"
+  ],
+  "items": [
+    {
+      "title": [
+        "Audience Chamber of Topkapı Palace",
+        "托普卡帕宫帝国议事厅"
+      ],
+      "text": [
+        "Look at the tiled walls and the low divan; the Audience Chamber was where the sultan received high officials and foreign envoys.",
+        "看瓷砖墙与低矮的坐榻；帝国议事厅是苏丹接见高官与外国使节之处。"
+      ],
+      "image": "topkapi-audience-chamber.webp",
+      "creator": "Ottoman palace architects (attributed)",
+      "date": "16th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Audience_Chamber_of_Topkap%C4%B1_Palace%2C_Istanbul%2C_2024.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Ottoman Kitchen Utensil",
+        "奥斯曼御膳房器具"
+      ],
+      "text": [
+        "Look at the metal kitchen utensil from the palace kitchens; the vast Topkapı kitchens once fed thousands of people each day.",
+        "看这件来自宫廷厨房的金属炊具；庞大的托普卡帕厨房每天曾供应数千人。"
+      ],
+      "image": "topkapi-ottoman-kitchen-utensil.webp",
+      "creator": "Unknown Ottoman craftsman",
+      "date": "Ottoman period",
+      "source": "https://commons.wikimedia.org/wiki/File:An_Ottoman_kitchen_utensil_inside_the_Topkapi_Palace_Museum.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

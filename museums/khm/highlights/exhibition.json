@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Gold, Ivory, Bronze",
+    "金、象牙与青铜"
+  ],
+  "items": [
+    {
+      "title": [
+        "Griffin Aquamanile",
+        "狮鹫形执壶"
+      ],
+      "text": [
+        "Find the spout and handle hidden in the griffin's body; the gilded bronze vessel was made for pouring water at the table.",
+        "在狮鹫身体上找到壶嘴与把手；这件镀金青铜器是宴席上用来注水的执壶。"
+      ],
+      "image": "khm-griffin-aquamanile.webp",
+      "creator": "Unknown Lower Saxon workshop, Helmarshausen",
+      "date": "c. 1120–1130",
+      "source": "https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_09_04_2013_Aquamanile_griffon_B.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "The Ascension",
+        "耶稣升天"
+      ],
+      "text": [
+        "Look at the upward sweep of the figures and the tiny scale; the ivory relief compresses the Ascension into a single vertical movement.",
+        "看法利赛人仰望升天的动势与微小比例；象牙浮雕把升天压缩成一条垂直的运动。"
+      ],
+      "image": "khm-ascension-ivory.webp",
+      "creator": "Unknown Ottonian carver, perhaps Metz",
+      "date": "late 10th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_09_04_2013_Ascension_Ivoire.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

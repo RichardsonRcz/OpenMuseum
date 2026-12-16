@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Gold of Silla",
+    "新罗的金色"
+  ],
+  "items": [
+    {
+      "title": [
+        "Gold Crown of Silla",
+        "新罗金冠"
+      ],
+      "text": [
+        "Look at the tree-like gold ornaments and dangling leaf pendants; Silla crowns were worn for royal burial and ritual.",
+        "看树枝形金饰与垂坠的叶片；新罗金冠用于王室葬礼与仪式。"
+      ],
+      "image": "korea-national-silla-gold-crown.webp",
+      "creator": "Unknown Silla goldsmith",
+      "date": "Three Kingdoms period, 5th–6th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Gold_Crown_of_Silla_Kingdom_01d.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Gold Girdle of Silla",
+        "新罗金带"
+      ],
+      "text": [
+        "Look at the hinged gold plaques and dangling ornaments; the girdle marked royal status in the Silla kingdom.",
+        "看铰接的金片与垂坠饰物；金带在新罗王国象征王室身份。"
+      ],
+      "image": "korea-national-silla-gold-girdle.webp",
+      "creator": "Unknown Silla goldsmith",
+      "date": "Three Kingdoms period, 5th–6th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Gold_Girdle_of_Silla_Kingdom_01a.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

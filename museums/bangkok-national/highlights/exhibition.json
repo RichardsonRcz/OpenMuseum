@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Gods and Buddhas of Thailand",
+    "泰国的神祇与佛陀"
+  ],
+  "items": [
+    {
+      "title": [
+        "Statue of the Hindu God Vishnu",
+        "印度教神毗湿奴像"
+      ],
+      "text": [
+        "Look at the four arms and the upright crown; the statue was found on the Thai peninsula at Takua Pa and reflects early Indian Ocean exchange.",
+        "看四臂与直立的宝冠；雕像发现于泰国半岛的达瓜巴，映照出早期印度洋交流。"
+      ],
+      "image": "bangkok-national-vishnu-statue.webp",
+      "creator": "Unknown sculptor, Takua Pa",
+      "date": "mid 7th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(36).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Standing Buddha in the Gesture of Preaching",
+        "说法立佛"
+      ],
+      "text": [
+        "Look at the raised hand and the thin drapery clinging to the body; the Dvaravati Buddha combines Indian and Southeast Asian forms.",
+        "看抬起的手与贴体的薄衣；陀罗钵地佛像融合了印度与东南亚的形式。"
+      ],
+      "image": "bangkok-national-standing-buddha.webp",
+      "creator": "Unknown Dvaravati sculptor",
+      "date": "8th–9th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(056).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

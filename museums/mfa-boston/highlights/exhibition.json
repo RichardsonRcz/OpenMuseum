@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Grief and Illumination",
+    "哀悼与光辉"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Entombment",
+        "基督下葬"
+      ],
+      "text": [
+        "Look at how the mourners' gestures gather around the body; the restrained palette makes the grief feel quiet and real.",
+        "看哀悼者的手势如何聚拢在遗体周围；克制的色调让悲伤显得安静而真实。"
+      ],
+      "image": "mfa-boston-mise-au-tombeau.webp",
+      "creator": "Mathieu Le Nain",
+      "date": "c. 1646–1648",
+      "source": "https://commons.wikimedia.org/wiki/File:%22La_Mise_au_tombeau%22%2C_Mathieu_Le_Nain%2C_vers_1646-1648._Boston%2C_Museum_of_Fine_Arts._(36125674841).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Haggadah",
+        "哈加达"
+      ],
+      "text": [
+        "Look at the dense, illuminated illustration; Szyk revived medieval manuscript traditions to respond to the events of his own time.",
+        "看繁密明亮的插画；什齐克复兴中世纪手抄本传统，以回应当代事件。"
+      ],
+      "image": "mfa-boston-haggadah.webp",
+      "creator": "Arthur Szyk",
+      "date": "1940",
+      "source": "https://commons.wikimedia.org/wiki/File:Haggadah_by_Arthur_Skyk%2C_ink_on_vellum%2C_1940%2C_Museum_of_Fine_Arts%2C_Boston.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

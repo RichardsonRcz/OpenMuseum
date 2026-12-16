@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Gold and Blue-and-White",
+    "黄金与青花"
+  ],
+  "items": [
+    {
+      "title": [
+        "Java Brooch",
+        "爪哇胸针"
+      ],
+      "text": [
+        "Look at the gold and diamond brooch; the two halves compare a European colonial firm with local Indonesian metalwork.",
+        "看金与钻石胸针；左右两件对照了欧洲殖民商行与印尼本地金工。"
+      ],
+      "image": "asian-civilisations-java-brooch.webp",
+      "creator": "Van Arcken & Company, Batavia; Indonesian artisan",
+      "date": "late 19th–early 20th century",
+      "source": "https://commons.wikimedia.org/wiki/File:ACM-Java-Brooch-03835.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Jar Decorated with Fish",
+        "鱼纹罐"
+      ],
+      "text": [
+        "Look at the fish swimming around the blue-and-white jar; Vietnamese potters adapted Chinese porcelain forms into local designs.",
+        "看青花罐上游动的鱼纹；越南陶工把中国瓷器的形式转化为本地设计。"
+      ],
+      "image": "asian-civilisations-fish-jar.webp",
+      "creator": "Unknown Vietnamese potter",
+      "date": "late 14th–15th century",
+      "source": "https://commons.wikimedia.org/wiki/File:ACM-Jar_decorated_with_fish-03510.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

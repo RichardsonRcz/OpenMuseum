@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Flayed Lord and Curved Stone",
+    "剥皮之主与曲线石材"
+  ],
+  "items": [
+    {
+      "title": [
+        "Xipe Totec",
+        "西佩·托特克"
+      ],
+      "text": [
+        "Look at the flayed skin draped over the figure; the statue represents Xipe Totec, the Flayed Lord of fertility and renewal.",
+        "看披覆在人物身上的剥皮；这尊雕像表现的是象征生育与更新的“剥皮之主”西佩·托特克。"
+      ],
+      "image": "nmai-xipe-totec.webp",
+      "creator": "Unknown Mexica sculptor",
+      "date": "Postclassic period",
+      "source": "https://commons.wikimedia.org/wiki/File:Xipe_Totec_Tepean_Front.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "George Gustav Heye Center, CC BY 4.0"
+    },
+    {
+      "title": [
+        "National Museum of the American Indian",
+        "美国印第安人国家博物馆"
+      ],
+      "text": [
+        "Notice the curving limestone walls and organic golden forms; the building was designed to reflect the landscape and Indigenous ways of knowing.",
+        "留意弯曲的石灰岩墙与有机的金色形体；建筑旨在呼应自然景观与本土认知方式。"
+      ],
+      "image": "nmai-museum-building.webp",
+      "creator": "Douglas Cardinal (architect); photograph by Bmzuckerman",
+      "date": "2004",
+      "source": "https://commons.wikimedia.org/wiki/File:Exotic_Styles_(Organic)_-_Washington%2C_DC_-_National_Museum_of_the_American_Indian_(2).jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Bmzuckerman, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

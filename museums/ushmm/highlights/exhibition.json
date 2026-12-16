@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Witness and Object",
+    "见证与物证"
+  ],
+  "items": [
+    {
+      "title": [
+        "Diary Drawing: Berga, 1945",
+        "日记画：贝尔加，1945"
+      ],
+      "text": [
+        "Look at the spare lines of this survivor's drawing; a diary allowed prisoners to record what official photographs could not.",
+        "看这位幸存者画作中简省的线条；日记让囚徒得以记录官方照片无法呈现的一切。"
+      ],
+      "image": "ushmm-acevedo-diary-drawing.webp",
+      "creator": "Anthony Acevedo",
+      "date": "1945",
+      "source": "https://commons.wikimedia.org/wiki/File:Diary_drawings_by_Holocaust_survivor_Anthony_Acevedo_depicting_American_POWs'_slave_labor_at_Berga_(1945).png",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Allach Porcelain Figurine",
+        "阿拉赫瓷塑"
+      ],
+      "text": [
+        "Look at the delicate porcelain figurine and remember its origin: the SS used concentration-camp prisoners to produce luxury objects.",
+        "看这件精致的瓷塑，也记住它的来历：党卫队利用集中营囚犯生产奢侈品。"
+      ],
+      "image": "ushmm-allach-porcelain-figurine.webp",
+      "creator": "Allach porcelain factory (SS-owned)",
+      "date": "1940s",
+      "source": "https://commons.wikimedia.org/wiki/File:Allach_SS_factory_porcelain_figurine_1.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Michael McConville, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

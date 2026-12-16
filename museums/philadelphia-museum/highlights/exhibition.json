@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Temple and Steps",
+    "神庙与台阶"
+  ],
+  "items": [
+    {
+      "title": [
+        "Philadelphia Museum of Art",
+        "费城艺术博物馆"
+      ],
+      "text": [
+        "Look at the Greek temple façade at the top of the steps; the museum presents itself as a classical temple of art above the city.",
+        "看台阶顶端的神庙式立面；博物馆把自己呈现为城市之上的古典艺术圣殿。"
+      ],
+      "image": "philadelphia-museum-building.webp",
+      "creator": "Julian Abele and Howell Lewis Shay (architects)",
+      "date": "1928",
+      "source": "https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art_2016.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Rocky Statue",
+        "洛奇雕像"
+      ],
+      "text": [
+        "Notice the boxer's raised fists and turned pose; the film prop became a public landmark at the foot of the museum steps.",
+        "留意拳手高举的双拳与转身姿态；这件电影道具成了博物馆台阶下的公共地标。"
+      ],
+      "image": "philadelphia-rocky-statue.webp",
+      "creator": "A. Thomas Schomberg",
+      "date": "1980",
+      "source": "https://commons.wikimedia.org/wiki/File:9.26.06RockyStatueByLuigiNovi2.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Luigi Novi, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Stone Bones of the Karoo",
+    "卡鲁的石骨"
+  ],
+  "items": [
+    {
+      "title": [
+        "Alopecognathus Fossil",
+        "阿洛佩科兽头骨化石"
+      ],
+      "text": [
+        "Look at the fossil skull in the Stone Bones of the Ancient Karoo exhibit; it belongs to an extinct mammal-like reptile from South Africa's Karoo Basin.",
+        "看“古卡鲁的石骨”展览中的头骨化石；它属于南非卡鲁盆地已灭绝的似哺乳爬行动物。"
+      ],
+      "image": "iziko-alopecognathus-fossil.webp",
+      "creator": "Alopecognathus (fossil)",
+      "date": "Late Permian",
+      "source": "https://commons.wikimedia.org/wiki/File:Alopecognathus_-_Iziko_Museum.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Mammal Display",
+        "哺乳动物展陈"
+      ],
+      "text": [
+        "Look at the two big cats facing each other in the museum display; dioramas and taxidermy staged African wildlife for close study.",
+        "看展柜中相对而视的两只大型猫科动物；立体布景与标本制作让非洲野生动物得以被近距离观察。"
+      ],
+      "image": "iziko-museum-gallery.webp",
+      "creator": "Iziko South African Museum (taxidermy display)",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Iziko_Museum_003.jpeg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

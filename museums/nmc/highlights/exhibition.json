@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Houmuwu and Early Clay",
+    "后母戊与早期陶器"
+  ],
+  "items": [
+    {
+      "title": [
+        "Houmuwu Ding",
+        "后母戊鼎"
+      ],
+      "text": [
+        "Look at the massive rectangular body and the four legs; the Houmuwu ding is the heaviest ancient bronze vessel ever found in China.",
+        "看厚重的长方体器身与四足；后母戊鼎是中国出土最重的古代青铜器。"
+      ],
+      "image": "nmc-houmuwu-ding.webp",
+      "creator": "Unknown Shang bronze caster",
+      "date": "Shang dynasty, c. 1200 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Colecci%C3%B3n_del_Museo_Nacional_de_China_-_2026_-_120.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "ProtoplasmaKid, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Ancient Chinese Pottery",
+        "中国古代陶器"
+      ],
+      "text": [
+        "Notice the painted geometric patterns on the pottery; such vessels help trace the early cultures of the Yellow River and beyond.",
+        "留意陶器上的彩绘几何纹样；这类器物有助于追溯黄河流域及更早文化的面貌。"
+      ],
+      "image": "nmc-ancient-pottery.webp",
+      "creator": "Unknown Neolithic potters",
+      "date": "c. 3000–2000 BCE",
+      "source": "https://commons.wikimedia.org/wiki/File:Ancient_Chinese_pottery%2C_ca._3000_-_2000_BCE%3B_China_National_Museum%2C_Beijing.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Richard Mortel, CC BY 4.0"
+    }
+  ],
+  "theme": "jade"
+}

@@ -1,0 +1,25 @@
+{
+  "title": [
+    "Repin in the New Gallery",
+    "新馆中的列宾"
+  ],
+  "items": [
+    {
+      "title": [
+        "Repin in the New Tretyakov Gallery",
+        "新特列季亚科夫画廊中的列宾"
+      ],
+      "text": [
+        "Look at how the gallery hangs Repin's paintings side by side; the dense salon wall invites comparison of faces and brushwork.",
+        "看展厅如何并排悬挂列宾的画作；密集的沙龙式陈列邀请观众比较面容与笔触。"
+      ],
+      "image": "tretyakov-repin-exhibition.webp",
+      "creator": "Ilya Repin (works); photograph by Sergey A.",
+      "date": "2019 exhibition view",
+      "source": "https://commons.wikimedia.org/wiki/File:20190516_Repin_in_new_Tretyakov_gallery_03.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Sergey A., CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

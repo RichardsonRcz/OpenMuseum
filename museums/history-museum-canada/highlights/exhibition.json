@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Copper and River Curves",
+    "铜与河流的曲线"
+  ],
+  "items": [
+    {
+      "title": [
+        "Aboriginal Copper",
+        "原住民铜器"
+      ],
+      "text": [
+        "Look at the hammered copper sheet and its abstract form; coppers were prestigious objects used in ceremonies and exchange on the Northwest Coast.",
+        "看锤打而成的铜片与抽象形体；铜器是西北海岸仪式与交换中象征声望的贵重物品。"
+      ],
+      "image": "history-canada-aboriginal-copper.webp",
+      "creator": "Indigenous Northwest Coast artisans",
+      "date": "19th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Aboriginal_copper.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Canadian Museum of History",
+        "加拿大文明博物馆"
+      ],
+      "text": [
+        "Notice the sweeping curvilinear forms; the building's design echoes the river and the land around it.",
+        "留意舒展的曲线形体；建筑的设计呼应着河流与周围的大地。"
+      ],
+      "image": "history-canada-museum-building.webp",
+      "creator": "Douglas Cardinal (architect); photograph by Hayden Soloviev",
+      "date": "1989",
+      "source": "https://commons.wikimedia.org/wiki/File:Canadian_Museum_of_History_in_2026.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Hayden Soloviev, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

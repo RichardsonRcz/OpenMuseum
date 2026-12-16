@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Late Cretaceous Cousins",
+    "白垩纪晚期的近亲"
+  ],
+  "items": [
+    {
+      "title": [
+        "Pachycephalosaurus wyomingensis 'Sandy'",
+        "怀俄明肿头龙“桑迪”"
+      ],
+      "text": [
+        "Look at the thick dome of the skull and the spiky knobs around it; the specimen nicknamed Sandy is one of the most complete of its kind.",
+        "看厚实的头骨穹顶与周围尖刺状骨瘤；昵称“桑迪”的标本是同类中最完整的之一。"
+      ],
+      "image": "rom-pachycephalosaurus.webp",
+      "creator": "Pachycephalosaurus wyomingensis (fossil)",
+      "date": "Late Cretaceous",
+      "source": "https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_wyomingensis_ROM.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "IJReid, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Protoceratops andrewsi",
+        "安氏原角龙"
+      ],
+      "text": [
+        "Notice the large neck frill and beak-like jaws; this small dinosaur was an early cousin of Triceratops.",
+        "留意宽大的颈盾与鸟喙状颌部；这种小型恐龙是三角龙的早期近亲。"
+      ],
+      "image": "rom-protoceratops.webp",
+      "creator": "Protoceratops andrewsi (fossil)",
+      "date": "Late Cretaceous",
+      "source": "https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_ROM.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "IJReid, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

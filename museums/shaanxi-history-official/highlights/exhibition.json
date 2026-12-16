@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Qin and Han in Shaanxi",
+    "陕西的秦汉"
+  ],
+  "items": [
+    {
+      "title": [
+        "Commander's Seal: Du Hu Bing Fu",
+        "杜虎兵符"
+      ],
+      "text": [
+        "Look at the tiger-shaped seal with its inscription; the two halves fitted together to authorize military commands.",
+        "看虎形符节及其铭文；两半合符才能调兵遣将。"
+      ],
+      "image": "shaanxi-history-official-duhu-bingfu.webp",
+      "creator": "Unknown Qin artisan",
+      "date": "Warring States period, 475–221 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Commander's_seal_-_Du_Hu_Bing_Fu%2C_Warring_States_period%2C_Shaanxi_History_Museum%2C_picture1.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Qin Bronze Shang Measure",
+        "秦代铜商鞅量"
+      ],
+      "text": [
+        "Look at the inscribed imperial edict on the bronze measure; it shows how the first empire standardized volume.",
+        "看青铜量器上的始皇诏书铭文；它见证了第一个帝国如何统一容量。"
+      ],
+      "image": "shaanxi-history-official-qin-measure.webp",
+      "creator": "Unknown Qin bronze caster",
+      "date": "Qin dynasty",
+      "source": "https://commons.wikimedia.org/wiki/File:Qin_State_Qin_Dynasty_Bronze_Shang_Measurement_(9930934933).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "jade"
+}

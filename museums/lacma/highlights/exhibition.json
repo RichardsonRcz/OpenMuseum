@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Chimeras and Deities",
+    "嵌合体与神祇"
+  ],
+  "items": [
+    {
+      "title": [
+        "Agni, God of Fire",
+        "火神阿耆尼"
+      ],
+      "text": [
+        "Look at the flame-like halo and the slender bronze body; the sculpture brings the fire god Agni into vivid form.",
+        "看火焰般的背光与纤细的青铜身躯；雕塑赋予火神阿耆尼鲜活的形态。"
+      ],
+      "image": "lacma-agni-god.webp",
+      "creator": "Unknown sculptor, West Bengal or Bangladesh",
+      "date": "9th century",
+      "source": "https://commons.wikimedia.org/wiki/File:9th_century_Agni_god_sculpture_LACMA_collection.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Owl-Chimera",
+        "猫头鹰嵌合体"
+      ],
+      "text": [
+        "Look at the glazed stoneware creature with owl's eyes and animal body; it turns natural history into a playful chimera.",
+        "看这只釉面炻器生物：猫头鹰的眼睛与兽身结合，把自然史变成了顽皮的嵌合体。"
+      ],
+      "image": "lacma-owl-chimera.webp",
+      "creator": "Jean Désiré Ringel d'Illzach",
+      "date": "1905",
+      "source": "https://commons.wikimedia.org/wiki/File:'Owl-Chimera'_by_Jean_D%C3%A9sir%C3%A9_Ringel_d'Illzach%2C_enameled_stoneware%2C_1905.JPG",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

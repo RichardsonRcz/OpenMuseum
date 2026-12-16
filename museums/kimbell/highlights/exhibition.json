@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Mask and Peasant Room",
+    "面具与农舍"
+  ],
+  "items": [
+    {
+      "title": [
+        "Gigaku Mask of the Karura Type",
+        "伎乐迦楼罗面具"
+      ],
+      "text": [
+        "Look at the open beak and bulging eyes; the dry-lacquer mask was made for Gigaku dance-drama at court temples.",
+        "看张开的鸟喙与凸出的双眼；这具干漆面具用于宫廷寺院的伎乐舞剧。"
+      ],
+      "image": "kimbell-gigaku-mask.webp",
+      "creator": "Unknown Japanese sculptor, Nara period",
+      "date": "8th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Gigaku_Mask_of_the_Karura_Type%2C_Nara_period%2C_Kimbell_Art_Museum.JPG",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Peasant Interior with an Old Flute Player",
+        "农舍里的老吹笛人"
+      ],
+      "text": [
+        "Look at the humble room and the flute player's quiet concentration; the painting finds dignity in a plain interior.",
+        "看简朴的房间与吹笛人安静的专注；画面在普通室内发现了尊严。"
+      ],
+      "image": "kimbell-peasant-interior.webp",
+      "creator": "Le Nain brothers (attributed)",
+      "date": "c. 1642",
+      "source": "https://commons.wikimedia.org/wiki/File:%22Int%C3%A9rieur_paysan_au_vieux_joueur_de_fageolet%22%2C_vers_1642._Kimball_Art_Museum%2C_Fort_Worth._(36035478362).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

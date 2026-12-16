@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Ethiopian Icons and Crosses",
+    "埃塞俄比亚圣像与十字架"
+  ],
+  "items": [
+    {
+      "title": [
+        "Triptych Icon with the Virgin and Child",
+        "圣母与圣子三折圣像画"
+      ],
+      "text": [
+        "Look at the central Virgin and Child framed by rows of saints; the small hinged panels open like doors around the sacred image.",
+        "看中央的圣母与圣子以及两侧成排的圣徒；可开合的小侧板像门扉一样环绕神圣图像。"
+      ],
+      "image": "ethiopia-national-triptych-icon.webp",
+      "creator": "Unknown Ethiopian Orthodox artist",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Colecciones_del_Museo_Nacional_de_Etiop%C3%ADa_-_2022_-_42.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "ProtoplasmaKid, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Processional Cross",
+        "游行十字架"
+      ],
+      "text": [
+        "Look at the intricate pierced lattice of the cross and the red cloth tied below; processional crosses are carried in Ethiopian Orthodox ceremonies.",
+        "看十字架上繁复的镂空纹样与下方系着的红布；游行十字架用于埃塞俄比亚正教仪式。"
+      ],
+      "image": "ethiopia-national-processional-cross.webp",
+      "creator": "Unknown Ethiopian metalsmith",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Colecciones_del_Museo_Nacional_de_Etiop%C3%ADa_-_2022_-_41.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "ProtoplasmaKid, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

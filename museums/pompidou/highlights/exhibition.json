@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Color, Line, Modern Life",
+    "色彩、线条与现代生活"
+  ],
+  "items": [
+    {
+      "title": [
+        "La Blouse roumaine",
+        "罗马尼亚罩衫"
+      ],
+      "text": [
+        "Trace the bold red and blue embroidery against the white blouse; the flat, rhythmic pattern turns clothing into pure ornament.",
+        "沿着白衫上大胆的红蓝刺绣游走，平面的节奏纹样把衣服变成了纯粹的装饰。"
+      ],
+      "image": "pompidou-blouse-roumaine.webp",
+      "creator": "Henri Matisse",
+      "date": "1940",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Blouse_roumaine.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Woman with Mirror",
+        "镜前女子"
+      ],
+      "text": [
+        "Notice how sharp angles and acidic colors split the figure and the mirror, making the room feel tilted and electric.",
+        "留意尖锐的棱角与刺激的色彩如何切分人物和镜子，让整个空间显得倾斜而充满电流。"
+      ],
+      "image": "pompidou-woman-mirror.webp",
+      "creator": "Ernst Ludwig Kirchner",
+      "date": "c. 1910",
+      "source": "https://commons.wikimedia.org/wiki/File:Centre_Pompidou_Femme_au_miroir_Ernst_Ludwig_Kirchner.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Madonna and Garland",
+    "圣母与花环"
+  ],
+  "items": [
+    {
+      "title": [
+        "Madonna in a Garland of Flowers",
+        "花环中的圣母"
+      ],
+      "text": [
+        "Look at the flowers surrounding the Madonna: each bloom is painted with botanical precision, while the central figures glow softly.",
+        "看环绕圣母的花环：每一朵花都以植物学般的精确描绘，中央人物却柔和发光。"
+      ],
+      "image": "pinakothek-rubens-madonna-garland.webp",
+      "creator": "Peter Paul Rubens",
+      "date": "c. 1615–1620",
+      "source": "https://commons.wikimedia.org/wiki/File:Madonna_in_a_Garland_of_Flowers_-_Peter_Paul_Rubens.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "GoldenArtists, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Madonna and Child with the Infant St John",
+        "圣母子与幼年圣约翰"
+      ],
+      "text": [
+        "Notice the tender exchange of glances between mother and child and the sweeping drapery that frames them.",
+        "留意母子之间温柔的目光交流与环绕他们的宽大衣褶。"
+      ],
+      "image": "pinakothek-vandyck-madonna-child.webp",
+      "creator": "Anthony van Dyck",
+      "date": "early 17th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_Child_St_John_-_Anthony_van_Dyck.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "GoldenArtists, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

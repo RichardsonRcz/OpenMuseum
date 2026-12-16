@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Sounds of a Nation",
+    "国家的声音"
+  ],
+  "items": [
+    {
+      "title": [
+        "Piano of Zubir Said",
+        "祖比尔·赛义德的钢琴"
+      ],
+      "text": [
+        "Look at the piano associated with Zubir Said, composer of Singapore's national anthem; the instrument links music to the nation's history.",
+        "看与新加坡国歌作曲者祖比尔·赛义德相关的钢琴；这件乐器把音乐与国家历史连接起来。"
+      ],
+      "image": "singapore-national-zubir-said-piano.webp",
+      "creator": "Zubir Said (owner); piano",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Piano_of_Zubir_Said%2C_Singapore_History_Gallery%2C_2026.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Actuall7, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Revere Bell",
+        "里维尔铜钟"
+      ],
+      "text": [
+        "Look at the bronze bell's cast inscription and patina; it was cast by the Revere foundry and hung in Singapore for generations.",
+        "看铜钟上的铸造铭文与铜锈；它出自里维尔铸坊，在新加坡悬挂了数代。"
+      ],
+      "image": "singapore-national-revere-bell.webp",
+      "creator": "Revere foundry (attributed)",
+      "date": "19th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Revere_Bell%2C_Singapore_History_Gallery%2C_2026.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Actuall7, CC BY 4.0"
+    }
+  ],
+  "theme": "jade"
+}

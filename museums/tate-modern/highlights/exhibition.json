@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Readymade and Grid",
+    "现成品与网格"
+  ],
+  "items": [
+    {
+      "title": [
+        "Fountain",
+        "泉"
+      ],
+      "text": [
+        "A urinal turned on its back becomes a fountain: look for the signature and think about what makes an object art.",
+        "一件被翻过来的小便器成了喷泉：寻找上面的签名，想一想究竟是什么让一件物品成为“艺术”。"
+      ],
+      "image": "tate-modern-fountain.webp",
+      "creator": "Marcel Duchamp",
+      "date": "1917, replica 1964",
+      "source": "https://commons.wikimedia.org/wiki/File:Marcel_Duchamp_-_Fontaine%2C_exemplaire_2_%C3%A0_la_Tate_Modern_(2).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Composition C (No. III)",
+        "C号构图（第三号）"
+      ],
+      "text": [
+        "Trace the black lines to see where they stop short of the edges, keeping the colored rectangles in a delicate balance.",
+        "沿着黑色直线观察它们在边缘处停住，使彩色矩形保持微妙的平衡。"
+      ],
+      "image": "tate-modern-mondrian-composition-c.webp",
+      "creator": "Piet Mondrian",
+      "date": "1935",
+      "source": "https://commons.wikimedia.org/wiki/File:Piet_Mondrian_-_Composition_C_(No.III)_with_Red%2C_Yellow_and_Blue%2C_1935.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

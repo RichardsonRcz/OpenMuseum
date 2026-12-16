@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Flint and Ivory",
+    "燧石与象牙"
+  ],
+  "items": [
+    {
+      "title": [
+        "Ahmarian Flint Knives",
+        "阿赫马尔文化燧石刀"
+      ],
+      "text": [
+        "Look at the long, carefully chipped flint blades; they belong to the Ahmarian culture of the early Upper Palaeolithic.",
+        "看修长而精细打制的燧石叶；它们属于旧石器时代晚期初段的阿赫马尔文化。"
+      ],
+      "image": "israel-museum-ahmarian-flint-knives.webp",
+      "creator": "Unknown Ahmarian knappers, Nahal Boqer",
+      "date": "47,000–40,000 BP",
+      "source": "https://commons.wikimedia.org/wiki/File:Flint_Knives%2C_Ahmarian_Culture%2C_Nahal_Boqer%2C_47000-40000_BP.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Furniture Inlay",
+        "家具镶嵌饰片"
+      ],
+      "text": [
+        "Look at the small carved ivory inlay; such pieces decorated elite furniture in the Iron Age Levant.",
+        "看这块雕刻精细的象牙饰片；它们曾装饰铁器时代黎凡特精英阶层的家具。"
+      ],
+      "image": "israel-museum-furniture-inlay.webp",
+      "creator": "Unknown Levantine ivory craftsman",
+      "date": "9th–8th century BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Furniture_Inlay%2C_9th-8th_Century_BC_(28349064617).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

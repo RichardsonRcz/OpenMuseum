@@ -1,0 +1,40 @@
+{
+  "title": [
+    "American Light and Steel",
+    "美国的光与钢"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Old Bars, Dogtown",
+        "道格镇的老铁栅"
+      ],
+      "text": [
+        "Look at the weathered buildings and the stark light; Hartley reduces the town to bold shapes and a somber mood.",
+        "看风化的建筑与强烈的光线；哈特利把小镇简化为大胆的形块与沉郁的气氛。"
+      ],
+      "image": "whitney-hartley-old-bars.webp",
+      "creator": "Marsden Hartley",
+      "date": "1936",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Old_Bars%2C_Dogtown_by_Marsden_Hartley%2C_1936%2C_Whitney_Museum_of_American_Art.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Whitney Museum of American Art",
+        "惠特尼美术馆新馆"
+      ],
+      "text": [
+        "Look at the folded metal panels and the stack of outdoor stairs; Renzo Piano's building opens the museum toward the High Line and the street.",
+        "看折叠的金属板与层层室外楼梯；伦佐·皮亚诺的建筑把博物馆向高线公园与街道打开。"
+      ],
+      "image": "whitney-museum-building.webp",
+      "creator": "Renzo Piano (architect); photograph by Kidfly182",
+      "date": "2015",
+      "source": "https://commons.wikimedia.org/wiki/File:Whitney_Museum_of_American_Art_August_2024.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Kidfly182, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

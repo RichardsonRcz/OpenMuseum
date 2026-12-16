@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Deep Time and River Bronze",
+    "深时与河中之铜"
+  ],
+  "items": [
+    {
+      "title": [
+        "Dunkleosteus terrelli Skull",
+        "泰雷尔邓氏鱼头骨"
+      ],
+      "text": [
+        "Look at the bony plates around the mouth instead of teeth; this armored fish was an apex predator of ancient seas.",
+        "看口部周围的骨板而非牙齿；这种披甲鱼是远古海洋的顶级掠食者。"
+      ],
+      "image": "field-dunkleosteus-skull.webp",
+      "creator": "Dunkleosteus terrelli (fossil)",
+      "date": "Late Devonian, c. 382–358 million years ago",
+      "source": "https://commons.wikimedia.org/wiki/File:Dunkleosteus_terrelli_skull.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Neptuniandude, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Bronze Sword",
+        "青铜剑"
+      ],
+      "text": [
+        "Follow the green patina along the blade; river water preserved this bronze sword for thousands of years.",
+        "沿着剑刃上的绿色铜锈看；河水使这把青铜剑保存了数千年。"
+      ],
+      "image": "field-bronze-sword.webp",
+      "creator": "Unknown European smith",
+      "date": "Bronze Age",
+      "source": "https://commons.wikimedia.org/wiki/File:Bronze_sword_-_FMNH_227549.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "CryolophosaurusEllioti, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

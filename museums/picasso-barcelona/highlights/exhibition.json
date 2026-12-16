@@ -1,0 +1,25 @@
+{
+  "title": [
+    "Inside the Palace of Picasso",
+    "毕加索的宫殿空间"
+  ],
+  "items": [
+    {
+      "title": [
+        "Inside the Museu Picasso",
+        "毕加索博物馆内景"
+      ],
+      "text": [
+        "Look at how the medieval stone palace frames the modern gallery; the museum's rooms weave Picasso's work into Barcelona's old city.",
+        "观察中世纪石砌宫殿如何包裹现代展厅；博物馆的房间把毕加索的作品织入巴塞罗那老城。"
+      ],
+      "image": "picasso-barcelona-museum-interior.webp",
+      "creator": "Photograph by TimKicker",
+      "date": "2024",
+      "source": "https://commons.wikimedia.org/wiki/File:Picasso_Museum_on_2024-07-12.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "TimKicker, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

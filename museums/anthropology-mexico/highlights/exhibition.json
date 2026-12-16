@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Mexica and Maya",
+    "墨西加与玛雅"
+  ],
+  "items": [
+    {
+      "title": [
+        "Aztec Painted Pottery Cup",
+        "阿兹特克彩绘陶杯"
+      ],
+      "text": [
+        "Look at the painted decoration on the cup; the Aztec (Mexica) gallery shows how polychrome pottery served both daily and ritual life.",
+        "看陶杯上的彩绘；阿兹特克（墨西加）展厅展示了彩陶如何服务日常与仪式生活。"
+      ],
+      "image": "anthropology-mexico-aztec-cup.webp",
+      "creator": "Unknown Mexica potter",
+      "date": "Postclassic period",
+      "source": "https://commons.wikimedia.org/wiki/File:Aztec_Painted_Pottery_Cup_(9756000705).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Deities of Toniná",
+        "托尼纳神祇"
+      ],
+      "text": [
+        "Look at the stone figures of Tonina's deities; they once marked the sacred landscape of a powerful Maya city.",
+        "看托尼纳神祇的石雕群像；它们曾标识一座强大玛雅城邦的神圣景观。"
+      ],
+      "image": "anthropology-mexico-deities-tonina.webp",
+      "creator": "Unknown Maya sculptor",
+      "date": "Late Classic, c. 600–900 CE",
+      "source": "https://commons.wikimedia.org/wiki/File:Deities_of_Tonina_(9756931864).jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

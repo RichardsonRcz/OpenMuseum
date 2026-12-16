@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Stone, Canvas, and Time",
+    "石与画中的时间"
+  ],
+  "items": [
+    {
+      "title": [
+        "Winged Victory of Samothrace",
+        "萨莫色雷斯的胜利女神"
+      ],
+      "text": [
+        "Follow the drapery as it seems to snap forward in the sea wind, then notice how the missing arms and head make the movement feel even more open.",
+        "顺着被海风吹向前方的衣褶看，再留意残缺的手臂与头部，反而让这股动势显得更加开放。"
+      ],
+      "image": "louvre-winged-victory.webp",
+      "creator": "Hellenistic sculptor",
+      "date": "c. 190 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:0_La_Victoire_de_Samothrace_-_Louvre_-_D%C3%A9c_2011.JPG",
+      "license": "CC-BY-4.0",
+      "attribution": "Jean-Pol GRANDMONT, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Mona Lisa",
+        "蒙娜丽莎"
+      ],
+      "text": [
+        "Step close to the eyes and hands: the soft, smoky edges make the smile shift as you look. Then step back and see how the landscape frames her.",
+        "靠近看她的眼睛与双手，柔和的晕涂让笑意随视线变化；再退后一步，看风景如何环绕着她。"
+      ],
+      "image": "louvre-mona-lisa.webp",
+      "creator": "Leonardo da Vinci",
+      "date": "c. 1503–1519",
+      "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_in_the_Louvre.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

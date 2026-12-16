@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Ink, Gold, and Lotus",
+    "墨、金与莲"
+  ],
+  "items": [
+    {
+      "title": [
+        "Waterfowls in Lotus Pond",
+        "莲池水禽图"
+      ],
+      "text": [
+        "Look at the lotus leaves and waterfowls; Sōtatsu uses pooled ink and color to suggest a humid pond without outlines.",
+        "看荷叶与水禽；宗达用积聚的墨与色在无轮廓中暗示湿润的池塘。"
+      ],
+      "image": "kyoto-national-waterfowls-lotus.webp",
+      "creator": "Tawaraya Sōtatsu",
+      "date": "early 17th century",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2261?locale=en",
+      "license": "CC-BY-4.0",
+      "attribution": "National Institutes for Cultural Heritage, ColBase (https://colbase.nich.go.jp/), CC BY 4.0"
+    },
+    {
+      "title": [
+        "Tiger and Bamboo",
+        "虎竹图"
+      ],
+      "text": [
+        "Look at the tiger's body moving through bamboo; Kōrin's brushwork makes the animal almost flow through the leaves.",
+        "看老虎穿行竹林的身体；光琳的笔触让猛虎仿佛在竹叶间流动。"
+      ],
+      "image": "kyoto-national-korin-tiger-bamboo.webp",
+      "creator": "Ogata Kōrin",
+      "date": "18th century",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2539?locale=en",
+      "license": "CC-BY-4.0",
+      "attribution": "National Institutes for Cultural Heritage, ColBase (https://colbase.nich.go.jp/), CC BY 4.0"
+    }
+  ],
+  "theme": "jade"
+}

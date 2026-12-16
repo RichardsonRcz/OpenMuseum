@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Marble and Devotion",
+    "大理石与虔敬"
+  ],
+  "items": [
+    {
+      "title": [
+        "Gian Galeazzo Maria Sforza",
+        "吉安·加莱亚佐·马里亚·斯福尔扎"
+      ],
+      "text": [
+        "Look at the finely carved armor and the serene face; the sculpture shows the Milanese duke as both ruler and knight.",
+        "细看精雕的甲胄与平静的面容：这件雕塑把米兰公爵同时塑造成统治者与骑士。"
+      ],
+      "image": "duomo-milano-gian-galeazzo.webp",
+      "creator": "Giovanni Antonio Amadeo",
+      "date": "late 15th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Gian_Galeazzo_Maria_Sforza%2C_Museo_del_duomo_(Giovanni_Antonio_Amadeo).jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Statue of Saint Victor",
+        "圣维克多雕像"
+      ],
+      "text": [
+        "Look at the saint's upright stance and layered drapery; the statue was made for the cathedral's sculptural programme.",
+        "看圣徒挺立的姿态与层层衣褶；雕像为大教堂的雕塑整体而作。"
+      ],
+      "image": "duomo-milano-san-vittore.webp",
+      "creator": "Unknown Lombard sculptor",
+      "date": "Date unknown",
+      "source": "https://commons.wikimedia.org/wiki/File:Statua_di_San_Vittore_museo_del_Duomo_di_Milano.jpeg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

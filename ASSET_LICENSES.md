@@ -182,3 +182,415 @@ The `gansu-*.webp`, `xinjiang-*.webp` and `tibet-*.webp` files are resized conve
 ## Imagined interiors
 
 The jade, Nile and salon backdrops in public/rooms are original AI-generated settings made using OpenAI image generation for OpenMuseum. They do not document actual galleries. The museum CC0 notices do not apply to the backdrops.
+
+## 2026 open-access expansion
+
+The galleries added in the 2026 expansion follow the same rules as the rest of the collection: only CC0-1.0 or CC BY 4.0 images are redistributed, all images are resized and converted to WebP, and every title, viewing prompt and selection is independent editorial work not endorsed by the museums named. Many entries are photographs taken in museum galleries by visitors or Wikimedia contributors rather than museum studio photography; where an exhibition uses a photograph of museum architecture, a gallery display or an exhibition view rather than an isolated collection object, the work's title, creator line and prompt say so. Official museum websites publish most of their photographs under all-rights-reserved terms and were not copied.
+
+### Official open APIs used
+
+- **Smithsonian Open Access API** (`https://api.si.edu/openaccess/api/v1.0/`): the 1903 Wright Flyer and the Spirit of St. Louis at the National Air and Space Museum (NASM) use CC0 images and records returned by the API. Access with the public `DEMO_KEY` is rate-limited; further Smithsonian entries therefore use CC0 / CC BY 4.0 Wikimedia Commons photographs.
+- **ColBase API** (`https://colbase.nich.go.jp/colbaseapi/v2/collection_items/`), National Institutes for Cultural Heritage, Japan: Tokyo National Museum and Kyoto National Museum entries use the official API's image files and metadata. ColBase's terms of use (https://colbase.nich.go.jp/pages/term?locale=en) allow reproduction, public transmission, adaptation and commercial use with attribution, and Japan Search classifies ColBase contents as CC BY; in this project they are recorded as CC BY 4.0 with the attribution "National Institutes for Cultural Heritage, ColBase (https://colbase.nich.go.jp/), CC BY 4.0".
+- The Art Institute of Chicago publishes a CC0 Open Access API, but `api.artic.edu` returned HTTP 403 from this build environment, so the Art Institute entry uses CC BY 4.0 Wikimedia Commons photographs of collection objects by Mark Landon. The V&A collections API was consulted, but its image terms are not stated as CC0 or CC BY 4.0 on the developer pages, so the V&A entry uses CC0 Wikimedia Commons photographs instead. Other public APIs checked during this update either require keys, were unreachable from this environment, or do not expose CC0 / CC BY 4.0 images.
+
+#### National Air and Space Museum (nasm)
+
+- [1903 Wright Flyer](https://n2t.net/ark:/65665/nv9aa91e7c2-85b2-4904-aff0-d990694b6f1d) · `nasm-1903-wright-flyer.webp` · CC0 1.0
+- [Spirit of St. Louis](https://n2t.net/ark:/65665/nv902b19e41-7d71-4e71-999a-957595426799) · `nasm-spirit-of-st-louis.webp` · CC0 1.0
+
+#### Tokyo National Museum (tokyo-national)
+
+- [Cypress Trees](https://colbase.nich.go.jp/collection_items/tnm/A-1069?locale=en) · `tokyo-national-cypress-trees.webp` · CC BY 4.0 · attribution: National Institutes for Cultural Heritage, ColBase (https://colbase.nich.go.jp/), CC BY 4.0
+- [Balloon Flowers with a Dragonfly](https://colbase.nich.go.jp/collection_items/tnm/A-10569-2782?locale=en) · `tokyo-national-hokusai-balloon-flowers.webp` · CC BY 4.0 · attribution: National Institutes for Cultural Heritage, ColBase (https://colbase.nich.go.jp/), CC BY 4.0
+
+#### Kyoto National Museum (kyoto-national)
+
+- [Waterfowls in Lotus Pond](https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2261?locale=en) · `kyoto-national-waterfowls-lotus.webp` · CC BY 4.0 · attribution: National Institutes for Cultural Heritage, ColBase (https://colbase.nich.go.jp/), CC BY 4.0
+- [Tiger and Bamboo](https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2539?locale=en) · `kyoto-national-korin-tiger-bamboo.webp` · CC BY 4.0 · attribution: National Institutes for Cultural Heritage, ColBase (https://colbase.nich.go.jp/), CC BY 4.0
+
+### Wikimedia Commons photographs
+
+All files below were obtained from Wikimedia Commons, where their file pages declare CC0 1.0 or CC BY 4.0. CC0 files need no attribution; CC BY 4.0 files carry the attribution shown in the exhibition and in the list below. File links point to the exact Commons record used, and each image was resized and converted to WebP.
+
+#### Musée du Louvre · 卢浮宫 (louvre)
+
+- [Winged Victory of Samothrace](https://commons.wikimedia.org/wiki/File:0_La_Victoire_de_Samothrace_-_Louvre_-_D%C3%A9c_2011.JPG) · `louvre-winged-victory.webp` · CC BY 4.0 · attribution: Jean-Pol GRANDMONT, CC BY 4.0
+- [Mona Lisa](https://commons.wikimedia.org/wiki/File:Mona_Lisa_in_the_Louvre.jpg) · `louvre-mona-lisa.webp` · CC0 1.0
+
+#### Musée d'Orsay · 奥赛博物馆 (orsay)
+
+- [Bal du moulin de la Galette](https://commons.wikimedia.org/wiki/File:Bal_du_moulin_de_la_Galette_(Pierre-Auguste_Renoir)-WUS-07490.jpg) · `orsay-moulin-galette.webp` · CC0 1.0
+- [The Painter's Studio](https://commons.wikimedia.org/wiki/File:The_Painter's_Studio_(Gustave_Courbet)_(Mus%C3%A9e_d'Orsay)-WUS-07447.jpg) · `orsay-painters-studio.webp` · CC0 1.0
+
+#### Centre Pompidou · 蓬皮杜中心 (pompidou)
+
+- [La Blouse roumaine](https://commons.wikimedia.org/wiki/File:La_Blouse_roumaine.jpg) · `pompidou-blouse-roumaine.webp` · CC0 1.0
+- [Woman with Mirror](https://commons.wikimedia.org/wiki/File:Centre_Pompidou_Femme_au_miroir_Ernst_Ludwig_Kirchner.jpg) · `pompidou-woman-mirror.webp` · CC0 1.0
+
+#### Palace of Versailles · 凡尔赛宫 (versailles)
+
+- [The Moroccan Ambassadors at Versailles](https://commons.wikimedia.org/wiki/File:Les_ambassadeurs_marocains_Mohammed_Temim_Titouani_et_Ali_Maaninou_-_Peinture_d'Antoine_Coypel_au_Ch%C3%A2teau_de_Versailles.jpg) · `versailles-moroccan-ambassadors.webp` · CC BY 4.0 · attribution: Ismael zniber, CC BY 4.0
+- [Louis XIV Chandelier](https://commons.wikimedia.org/wiki/File:0_Versailles_mus%C3%A9e_de_l'Histoire_de_France_-_Lustre_Louis_XIV_-_Salle_des_gardes.JPG) · `versailles-louis-xiv-chandelier.webp` · CC BY 4.0 · attribution: Jean-Pol GRANDMONT, CC BY 4.0
+
+#### The British Museum · 大英博物馆 (british-museum)
+
+- [The Rosetta Stone](https://commons.wikimedia.org/wiki/File:Rosetta_Stone%2C_British_Museum.jpg) · `british-museum-rosetta-stone.webp` · CC BY 4.0 · attribution: APK, CC BY 4.0
+- [The Cyrus Cylinder](https://commons.wikimedia.org/wiki/File:Kyros-Zylinder_Cyrus_Cylinder_im_British_Museum_in_London_Mohammad_Nemat_Zadeh.jpg) · `british-museum-cyrus-cylinder.webp` · CC0 1.0
+- [The Lycurgus Cup](https://commons.wikimedia.org/wiki/File:British_Museum_The_Lycurgus_Cup_07_15022019_4359.jpg) · `british-museum-lycurgus-cup.webp` · CC0 1.0
+
+#### The National Gallery · 英国国家美术馆 (national-gallery-london)
+
+- [A Shipwreck in Stormy Seas](https://commons.wikimedia.org/wiki/File:Claude-Joseph_Vernet_-_A_Shipwreck_in_Stormy_Seas_(Temp%C3%AAte)_-_c_1773_-_National_Gallery_UKFXD.jpg) · `national-gallery-london-shipwreck.webp` · CC0 1.0
+- [A Bouquet of Flowers in a Clay Vase](https://commons.wikimedia.org/wiki/File:Jan_Brueghel_d._%C3%84._-_Bouquet_of_Flowers_in_a_Clay_Vase.jpg) · `national-gallery-london-flower-bouquet.webp` · CC BY 4.0 · attribution: Derbrauni, CC BY 4.0
+
+#### Tate Modern · 泰特现代美术馆 (tate-modern)
+
+- [Fountain](https://commons.wikimedia.org/wiki/File:Marcel_Duchamp_-_Fontaine%2C_exemplaire_2_%C3%A0_la_Tate_Modern_(2).jpg) · `tate-modern-fountain.webp` · CC0 1.0
+- [Composition C (No. III)](https://commons.wikimedia.org/wiki/File:Piet_Mondrian_-_Composition_C_(No.III)_with_Red%2C_Yellow_and_Blue%2C_1935.jpg) · `tate-modern-mondrian-composition-c.webp` · CC0 1.0
+
+#### Tate Britain · 泰特不列颠美术馆 (tate-britain)
+
+- [Albert Einstein](https://commons.wikimedia.org/wiki/File:Albert_Einstein_by_Jacob_Epstein%2C_Tate_Britain_02.jpg) · `tate-britain-einstein.webp` · CC0 1.0
+- [Kneeling Figure](https://commons.wikimedia.org/wiki/File:Kneeling_Figure_by_Frank_Dobson%2C_Tate_Britain_01.jpg) · `tate-britain-kneeling-figure.webp` · CC0 1.0
+
+#### Victoria and Albert Museum · 维多利亚与阿尔伯特博物馆 (vam)
+
+- [Minbar for Sultan Qa'itbay](https://commons.wikimedia.org/wiki/File:Minbar_for_Sultan_Qa'itbay%2C_V%26A_South_Kensington_03.jpg) · `vam-minbar-qaitbay.webp` · CC0 1.0
+- [Battle Scene](https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_099_-_Battle_Scene_by_Jan_Martszen_de_Jonge.jpg) · `vam-battle-scene.webp` · CC0 1.0
+
+#### Vatican Museums · 梵蒂冈博物馆 (vatican-museums)
+
+- [Ancient Roman Theatre Mask](https://commons.wikimedia.org/wiki/File:Ancient_Roman_theatre_mask%2C_Pio_Clementino_Museum%2C_Vatican_Museums.jpg) · `vatican-museums-theatre-mask.webp` · CC BY 4.0 · attribution: Quentin Lowagie / Klow, CC BY 4.0
+- [Sarcophagus of Sennedjem](https://commons.wikimedia.org/wiki/File:Sarcophagus_of_Sennedjem_-_painted_interior_panel_-_Vatican_Museums.jpg) · `vatican-museums-sennedjem-panel.webp` · CC0 1.0
+
+#### Uffizi Galleries · 乌菲兹美术馆 (uffizi)
+
+- [Judith Beheading Holofernes](https://commons.wikimedia.org/wiki/File:Judith_decapitando_a_Holofernes%2C_Artemisia_Gentileschi.jpg) · `uffizi-judith-hoofernes.webp` · CC0 1.0
+- [Beata Umiltà Altarpiece](https://commons.wikimedia.org/wiki/File:Lorenzetti%2C_Pietro_-_Beata_Umilt%C3%A0_Altarpiece.jpeg) · `uffizi-beata-umilta-altarpiece.webp` · CC0 1.0
+
+#### Museo del Duomo di Milano · 米兰大教堂博物馆 (duomo-milano)
+
+- [Gian Galeazzo Maria Sforza](https://commons.wikimedia.org/wiki/File:Gian_Galeazzo_Maria_Sforza%2C_Museo_del_duomo_(Giovanni_Antonio_Amadeo).jpg) · `duomo-milano-gian-galeazzo.webp` · CC0 1.0
+- [Statue of Saint Victor](https://commons.wikimedia.org/wiki/File:Statua_di_San_Vittore_museo_del_Duomo_di_Milano.jpeg) · `duomo-milano-san-vittore.webp` · CC0 1.0
+
+#### Museo del Prado · 普拉多博物馆 (prado)
+
+- [The Fountain of Grace](https://commons.wikimedia.org/wiki/File:La_Fuente_de_la_Gracia.jpg) · `prado-fountain-of-grace.webp` · CC0 1.0
+- [Philip II of Spain](https://commons.wikimedia.org/wiki/File:Felipe_II_-_Leone_Leoni_y_Pompeo_Leoni_-_Museo_del_Prado_(3).jpg) · `prado-philip-ii-bronze.webp` · CC0 1.0
+
+#### Museu Picasso · 毕加索博物馆 (picasso-barcelona)
+
+- [Inside the Museu Picasso](https://commons.wikimedia.org/wiki/File:Picasso_Museum_on_2024-07-12.jpg) · `picasso-barcelona-museum-interior.webp` · CC BY 4.0 · attribution: TimKicker, CC BY 4.0
+
+#### Van Gogh Museum · 凡·高博物馆 (van-gogh-museum)
+
+- [Self-Portrait as a Painter](https://commons.wikimedia.org/wiki/File:Self_portrait_as_a_painter_-_Vincent_van_Gogh.jpg) · `van-gogh-self-portrait-painter.webp` · CC BY 4.0 · attribution: GoldenArtists, CC BY 4.0
+- [Vase with Chinese Asters and Gladioli](https://commons.wikimedia.org/wiki/File:Vase_with_Chinese_asters_and_gladioli_-_Vincent_van_Gogh.jpg) · `van-gogh-asters-gladioli.webp` · CC BY 4.0 · attribution: GoldenArtists, CC BY 4.0
+
+#### Mauritshuis · 莫里茨皇家美术馆 (mauritshuis)
+
+- [Girl with a Pearl Earring](https://commons.wikimedia.org/wiki/File:Meisje_met_de_Parel_(Johannes_Vermeer%2C_1665).jpg) · `mauritshuis-girl-pearl-earring.webp` · CC BY 4.0 · attribution: Brian92828, CC BY 4.0
+
+#### Kunsthistorisches Museum · 奥地利艺术史博物馆 (khm)
+
+- [Griffin Aquamanile](https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_09_04_2013_Aquamanile_griffon_B.jpg) · `khm-griffin-aquamanile.webp` · CC0 1.0
+- [The Ascension](https://commons.wikimedia.org/wiki/File:Kunsthistorisches_Museum_09_04_2013_Ascension_Ivoire.jpg) · `khm-ascension-ivory.webp` · CC0 1.0
+
+#### Albertina · 阿尔贝蒂娜博物馆 (albertina)
+
+- [Dead Christ](https://commons.wikimedia.org/wiki/File:Albertina_3211_Zuschreibung_Baldung_Leichnam_Christi.jpg) · `albertina-dead-christ.webp` · CC0 1.0
+
+#### State Hermitage Museum · 冬宫 / 艾尔米塔什博物馆 (hermitage)
+
+- [Malachite Vase](https://commons.wikimedia.org/wiki/File:030526-SaintPetersburg-IMG_0342-2.jpg) · `hermitage-malachite-vase.webp` · CC BY 4.0 · attribution: Safa.daneshvar, CC BY 4.0
+- [The Malachite Room](https://commons.wikimedia.org/wiki/File:030526-SaintPetersburg-IMG_0411-2.jpg) · `hermitage-malachite-room.webp` · CC BY 4.0 · attribution: Safa.daneshvar, CC BY 4.0
+
+#### State Russian Museum · 俄罗斯博物馆 (russian-museum)
+
+- [Imperial Museum of Fine Arts, Exterior](https://commons.wikimedia.org/wiki/File:Imperial_Museum_of_Fine_Arts%2C_St._Petersburg%2C_Russia._Wood_e_Wellcome_V0012816.jpg) · `russian-museum-engraving-exterior.webp` · CC BY 4.0 · attribution: Wellcome Collection, CC BY 4.0
+- [Imperial Museum of Fine Arts, Interior](https://commons.wikimedia.org/wiki/File:Imperial_Museum_of_Fine_Arts%2C_St._Petersburg%2C_Russia%3B_interi_Wellcome_V0012817.jpg) · `russian-museum-engraving-interior.webp` · CC BY 4.0 · attribution: Wellcome Collection, CC BY 4.0
+
+#### Tretyakov Gallery · 特列季亚科夫美术馆 (tretyakov)
+
+- [Repin in the New Tretyakov Gallery](https://commons.wikimedia.org/wiki/File:20190516_Repin_in_new_Tretyakov_gallery_03.jpg) · `tretyakov-repin-exhibition.webp` · CC BY 4.0 · attribution: Sergey A., CC BY 4.0
+
+#### Pushkin State Museum of Fine Arts · 普希金造型艺术博物馆 (pushkin)
+
+- [Eve](https://commons.wikimedia.org/wiki/File:'Eve'_by_Auguste_Rodin%2C_1881%2C_marble%2C_Pushkin_Museum.JPG) · `pushkin-rodin-eve.webp` · CC0 1.0
+- [Dance with Veil](https://commons.wikimedia.org/wiki/File:'Dance_with_Veil'_by_%C3%89mile-Antoine_Bourdelle%2C_Pushkin_Museum.JPG) · `pushkin-bourdelle-dance-veil.webp` · CC0 1.0
+
+#### Staatliche Museen zu Berlin · 柏林国立博物馆群 (smb)
+
+- [Head of Puzur-Ishtar (detail)](https://commons.wikimedia.org/wiki/File:Beard_curls_of_the_head_of_Puzur-Ishtar%2C_prince_or_governor_of_Mari%2C_late_3rd_millennium_BC%2C_diorite%2C_VA_8748%2C_from_Babylon%2C_Pergamon_Museum%2C_Berlin.jpg) · `smb-puzur-ishtar-beard.webp` · CC0 1.0
+- [Relief of Ashurnasirpal II](https://commons.wikimedia.org/wiki/File:Detail_of_a_relief_with_Ashurnasirpal_II%2C_favorite_of_the_gods%2C_9th_century_BC%2C_alabaster%2C_from_Kalhu_aka_Nimrud_(Iraq)%2C_purchase_1855%2C_VA_950%2C_Pergamon_Museum_(01).jpg) · `smb-ashurnasirpal-relief.webp` · CC0 1.0
+
+#### Alte Pinakothek · 旧美术馆 / 新美术馆 (pinakothek)
+
+- [Madonna in a Garland of Flowers](https://commons.wikimedia.org/wiki/File:Madonna_in_a_Garland_of_Flowers_-_Peter_Paul_Rubens.jpg) · `pinakothek-rubens-madonna-garland.webp` · CC BY 4.0 · attribution: GoldenArtists, CC BY 4.0
+- [Madonna and Child with the Infant St John](https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_Child_St_John_-_Anthony_van_Dyck.jpg) · `pinakothek-vandyck-madonna-child.webp` · CC BY 4.0 · attribution: GoldenArtists, CC BY 4.0
+
+#### Swiss National Museum · 瑞士国立博物馆 (swiss-national-museum)
+
+- [Swiss National Museum by the Limmat](https://commons.wikimedia.org/wiki/File:Landesmuseum_Z%C3%BCrich_from_Neum%C3%BChlequai_Z%C3%BCrich_2022-09-24_01.jpg) · `swiss-national-museum-building.webp` · CC0 1.0
+- [Globe of St. Gall (detail)](https://commons.wikimedia.org/wiki/File:St._Galler_Globus_-_Landesmuseum_Zurich_8.jpg) · `swiss-national-museum-st-gallen-globe.webp` · CC0 1.0
+
+#### Royal Museums of Fine Arts of Belgium · 比利时皇家美术馆 (belgium-fine-arts)
+
+- [The Open-Air Picnic](https://commons.wikimedia.org/wiki/File:Hieronymus_van_der_Meij_(attr.)%2C_The_Open-Air_Picnic.jpg) · `belgium-open-air-picnic.webp` · CC0 1.0
+- [Cavalry Combat Between Christians and Turks](https://commons.wikimedia.org/wiki/File:Dirk_Stoop%2C_Cavalry_Combat_Between_Christians_and_Turks.jpg) · `belgium-cavalry-combat.webp` · CC0 1.0
+
+#### American Museum of Natural History · 美国自然历史博物馆 (amnh)
+
+- [Moche Bottle in Snail Form](https://commons.wikimedia.org/wiki/File:Bottle_in_snail_form_-_Moche_pottery_in_the_American_Museum_of_Natural_History_-.JPG) · `amnh-moche-snail-bottle.webp` · CC0 1.0
+- [Feathered Cape from Hawaiʻi](https://commons.wikimedia.org/wiki/File:Feathered_cape_from_Hawaii%2C_19th_century%2C_American_Museum_of_Natural_History.jpg) · `amnh-hawaiian-feathered-cape.webp` · CC0 1.0
+
+#### The Museum of Modern Art · 现代艺术博物馆 MoMA (moma)
+
+- [Caryatid](https://commons.wikimedia.org/wiki/File:Caryatid_by_Amedeo_Modigliani%2C_c._1914%2C_limestone%2C_Museum_of_Modern_Art.JPG) · `moma-modigliani-caryatid.webp` · CC0 1.0
+
+#### Solomon R. Guggenheim Museum · 古根海姆博物馆 (guggenheim)
+
+- [Solomon R. Guggenheim Museum](https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_(A).jpg) · `guggenheim-building.webp` · CC BY 4.0 · attribution: Bmzuckerman, CC BY 4.0
+
+#### Whitney Museum of American Art · 惠特尼美术馆 (whitney)
+
+- [The Old Bars, Dogtown](https://commons.wikimedia.org/wiki/File:The_Old_Bars%2C_Dogtown_by_Marsden_Hartley%2C_1936%2C_Whitney_Museum_of_American_Art.jpg) · `whitney-hartley-old-bars.webp` · CC0 1.0
+- [Whitney Museum of American Art](https://commons.wikimedia.org/wiki/File:Whitney_Museum_of_American_Art_August_2024.jpg) · `whitney-museum-building.webp` · CC BY 4.0 · attribution: Kidfly182, CC BY 4.0
+
+#### The Frick Collection · 弗里克收藏馆 (frick)
+
+- [Cologne, the Arrival of a Packet Boat in the Evening](https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Cologne%2C_the_Arrival_of_a_Packet_Boat_in_the_Evening_-_c_1826_-_The_Frick_Collection.jpg) · `frick-turner-cologne.webp` · CC0 1.0
+- [Drinkers before the Fireplace](https://commons.wikimedia.org/wiki/File:Hendrik_van_der_Burgh_-_Drinkers_before_the_Fireplace_-_c_1660_-_The_Frick_Collection.jpg) · `frick-drinkers-fireplace.webp` · CC0 1.0
+
+#### National Museum of Natural History · 国家自然历史博物馆 (nmnh)
+
+- [The Hope Diamond](https://commons.wikimedia.org/wiki/File:Hope_Diamond%2C_45.52_Carats%2C_South_Africa_(10436497285).jpg) · `nmnh-hope-diamond.webp` · CC0 1.0
+- [Tyrannosaurus rex](https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_at_the_Smithsonian_NMNH.jpg) · `nmnh-tyrannosaurus-rex.webp` · CC0 1.0
+
+#### National Museum of American History · 国家美国历史博物馆 (nmah)
+
+- [Julia Child's Cordon Bleu Diploma](https://commons.wikimedia.org/wiki/File:Cordon_Blue_diploma_for_Julia_Child_-_National_Museum_of_American_History_-_DSC06120.JPG) · `nmah-julia-child-diploma.webp` · CC0 1.0
+- [National Museum of American History](https://commons.wikimedia.org/wiki/File:National_Museum_of_American_History-_Kenneth_E._Behring_Center.jpg) · `nmah-museum-building.webp` · CC0 1.0
+
+#### National Museum of African Art · 国家非洲艺术博物馆 (nmafa)
+
+- [Moroccan Kaftan](https://commons.wikimedia.org/wiki/File:Moroccan_Kaftan%2C_National_Museum_of_African_Art_(1).jpg) · `nmafa-moroccan-kaftan.webp` · CC0 1.0
+- [National Museum of African Art](https://commons.wikimedia.org/wiki/File:National_Museum_of_African_Art_-_Washington%2C_D.C.jpg) · `nmafa-museum-building.webp` · CC BY 4.0 · attribution: APK, CC BY 4.0
+
+#### National Museum of the American Indian · 国家印第安人博物馆 (nmai)
+
+- [Xipe Totec](https://commons.wikimedia.org/wiki/File:Xipe_Totec_Tepean_Front.jpg) · `nmai-xipe-totec.webp` · CC BY 4.0 · attribution: George Gustav Heye Center, CC BY 4.0
+- [National Museum of the American Indian](https://commons.wikimedia.org/wiki/File:Exotic_Styles_(Organic)_-_Washington%2C_DC_-_National_Museum_of_the_American_Indian_(2).jpg) · `nmai-museum-building.webp` · CC BY 4.0 · attribution: Bmzuckerman, CC BY 4.0
+
+#### United States Holocaust Memorial Museum · 美国大屠杀纪念馆 (ushmm)
+
+- [Diary Drawing: Berga, 1945](https://commons.wikimedia.org/wiki/File:Diary_drawings_by_Holocaust_survivor_Anthony_Acevedo_depicting_American_POWs'_slave_labor_at_Berga_(1945).png) · `ushmm-acevedo-diary-drawing.webp` · CC0 1.0
+- [Allach Porcelain Figurine](https://commons.wikimedia.org/wiki/File:Allach_SS_factory_porcelain_figurine_1.jpg) · `ushmm-allach-porcelain-figurine.webp` · CC BY 4.0 · attribution: Michael McConville, CC BY 4.0
+
+#### Field Museum of Natural History · 菲尔德自然历史博物馆 (field-museum)
+
+- [Dunkleosteus terrelli Skull](https://commons.wikimedia.org/wiki/File:Dunkleosteus_terrelli_skull.jpg) · `field-dunkleosteus-skull.webp` · CC BY 4.0 · attribution: Neptuniandude, CC BY 4.0
+- [Bronze Sword](https://commons.wikimedia.org/wiki/File:Bronze_sword_-_FMNH_227549.jpg) · `field-bronze-sword.webp` · CC BY 4.0 · attribution: CryolophosaurusEllioti, CC BY 4.0
+
+#### Art Institute of Chicago · 芝加哥艺术博物馆 (artic)
+
+- [Macedonian Bronze Helmet](https://commons.wikimedia.org/wiki/File:Macedonian_bronze_helmet_(Chicago%2C_Art_Inst_1978.297)_01.jpg) · `artic-macedonian-helmet.webp` · CC BY 4.0 · attribution: Mark Landon ( User:Choliamb ), CC BY 4.0
+- [Head of Hadrian](https://commons.wikimedia.org/wiki/File:Head_of_Hadrian_(Chicago%2C_Art_Inst_1979.350)_01.jpg) · `artic-head-of-hadrian.webp` · CC BY 4.0 · attribution: Mark Landon ( User:Choliamb ), CC BY 4.0
+
+#### Los Angeles County Museum of Art · 洛杉矶郡艺术博物馆 LACMA (lacma)
+
+- [Agni, God of Fire](https://commons.wikimedia.org/wiki/File:9th_century_Agni_god_sculpture_LACMA_collection.jpg) · `lacma-agni-god.webp` · CC0 1.0
+- [Owl-Chimera](https://commons.wikimedia.org/wiki/File:'Owl-Chimera'_by_Jean_D%C3%A9sir%C3%A9_Ringel_d'Illzach%2C_enameled_stoneware%2C_1905.JPG) · `lacma-owl-chimera.webp` · CC0 1.0
+
+#### Museum of Fine Arts, Boston · 波士顿美术博物馆 (mfa-boston)
+
+- [The Entombment](https://commons.wikimedia.org/wiki/File:%22La_Mise_au_tombeau%22%2C_Mathieu_Le_Nain%2C_vers_1646-1648._Boston%2C_Museum_of_Fine_Arts._(36125674841).jpg) · `mfa-boston-mise-au-tombeau.webp` · CC0 1.0
+- [Haggadah](https://commons.wikimedia.org/wiki/File:Haggadah_by_Arthur_Skyk%2C_ink_on_vellum%2C_1940%2C_Museum_of_Fine_Arts%2C_Boston.jpg) · `mfa-boston-haggadah.webp` · CC0 1.0
+
+#### Philadelphia Museum of Art · 费城艺术博物馆 (philadelphia-museum)
+
+- [Philadelphia Museum of Art](https://commons.wikimedia.org/wiki/File:Philadelphia_Museum_of_Art_2016.jpg) · `philadelphia-museum-building.webp` · CC0 1.0
+- [Rocky Statue](https://commons.wikimedia.org/wiki/File:9.26.06RockyStatueByLuigiNovi2.jpg) · `philadelphia-rocky-statue.webp` · CC BY 4.0 · attribution: Luigi Novi, CC BY 4.0
+
+#### Asian Art Museum · 旧金山亚洲艺术博物馆 (asian-art-sf)
+
+- [Li Bai Viewing the Waterfall](https://commons.wikimedia.org/wiki/File:Li_Bai_viewing_the_waterfall_at_Mr._Lu%2C_by_Soami_(d._1525)%2C_Japan%2C_Muromachi_period%2C_approx._1500-1525%2C_hanging_scroll%2C_ink_on_paper_-_Asian_Art_Museum_of_San_Francisco_-_DSC01478.JPG) · `asian-art-sf-li-bai-waterfall.webp` · CC0 1.0
+- [Yixing Teapot in the Shape of a Bamboo Boat](https://commons.wikimedia.org/wiki/File:Teapot_in_the_shape_of_a_bamboo_boat%2C_by_Lu_Wenxia_and_Lu_Jianxing%2C_Yixing_ware%2C_China%2C_earthenware_-_Asian_Art_Museum_-_San_Francisco%2C_CA_-_DSC07325.jpg) · `asian-art-sf-yixing-teapot.webp` · CC0 1.0
+
+#### San Francisco Museum of Modern Art · 旧金山现代艺术博物馆 SFMOMA (sfmoma)
+
+- [Soho Morning](https://commons.wikimedia.org/wiki/File:Soho_Morning%2C_1987.jpg) · `sfmoma-soho-morning.webp` · CC0 1.0
+- [Ceiling Cat](https://commons.wikimedia.org/wiki/File:Eva_and_Franco_Mattes%2C_Ceiling_Cat.jpg) · `sfmoma-ceiling-cat.webp` · CC0 1.0
+
+#### Denver Art Museum · 丹佛美术馆 (denver-art)
+
+- [Denver Art Museum, Hamilton Building](https://commons.wikimedia.org/wiki/File:DenverArtMuseum.jpg) · `denver-art-museum-building.webp` · CC0 1.0
+
+#### Kimbell Art Museum · 金贝尔美术馆 (kimbell)
+
+- [Gigaku Mask of the Karura Type](https://commons.wikimedia.org/wiki/File:Gigaku_Mask_of_the_Karura_Type%2C_Nara_period%2C_Kimbell_Art_Museum.JPG) · `kimbell-gigaku-mask.webp` · CC0 1.0
+- [Peasant Interior with an Old Flute Player](https://commons.wikimedia.org/wiki/File:%22Int%C3%A9rieur_paysan_au_vieux_joueur_de_fageolet%22%2C_vers_1642._Kimball_Art_Museum%2C_Fort_Worth._(36035478362).jpg) · `kimbell-peasant-interior.webp` · CC0 1.0
+
+#### Museum of Fine Arts, Houston · 休斯顿美术馆 (mfah)
+
+- [Matidia as Thalia](https://commons.wikimedia.org/wiki/File:Matidia_as_Thalia_Trajan_Exhibit_MFAH_2025_DSCF1827.jpg) · `mfah-matidia-thalia.webp` · CC BY 4.0 · attribution: Euthman, CC BY 4.0
+- [Nancy and Rich Kinder Building](https://commons.wikimedia.org/wiki/File:MFAH_Kinder_A.jpg) · `mfah-kinder-building.webp` · CC0 1.0
+
+#### Royal Ontario Museum · 加拿大皇家安大略博物馆 ROM (rom)
+
+- [Pachycephalosaurus wyomingensis 'Sandy'](https://commons.wikimedia.org/wiki/File:Pachycephalosaurus_wyomingensis_ROM.jpg) · `rom-pachycephalosaurus.webp` · CC BY 4.0 · attribution: IJReid, CC BY 4.0
+- [Protoceratops andrewsi](https://commons.wikimedia.org/wiki/File:Protoceratops_andrewsi_ROM.jpg) · `rom-protoceratops.webp` · CC BY 4.0 · attribution: IJReid, CC BY 4.0
+
+#### Canadian Museum of History · 加拿大文明博物馆 (history-museum-canada)
+
+- [Aboriginal Copper](https://commons.wikimedia.org/wiki/File:Aboriginal_copper.jpg) · `history-canada-aboriginal-copper.webp` · CC0 1.0
+- [Canadian Museum of History](https://commons.wikimedia.org/wiki/File:Canadian_Museum_of_History_in_2026.jpg) · `history-canada-museum-building.webp` · CC BY 4.0 · attribution: Hayden Soloviev, CC BY 4.0
+
+#### Palace Museum · 故宫博物院 (palace-museum)
+
+- [Shang Bronze Ding](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Ding%2C_Palace_Museum%2C_Beijing.jpg) · `palace-museum-shang-ding.webp` · CC0 1.0
+- [Western Zhou Bronze Gui](https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Gui%2C_Palace_Museum%2C_Beijing.jpg) · `palace-museum-western-zhou-gui.webp` · CC0 1.0
+
+#### National Museum of China · 中国国家博物馆 (nmc)
+
+- [Houmuwu Ding](https://commons.wikimedia.org/wiki/File:Colecci%C3%B3n_del_Museo_Nacional_de_China_-_2026_-_120.jpg) · `nmc-houmuwu-ding.webp` · CC BY 4.0 · attribution: ProtoplasmaKid, CC BY 4.0
+- [Ancient Chinese Pottery](https://commons.wikimedia.org/wiki/File:Ancient_Chinese_pottery%2C_ca._3000_-_2000_BCE%3B_China_National_Museum%2C_Beijing.jpg) · `nmc-ancient-pottery.webp` · CC BY 4.0 · attribution: Richard Mortel, CC BY 4.0
+
+#### Shaanxi History Museum · 陕西历史博物馆 (shaanxi-history-official)
+
+- [Commander's Seal: Du Hu Bing Fu](https://commons.wikimedia.org/wiki/File:Commander's_seal_-_Du_Hu_Bing_Fu%2C_Warring_States_period%2C_Shaanxi_History_Museum%2C_picture1.jpg) · `shaanxi-history-official-duhu-bingfu.webp` · CC0 1.0
+- [Qin Bronze Shang Measure](https://commons.wikimedia.org/wiki/File:Qin_State_Qin_Dynasty_Bronze_Shang_Measurement_(9930934933).jpg) · `shaanxi-history-official-qin-measure.webp` · CC0 1.0
+
+#### Hong Kong Palace Museum · 香港故宫文化博物馆 (hk-palace-museum)
+
+- [Relief of the Gardens of Nineveh](https://commons.wikimedia.org/wiki/File:Gypsum_Relief_of_Gardens_of_Nineveh%2C_North_Palace%2C_Nineveh%2C_Iraq%2C_645-635_BC.jpg) · `hk-palace-museum-nineveh-gardens.webp` · CC0 1.0
+- [Glazed Tile from Nimrud](https://commons.wikimedia.org/wiki/File:Glazed_Tile%2C_Northwest_Palace%2C_Nimrud%2C_850-845_BC.jpg) · `hk-palace-museum-nimrud-tile.webp` · CC0 1.0
+
+#### M+ · M+ 博物馆 (m-plus)
+
+- [M+ Cinema Entrance](https://commons.wikimedia.org/wiki/File:HK_Kln_West_Museum_Drive_West_Kowloon_Cultural_District_M%2B_Plus_Art_Museum_Cinema_March_2025_R12S.jpg) · `m-plus-museum-building.webp` · CC0 1.0
+- [M+ Cinema Stairs](https://commons.wikimedia.org/wiki/File:HK_Kln_West_Museum_Drive_West_Kowloon_Cultural_District_M%2B_Plus_Art_Museum_Cinema_stairs_March_2025_R12S.jpg) · `m-plus-cinema-stairs.webp` · CC0 1.0
+
+#### Osaka City Museum of Fine Arts · 大阪市立美术馆 (osaka-city-art)
+
+- [Central Hall of the Osaka City Museum of Fine Arts](https://commons.wikimedia.org/wiki/File:Osaka_Municipal_Museum_of_Art_-_central_hall_-_DSC05819.JPG) · `osaka-city-art-central-hall.webp` · CC0 1.0
+
+#### National Museum of Korea · 韩国国立中央博物馆 (korea-national)
+
+- [Gold Crown of Silla](https://commons.wikimedia.org/wiki/File:Gold_Crown_of_Silla_Kingdom_01d.jpg) · `korea-national-silla-gold-crown.webp` · CC0 1.0
+- [Gold Girdle of Silla](https://commons.wikimedia.org/wiki/File:Gold_Girdle_of_Silla_Kingdom_01a.jpg) · `korea-national-silla-gold-girdle.webp` · CC0 1.0
+
+#### National Museum of Singapore · 新加坡国家博物馆 (singapore-national)
+
+- [Piano of Zubir Said](https://commons.wikimedia.org/wiki/File:Piano_of_Zubir_Said%2C_Singapore_History_Gallery%2C_2026.jpg) · `singapore-national-zubir-said-piano.webp` · CC BY 4.0 · attribution: Actuall7, CC BY 4.0
+- [Revere Bell](https://commons.wikimedia.org/wiki/File:Revere_Bell%2C_Singapore_History_Gallery%2C_2026.jpg) · `singapore-national-revere-bell.webp` · CC BY 4.0 · attribution: Actuall7, CC BY 4.0
+
+#### Asian Civilisations Museum · 亚洲文明博物馆 (asian-civilisations)
+
+- [Java Brooch](https://commons.wikimedia.org/wiki/File:ACM-Java-Brooch-03835.jpg) · `asian-civilisations-java-brooch.webp` · CC0 1.0
+- [Jar Decorated with Fish](https://commons.wikimedia.org/wiki/File:ACM-Jar_decorated_with_fish-03510.jpg) · `asian-civilisations-fish-jar.webp` · CC0 1.0
+
+#### National Museum, New Delhi · 印度国家博物馆 (india-national)
+
+- [Door Keeper (Dvarapala)](https://commons.wikimedia.org/wiki/File:Door_keeper._Gupta%2C_5th_cent._Nachna_Kuthara%2C_Madhya_Pradesh.NM_New_Delhi.jpg) · `india-national-gupta-doorkeeper.webp` · CC0 1.0
+- [Boat with Direction-Finding Birds](https://commons.wikimedia.org/wiki/File:Disha_Kaka_Boat_with_Direction_Finding_Birds%2C_model_of_Mohenjo-Daro_seal%2C_3000_BCE.jpg) · `india-national-indus-boat.webp` · CC0 1.0
+
+#### Bangkok National Museum · 泰国国家博物馆 (bangkok-national)
+
+- [Statue of the Hindu God Vishnu](https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(36).jpg) · `bangkok-national-vishnu-statue.webp` · CC0 1.0
+- [Standing Buddha in the Gesture of Preaching](https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(056).jpg) · `bangkok-national-standing-buddha.webp` · CC0 1.0
+
+#### Egyptian Museum · 埃及博物馆 (egyptian-museum)
+
+- [King Djedefre](https://commons.wikimedia.org/wiki/File:Djedefre_Egyptian_Museum_Cairo_(54976904487).jpg) · `egyptian-museum-djedefre.webp` · CC BY 4.0 · attribution: Hyspaosines, CC BY 4.0
+- [Nubian Crowns from Ballana](https://commons.wikimedia.org/wiki/File:Nubian_crowns_from_Ballana_-_Egyptian_Museum_Cairo_01.jpg) · `egyptian-museum-ballana-crowns.webp` · CC BY 4.0 · attribution: Marsupium, CC BY 4.0
+
+#### Grand Egyptian Museum · 大埃及博物馆 GEM (grand-egyptian)
+
+- [Khufu's Solar Barque](https://commons.wikimedia.org/wiki/File:GEM_Khufus_Boat_front_2025.jpg) · `grand-egyptian-khufu-boat.webp` · CC0 1.0
+- [Broken Obelisk](https://commons.wikimedia.org/wiki/File:Broken_Obelisk%2C_Grand_Egyptian_Museum%2C_Giza%2C_GG%2C_EGY_(47850510902).jpg) · `grand-egyptian-broken-obelisk.webp` · CC0 1.0
+
+#### Bibliotheca Alexandrina Antiquities Museum · 亚历山大图书馆附属博物馆 (bibliotheca-alexandrina)
+
+- [Ba-Statue from Gebel Adda](https://commons.wikimedia.org/wiki/File:Ba-statue_from_Gebel_Adda.jpg) · `bibliotheca-alexandrina-ba-statue.webp` · CC0 1.0
+- [Bibliotheca Alexandrina](https://commons.wikimedia.org/wiki/File:Egypt%2C_Alexandria%2C_Bibliotheca_Alexandrina.jpg) · `bibliotheca-alexandrina-library-building.webp` · CC BY 4.0 · attribution: Vyacheslav Argenberg, CC BY 4.0
+
+#### Museum of Islamic Art · 卡塔尔伊斯兰艺术博物馆 (mia-qatar)
+
+- [Tray Stand with Blazon of Polo Sticks](https://commons.wikimedia.org/wiki/File:Tray_stand_with_blazon_of_polo_sticks_-_Egypt_or_Syria_-14th_century_-_Doha_Museum_of_Islamic_ART_-_Inv._number_MW.225.2002.jpg) · `mia-qatar-tray-stand.webp` · CC0 1.0
+- [Ottoman Cavalry Armour](https://commons.wikimedia.org/wiki/File:Cavalry_Armour_Ottoman_period_15th-16th_century_CE_-_Museum_of_Islamic_Art%2C_Doha_-_54726438135.jpg) · `mia-qatar-ottoman-cavalry-armour.webp` · CC BY 4.0 · attribution: Ninara, CC BY 4.0
+
+#### Louvre Abu Dhabi · 阿布扎比卢浮宫 (louvre-abu-dhabi)
+
+- [Statue from Ain Ghazal](https://commons.wikimedia.org/wiki/File:Statue_from_Ain_Ghazal_in_Louvre_Abu_Dhabi.jpg) · `louvre-abu-dhabi-ain-ghazal-statue.webp` · CC BY 4.0 · attribution: Artem.G, CC BY 4.0
+- [Yupik Dance Mask](https://commons.wikimedia.org/wiki/File:Yupik_dance_mask_in_Louvre_Abu_Dhabi.jpg) · `louvre-abu-dhabi-yupik-mask.webp` · CC BY 4.0 · attribution: Artem.G, CC BY 4.0
+
+#### The Israel Museum · 以色列博物馆 (israel-museum)
+
+- [Ahmarian Flint Knives](https://commons.wikimedia.org/wiki/File:Flint_Knives%2C_Ahmarian_Culture%2C_Nahal_Boqer%2C_47000-40000_BP.jpg) · `israel-museum-ahmarian-flint-knives.webp` · CC0 1.0
+- [Furniture Inlay](https://commons.wikimedia.org/wiki/File:Furniture_Inlay%2C_9th-8th_Century_BC_(28349064617).jpg) · `israel-museum-furniture-inlay.webp` · CC0 1.0
+
+#### Istanbul Archaeological Museums · 伊斯坦布尔考古博物馆 (istanbul-archaeology)
+
+- [Cuneiform Stele of Sennacherib](https://commons.wikimedia.org/wiki/File:Cuneiform_Stele_of_Sennacherib_Istanbul_Archaeology_Museums.jpg) · `istanbul-archaeology-sennacherib-stele.webp` · CC0 1.0
+- [Assyrian Soldiers with Mace and Spear](https://commons.wikimedia.org/wiki/File:Assyrian_Soldiers_with_Mace_and_Spear_Relief_from_Reign_of_Tiglath-Pileser_III_Istanbul_Archaeology_Museums.jpg) · `istanbul-archaeology-assyrian-soldiers.webp` · CC0 1.0
+
+#### Topkapı Palace Museum · 托普卡帕宫博物馆 (topkapi)
+
+- [Audience Chamber of Topkapı Palace](https://commons.wikimedia.org/wiki/File:Audience_Chamber_of_Topkap%C4%B1_Palace%2C_Istanbul%2C_2024.jpg) · `topkapi-audience-chamber.webp` · CC0 1.0
+- [Ottoman Kitchen Utensil](https://commons.wikimedia.org/wiki/File:An_Ottoman_kitchen_utensil_inside_the_Topkapi_Palace_Museum.jpg) · `topkapi-ottoman-kitchen-utensil.webp` · CC0 1.0
+
+#### Museo Nacional de Antropología · 墨西哥国立人类学博物馆 (anthropology-mexico)
+
+- [Aztec Painted Pottery Cup](https://commons.wikimedia.org/wiki/File:Aztec_Painted_Pottery_Cup_(9756000705).jpg) · `anthropology-mexico-aztec-cup.webp` · CC0 1.0
+- [Deities of Toniná](https://commons.wikimedia.org/wiki/File:Deities_of_Tonina_(9756931864).jpg) · `anthropology-mexico-deities-tonina.webp` · CC0 1.0
+
+#### Museo Nacional de Arte · 墨西哥城国家美术馆 (munal)
+
+- [Quarries and Crag of Atzacoalco Hill](https://commons.wikimedia.org/wiki/File:Canteras_y_Pe%C3%B1asco_del_cerro_de_Atzacoalco.jpg) · `munal-velasco-atzacoalco.webp` · CC0 1.0
+- [El café de nadie](https://commons.wikimedia.org/wiki/File:El_caf%C3%A9_de_nadie.jpg) · `munal-cafe-de-nadie.webp` · CC0 1.0
+
+#### Museu de Arte de São Paulo · 圣保罗艺术博物馆 MASP (masp)
+
+- [Retirantes](https://commons.wikimedia.org/wiki/File:Candido_Portinari_-_Retirantes_(MASP).jpg) · `masp-portinari-retirantes.webp` · CC0 1.0
+- [MASP Building](https://commons.wikimedia.org/wiki/File:MASP_-_Museu_de_Arte_de_S%C3%A3o_Paulo_(2022).jpg) · `masp-museum-building.webp` · CC0 1.0
+
+#### Museu Nacional de Belas Artes · 里约热内卢国立美术馆 (mnba-rio)
+
+- [Our Lady of Help](https://commons.wikimedia.org/wiki/File:Our_Lady_of_Help%2C_by_an_unknown_painter%2C_Museu_Nacional_de_Belas_Artes%2C_Rio_de_Janeiro.JPG) · `mnba-rio-our-lady-of-help.webp` · CC0 1.0
+- [Oratory of Saint Dominic and Saint Gonçalo do Amarante](https://commons.wikimedia.org/wiki/File:Oratory_Saint_Dominic_and_Saint_Goncalo_do_Amarante%2C_1701-1800%2C_Museu_Nacional_de_Belas_Artes%2C_Rio_de_Janeiro.JPG) · `mnba-rio-oratory-saints.webp` · CC0 1.0
+
+#### Museo Nacional de Bellas Artes · 阿根廷国家美术馆 (bellas-artes-argentina)
+
+- [The Hebrews Gathering Manna in the Desert](https://commons.wikimedia.org/wiki/File:Los_hebreos_recogiendo_el_man%C3%A1_en_el_desierto.jpg) · `bellas-artes-argentina-tiepolo-sketch.webp` · CC0 1.0
+- [Portrait of Joseph Farington, R.A.](https://commons.wikimedia.org/wiki/File:Retrato_de_Joseph_Farington_R.A.jpg) · `bellas-artes-argentina-lawrence-farington.webp` · CC0 1.0
+
+#### Australian Museum · 澳大利亚博物馆 (australian-museum)
+
+- [Diprotodon optatum](https://commons.wikimedia.org/wiki/File:Collections_of_the_Australian_Museum_-_27.jpg) · `australian-museum-diprotodon.webp` · CC0 1.0
+- [Broad-Headed Snake](https://commons.wikimedia.org/wiki/File:Hoplocephalus_bungaroides_Australian_Museum.jpg) · `australian-museum-broad-headed-snake.webp` · CC BY 4.0 · attribution: Danny S., CC BY 4.0
+
+#### Art Gallery of New South Wales · 新南威尔士州美术馆 (art-gallery-nsw)
+
+- [Helmet Head No. 2](https://commons.wikimedia.org/wiki/File:'Helmet_Head_No._2'%2C_bronze_sculpture_by_Henry_Moore%2C_1955%2C_Art_Gallery_of_New_South_Wales.JPG) · `art-gallery-nsw-helmet-head.webp` · CC0 1.0
+- [Woman of Venice VII](https://commons.wikimedia.org/wiki/File:'Woman_of_Venice_VII'%2C_bronze_sculpture_by_Alberto_Giacometti%2C_1956%2C_Art_Gallery_of_New_South_Wales.jpg) · `art-gallery-nsw-woman-of-venice-vii.webp` · CC0 1.0
+
+#### National Gallery of Victoria · 维多利亚州国立美术馆 NGV (ngv)
+
+- [Attic Black-Figure Amphora](https://commons.wikimedia.org/wiki/File:Attic_black-figure_amphora_ca_540_bce_cc0_pub_dom_from_NGV_collection_online_Ba000030.jpg) · `ngv-attic-amphora.webp` · CC0 1.0
+
+#### National Museums of Kenya · 肯尼亚国家博物馆 (kenya-national)
+
+- [Bird Collection Exhibition](https://commons.wikimedia.org/wiki/File:Exhibition_space_containing_the_bird_collection_in_the_Nairobi_National_Museum_02.jpg) · `kenya-national-bird-collection.webp` · CC0 1.0
+- [Nairobi National Museum](https://commons.wikimedia.org/wiki/File:External_views_of_the_Nairobi_National_Museum_01.jpg) · `kenya-national-museum-exterior.webp` · CC0 1.0
+
+#### Iziko South African Museum · 开普敦南非博物馆 (iziko-south-africa)
+
+- [Alopecognathus Fossil](https://commons.wikimedia.org/wiki/File:Alopecognathus_-_Iziko_Museum.jpg) · `iziko-alopecognathus-fossil.webp` · CC0 1.0
+- [Mammal Display](https://commons.wikimedia.org/wiki/File:Iziko_Museum_003.jpeg) · `iziko-museum-gallery.webp` · CC0 1.0
+
+#### National Museum of Ethiopia · 埃塞俄比亚国家博物馆 (ethiopia-national)
+
+- [Triptych Icon with the Virgin and Child](https://commons.wikimedia.org/wiki/File:Colecciones_del_Museo_Nacional_de_Etiop%C3%ADa_-_2022_-_42.jpg) · `ethiopia-national-triptych-icon.webp` · CC BY 4.0 · attribution: ProtoplasmaKid, CC BY 4.0
+- [Processional Cross](https://commons.wikimedia.org/wiki/File:Colecciones_del_Museo_Nacional_de_Etiop%C3%ADa_-_2022_-_41.jpg) · `ethiopia-national-processional-cross.webp` · CC BY 4.0 · attribution: ProtoplasmaKid, CC BY 4.0
+

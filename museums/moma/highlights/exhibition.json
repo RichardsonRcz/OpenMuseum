@@ -1,0 +1,24 @@
+{
+  "title": [
+    "The Figure Reduced",
+    "被简化的形象"
+  ],
+  "items": [
+    {
+      "title": [
+        "Caryatid",
+        "女像柱"
+      ],
+      "text": [
+        "Look at the simplified face and heavy-lidded eyes; the carved limestone figure stands somewhere between architecture and portrait.",
+        "看简化的面容与低垂的眼睑；这尊石灰石雕像位于建筑与肖像之间。"
+      ],
+      "image": "moma-modigliani-caryatid.webp",
+      "creator": "Amedeo Modigliani",
+      "date": "c. 1914",
+      "source": "https://commons.wikimedia.org/wiki/File:Caryatid_by_Amedeo_Modigliani%2C_c._1914%2C_limestone%2C_Museum_of_Modern_Art.JPG",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

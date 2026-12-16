@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Giant Marsupial and Small Snake",
+    "巨型有袋兽与小蛇"
+  ],
+  "items": [
+    {
+      "title": [
+        "Diprotodon optatum",
+        "双门齿兽"
+      ],
+      "text": [
+        "Look at the massive skeleton of Diprotodon; it was the largest marsupial ever known, a giant relative of wombats and koalas.",
+        "看巨大的双门齿兽骨架；它是已知最大的有袋动物，是袋熊与考拉的巨型近亲。"
+      ],
+      "image": "australian-museum-diprotodon.webp",
+      "creator": "Diprotodon optatum (fossil)",
+      "date": "Pleistocene",
+      "source": "https://commons.wikimedia.org/wiki/File:Collections_of_the_Australian_Museum_-_27.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Broad-Headed Snake",
+        "宽头蛇"
+      ],
+      "text": [
+        "Look at the broad-headed snake's patterned scales; the species is threatened by habitat loss around Sydney.",
+        "看宽头蛇斑纹清晰的鳞片；这一物种正因悉尼周边的栖息地丧失而受威胁。"
+      ],
+      "image": "australian-museum-broad-headed-snake.webp",
+      "creator": "Hoplocephalus bungaroides (specimen)",
+      "date": "Modern specimen",
+      "source": "https://commons.wikimedia.org/wiki/File:Hoplocephalus_bungaroides_Australian_Museum.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Danny S., CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}

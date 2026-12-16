@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Two Rooms of Europe",
+    "欧洲的两个室内"
+  ],
+  "items": [
+    {
+      "title": [
+        "Cologne, the Arrival of a Packet Boat in the Evening",
+        "科隆：傍晚邮船抵达"
+      ],
+      "text": [
+        "Look at the golden haze over the river and the dark packet boat; Turner lets light dissolve the city's outlines.",
+        "看河面上的金色薄雾与深色邮船；透纳让光线消融了城市的轮廓。"
+      ],
+      "image": "frick-turner-cologne.webp",
+      "creator": "J. M. W. Turner",
+      "date": "c. 1826",
+      "source": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Cologne%2C_the_Arrival_of_a_Packet_Boat_in_the_Evening_-_c_1826_-_The_Frick_Collection.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Drinkers before the Fireplace",
+        "壁炉前的饮者"
+      ],
+      "text": [
+        "Find the small figures around the hearth; the warm light and quiet gestures give the interior its intimacy.",
+        "寻找壁炉旁的小人物；暖光与安静的手势赋予室内亲密感。"
+      ],
+      "image": "frick-drinkers-fireplace.webp",
+      "creator": "Hendrik van der Burgh",
+      "date": "c. 1660",
+      "source": "https://commons.wikimedia.org/wiki/File:Hendrik_van_der_Burgh_-_Drinkers_before_the_Fireplace_-_c_1660_-_The_Frick_Collection.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

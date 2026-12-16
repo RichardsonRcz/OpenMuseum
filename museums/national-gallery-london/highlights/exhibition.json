@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Storm and Still Life",
+    "风暴与静物"
+  ],
+  "items": [
+    {
+      "title": [
+        "A Shipwreck in Stormy Seas",
+        "风暴中的海难"
+      ],
+      "text": [
+        "Follow the foaming wave from the rock to the sinking ship, then find the tiny figures struggling in the spray.",
+        "从岩石上的浪花一路看向倾覆的船只，再寻找浪沫中挣扎的微小人物。"
+      ],
+      "image": "national-gallery-london-shipwreck.webp",
+      "creator": "Claude-Joseph Vernet",
+      "date": "c. 1773",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude-Joseph_Vernet_-_A_Shipwreck_in_Stormy_Seas_(Temp%C3%AAte)_-_c_1773_-_National_Gallery_UKFXD.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "A Bouquet of Flowers in a Clay Vase",
+        "陶瓶花束"
+      ],
+      "text": [
+        "Look closely at the individual flowers and insects; each petal is painted as a small portrait against the dark ground.",
+        "凑近看每一朵花与昆虫：深色背景前，每片花瓣都被画成微小的肖像。"
+      ],
+      "image": "national-gallery-london-flower-bouquet.webp",
+      "creator": "Jan Brueghel the Elder",
+      "date": "early 17th century",
+      "source": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_d._%C3%84._-_Bouquet_of_Flowers_in_a_Clay_Vase.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Derbrauni, CC BY 4.0"
+    }
+  ],
+  "theme": "salon"
+}

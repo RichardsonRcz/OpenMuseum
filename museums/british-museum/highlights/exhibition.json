@@ -1,0 +1,55 @@
+{
+  "title": [
+    "Writing, Empire, Craft",
+    "文字、帝国与工艺"
+  ],
+  "items": [
+    {
+      "title": [
+        "The Rosetta Stone",
+        "罗塞塔石碑"
+      ],
+      "text": [
+        "Look at the three scripts carved into the slab: the same decree is written in hieroglyphs, demotic, and Greek, the key that unlocked Egyptian writing.",
+        "细看石碑上的三种文字：同一道诏令以圣书体、世俗体和希腊文刻成，正是解开古埃及文字的钥匙。"
+      ],
+      "image": "british-museum-rosetta-stone.webp",
+      "creator": "Unknown Egyptian scribes, Ptolemaic period",
+      "date": "196 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Rosetta_Stone%2C_British_Museum.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "APK, CC BY 4.0"
+    },
+    {
+      "title": [
+        "The Cyrus Cylinder",
+        "居鲁士圆柱"
+      ],
+      "text": [
+        "Follow the lines of cuneiform across the barrel: the clay cylinder presents Cyrus as a restorer of temples and peoples.",
+        "沿着圆柱上的楔形文字阅读：这块泥圆柱把居鲁士描绘成神庙与各民族的恢复者。"
+      ],
+      "image": "british-museum-cyrus-cylinder.webp",
+      "creator": "Unknown Babylonian scribe, Achaemenid period",
+      "date": "c. 539 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Kyros-Zylinder_Cyrus_Cylinder_im_British_Museum_in_London_Mohammad_Nemat_Zadeh.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "The Lycurgus Cup",
+        "莱库古杯"
+      ],
+      "text": [
+        "Look at the cage cup's openwork — lit from one side it can shift from green to red, a feat of Roman glassmaking.",
+        "观看这只镂空笼杯：在不同光线下它会在绿与红之间变化，是罗马玻璃工艺的奇迹。"
+      ],
+      "image": "british-museum-lycurgus-cup.webp",
+      "creator": "Unknown Roman glassmaker",
+      "date": "4th century AD",
+      "source": "https://commons.wikimedia.org/wiki/File:British_Museum_The_Lycurgus_Cup_07_15022019_4359.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

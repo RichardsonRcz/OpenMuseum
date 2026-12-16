@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Birds and Museum Grounds",
+    "鸟类与博物馆园地"
+  ],
+  "items": [
+    {
+      "title": [
+        "Bird Collection Exhibition",
+        "鸟类收藏展厅"
+      ],
+      "text": [
+        "Look at the rows of birds in the exhibition; the museum's ornithology collection documents the diversity of Kenyan birdlife.",
+        "看展厅中成排的鸟类标本；博物馆的鸟类收藏记录了肯尼亚丰富的鸟类多样性。"
+      ],
+      "image": "kenya-national-bird-collection.webp",
+      "creator": "Nairobi National Museum (exhibit); photograph by Aliceinthealice",
+      "date": "2025",
+      "source": "https://commons.wikimedia.org/wiki/File:Exhibition_space_containing_the_bird_collection_in_the_Nairobi_National_Museum_02.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "Nairobi National Museum",
+        "内罗毕国家博物馆"
+      ],
+      "text": [
+        "Look at the museum's modern façade and the heritage complex around it; the National Museums of Kenya research and display the country's natural and cultural heritage.",
+        "看博物馆的现代立面与周围遗产建筑群；肯尼亚国家博物馆研究与展示该国的自然与文化遗产。"
+      ],
+      "image": "kenya-national-museum-exterior.webp",
+      "creator": "National Museums of Kenya (building); photograph by Aliceinthealice",
+      "date": "2025",
+      "source": "https://commons.wikimedia.org/wiki/File:External_views_of_the_Nairobi_National_Museum_01.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "nile"
+}

@@ -1,0 +1,39 @@
+{
+  "title": [
+    "A Screen by the Harbour",
+    "海港边的屏幕"
+  ],
+  "items": [
+    {
+      "title": [
+        "M+ Cinema Entrance",
+        "M+ 戏院入口"
+      ],
+      "text": [
+        "Look at the glowing neon sign and glass doors; the cinema entrance opens off the concrete and timber interior of M+.",
+        "看发光的霓虹招牌与玻璃门；戏院入口与 M+ 的混凝土、木质室内相接。"
+      ],
+      "image": "m-plus-museum-building.webp",
+      "creator": "Photograph by BAMAA Nai Kamiao",
+      "date": "2025",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_Kln_West_Museum_Drive_West_Kowloon_Cultural_District_M%2B_Plus_Art_Museum_Cinema_March_2025_R12S.jpg",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "M+ Cinema Stairs",
+        "M+ 戏院楼梯"
+      ],
+      "text": [
+        "Follow the stairs past the hanging pendant lamps and wayfinding signs; the concrete walls and timber rails turn a foyer into a sculptural space.",
+        "沿着楼梯经过吊灯与导视牌；混凝土墙与木扶手把门厅变成了雕塑性的空间。"
+      ],
+      "image": "m-plus-cinema-stairs.webp",
+      "creator": "Photograph by BAMAA Nai Kamiao",
+      "date": "2025",
+      "source": "https://commons.wikimedia.org/wiki/File:HK_Kln_West_Museum_Drive_West_Kowloon_Cultural_District_M%2B_Plus_Art_Museum_Cinema_stairs_March_2025_R12S.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

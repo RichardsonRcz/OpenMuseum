@@ -1,0 +1,24 @@
+{
+  "title": [
+    "The Quiet Line",
+    "安静的线条"
+  ],
+  "items": [
+    {
+      "title": [
+        "Dead Christ",
+        "基督遗体"
+      ],
+      "text": [
+        "Follow the quiet line of the body against the blank paper; the drawing's spare contours carry a strong sense of stillness.",
+        "沿着空白纸面上平静的身体轮廓看；简练的线条传递出强烈的静寂。"
+      ],
+      "image": "albertina-dead-christ.webp",
+      "creator": "Hans Baldung (attributed)",
+      "date": "c. 1515",
+      "source": "https://commons.wikimedia.org/wiki/File:Albertina_3211_Zuschreibung_Baldung_Leichnam_Christi.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

@@ -1,0 +1,40 @@
+{
+  "title": [
+    "Marble and Glass",
+    "大理石与玻璃"
+  ],
+  "items": [
+    {
+      "title": [
+        "Matidia as Thalia",
+        "扮作塔利亚的玛蒂迪亚"
+      ],
+      "text": [
+        "Look at how the Roman portrait combines a likeness with the attributes of the muse Thalia.",
+        "看这尊罗马肖像如何把真实面貌与缪斯塔利亚的属性结合起来。"
+      ],
+      "image": "mfah-matidia-thalia.webp",
+      "creator": "Unknown Roman sculptor",
+      "date": "Roman period",
+      "source": "https://commons.wikimedia.org/wiki/File:Matidia_as_Thalia_Trajan_Exhibit_MFAH_2025_DSCF1827.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Euthman, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Nancy and Rich Kinder Building",
+        "南希与里奇·金德大楼"
+      ],
+      "text": [
+        "Look at the translucent glass tubes that wrap the building; light enters like through a lantern, softening the galleries inside.",
+        "看包裹建筑的半透明玻璃管；光线如灯笼般透入，柔化了内部展厅。"
+      ],
+      "image": "mfah-kinder-building.webp",
+      "creator": "Steven Holl (architect); photograph by WhisperToMe",
+      "date": "2020",
+      "source": "https://commons.wikimedia.org/wiki/File:MFAH_Kinder_A.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

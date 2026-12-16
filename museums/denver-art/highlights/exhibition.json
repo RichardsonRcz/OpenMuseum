@@ -1,0 +1,24 @@
+{
+  "title": [
+    "Two Towers of Art",
+    "两座艺术之塔"
+  ],
+  "items": [
+    {
+      "title": [
+        "Denver Art Museum, Hamilton Building",
+        "丹佛美术馆汉密尔顿楼"
+      ],
+      "text": [
+        "Look at the titanium planes jutting over the lawn and plaza; Daniel Libeskind's angular wing stands in dialogue with Gio Ponti's North Building nearby.",
+        "看悬挑在草坪与广场上方的钛金属斜面；丹尼尔·里伯斯金德的多角形新翼与附近吉奥·庞蒂的北楼彼此对话。"
+      ],
+      "image": "denver-art-museum-building.webp",
+      "creator": "Daniel Libeskind (Hamilton Building, 2006); photograph by Trueshow111",
+      "date": "2006",
+      "source": "https://commons.wikimedia.org/wiki/File:DenverArtMuseum.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

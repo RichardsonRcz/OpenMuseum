@@ -1,0 +1,39 @@
+{
+  "title": [
+    "Everyday Icons",
+    "日常的象征"
+  ],
+  "items": [
+    {
+      "title": [
+        "Julia Child's Cordon Bleu Diploma",
+        "朱莉娅·蔡尔德的蓝带文凭"
+      ],
+      "text": [
+        "Look at the formal diploma that marked Julia Child's training in Paris; it connects a single cook to the wider story of American food culture.",
+        "看这份记录朱莉娅·蔡尔德在巴黎受训的正式文凭；它把一位厨师与美国饮食文化的更大故事连接起来。"
+      ],
+      "image": "nmah-julia-child-diploma.webp",
+      "creator": "Le Cordon Bleu, Paris",
+      "date": "1951",
+      "source": "https://commons.wikimedia.org/wiki/File:Cordon_Blue_diploma_for_Julia_Child_-_National_Museum_of_American_History_-_DSC06120.JPG",
+      "license": "CC0-1.0"
+    },
+    {
+      "title": [
+        "National Museum of American History",
+        "美国国家历史博物馆"
+      ],
+      "text": [
+        "Notice the monumental columns and the long façade on the National Mall; the building frames American history as a public civic space.",
+        "留意国家广场上宏伟的柱廊与长立面；建筑把美国历史框定为公共公民空间。"
+      ],
+      "image": "nmah-museum-building.webp",
+      "creator": "National Museum of American History (building); photograph by Kurt Kaiser",
+      "date": "1964",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_American_History-_Kenneth_E._Behring_Center.jpg",
+      "license": "CC0-1.0"
+    }
+  ],
+  "theme": "salon"
+}

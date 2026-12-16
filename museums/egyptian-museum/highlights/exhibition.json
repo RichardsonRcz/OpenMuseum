@@ -1,0 +1,41 @@
+{
+  "title": [
+    "Old Kingdom to Nubia",
+    "从古王国到努比亚"
+  ],
+  "items": [
+    {
+      "title": [
+        "King Djedefre",
+        "杰德夫拉法老"
+      ],
+      "text": [
+        "Look at the king's idealized face and the royal headdress; the statue was found at Abu Roash near his unfinished pyramid.",
+        "看国王理想化的面容与王巾；雕像出土于阿布罗阿什、靠近他未完成的金字塔。"
+      ],
+      "image": "egyptian-museum-djedefre.webp",
+      "creator": "Unknown Old Kingdom sculptor",
+      "date": "4th Dynasty, c. 2600 BC",
+      "source": "https://commons.wikimedia.org/wiki/File:Djedefre_Egyptian_Museum_Cairo_(54976904487).jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Hyspaosines, CC BY 4.0"
+    },
+    {
+      "title": [
+        "Nubian Crowns from Ballana",
+        "巴拉纳的努比亚王冠"
+      ],
+      "text": [
+        "Look at the silver crowns set with semi-precious stones; they were found in royal tombs at Ballana in Nubia.",
+        "看镶有半宝石的银冠；它们出土于努比亚巴拉纳的王室墓葬。"
+      ],
+      "image": "egyptian-museum-ballana-crowns.webp",
+      "creator": "Unknown Nubian goldsmiths",
+      "date": "4th–6th century CE",
+      "source": "https://commons.wikimedia.org/wiki/File:Nubian_crowns_from_Ballana_-_Egyptian_Museum_Cairo_01.jpg",
+      "license": "CC-BY-4.0",
+      "attribution": "Marsupium, CC BY 4.0"
+    }
+  ],
+  "theme": "nile"
+}
