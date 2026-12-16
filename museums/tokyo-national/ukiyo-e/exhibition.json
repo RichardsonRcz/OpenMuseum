@@ -1,0 +1,171 @@
+{
+  "title": ["Seasons of Edo", "江户风物版画"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Wild Geese in the Moonlight", "月に雁（月夜飞雁）"],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 19th century",
+      "image": "colbase-tnm-a-10569-867.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-867",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the diagonal line of three wild geese descending across the full moon against the pale autumn night.",
+        "顺着三只大雁斜掠过圆月与墨蓝夜空的队形，感受歌川广重花鸟画里极简的秋夜空间。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-867)"
+    },
+    {
+      "title": ["Plum Garden at Kameido", "龟戸小室井梅园"],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 1855",
+      "image": "colbase-tnm-a-10569-3001.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-3001",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look beneath the blossoming white plum branches on the green bank, then trace the river toward snow-capped Mount Fuji on the left.",
+        "先看青翠土坡上探头赏梅的游人，再越过红白梅林与河道，望向左侧天际的雪白富士山。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-3001)"
+    },
+    {
+      "title": ["Monkey and Cherry Blossoms", "樱花与猿"],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 19th century",
+      "image": "colbase-tnm-a-10569-3025.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-3025",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Notice the expressive curving posture of the monkey clinging under delicate cherry petals printed in soft pink and grey.",
+        "细看淡粉樱花枝下猿猴扭身攀援的姿态，感受广重花鸟版画中温润的墨色渲染。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-3025)"
+    },
+    {
+      "title": ["Chrysanthemums and a Pheasant", "菊花与雉鸡"],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 19th century",
+      "image": "colbase-tnm-a-10569-856.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-856",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Compare the dense golden-white chrysanthemum petals with the long sweeping tail feathers of the pheasant below.",
+        "对比上方饱满绽放的菊花瓣与下方雉鸡修长华丽的尾羽，留意花鸟构图的动静呼应。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-856)"
+    },
+    {
+      "title": ["Peach Tree with Swallows in the Moonlight", "月下桃花与燕"],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 19th century",
+      "image": "colbase-tnm-a-10569-855.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-855",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Watch how the two swallows slice across the pale moon behind slender peach twigs.",
+        "看两只轻盈的飞燕如何掠过圆月剪影，穿梭在斜伸而出的桃花细枝之间。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-855)"
+    },
+    {
+      "title": [
+        "Floating Bridge at Toyama, Etchū Province",
+        "六十余州名所图会·越中 富山船桥"
+      ],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 1853",
+      "image": "colbase-tnm-a-10569-7593.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-7593",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the long chain of wooden boats lashed together into a bridge across the wide river toward the distant peaks.",
+        "顺着河面上用木船串联而成的浮桥望向对岸远山，体会江户旅途风光的纵深感。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-7593)"
+    },
+    {
+      "title": [
+        "Yamabushidani Valley, Mimasaka Province",
+        "六十余州名所图会·美作 山伏谷"
+      ],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 1853",
+      "image": "colbase-tnm-a-10569-7605.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-7605",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Notice how wind and rain sweep diagonally through the steep gorge, pushing travelers along the narrow cliffside path.",
+        "留意斜扫过峡谷的暴雨与狂风，山崖小径上旅人正迎风低头赶路。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-7605)"
+    },
+    {
+      "title": [
+        "Festival at Itsukushima Shrine, Aki Province",
+        "六十余州名所图会·安芸 严岛祭礼图"
+      ],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 1853",
+      "image": "colbase-tnm-a-10569-7609.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-7609",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look out across the bay where the crimson torii gate rises from the tide beside lantern-lit festival boats.",
+        "望向海湾中矗立在潮水里的朱红鸟居与穿梭的祭礼船只，感受海面热烈的夜色气氛。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-7609)"
+    },
+    {
+      "title": ["Saijō, Iyo Province", "六十余州名所图会·伊予 西条"],
+      "creator": "Utagawa Hiroshige",
+      "date": "Edo period, 1855",
+      "image": "colbase-tnm-a-10569-7616.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-7616",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the quiet coastal marsh and distant mountain mist framed inside Hiroshige’s vertical landscape composition.",
+        "顺着水岸芦苇与远山雾霭移动目光，体会六十余州系列竖幅构图特有的宁静。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-7616)"
+    },
+    {
+      "title": ["Beauties in the Kitchen", "台所美人"],
+      "creator": "Kitagawa Utamaro",
+      "date": "Edo period, 18th century",
+      "image": "colbase-tnm-a-10569-1882.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-1882",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Study the everyday gestures and patterned kimonos in Utamaro’s domestic scene, where delicate linework brings quiet motion to kitchen chores.",
+        "细看喜多川歌麿笔下厨房中女子的手势与和服纹样，流畅的墨线赋予日常劳作以优雅韵律。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-1882)"
+    },
+    {
+      "title": ["Vendor of Melodious Insects", "虫卖"],
+      "creator": "Kitagawa Utamaro",
+      "date": "Edo period, 18th century",
+      "image": "colbase-tnm-a-10569-569.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-569",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look closely at the woven bamboo cages carried by the street vendor—Edo townspeople kept singing autumn insects as seasonal companions.",
+        "留意货郎肩头挑着的精致竹编虫笼，江户夏秋之际听虫鸣曾是市井风雅日常。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-569)"
+    },
+    {
+      "title": ["Yotsudeami Fishing from a Covered Boat", "屋形船四手网"],
+      "creator": "Kitagawa Utamaro",
+      "date": "Edo period, 18th century",
+      "image": "colbase-tnm-a-10569-1923.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-10569-1923",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Trace the taut lines of the square dip net dipping into the river beside the leisure boat’s bamboo blinds.",
+        "沿河面上拉紧的四手方网网绳看去，岸边屋形船的竹帘旁正上演着江户水乡夜游。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-10569-1923)"
+    }
+  ]
+}

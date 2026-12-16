@@ -1,0 +1,138 @@
+{
+  "title": ["Cast Across Antiquity", "古文明青铜铸造"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Tripod Vessel (Liding)", "商代青铜鬲鼎"],
+      "creator": "China · Shang dynasty",
+      "date": "12th–13th century BCE",
+      "image": "met-61286.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/61286",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the three hollow pouch-like legs merging smoothly into the bowl—a cooking form shaped to catch rising hearth heat.",
+        "看器腹下方三只饱满鼓起的中空袋足（鬲足），这种造型专为架在灶火上扩大受热面积而设计。"
+      ]
+    },
+    {
+      "title": ["Archaic Bronze Vessel", "中国古代青铜尊"],
+      "creator": "China · Bronze Age",
+      "date": "Ancient China",
+      "image": "met-61031.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/61031",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the flared rim and waisted silhouette across the weathered green bronze surface.",
+        "沿外撇口沿与束腰器身看去，斑驳铜绿间仍保留着古朴端庄的礼器轮廓。"
+      ]
+    },
+    {
+      "title": ["Sacrificial Bronze Vessel", "青铜礼器"],
+      "creator": "China · Bronze Age",
+      "date": "Ancient China",
+      "image": "met-61196.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/61196",
+      "license": "CC0-1.0",
+      "text": [
+        "Inspect the relief bands wrapping around the vessel body and the cast handles at each side.",
+        "细看缠绕器腹的铸造纹饰带与两侧厚实的耳部造型，体会古代青铜合范铸造工艺。"
+      ]
+    },
+    {
+      "title": ["Ceremonial Bronze Vessel", "青铜仪礼容器"],
+      "creator": "China · Bronze Age",
+      "date": "Ancient China",
+      "image": "met-61279.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/61279",
+      "license": "CC0-1.0",
+      "text": [
+        "Trace the balanced silhouette from the wide mouth down to the recessed foot ring.",
+        "从规整敞口向下追踪至稳重的圈足底座，留意器壁表面的铸纹与包浆。"
+      ]
+    },
+    {
+      "title": ["Bronze Steamer (Xian)", "青铜甗（古代蒸器）"],
+      "creator": "China · Bronze Age",
+      "date": "Ancient China",
+      "image": "met-53557.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/53557",
+      "license": "CC0-1.0",
+      "text": [
+        "Notice the pinched waist between the lower cauldron and upper steamer bowl—inside sat a bronze grate for steaming grain.",
+        "留意器身中段明显收束的束腰结构：古人正是用下部的鬲煮水、上部的甑蒸食，合二为一成甗。"
+      ]
+    },
+    {
+      "title": ["Bronze Bell (Dōtaku)", "弥生时代铜铎"],
+      "creator": "Japan · Yayoi period",
+      "date": "1st–2nd century",
+      "image": "met-44831.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/44831",
+      "license": "CC0-1.0",
+      "text": [
+        "Compare the broad vertical flange and crossed decorative panels of this Yayoi ritual bell with those in Tokyo National Museum.",
+        "可将大都会收藏的这件日本弥生铜铎与东博同类器物对比，观察钟耳与袈裟纹分格的异同。"
+      ]
+    },
+    {
+      "title": ["Bronze Youth", "古希腊青铜青年像"],
+      "creator": "Greek · Classical",
+      "date": "late 5th century BCE",
+      "image": "met-244557.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/244557",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the slight S-curve of the stance—weight shifted onto one leg while the shoulders tilt gently in classical contrapposto.",
+        "留意青铜小像微微错落的双肩与重心移向一侧的双腿——这是古典时期典型的对偶平衡（Contrapposto）站姿。"
+      ]
+    },
+    {
+      "title": ["East Greek Bronze Jug", "古希腊青铜长嘴壶（Oinochoe）"],
+      "creator": "East Greek",
+      "date": "ca. 6th–early 5th century BCE",
+      "image": "met-257506.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/257506",
+      "license": "CC0-1.0",
+      "text": [
+        "Trace the sweeping curved handle rising above the trefoil pouring lip, anchored by a cast ornament at the shoulder.",
+        "看三叶形倒酒口上方高高拱起的弧形手柄，手柄与壶肩相接处常铸有精巧兽形或植物装饰。"
+      ]
+    },
+    {
+      "title": ["Bronze Sphinx", "古希腊青铜斯芬克斯立像"],
+      "creator": "Greek · Archaic",
+      "date": "late 6th–early 5th century BCE",
+      "image": "met-329999.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/329999",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the crisp Archaic smile and upward-curling sickle wings rising symmetrically behind the lion body.",
+        "细看人面脸上标志性的“古风微笑”，以及从狮身背部对称向上卷翘如镰刀般的羽翼。"
+      ]
+    },
+    {
+      "title": ["Geometric Bronze Horse", "古希腊几何纹时期青铜马"],
+      "creator": "Greek · Geometric period",
+      "date": "late 8th century BCE",
+      "image": "met-255361.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/255361",
+      "license": "CC0-1.0",
+      "text": [
+        "Notice how the 8th-century BCE sculptor reduced the horse to a tubular snout, pinched waist and crisp geometric legs.",
+        "看公元前八世纪工匠如何把马抽象成极简的几何体：细圆管状马吻、收细的腰背与挺立的长腿。"
+      ]
+    },
+    {
+      "title": ["Etruscan Bronze Cauldron", "伊特鲁里亚青铜大釜"],
+      "creator": "Etruscan",
+      "date": "ca. 550 BCE",
+      "image": "met-251084.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/251084",
+      "license": "CC0-1.0",
+      "text": [
+        "Look along the upper rim where small cast figures and protomes stand guard around the hammered bronze bowl.",
+        "看锤揲成型的铜釜口沿周围，一圈小巧的铸造人物与动物饰件正环立在器口之上。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "title": ["Blades and Armor", "东博刀剑与甲胄"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": [
+        "Tachi Sword, Known as “Dōjikiri Yasutsuna”",
+        "名物 童子切安纲（太刀）"
+      ],
+      "creator": "Yasutsuna (Hōki province)",
+      "date": "Heian period, 10th–12th century",
+      "image": "colbase-tnm-f-19931.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-19931",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the deep, graceful curve from the tang up to the tip. Forged in the late Heian period, this National Treasure blade is prized for its refined steel grain and bold curvature.",
+        "顺着刀茎（最左端带目钉孔处）一路望向刀尖深邃优雅的弧度（腰反）。这把平安时代国宝以刚柔并济的刃纹与锻造地肌闻名。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-19931)"
+    },
+    {
+      "title": ["Tachi Sword, Named “Koryū Kagemitsu”", "小龙景光（太刀）"],
+      "creator": "Kagemitsu (Bizen province)",
+      "date": "Kamakura period, 1322",
+      "image": "colbase-tnm-f-130.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-130",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Trace the slender fuller groove running along the upper edge of the blade—at its base, a small dragon relief gives the National Treasure sword its name.",
+        "沿刀身脊侧细长的血槽向前看去，这件镰仓时代国宝因樋中浮雕有一条攀柱小龙而得名“小龙景光”。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-130)"
+    },
+    {
+      "title": [
+        "Long Sword (Tachi), Known as “Uesugi Tachi”",
+        "群鸟文兵库锁太刀（上杉太刀）"
+      ],
+      "creator": "Japan · Kamakura period",
+      "date": "Kamakura period, 13th century",
+      "image": "colbase-tnm-f-147.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-147",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the slender curvature of this Kamakura-era National Treasure tachi, historically linked to ceremonial military dress.",
+        "细看这柄镰仓时代国宝太刀修长流畅的刀姿，感受古代武士仪仗与实战兼具的形制之美。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-147)"
+    },
+    {
+      "title": [
+        "Katana Blade, Named “Kikkō Sadamune”",
+        "名物 龟甲贞宗（打刀）"
+      ],
+      "creator": "Sadamune (Sagami province)",
+      "date": "Kamakura–Nanbokuchō period, 14th century",
+      "image": "colbase-tnm-f-20107.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-20107",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Compare the tighter curve of this 14th-century katana with older Heian tachi blades, noting the clean transition toward the tip.",
+        "将这把十四世纪打刀较收敛的弯度与早期平安太刀对比，留意其向刀尖收束的利落线条。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-20107)"
+    },
+    {
+      "title": ["Naginata Polearm Blade", "薙刀（长光作）"],
+      "creator": "Nagamitsu",
+      "date": "Kamakura period, 13th century",
+      "image": "colbase-tnm-f-160.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-160",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the sweeping upward flare near the tip of the blade—designed for wide, sweeping reach on horseback or foot.",
+        "从长长的刀茎向上看至刃端陡然宽阔上扬的弧峰，感受薙刀兼顾劈砍与横扫的力学造型。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-160)"
+    },
+    {
+      "title": ["Tachi Mounting with Clouds and Cranes", "云鹤纹梨子地太刀拵"],
+      "creator": "Gotō Kōrai / Fujiwara Tadahiro",
+      "date": "Edo period",
+      "image": "colbase-tnm-f-336.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-336",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look along the lacquered scabbard sprinkled with gold dust (nashiji), inlaid with gilded cloud and crane crests beside the braided hilt.",
+        "细看刀鞘表面洒满金粉的梨子地漆面，上面点缀着精致的云鹤金纹，与丝卷刀柄相映生辉。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-336)"
+    },
+    {
+      "title": ["Dōmaru Armor with Red Shoulder Lacing", "樫鸟糸肩赤威胴丸"],
+      "creator": "Japan · Muromachi period",
+      "date": "Muromachi period, 15th century",
+      "image": "colbase-tnm-f-20153.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-20153",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Start at the sweeping golden crest (kuwagata) atop the helmet, then move down past the bright vermilion shoulder cords into the tightly laced dark armor plates.",
+        "从头盔顶部高耸的金色大锹形看起，视线顺着肩头鲜艳的赤色威糸向下，落入层层紧扎的深色甲片。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-20153)"
+    },
+    {
+      "title": [
+        "Twenty-Eight-Plate Riveted Helmet Bowl (Hoshikabuto)",
+        "二十八间四方白星兜鉢"
+      ],
+      "creator": "Japan · Kamakura period",
+      "date": "Kamakura period, 13th century",
+      "image": "colbase-tnm-f-19586.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-19586",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Count the radiating vertical iron ribs studded with raised rivet heads ('stars') and notice the contrasting silvered panels at front and back.",
+        "数一数沿盔顶放射排列的铁板筋线与一颗颗突起铆钉（星），并留意前后四方亮白色的镀银饰板。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-19586)"
+    },
+    {
+      "title": ["Sword Guard (Tsuba) with a Tiger in the Rain", "雨下猛虎图鐔"],
+      "creator": "Nara Toshinaga",
+      "date": "Edo period, 18th century",
+      "image": "colbase-tnm-f-20199.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-20199",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Zoom in on the iron disk: fine incised rain lines slant across the metal while the tiger crouches in subtle high-relief bronze and gold accents.",
+        "放大这枚江户护手圆盘，细密的斜线刻出骤雨倾盆，猛虎伏在岩石旁，金属高浮雕与局部金彩极具立体感。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-20199)"
+    },
+    {
+      "title": ["Sword Fittings with Thirty Dragons", "三十匹龙图三所物"],
+      "creator": "Gotō Yūjō",
+      "date": "Muromachi period, 16th century",
+      "image": "colbase-tnm-f-19902.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/F-19902",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Inspect the tiny matched hilt ornaments, hairpin and small knife handle—thirty miniature gold dragons coil within millimeters of dark shakudō metal.",
+        "细看这套配刀三件套（目贯、笄、小柄）的微小尺度：三十条金龙盘绕在黑亮的赤铜底色之上，精微至极。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/F-19902)"
+    },
+    {
+      "title": ["Straight Iron Sword with Silver Inlay", "银象嵌直刀"],
+      "creator": "Japan · Kofun period",
+      "date": "Kofun period, 6th century",
+      "image": "colbase-tnm-j-13640.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/J-13640",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look along the straight 6th-century blade for faint silver-inlaid lines preserved on the iron surface—early evidence of continental metalworking.",
+        "沿着六世纪古坟时代的笔直铁刃细看，岁月留下的锈痕之间仍隐约可见早期银错金工艺嵌线。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/J-13640)"
+    }
+  ]
+}

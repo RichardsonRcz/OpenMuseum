@@ -1,0 +1,141 @@
+{
+  "title": ["Hokusai Beyond the Wave", "巨浪之外的北斋"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Storm below Mount Fuji", "富岳三十六景·山下白雨（黑富士）"],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1830–32",
+      "image": "met-36492.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/36492",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the contrast between the sunlit snowy peak and the pitch-black storm clouds below, split by a jagged bolt of crimson lightning.",
+        "看画面上下极端的气象反差：山顶仍是晴空白云，山脚却被浓墨雷暴笼罩，一道炽红闪电正撕裂黑云。"
+      ]
+    },
+    {
+      "title": ["Ushibori in Hitachi Province", "富岳三十六景·常州牛堀"],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1830–32",
+      "image": "met-56132.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/56132",
+      "license": "CC0-1.0",
+      "text": [
+        "Spot the man rinsing rice over the bow of the moored cargo boat in the foreground while Mount Fuji peeks quietly behind morning mist.",
+        "留意前景泊岸货船船头正俯身淘米、甚至甩出一串水花的船夫，远方晨雾后悄悄露出富士山的轮廓。"
+      ]
+    },
+    {
+      "title": ["Fujimigahara in Owari Province", "富岳三十六景·尾州不二见原"],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1830–32",
+      "image": "met-36500.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/36500",
+      "license": "CC0-1.0",
+      "text": [
+        "Look right through the huge wooden barrel hoop the cooper is hammering—Mount Fuji sits framed squarely inside the circle in the distance.",
+        "透过木桶匠正在敲打箍紧的巨大木桶圆环向远处看去——整座富士山正恰好嵌在圆圈正中央。"
+      ]
+    },
+    {
+      "title": ["Noboto Bay", "富岳三十六景·登户浦"],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1830–32",
+      "image": "met-56216.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/56216",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the line of wooden torii gates standing in the shallow tide as villagers gather shellfish along the sandbars.",
+        "看退潮沙滩上涉水拾贝的村民，视线穿过浅海中双立的木制鸟居望向远方的富士山影。"
+      ]
+    },
+    {
+      "title": ["Seaside Village in Winter", "北斋写真画谱·海边冬村"],
+      "creator": "Katsushika Hokusai",
+      "date": "1814",
+      "image": "met-37193.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/37193",
+      "license": "CC0-1.0",
+      "text": [
+        "Trace the thatched coastal roofs hunched against winter sea winds in soft mineral blues and muted earth tones.",
+        "沿淡青与赭灰色调描出的海滨村落屋檐看去，感受冬日海风中渔村低伏宁静的质感。"
+      ]
+    },
+    {
+      "title": ["Basket of Flowers with Bamboo Blind", "竹帘花篮"],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1799–1810",
+      "image": "met-54303.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/54303",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the woven bamboo texture and delicate flower petals arranged softly beneath a half-rolled blind.",
+        "细看卷起的竹帘下方精细编织的花篮纹理，以及鲜花舒展柔美的枝叶层次。"
+      ]
+    },
+    {
+      "title": [
+        "Still Life: Cherry Blossoms, Telescope, and Sweet Fish",
+        "樱枝、望远镜与香鱼静物"
+      ],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1804–13",
+      "image": "met-54435.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/54435",
+      "license": "CC0-1.0",
+      "text": [
+        "Notice the playful juxtaposition of seasonal delicacies and a Dutch-style brass-and-leather telescope in this surimono luxury print.",
+        "留意这幅江户私人订制版画（摺物）里有趣的物品组合：折枝双樱、香鱼竟然和西洋望远镜摆在了一起。"
+      ]
+    },
+    {
+      "title": ["Mystical Bird (Karyōbinga)", "迦陵频伽神鸟"],
+      "creator": "Katsushika Hokusai",
+      "date": "1820–33",
+      "image": "met-54433.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/54433",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the flowing crimson robes and sweeping feathered wings of the Buddhist celestial musician soaring across empty space.",
+        "顺着半人半鸟的迦陵频伽舒展的羽翼与飘飞红衣看去，感受北斋晚年极具张力的奇幻线描。"
+      ]
+    },
+    {
+      "title": ["Gamecocks", "斗鸡图"],
+      "creator": "Katsushika Hokusai",
+      "date": "1838",
+      "image": "met-45816.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/45816",
+      "license": "CC0-1.0",
+      "text": [
+        "Compare the arched necks and flared tail plumes of the two roosters locked in a tense face-off.",
+        "对比两只公鸡昂首弓背、尾羽炸开的剑拔弩张姿态，笔锋简练却充满动感。"
+      ]
+    },
+    {
+      "title": ["Evening Moon at Izumizaki", "琉球八景·泉崎夜月"],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1832",
+      "image": "met-49934.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/49934",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the arching stone bridge and tropical palms silhouetted against the calm moonlit harbor.",
+        "沿着拱形石桥与岸边热带棕榈树剪影看去，北斋用罕见的南国风物重构了江户风景版画。"
+      ]
+    },
+    {
+      "title": ["The Sacred Spring at Jōgaku", "琉球八景·城岳灵泉"],
+      "creator": "Katsushika Hokusai",
+      "date": "ca. 1832",
+      "image": "met-49937.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/49937",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at how bold Prussian-blue cliffs surround the cascading spring water in dramatic angular folds.",
+        "看深邃普鲁士蓝山崖如何如折纸般围合出一道清冽飞瀑，展现北斋对岩石几何感的夸张提炼。"
+      ]
+    }
+  ]
+}

@@ -4,6 +4,10 @@ The fourteen numerically named WebP reproductions in public/art are resized conv
 
 The selections, short titles and viewing prompts are independent editorial work. No museum endorsement is implied. CC0 for images does not extend to the site code or original text. A project license is pending maintainer approval.
 
+## License policy
+
+Allowed work licenses are `CC0-1.0`, `CC-BY-4.0` with required attribution, and `MUSEUM-TERMS` with required attribution and an HTTPS rights/terms URL. Do not represent restricted museum material as CC0 or CC BY. For `MUSEUM-TERMS` assets, keep the original file bytes and format under `public/art`; do not resize or convert unless written permission for modification is documented. Image files may use `.webp`, `.jpg`, `.jpeg`, or `.png`.
+
 ## Smithsonian 3D
 
 The GLB files and corresponding transparent WebP renders are derivatives of [Smithsonian Open Access](https://www.si.edu/openaccess/faq) 3D materials (CC0), National Museum of Asian Art, Freer Gallery of Art. The [Smithsonian 3D API](https://3d-api.si.edu/api-docs/) identifies its file search results as part of Open Access. These assets are also available in the Smithsonian public Open Access bucket. The linked museum pages are for research. Their text and exhibition photography are not included.
@@ -68,15 +72,15 @@ The `henan-*.webp`, `shanxi-*.webp`, `hebei-*.webp` and `zhejiang-*.webp` files 
   - [玉柄铁剑](https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zpjc/qt/article8b287ea85edb444c87982f34bed431c6.html) · `henan-jade-sword.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Zhou_Iron_Sword_with_Jade_Handle.jpg) · CC0 1.0
   - [云纹铜禁](https://www.chnmus.net/sitesources/hnsbwy/page_pc/dzjp/zyzb/article492822bf0c494d6a80aa86ba5f7d74e6.html) · `henan-cloud-jin.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Spring_%26_Autumn_Bronze_Jin.jpg) · CC0 1.0
 - Shanxi Museum:
-  - [龙形觥](https://www.shanximuseum.com.cn/index.php/cms/a/744.html) · `shanxi-dragon-guang.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Dragon-shaped_Guang_(State_Treasure)_01.jpg) · CC0 1.0
+  - [龙形觥](https://www.shanximuseum.com.cn/index.php/cms/a/744.html) · `shanxi-dragon-guang.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Shang_Bronze_Dragon-shaped_Guang_(State_Treasure)_01.jpg>) · CC0 1.0
   - [兽形觥](https://www.shanximuseum.com.cn/index.php/cms/a/743.html) · `shanxi-beast-guang.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Guang_01a.jpg) · CC0 1.0
   - [晋侯鸟尊](https://www.shanximuseum.com.cn/cms/a/5424.html) · `shanxi-bird-zun.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Zhou_Bronze_Bird-shaped_Zun_a.jpg) · CC0 1.0
 - Hebei Museum:
   - [刘胜金缕玉衣](https://apiwenwu.hebeimuseum.org.cn/news/show/id/151.html) · `hebei-jade-suit.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Han_Jade_Burial_Suit_of_Liu_Sheng_-_a.jpg) · CC0 1.0
-  - [错金铜博山炉](https://hebeimuseum.org.cn/shida/shanlu.html) · `hebei-boshan-burner.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Han_Gilt_Inlay_Bronze_Incense_Burner_(11867462003).jpg) · CC0 1.0
+  - [错金铜博山炉](https://hebeimuseum.org.cn/shida/shanlu.html) · `hebei-boshan-burner.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Han_Gilt_Inlay_Bronze_Incense_Burner_(11867462003).jpg>) · CC0 1.0
 - Zhejiang Provincial Museum:
-  - [河姆渡猪纹陶钵](https://www.zhejiangmuseum.com/topic/ydbz/education02.html) · `zhejiang-hemudu-pig.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Hemudu_Culture_Pottery_with_Pig_(16457841673).jpg) · CC0 1.0
-  - [良渚玉琮王](https://www.zhejiangmuseum.com/topic/ydbz/education03.html) · `zhejiang-jade-cong.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Ornament_(Jade_Cong)_Zhejiang_Provincial_Museum,_Wulin_Branch,_West_Lake_Cultural_Square,_Hangzhou,_China.jpg) · CC0 1.0
+  - [河姆渡猪纹陶钵](https://www.zhejiangmuseum.com/topic/ydbz/education02.html) · `zhejiang-hemudu-pig.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Hemudu_Culture_Pottery_with_Pig_(16457841673).jpg>) · CC0 1.0
+  - [良渚玉琮王](https://www.zhejiangmuseum.com/topic/ydbz/education03.html) · `zhejiang-jade-cong.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Liangzhu_Culture_Jade_Ornament_(Jade_Cong)_Zhejiang_Provincial_Museum,_Wulin_Branch,_West_Lake_Cultural_Square,_Hangzhou,_China.jpg>) · CC0 1.0
   - [越王者旨於睗剑](https://www.zhejiangmuseum.com/topic/ywsd/collection2-1-3.html) · `zhejiang-yue-sword.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Yuyue_People-_Warring_States_Bronze_Sword_of_Zhu_Ji_Yu_Shi,_King_of_the_Yue_越王者旨於睗剑_浙江博物馆.jpg) · CC0 1.0
 
 ## Liaoning, Tianjin, Hubei and Hunan museums
@@ -85,7 +89,7 @@ The `liaoning-*.webp`, `tianjin-*.webp`, `hubei-*.webp` and `hunan-*.webp` files
 
 - Liaoning Provincial Museum:
   - [玉猪龙](https://lnmuseum.com.cn/#/collect) · `liaoning-jade-pig-dragon.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Hongshan_Culture_Jade_Pig_Dragon_02.jpg) · Gary Todd · CC0 1.0
-  - [鸭形玻璃注](https://www.lnww.com.cn/cl_detail/1039531196788031488.html) · `liaoning-duck-glass.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Xianbei_Glass_(14177509113).jpg) · Gary Todd · CC0 1.0
+  - [鸭形玻璃注](https://www.lnww.com.cn/cl_detail/1039531196788031488.html) · `liaoning-duck-glass.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Xianbei_Glass_(14177509113).jpg>) · Gary Todd · CC0 1.0
   - [瑞鹤图](https://zhuanti.mct.gov.cn/lnsbwg2022/detail/7363.html) · `liaoning-auspicious-cranes.webp` · [Commons](https://commons.wikimedia.org/wiki/File:瑞鹤图·宋·赵佶·绢本设色·于辽宁省博物馆藏.jpg) · Yoohhee1982 · CC0 1.0
 - Tianjin Museum:
   - [湖山春暖图](https://commons.wikimedia.org/wiki/File:湖山春暖图全图·清·恽寿平·绢本设色·天津博物馆藏.jpg) · `tianjin-lake-mountains-spring.webp` · Yoohhee1982 · CC0 1.0
@@ -93,9 +97,9 @@ The `liaoning-*.webp`, `tianjin-*.webp`, `hubei-*.webp` and `hunan-*.webp` files
   - [张明山作彩塑](https://commons.wikimedia.org/wiki/File:張明山作棋彩塑.jpg) · `tianjin-clay-figures.webp` · 子燮 · CC0 1.0
 - Hubei Provincial Museum:
   - [越王勾践剑](https://www.hbww.org.cn/xwdt/p/12838.html) · `hubei-sword-goujian.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Goujian%27s_Sword_2024-06-21.jpg) · Xiedada05 · CC BY 4.0
-  - [曾侯乙编钟](https://m-www.hbww.org.cn/p/7534.html) · `hubei-bells-marquis-yi.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Two_Tone_Set-bells_of_Marquis_Yi_of_Zeng_(10166095374).jpg) · Gary Todd · CC0 1.0
-  - [曾侯乙尊盘](https://www.hbww.org.cn/p/11355.html) · `hubei-zun-pan.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Two_Tone_Set-bells_of_Marquis_Yi_of_Zeng_(10166420833).jpg) · Gary Todd · CC0 1.0
-  - [彩漆木雕鸳鸯形盒](https://m-www.hbww.org.cn/p/5004.html) · `hubei-mandarin-duck-box.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Painted_Lacquered_Wood_Mandarin_Duck-shaped_Case,_Tomb_of_Marquis_Yi_of_Zeng_(10167097453).jpg) · Gary Todd · CC0 1.0
+  - [曾侯乙编钟](https://m-www.hbww.org.cn/p/7534.html) · `hubei-bells-marquis-yi.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Two_Tone_Set-bells_of_Marquis_Yi_of_Zeng_(10166095374).jpg>) · Gary Todd · CC0 1.0
+  - [曾侯乙尊盘](https://www.hbww.org.cn/p/11355.html) · `hubei-zun-pan.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Two_Tone_Set-bells_of_Marquis_Yi_of_Zeng_(10166420833).jpg>) · Gary Todd · CC0 1.0
+  - [彩漆木雕鸳鸯形盒](https://m-www.hbww.org.cn/p/5004.html) · `hubei-mandarin-duck-box.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Painted_Lacquered_Wood_Mandarin_Duck-shaped_Case,_Tomb_of_Marquis_Yi_of_Zeng_(10167097453).jpg>) · Gary Todd · CC0 1.0
 - Hunan Museum:
   - [素纱襌衣](https://www.hnmuseum.com/en/node/1450) · `hunan-gauze-gown.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Plain_Unlined_Silk_Gauze_Gown,_Hunan_Museum,_picture2.jpg) · Huangdan2060 · CC0 1.0
   - [T形帛画](https://www.hnmuseum.com/en/node/7369) · `hunan-t-silk-painting.webp` · [Commons](https://commons.wikimedia.org/wiki/File:T-shaped_Painting_on_Silk_from_Xin_Zhui%27s_Tomb,_Hunan_Museum,_picture1.jpg) · Huangdan2060 · CC0 1.0
@@ -107,13 +111,13 @@ The `liaoning-*.webp`, `tianjin-*.webp`, `hubei-*.webp` and `hunan-*.webp` files
 The `yunnan-*.webp`, `sichuan-*.webp` and `guangxi-*.webp` files are resized conversions of CC0 photographs by Gary Todd from Wikimedia Commons. CC0 requires no attribution; the photographer and Commons file pages are listed here for provenance. `sichuan-shu-brocade.webp` and `sichuan-song-qin.webp` are cropped to remove display labels or background; other files are resized only. Selections and viewing prompts are independent editorial work; the museums do not endorse this project.
 
 - Yunnan Provincial Museum:
-  - [牛虎铜案](https://www.ynmuseum.org/detail/922.html) · `yunnan-ox-tiger-table.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Warring_States_Dian_Bronze_Table_with_Tiger_%26_Oxen_(9965215306).jpg) · Gary Todd · CC0 1.0
-  - [四牛鎏金骑士铜贮贝器](https://ynmuseum.org/detail/1260.html) · `yunnan-cowrie-container.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Han_Dian_Bronze_Cowrie_Container_(9965283143).jpg) · Gary Todd · CC0 1.0
-  - [古滇铜鼓](https://commons.wikimedia.org/wiki/File:Warring_States_Dian_Bronze_Drum_(9965069574).jpg) · `yunnan-bronze-drum.webp` · Gary Todd · CC0 1.0
+  - [牛虎铜案](https://www.ynmuseum.org/detail/922.html) · `yunnan-ox-tiger-table.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Warring_States_Dian_Bronze_Table_with_Tiger_%26_Oxen_(9965215306).jpg>) · Gary Todd · CC0 1.0
+  - [四牛鎏金骑士铜贮贝器](https://ynmuseum.org/detail/1260.html) · `yunnan-cowrie-container.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Western_Han_Dian_Bronze_Cowrie_Container_(9965283143).jpg>) · Gary Todd · CC0 1.0
+  - [古滇铜鼓](<https://commons.wikimedia.org/wiki/File:Warring_States_Dian_Bronze_Drum_(9965069574).jpg>) · `yunnan-bronze-drum.webp` · Gary Todd · CC0 1.0
 - Sichuan Museum:
-  - [东汉陶舞俑](https://www.scmuseum.cn/Visit/Exhibition/ExhibitiomReview/06f19873f9bccc77a9d62f1ca606e051) · `sichuan-pottery-dancer.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Eastern_Han_Pottery_Dancer_(9958336273).jpg) · Gary Todd · CC0 1.0
-  - [蜀锦（茂花锦）](https://commons.wikimedia.org/wiki/File:Sichuan_(Shu)_Brocade_(9958396875).jpg) · `sichuan-shu-brocade.webp` · Gary Todd · CC0 1.0
-  - [宋琴](https://www.scmuseum.cn/About/News/Common/6479?titlesearch=undefined) · `sichuan-song-qin.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Song_Dynasty_Qin_(9958538023).jpg) · Gary Todd · CC0 1.0
+  - [东汉陶舞俑](https://www.scmuseum.cn/Visit/Exhibition/ExhibitiomReview/06f19873f9bccc77a9d62f1ca606e051) · `sichuan-pottery-dancer.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Eastern_Han_Pottery_Dancer_(9958336273).jpg>) · Gary Todd · CC0 1.0
+  - [蜀锦（茂花锦）](<https://commons.wikimedia.org/wiki/File:Sichuan_(Shu)_Brocade_(9958396875).jpg>) · `sichuan-shu-brocade.webp` · Gary Todd · CC0 1.0
+  - [宋琴](https://www.scmuseum.cn/About/News/Common/6479?titlesearch=undefined) · `sichuan-song-qin.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Song_Dynasty_Qin_(9958538023).jpg>) · Gary Todd · CC0 1.0
 - Guangxi Museum:
   - [羽纹铜凤灯](https://www.gxmuseum.cn/About/News/MuseumNews/5660?detailpage=8) · `guangxi-phoenix-lamp.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Han_Bronze_Phoenix-shaped_Lamp.jpg) · Gary Todd · CC0 1.0
   - [西汉铜鼓](https://commons.wikimedia.org/wiki/File:Western_Han_Bronze_Drum_2b.jpg) · `guangxi-bronze-drum.webp` · Gary Todd · CC0 1.0
@@ -128,16 +132,16 @@ The `shanghai-*.webp`, `shandong-*.webp`, `nanjing-*.webp` and `fujian-*.webp` f
   - [甲簋](https://www.shanghaimuseum.net/mu/frontend/pg/m/article/id/CI00000545) · `shanghai-jia-gui.webp` · [Commons](https://commons.wikimedia.org/wiki/File:甲簋_上海博物馆_01.jpg) · Gary Todd · CC0 1.0
   - [“见日之光”镜](https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00000342) · `shanghai-ri-guang-mirror.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Han_%22Transparent%22_Bronze_Mirror_见日之光铜镜_上海博物馆.jpg) · Gary Todd · CC0 1.0
 - Shandong Museum:
-  - [东平汉墓壁画](https://www.sdmuseum.com/art/2022/8/22/art_271703_286.html) · `shandong-dongping-mural.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Dong_Ping_Han_Tomb_Mural_(10130137136).jpg) · Gary Todd · CC0 1.0
-  - [商代甲骨](https://www.sdmuseum.com/col/col271703/index.html) · `shandong-oracle-bone.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Oracle_Bone_(10127432215).jpg) · Gary Todd · CC0 1.0
-  - [明鲁王朱檀墓木俑](https://www.sdmuseum.com/art/2022/8/29/art_283022_164.html) · `shandong-ming-prince-figurine.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Pageantry_Figurine,_Tomb_of_Ming_Prince_Zhu_Tan_(10144367464).jpg) · Gary Todd · CC0 1.0
+  - [东平汉墓壁画](https://www.sdmuseum.com/art/2022/8/22/art_271703_286.html) · `shandong-dongping-mural.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Dong_Ping_Han_Tomb_Mural_(10130137136).jpg>) · Gary Todd · CC0 1.0
+  - [商代甲骨](https://www.sdmuseum.com/col/col271703/index.html) · `shandong-oracle-bone.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Shang_Oracle_Bone_(10127432215).jpg>) · Gary Todd · CC0 1.0
+  - [明鲁王朱檀墓木俑](https://www.sdmuseum.com/art/2022/8/29/art_283022_164.html) · `shandong-ming-prince-figurine.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Pageantry_Figurine,_Tomb_of_Ming_Prince_Zhu_Tan_(10144367464).jpg>) · Gary Todd · CC0 1.0
 - Nanjing Museum:
-  - [竹林七贤与荣启期砖画](https://www.njmuseum.org.cn/zh/newsDetails?id=337869) · `nanjing-seven-sages-brick.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Southern_Dynasty_Brick_Mural_(10152446165).jpg) · Gary Todd · CC0 1.0
-  - [唐三彩双鱼瓶](https://www.njmuseum.org.cn/en/collectionDetails?id=433) · `nanjing-sancai-fish-vase.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Tang_Sancai_Fish_Vase_(10152527493).jpg) · Gary Todd · CC0 1.0
-  - [清嘉庆十八年赐和硕智亲王金册](https://www.njmuseum.com/zh/collectionDetails?id=211) · `nanjing-gold-book.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Qing_Gold_Book_to_Wife_of_Prince_(10152023774).jpg) · Gary Todd · CC0 1.0
+  - [竹林七贤与荣启期砖画](https://www.njmuseum.org.cn/zh/newsDetails?id=337869) · `nanjing-seven-sages-brick.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Southern_Dynasty_Brick_Mural_(10152446165).jpg>) · Gary Todd · CC0 1.0
+  - [唐三彩双鱼瓶](https://www.njmuseum.org.cn/en/collectionDetails?id=433) · `nanjing-sancai-fish-vase.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Tang_Sancai_Fish_Vase_(10152527493).jpg>) · Gary Todd · CC0 1.0
+  - [清嘉庆十八年赐和硕智亲王金册](https://www.njmuseum.com/zh/collectionDetails?id=211) · `nanjing-gold-book.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Qing_Gold_Book_to_Wife_of_Prince_(10152023774).jpg>) · Gary Todd · CC0 1.0
 - Fujian Museum:
-  - [新石器时代磨光细泥灰陶簋](https://www.fjbwy.com/collect/detail?id=8352) · `fujian-neolithic-gui.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Fujian_Neolithic_Pottery_Gui_(33674429775).jpg) · Gary Todd · CC0 1.0
-  - [五代闽国刘华墓陶俑](https://commons.wikimedia.org/wiki/File:Min_Kingdom_Pottery_Figure,_Liuhua_Tomb,_930_AD_(33294121210).jpg) · `fujian-min-figurine.webp` · Gary Todd · CC0 1.0
+  - [新石器时代磨光细泥灰陶簋](https://www.fjbwy.com/collect/detail?id=8352) · `fujian-neolithic-gui.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Fujian_Neolithic_Pottery_Gui_(33674429775).jpg>) · Gary Todd · CC0 1.0
+  - [五代闽国刘华墓陶俑](<https://commons.wikimedia.org/wiki/File:Min_Kingdom_Pottery_Figure,_Liuhua_Tomb,_930_AD_(33294121210).jpg>) · `fujian-min-figurine.webp` · Gary Todd · CC0 1.0
   - [五代闽国铜鎏金王延翰狮子炉](https://www.fjbwy.com/collect/detail?id=8388) · `fujian-lion-incense-burner.webp` · [Commons](https://commons.wikimedia.org/wiki/File:“闽王王延翰”铭铜鎏金狮形香炉.png) · CC0 1.0
 
 ## Jiangxi, Guangdong, Bangkok and Malaysia museums
@@ -147,30 +151,30 @@ The `jiangxi-*.webp`, `guangdong-*.webp`, `bangkok-*.webp` and `malaysia-*.webp`
 For Bangkok National Museum, the official Fine Arts Department site does not expose stable object pages, so the `source` fields point to the Commons file pages. For National Museum (Malaysia), permanent-collection photographs on Commons are CC BY-SA or CC BY 2.0/3.0 (not allowed by this project), so the three works come from the 2024 Raja Kita special exhibition at the Department of Museums Malaysia; the official exhibition page is https://www.muziumnegara.gov.my/index.php/en/node/682. Guangdong Museum has only two CC0 object photographs available (the 千金猴王砚 and 金漆木雕大神龛); 信宜铜盉 and other treasures are only CC BY-SA 4.0, so they were not added.
 
 - Jiangxi Provincial Museum:
-  - [伏鸟双尾青铜虎](https://www.jxmuseum.cn/collection/ztsc/qtq/12dae6435192788a8cf3799a557337a3/35aa3682eff5494aa24fd5b56518e24f) · `jiangxi-two-tail-tiger.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_2-Tail_Tiger_(31604454555).jpg) · Gary Todd · CC0 1.0
-  - [双面神人青铜头像](https://www.jxmuseum.cn/Collection/Details/66e42b29-6d72-46aa-b26d-23d87e83a6d8) · `jiangxi-double-faced-head.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Shang_Bronze_Head_of_Immortal_(31604342975).jpg) · Gary Todd · CC0 1.0
-  - [雁鱼青铜釭灯](https://www.jxmuseum.cn/news/snews/8fb677ad94ab46ad84bb6ee0d9116623) · `jiangxi-goose-fish-lamp.webp` · [Commons](https://commons.wikimedia.org/wiki/File:Western_Han_Bronze_Goose_Lamp_(31611278175).jpg) · Gary Todd · CC0 1.0
+  - [伏鸟双尾青铜虎](https://www.jxmuseum.cn/collection/ztsc/qtq/12dae6435192788a8cf3799a557337a3/35aa3682eff5494aa24fd5b56518e24f) · `jiangxi-two-tail-tiger.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Shang_Bronze_2-Tail_Tiger_(31604454555).jpg>) · Gary Todd · CC0 1.0
+  - [双面神人青铜头像](https://www.jxmuseum.cn/Collection/Details/66e42b29-6d72-46aa-b26d-23d87e83a6d8) · `jiangxi-double-faced-head.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Shang_Bronze_Head_of_Immortal_(31604342975).jpg>) · Gary Todd · CC0 1.0
+  - [雁鱼青铜釭灯](https://www.jxmuseum.cn/news/snews/8fb677ad94ab46ad84bb6ee0d9116623) · `jiangxi-goose-fish-lamp.webp` · [Commons](<https://commons.wikimedia.org/wiki/File:Western_Han_Bronze_Goose_Lamp_(31611278175).jpg>) · Gary Todd · CC0 1.0
 - Guangdong Museum:
   - [千金猴王砚](https://www.gdmuseum.org.cn/cn/col49/148231) · `guangdong-inkstone.webp` · [Commons](https://commons.wikimedia.org/wiki/File:千金猴王砚04898.jpg) · Augusthaiho · CC0 1.0
   - [金漆木雕大神龛](https://www.gdmuseum.com/wwzscb/col717/index) · `guangdong-shrine.webp` · [Commons](https://commons.wikimedia.org/wiki/File:永庆堂04897.jpg) · Augusthaiho · CC0 1.0
 - Bangkok National Museum:
   - [帕佛钦佛像（Phra Phuttha Sihing）](https://commons.wikimedia.org/wiki/File:Phra_Phuttha_Sihing,_Bangkok.jpg) · `bangkok-buddha-sihing.webp` · Supanut Arunoprayote · CC BY 4.0
-  - [兰甘亨碑铭](https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(006).jpg) · `bangkok-ram-khamhaeng.webp` · Iudexvivorum · CC0 1.0
-  - [泰国王家葬礼车](https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_2018-12-21_(30).jpg) · `bangkok-funeral-chariot.webp` · Index Librorum Permissorum · CC0 1.0
+  - [兰甘亨碑铭](<https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(006).jpg>) · `bangkok-ram-khamhaeng.webp` · Iudexvivorum · CC0 1.0
+  - [泰国王家葬礼车](<https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_2018-12-21_(30).jpg>) · `bangkok-funeral-chariot.webp` · Index Librorum Permissorum · CC0 1.0
 - National Museum (Malaysia):
-  - [诺巴特宫廷铜锣](https://commons.wikimedia.org/wiki/File:Gong_(for_nobat)_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124223.jpg) · `malaysia-nobat-gong.webp` · Wiki Farazi · CC0 1.0
-  - [宇宙权杖（Cogan Alam）](https://commons.wikimedia.org/wiki/File:Sceptre_of_The_Universe_(cogan_alam)_of_Yang_di-Pertuan_Agong_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124042.jpg) · `malaysia-cogan-alam.webp` · Wiki Farazi · CC0 1.0
-  - [仪仗权杖（Cokmar）](https://commons.wikimedia.org/wiki/File:Maces_(cokmar)_of_Yang_di-Pertuan_Agong_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124145.jpg) · `malaysia-cokmar.webp` · Wiki Farazi · CC0 1.0
+  - [诺巴特宫廷铜锣](<https://commons.wikimedia.org/wiki/File:Gong_(for_nobat)_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124223.jpg>) · `malaysia-nobat-gong.webp` · Wiki Farazi · CC0 1.0
+  - [宇宙权杖（Cogan Alam）](<https://commons.wikimedia.org/wiki/File:Sceptre_of_The_Universe_(cogan_alam)_of_Yang_di-Pertuan_Agong_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124042.jpg>) · `malaysia-cogan-alam.webp` · Wiki Farazi · CC0 1.0
+  - [仪仗权杖（Cokmar）](<https://commons.wikimedia.org/wiki/File:Maces_(cokmar)_of_Yang_di-Pertuan_Agong_at_Pameran_Raja_Kita_in_conjunction_with_the_coronation_of_Ibrahim_Iskandar_of_Johor_as_Yang_di-Pertuan_Agong_XVII_20240901_124145.jpg>) · `malaysia-cokmar.webp` · Wiki Farazi · CC0 1.0
 
 ## Gansu, Xinjiang and Tibet museums
 
 The `gansu-*.webp`, `xinjiang-*.webp` and `tibet-*.webp` files are resized conversions of CC0 photographs from Wikimedia Commons, all by Gary Todd (Gary Lee Todd, Ph.D.) except `xinjiang-dayuan-warrior.webp` (Commons file page, CC0 1.0). CC0 requires no attribution; photographers and Commons file pages are listed here for provenance. Selections and viewing prompts are independent editorial work; the museums do not endorse this project. Official museum sites do not expose stable public object pages for these works, so the `source` fields point to the Commons file pages. The 人头形器口彩陶瓶 and other iconic Gansu works were not added because only CC BY-SA 4.0 photographs were available.
 
 - Gansu Provincial Museum:
-  - [铜奔马](https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Galloping_Horse_(10095294965).jpg) · `gansu-galloping-horse.webp` · Gary Todd · CC0 1.0
-  - [铜车马仪仗队](https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Wagons_%26_Guard_(10094540144).jpg) · `gansu-chariot-procession.webp` · Gary Todd · CC0 1.0
-  - [马家窑文化彩陶罐](https://commons.wikimedia.org/wiki/File:Majiayao_Period_Pottery_(10096709006).jpg) · `gansu-majiayao-pottery.webp` · Gary Todd · CC0 1.0
-  - [西域使者计簿木简](https://commons.wikimedia.org/wiki/File:Western_Han_Wood_Slip_(10095427235).jpg) · `gansu-han-wood-slip.webp` · Gary Todd · CC0 1.0
+  - [铜奔马](<https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Galloping_Horse_(10095294965).jpg>) · `gansu-galloping-horse.webp` · Gary Todd · CC0 1.0
+  - [铜车马仪仗队](<https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Wagons_%26_Guard_(10094540144).jpg>) · `gansu-chariot-procession.webp` · Gary Todd · CC0 1.0
+  - [马家窑文化彩陶罐](<https://commons.wikimedia.org/wiki/File:Majiayao_Period_Pottery_(10096709006).jpg>) · `gansu-majiayao-pottery.webp` · Gary Todd · CC0 1.0
+  - [西域使者计簿木简](<https://commons.wikimedia.org/wiki/File:Western_Han_Wood_Slip_(10095427235).jpg>) · `gansu-han-wood-slip.webp` · Gary Todd · CC0 1.0
 - Xinjiang Uygur Autonomous Region Museum:
   - [山普鲁饰毯：大宛武士（局部）](https://commons.wikimedia.org/wiki/File:Dayuan_Warrior.jpg) · `xinjiang-dayuan-warrior.webp` · CC0 1.0
 - Tibet Museum:
@@ -219,8 +223,8 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Musée d'Orsay · 奥赛博物馆 (orsay)
 
-- [Bal du moulin de la Galette](https://commons.wikimedia.org/wiki/File:Bal_du_moulin_de_la_Galette_(Pierre-Auguste_Renoir)-WUS-07490.jpg) · `orsay-moulin-galette.webp` · CC0 1.0
-- [The Painter's Studio](https://commons.wikimedia.org/wiki/File:The_Painter's_Studio_(Gustave_Courbet)_(Mus%C3%A9e_d'Orsay)-WUS-07447.jpg) · `orsay-painters-studio.webp` · CC0 1.0
+- [Bal du moulin de la Galette](<https://commons.wikimedia.org/wiki/File:Bal_du_moulin_de_la_Galette_(Pierre-Auguste_Renoir)-WUS-07490.jpg>) · `orsay-moulin-galette.webp` · CC0 1.0
+- [The Painter's Studio](<https://commons.wikimedia.org/wiki/File:The_Painter's_Studio_(Gustave_Courbet)_(Mus%C3%A9e_d'Orsay)-WUS-07447.jpg>) · `orsay-painters-studio.webp` · CC0 1.0
 
 #### Centre Pompidou · 蓬皮杜中心 (pompidou)
 
@@ -240,13 +244,13 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### The National Gallery · 英国国家美术馆 (national-gallery-london)
 
-- [A Shipwreck in Stormy Seas](https://commons.wikimedia.org/wiki/File:Claude-Joseph_Vernet_-_A_Shipwreck_in_Stormy_Seas_(Temp%C3%AAte)_-_c_1773_-_National_Gallery_UKFXD.jpg) · `national-gallery-london-shipwreck.webp` · CC0 1.0
+- [A Shipwreck in Stormy Seas](<https://commons.wikimedia.org/wiki/File:Claude-Joseph_Vernet_-_A_Shipwreck_in_Stormy_Seas_(Temp%C3%AAte)_-_c_1773_-_National_Gallery_UKFXD.jpg>) · `national-gallery-london-shipwreck.webp` · CC0 1.0
 - [A Bouquet of Flowers in a Clay Vase](https://commons.wikimedia.org/wiki/File:Jan_Brueghel_d._%C3%84._-_Bouquet_of_Flowers_in_a_Clay_Vase.jpg) · `national-gallery-london-flower-bouquet.webp` · CC BY 4.0 · attribution: Derbrauni, CC BY 4.0
 
 #### Tate Modern · 泰特现代美术馆 (tate-modern)
 
-- [Fountain](https://commons.wikimedia.org/wiki/File:Marcel_Duchamp_-_Fontaine%2C_exemplaire_2_%C3%A0_la_Tate_Modern_(2).jpg) · `tate-modern-fountain.webp` · CC0 1.0
-- [Composition C (No. III)](https://commons.wikimedia.org/wiki/File:Piet_Mondrian_-_Composition_C_(No.III)_with_Red%2C_Yellow_and_Blue%2C_1935.jpg) · `tate-modern-mondrian-composition-c.webp` · CC0 1.0
+- [Fountain](<https://commons.wikimedia.org/wiki/File:Marcel_Duchamp_-_Fontaine%2C_exemplaire_2_%C3%A0_la_Tate_Modern_(2).jpg>) · `tate-modern-fountain.webp` · CC0 1.0
+- [Composition C (No. III)](<https://commons.wikimedia.org/wiki/File:Piet_Mondrian_-_Composition_C_(No.III)_with_Red%2C_Yellow_and_Blue%2C_1935.jpg>) · `tate-modern-mondrian-composition-c.webp` · CC0 1.0
 
 #### Tate Britain · 泰特不列颠美术馆 (tate-britain)
 
@@ -270,13 +274,13 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Museo del Duomo di Milano · 米兰大教堂博物馆 (duomo-milano)
 
-- [Gian Galeazzo Maria Sforza](https://commons.wikimedia.org/wiki/File:Gian_Galeazzo_Maria_Sforza%2C_Museo_del_duomo_(Giovanni_Antonio_Amadeo).jpg) · `duomo-milano-gian-galeazzo.webp` · CC0 1.0
+- [Gian Galeazzo Maria Sforza](<https://commons.wikimedia.org/wiki/File:Gian_Galeazzo_Maria_Sforza%2C_Museo_del_duomo_(Giovanni_Antonio_Amadeo).jpg>) · `duomo-milano-gian-galeazzo.webp` · CC0 1.0
 - [Statue of Saint Victor](https://commons.wikimedia.org/wiki/File:Statua_di_San_Vittore_museo_del_Duomo_di_Milano.jpeg) · `duomo-milano-san-vittore.webp` · CC0 1.0
 
 #### Museo del Prado · 普拉多博物馆 (prado)
 
 - [The Fountain of Grace](https://commons.wikimedia.org/wiki/File:La_Fuente_de_la_Gracia.jpg) · `prado-fountain-of-grace.webp` · CC0 1.0
-- [Philip II of Spain](https://commons.wikimedia.org/wiki/File:Felipe_II_-_Leone_Leoni_y_Pompeo_Leoni_-_Museo_del_Prado_(3).jpg) · `prado-philip-ii-bronze.webp` · CC0 1.0
+- [Philip II of Spain](<https://commons.wikimedia.org/wiki/File:Felipe_II_-_Leone_Leoni_y_Pompeo_Leoni_-_Museo_del_Prado_(3).jpg>) · `prado-philip-ii-bronze.webp` · CC0 1.0
 
 #### Museu Picasso · 毕加索博物馆 (picasso-barcelona)
 
@@ -289,7 +293,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Mauritshuis · 莫里茨皇家美术馆 (mauritshuis)
 
-- [Girl with a Pearl Earring](https://commons.wikimedia.org/wiki/File:Meisje_met_de_Parel_(Johannes_Vermeer%2C_1665).jpg) · `mauritshuis-girl-pearl-earring.webp` · CC BY 4.0 · attribution: Brian92828, CC BY 4.0
+- [Girl with a Pearl Earring](<https://commons.wikimedia.org/wiki/File:Meisje_met_de_Parel_(Johannes_Vermeer%2C_1665).jpg>) · `mauritshuis-girl-pearl-earring.webp` · CC BY 4.0 · attribution: Brian92828, CC BY 4.0
 
 #### Kunsthistorisches Museum · 奥地利艺术史博物馆 (khm)
 
@@ -322,7 +326,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 #### Staatliche Museen zu Berlin · 柏林国立博物馆群 (smb)
 
 - [Head of Puzur-Ishtar (detail)](https://commons.wikimedia.org/wiki/File:Beard_curls_of_the_head_of_Puzur-Ishtar%2C_prince_or_governor_of_Mari%2C_late_3rd_millennium_BC%2C_diorite%2C_VA_8748%2C_from_Babylon%2C_Pergamon_Museum%2C_Berlin.jpg) · `smb-puzur-ishtar-beard.webp` · CC0 1.0
-- [Relief of Ashurnasirpal II](https://commons.wikimedia.org/wiki/File:Detail_of_a_relief_with_Ashurnasirpal_II%2C_favorite_of_the_gods%2C_9th_century_BC%2C_alabaster%2C_from_Kalhu_aka_Nimrud_(Iraq)%2C_purchase_1855%2C_VA_950%2C_Pergamon_Museum_(01).jpg) · `smb-ashurnasirpal-relief.webp` · CC0 1.0
+- [Relief of Ashurnasirpal II](<https://commons.wikimedia.org/wiki/File:Detail_of_a_relief_with_Ashurnasirpal_II%2C_favorite_of_the_gods%2C_9th_century_BC%2C_alabaster%2C_from_Kalhu_aka_Nimrud_(Iraq)%2C_purchase_1855%2C_VA_950%2C_Pergamon_Museum_(01).jpg>) · `smb-ashurnasirpal-relief.webp` · CC0 1.0
 
 #### Alte Pinakothek · 旧美术馆 / 新美术馆 (pinakothek)
 
@@ -336,7 +340,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Royal Museums of Fine Arts of Belgium · 比利时皇家美术馆 (belgium-fine-arts)
 
-- [The Open-Air Picnic](https://commons.wikimedia.org/wiki/File:Hieronymus_van_der_Meij_(attr.)%2C_The_Open-Air_Picnic.jpg) · `belgium-open-air-picnic.webp` · CC0 1.0
+- [The Open-Air Picnic](<https://commons.wikimedia.org/wiki/File:Hieronymus_van_der_Meij_(attr.)%2C_The_Open-Air_Picnic.jpg>) · `belgium-open-air-picnic.webp` · CC0 1.0
 - [Cavalry Combat Between Christians and Turks](https://commons.wikimedia.org/wiki/File:Dirk_Stoop%2C_Cavalry_Combat_Between_Christians_and_Turks.jpg) · `belgium-cavalry-combat.webp` · CC0 1.0
 
 #### American Museum of Natural History · 美国自然历史博物馆 (amnh)
@@ -350,7 +354,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Solomon R. Guggenheim Museum · 古根海姆博物馆 (guggenheim)
 
-- [Solomon R. Guggenheim Museum](https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_(A).jpg) · `guggenheim-building.webp` · CC BY 4.0 · attribution: Bmzuckerman, CC BY 4.0
+- [Solomon R. Guggenheim Museum](<https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_-_New_York%2C_NY_-_Solomon_R._Guggenheim_Museum_(A).jpg>) · `guggenheim-building.webp` · CC BY 4.0 · attribution: Bmzuckerman, CC BY 4.0
 
 #### Whitney Museum of American Art · 惠特尼美术馆 (whitney)
 
@@ -364,7 +368,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### National Museum of Natural History · 国家自然历史博物馆 (nmnh)
 
-- [The Hope Diamond](https://commons.wikimedia.org/wiki/File:Hope_Diamond%2C_45.52_Carats%2C_South_Africa_(10436497285).jpg) · `nmnh-hope-diamond.webp` · CC0 1.0
+- [The Hope Diamond](<https://commons.wikimedia.org/wiki/File:Hope_Diamond%2C_45.52_Carats%2C_South_Africa_(10436497285).jpg>) · `nmnh-hope-diamond.webp` · CC0 1.0
 - [Tyrannosaurus rex](https://commons.wikimedia.org/wiki/File:Tyrannosaurus_rex_at_the_Smithsonian_NMNH.jpg) · `nmnh-tyrannosaurus-rex.webp` · CC0 1.0
 
 #### National Museum of American History · 国家美国历史博物馆 (nmah)
@@ -374,17 +378,17 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### National Museum of African Art · 国家非洲艺术博物馆 (nmafa)
 
-- [Moroccan Kaftan](https://commons.wikimedia.org/wiki/File:Moroccan_Kaftan%2C_National_Museum_of_African_Art_(1).jpg) · `nmafa-moroccan-kaftan.webp` · CC0 1.0
+- [Moroccan Kaftan](<https://commons.wikimedia.org/wiki/File:Moroccan_Kaftan%2C_National_Museum_of_African_Art_(1).jpg>) · `nmafa-moroccan-kaftan.webp` · CC0 1.0
 - [National Museum of African Art](https://commons.wikimedia.org/wiki/File:National_Museum_of_African_Art_-_Washington%2C_D.C.jpg) · `nmafa-museum-building.webp` · CC BY 4.0 · attribution: APK, CC BY 4.0
 
 #### National Museum of the American Indian · 国家印第安人博物馆 (nmai)
 
 - [Xipe Totec](https://commons.wikimedia.org/wiki/File:Xipe_Totec_Tepean_Front.jpg) · `nmai-xipe-totec.webp` · CC BY 4.0 · attribution: George Gustav Heye Center, CC BY 4.0
-- [National Museum of the American Indian](https://commons.wikimedia.org/wiki/File:Exotic_Styles_(Organic)_-_Washington%2C_DC_-_National_Museum_of_the_American_Indian_(2).jpg) · `nmai-museum-building.webp` · CC BY 4.0 · attribution: Bmzuckerman, CC BY 4.0
+- [National Museum of the American Indian](<https://commons.wikimedia.org/wiki/File:Exotic_Styles_(Organic)_-_Washington%2C_DC_-_National_Museum_of_the_American_Indian_(2).jpg>) · `nmai-museum-building.webp` · CC BY 4.0 · attribution: Bmzuckerman, CC BY 4.0
 
 #### United States Holocaust Memorial Museum · 美国大屠杀纪念馆 (ushmm)
 
-- [Diary Drawing: Berga, 1945](https://commons.wikimedia.org/wiki/File:Diary_drawings_by_Holocaust_survivor_Anthony_Acevedo_depicting_American_POWs'_slave_labor_at_Berga_(1945).png) · `ushmm-acevedo-diary-drawing.webp` · CC0 1.0
+- [Diary Drawing: Berga, 1945](<https://commons.wikimedia.org/wiki/File:Diary_drawings_by_Holocaust_survivor_Anthony_Acevedo_depicting_American_POWs'_slave_labor_at_Berga_(1945).png>) · `ushmm-acevedo-diary-drawing.webp` · CC0 1.0
 - [Allach Porcelain Figurine](https://commons.wikimedia.org/wiki/File:Allach_SS_factory_porcelain_figurine_1.jpg) · `ushmm-allach-porcelain-figurine.webp` · CC BY 4.0 · attribution: Michael McConville, CC BY 4.0
 
 #### Field Museum of Natural History · 菲尔德自然历史博物馆 (field-museum)
@@ -394,8 +398,8 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Art Institute of Chicago · 芝加哥艺术博物馆 (artic)
 
-- [Macedonian Bronze Helmet](https://commons.wikimedia.org/wiki/File:Macedonian_bronze_helmet_(Chicago%2C_Art_Inst_1978.297)_01.jpg) · `artic-macedonian-helmet.webp` · CC BY 4.0 · attribution: Mark Landon ( User:Choliamb ), CC BY 4.0
-- [Head of Hadrian](https://commons.wikimedia.org/wiki/File:Head_of_Hadrian_(Chicago%2C_Art_Inst_1979.350)_01.jpg) · `artic-head-of-hadrian.webp` · CC BY 4.0 · attribution: Mark Landon ( User:Choliamb ), CC BY 4.0
+- [Macedonian Bronze Helmet](<https://commons.wikimedia.org/wiki/File:Macedonian_bronze_helmet_(Chicago%2C_Art_Inst_1978.297)_01.jpg>) · `artic-macedonian-helmet.webp` · CC BY 4.0 · attribution: Mark Landon ( User:Choliamb ), CC BY 4.0
+- [Head of Hadrian](<https://commons.wikimedia.org/wiki/File:Head_of_Hadrian_(Chicago%2C_Art_Inst_1979.350)_01.jpg>) · `artic-head-of-hadrian.webp` · CC BY 4.0 · attribution: Mark Landon ( User:Choliamb ), CC BY 4.0
 
 #### Los Angeles County Museum of Art · 洛杉矶郡艺术博物馆 LACMA (lacma)
 
@@ -404,7 +408,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Museum of Fine Arts, Boston · 波士顿美术博物馆 (mfa-boston)
 
-- [The Entombment](https://commons.wikimedia.org/wiki/File:%22La_Mise_au_tombeau%22%2C_Mathieu_Le_Nain%2C_vers_1646-1648._Boston%2C_Museum_of_Fine_Arts._(36125674841).jpg) · `mfa-boston-mise-au-tombeau.webp` · CC0 1.0
+- [The Entombment](<https://commons.wikimedia.org/wiki/File:%22La_Mise_au_tombeau%22%2C_Mathieu_Le_Nain%2C_vers_1646-1648._Boston%2C_Museum_of_Fine_Arts._(36125674841).jpg>) · `mfa-boston-mise-au-tombeau.webp` · CC0 1.0
 - [Haggadah](https://commons.wikimedia.org/wiki/File:Haggadah_by_Arthur_Skyk%2C_ink_on_vellum%2C_1940%2C_Museum_of_Fine_Arts%2C_Boston.jpg) · `mfa-boston-haggadah.webp` · CC0 1.0
 
 #### Philadelphia Museum of Art · 费城艺术博物馆 (philadelphia-museum)
@@ -414,7 +418,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Asian Art Museum · 旧金山亚洲艺术博物馆 (asian-art-sf)
 
-- [Li Bai Viewing the Waterfall](https://commons.wikimedia.org/wiki/File:Li_Bai_viewing_the_waterfall_at_Mr._Lu%2C_by_Soami_(d._1525)%2C_Japan%2C_Muromachi_period%2C_approx._1500-1525%2C_hanging_scroll%2C_ink_on_paper_-_Asian_Art_Museum_of_San_Francisco_-_DSC01478.JPG) · `asian-art-sf-li-bai-waterfall.webp` · CC0 1.0
+- [Li Bai Viewing the Waterfall](<https://commons.wikimedia.org/wiki/File:Li_Bai_viewing_the_waterfall_at_Mr._Lu%2C_by_Soami_(d._1525)%2C_Japan%2C_Muromachi_period%2C_approx._1500-1525%2C_hanging_scroll%2C_ink_on_paper_-_Asian_Art_Museum_of_San_Francisco_-_DSC01478.JPG>) · `asian-art-sf-li-bai-waterfall.webp` · CC0 1.0
 - [Yixing Teapot in the Shape of a Bamboo Boat](https://commons.wikimedia.org/wiki/File:Teapot_in_the_shape_of_a_bamboo_boat%2C_by_Lu_Wenxia_and_Lu_Jianxing%2C_Yixing_ware%2C_China%2C_earthenware_-_Asian_Art_Museum_-_San_Francisco%2C_CA_-_DSC07325.jpg) · `asian-art-sf-yixing-teapot.webp` · CC0 1.0
 
 #### San Francisco Museum of Modern Art · 旧金山现代艺术博物馆 SFMOMA (sfmoma)
@@ -429,7 +433,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 #### Kimbell Art Museum · 金贝尔美术馆 (kimbell)
 
 - [Gigaku Mask of the Karura Type](https://commons.wikimedia.org/wiki/File:Gigaku_Mask_of_the_Karura_Type%2C_Nara_period%2C_Kimbell_Art_Museum.JPG) · `kimbell-gigaku-mask.webp` · CC0 1.0
-- [Peasant Interior with an Old Flute Player](https://commons.wikimedia.org/wiki/File:%22Int%C3%A9rieur_paysan_au_vieux_joueur_de_fageolet%22%2C_vers_1642._Kimball_Art_Museum%2C_Fort_Worth._(36035478362).jpg) · `kimbell-peasant-interior.webp` · CC0 1.0
+- [Peasant Interior with an Old Flute Player](<https://commons.wikimedia.org/wiki/File:%22Int%C3%A9rieur_paysan_au_vieux_joueur_de_fageolet%22%2C_vers_1642._Kimball_Art_Museum%2C_Fort_Worth._(36035478362).jpg>) · `kimbell-peasant-interior.webp` · CC0 1.0
 
 #### Museum of Fine Arts, Houston · 休斯顿美术馆 (mfah)
 
@@ -459,7 +463,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 #### Shaanxi History Museum · 陕西历史博物馆 (shaanxi-history-official)
 
 - [Commander's Seal: Du Hu Bing Fu](https://commons.wikimedia.org/wiki/File:Commander's_seal_-_Du_Hu_Bing_Fu%2C_Warring_States_period%2C_Shaanxi_History_Museum%2C_picture1.jpg) · `shaanxi-history-official-duhu-bingfu.webp` · CC0 1.0
-- [Qin Bronze Shang Measure](https://commons.wikimedia.org/wiki/File:Qin_State_Qin_Dynasty_Bronze_Shang_Measurement_(9930934933).jpg) · `shaanxi-history-official-qin-measure.webp` · CC0 1.0
+- [Qin Bronze Shang Measure](<https://commons.wikimedia.org/wiki/File:Qin_State_Qin_Dynasty_Bronze_Shang_Measurement_(9930934933).jpg>) · `shaanxi-history-official-qin-measure.webp` · CC0 1.0
 
 #### Hong Kong Palace Museum · 香港故宫文化博物馆 (hk-palace-museum)
 
@@ -497,18 +501,18 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Bangkok National Museum · 泰国国家博物馆 (bangkok-national)
 
-- [Statue of the Hindu God Vishnu](https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(36).jpg) · `bangkok-national-vishnu-statue.webp` · CC0 1.0
-- [Standing Buddha in the Gesture of Preaching](https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(056).jpg) · `bangkok-national-standing-buddha.webp` · CC0 1.0
+- [Statue of the Hindu God Vishnu](<https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(36).jpg>) · `bangkok-national-vishnu-statue.webp` · CC0 1.0
+- [Standing Buddha in the Gesture of Preaching](<https://commons.wikimedia.org/wiki/File:Bangkok_National_Museum_-_2017-04-22_(056).jpg>) · `bangkok-national-standing-buddha.webp` · CC0 1.0
 
 #### Egyptian Museum · 埃及博物馆 (egyptian-museum)
 
-- [King Djedefre](https://commons.wikimedia.org/wiki/File:Djedefre_Egyptian_Museum_Cairo_(54976904487).jpg) · `egyptian-museum-djedefre.webp` · CC BY 4.0 · attribution: Hyspaosines, CC BY 4.0
+- [King Djedefre](<https://commons.wikimedia.org/wiki/File:Djedefre_Egyptian_Museum_Cairo_(54976904487).jpg>) · `egyptian-museum-djedefre.webp` · CC BY 4.0 · attribution: Hyspaosines, CC BY 4.0
 - [Nubian Crowns from Ballana](https://commons.wikimedia.org/wiki/File:Nubian_crowns_from_Ballana_-_Egyptian_Museum_Cairo_01.jpg) · `egyptian-museum-ballana-crowns.webp` · CC BY 4.0 · attribution: Marsupium, CC BY 4.0
 
 #### Grand Egyptian Museum · 大埃及博物馆 GEM (grand-egyptian)
 
 - [Khufu's Solar Barque](https://commons.wikimedia.org/wiki/File:GEM_Khufus_Boat_front_2025.jpg) · `grand-egyptian-khufu-boat.webp` · CC0 1.0
-- [Broken Obelisk](https://commons.wikimedia.org/wiki/File:Broken_Obelisk%2C_Grand_Egyptian_Museum%2C_Giza%2C_GG%2C_EGY_(47850510902).jpg) · `grand-egyptian-broken-obelisk.webp` · CC0 1.0
+- [Broken Obelisk](<https://commons.wikimedia.org/wiki/File:Broken_Obelisk%2C_Grand_Egyptian_Museum%2C_Giza%2C_GG%2C_EGY_(47850510902).jpg>) · `grand-egyptian-broken-obelisk.webp` · CC0 1.0
 
 #### Bibliotheca Alexandrina Antiquities Museum · 亚历山大图书馆附属博物馆 (bibliotheca-alexandrina)
 
@@ -528,7 +532,7 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 #### The Israel Museum · 以色列博物馆 (israel-museum)
 
 - [Ahmarian Flint Knives](https://commons.wikimedia.org/wiki/File:Flint_Knives%2C_Ahmarian_Culture%2C_Nahal_Boqer%2C_47000-40000_BP.jpg) · `israel-museum-ahmarian-flint-knives.webp` · CC0 1.0
-- [Furniture Inlay](https://commons.wikimedia.org/wiki/File:Furniture_Inlay%2C_9th-8th_Century_BC_(28349064617).jpg) · `israel-museum-furniture-inlay.webp` · CC0 1.0
+- [Furniture Inlay](<https://commons.wikimedia.org/wiki/File:Furniture_Inlay%2C_9th-8th_Century_BC_(28349064617).jpg>) · `israel-museum-furniture-inlay.webp` · CC0 1.0
 
 #### Istanbul Archaeological Museums · 伊斯坦布尔考古博物馆 (istanbul-archaeology)
 
@@ -542,8 +546,8 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Museo Nacional de Antropología · 墨西哥国立人类学博物馆 (anthropology-mexico)
 
-- [Aztec Painted Pottery Cup](https://commons.wikimedia.org/wiki/File:Aztec_Painted_Pottery_Cup_(9756000705).jpg) · `anthropology-mexico-aztec-cup.webp` · CC0 1.0
-- [Deities of Toniná](https://commons.wikimedia.org/wiki/File:Deities_of_Tonina_(9756931864).jpg) · `anthropology-mexico-deities-tonina.webp` · CC0 1.0
+- [Aztec Painted Pottery Cup](<https://commons.wikimedia.org/wiki/File:Aztec_Painted_Pottery_Cup_(9756000705).jpg>) · `anthropology-mexico-aztec-cup.webp` · CC0 1.0
+- [Deities of Toniná](<https://commons.wikimedia.org/wiki/File:Deities_of_Tonina_(9756931864).jpg>) · `anthropology-mexico-deities-tonina.webp` · CC0 1.0
 
 #### Museo Nacional de Arte · 墨西哥城国家美术馆 (munal)
 
@@ -552,8 +556,8 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 
 #### Museu de Arte de São Paulo · 圣保罗艺术博物馆 MASP (masp)
 
-- [Retirantes](https://commons.wikimedia.org/wiki/File:Candido_Portinari_-_Retirantes_(MASP).jpg) · `masp-portinari-retirantes.webp` · CC0 1.0
-- [MASP Building](https://commons.wikimedia.org/wiki/File:MASP_-_Museu_de_Arte_de_S%C3%A3o_Paulo_(2022).jpg) · `masp-museum-building.webp` · CC0 1.0
+- [Retirantes](<https://commons.wikimedia.org/wiki/File:Candido_Portinari_-_Retirantes_(MASP).jpg>) · `masp-portinari-retirantes.webp` · CC0 1.0
+- [MASP Building](<https://commons.wikimedia.org/wiki/File:MASP_-_Museu_de_Arte_de_S%C3%A3o_Paulo_(2022).jpg>) · `masp-museum-building.webp` · CC0 1.0
 
 #### Museu Nacional de Belas Artes · 里约热内卢国立美术馆 (mnba-rio)
 
@@ -594,3 +598,121 @@ All files below were obtained from Wikimedia Commons, where their file pages dec
 - [Triptych Icon with the Virgin and Child](https://commons.wikimedia.org/wiki/File:Colecciones_del_Museo_Nacional_de_Etiop%C3%ADa_-_2022_-_42.jpg) · `ethiopia-national-triptych-icon.webp` · CC BY 4.0 · attribution: ProtoplasmaKid, CC BY 4.0
 - [Processional Cross](https://commons.wikimedia.org/wiki/File:Colecciones_del_Museo_Nacional_de_Etiop%C3%ADa_-_2022_-_41.jpg) · `ethiopia-national-processional-cross.webp` · CC BY 4.0 · attribution: ProtoplasmaKid, CC BY 4.0
 
+## 2026 themed curation: Ukiyo-e, Ancient Bronzes & Arms and Armor (100 works)
+
+All 100 resized WebP images below were retrieved via official museum Open Access APIs and curated into `ukiyo-e`, `ancient-bronzes`, `arms-and-armor`, and `samurai-arms` exhibitions under `museums/tokyo-national/`, `museums/cleveland/`, and `museums/the-met/`. Titles and bilingual viewing prompts are independent editorial work.
+
+### Tokyo National Museum · 东京国立博物馆 (ColBase / Japan Search, CC BY 4.0)
+
+Images `colbase-tnm-*.webp` (`ukiyo-e`: 12, `samurai-arms`: 11, `ancient-bronzes`: 11) come from [ColBase](https://colbase.nich.go.jp/) (discovered via [Japan Search](https://jpsearch.go.jp/)), National Institutes for Cultural Heritage, Japan. Each work carries `CC-BY-4.0` and `attribution: "Source: ColBase (<item URL>)"`.
+
+- `colbase-tnm-a-10569-867.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-867
+- `colbase-tnm-a-10569-3001.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-3001
+- `colbase-tnm-a-10569-3025.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-3025
+- `colbase-tnm-a-10569-856.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-856
+- `colbase-tnm-a-10569-855.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-855
+- `colbase-tnm-a-10569-7593.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-7593
+- `colbase-tnm-a-10569-7605.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-7605
+- `colbase-tnm-a-10569-7609.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-7609
+- `colbase-tnm-a-10569-7616.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-7616
+- `colbase-tnm-a-10569-1882.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-1882
+- `colbase-tnm-a-10569-569.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-569
+- `colbase-tnm-a-10569-1923.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-10569-1923
+- `colbase-tnm-f-19931.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-19931
+- `colbase-tnm-f-130.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-130
+- `colbase-tnm-f-147.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-147
+- `colbase-tnm-f-20107.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-20107
+- `colbase-tnm-f-160.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-160
+- `colbase-tnm-f-336.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-336
+- `colbase-tnm-f-20153.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-20153
+- `colbase-tnm-f-19586.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-19586
+- `colbase-tnm-f-20199.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-20199
+- `colbase-tnm-f-19902.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/F-19902
+- `colbase-tnm-j-13640.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/J-13640
+- `colbase-tnm-j-10419.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/J-10419
+- `colbase-tnm-j-8983.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/J-8983
+- `colbase-tnm-j-829.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/J-829
+- `colbase-tnm-j-9527.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/J-9527
+- `colbase-tnm-e-20013.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/E-20013
+- `colbase-tnm-e-19934.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/E-19934
+- `colbase-tnm-e-15438.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/E-15438
+- `colbase-tnm-e-14556.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/E-14556
+- `colbase-tnm-e-17992.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/E-17992
+- `colbase-tnm-e-18053.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/E-18053
+- `colbase-tnm-j-5391.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/J-5391
+
+### The Cleveland Museum of Art · 克利夫兰艺术博物馆 (Open Access API, CC0 1.0)
+
+Images `cma-*.webp` below (`ukiyo-e`: 11, `ancient-bronzes`: 11, `arms-and-armor`: 11) are resized conversions of CC0-1.0 works from the [Cleveland Museum of Art Open Access API](https://openaccess-api.clevelandart.org/).
+
+- `cma-1930-189.webp` · CC0-1.0 · https://clevelandart.org/art/1930.189
+- `cma-1985-325.webp` · CC0-1.0 · https://clevelandart.org/art/1985.325
+- `cma-1921-318.webp` · CC0-1.0 · https://clevelandart.org/art/1921.318
+- `cma-1948-306.webp` · CC0-1.0 · https://clevelandart.org/art/1948.306
+- `cma-1985-317.webp` · CC0-1.0 · https://clevelandart.org/art/1985.317
+- `cma-1940-986.webp` · CC0-1.0 · https://clevelandart.org/art/1940.986
+- `cma-1985-312.webp` · CC0-1.0 · https://clevelandart.org/art/1985.312
+- `cma-1985-320.webp` · CC0-1.0 · https://clevelandart.org/art/1985.320
+- `cma-1930-183-c.webp` · CC0-1.0 · https://clevelandart.org/art/1930.183.c
+- `cma-1992-73.webp` · CC0-1.0 · https://clevelandart.org/art/1992.73
+- `cma-1985-322.webp` · CC0-1.0 · https://clevelandart.org/art/1985.322
+- `cma-2005-54.webp` · CC0-1.0 · https://clevelandart.org/art/2005.54
+- `cma-1963-103.webp` · CC0-1.0 · https://clevelandart.org/art/1963.103
+- `cma-1929-984.webp` · CC0-1.0 · https://clevelandart.org/art/1929.984
+- `cma-1938-13.webp` · CC0-1.0 · https://clevelandart.org/art/1938.13
+- `cma-1951-151.webp` · CC0-1.0 · https://clevelandart.org/art/1951.151
+- `cma-1974-73.webp` · CC0-1.0 · https://clevelandart.org/art/1974.73
+- `cma-1960-42.webp` · CC0-1.0 · https://clevelandart.org/art/1960.42
+- `cma-1960-288.webp` · CC0-1.0 · https://clevelandart.org/art/1960.288
+- `cma-2003-2.webp` · CC0-1.0 · https://clevelandart.org/art/2003.2
+- `cma-1991-58.webp` · CC0-1.0 · https://clevelandart.org/art/1991.58
+- `cma-1948-458.webp` · CC0-1.0 · https://clevelandart.org/art/1948.458
+- `cma-1964-88.webp` · CC0-1.0 · https://clevelandart.org/art/1964.88
+- `cma-2012-38.webp` · CC0-1.0 · https://clevelandart.org/art/2012.38
+- `cma-2012-37.webp` · CC0-1.0 · https://clevelandart.org/art/2012.37
+- `cma-1996-299.webp` · CC0-1.0 · https://clevelandart.org/art/1996.299
+- `cma-1923-1063.webp` · CC0-1.0 · https://clevelandart.org/art/1923.1063
+- `cma-1916-1714.webp` · CC0-1.0 · https://clevelandart.org/art/1916.1714
+- `cma-1916-684.webp` · CC0-1.0 · https://clevelandart.org/art/1916.684
+- `cma-1916-1816.webp` · CC0-1.0 · https://clevelandart.org/art/1916.1816
+- `cma-1916-1613.webp` · CC0-1.0 · https://clevelandart.org/art/1916.1613
+- `cma-1916-1511.webp` · CC0-1.0 · https://clevelandart.org/art/1916.1511
+- `cma-1916-1502.webp` · CC0-1.0 · https://clevelandart.org/art/1916.1502
+
+### The Metropolitan Museum of Art · 大都会艺术博物馆 (Open Access API, CC0 1.0)
+
+Images `met-*.webp` below (`ukiyo-e`: 11, `ancient-bronzes`: 11, `arms-and-armor`: 11) are resized conversions of CC0-1.0 (`isPublicDomain: true`) works from [The Metropolitan Museum of Art Open Access](https://www.metmuseum.org/hubs/open-access).
+
+- `met-36492.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/36492
+- `met-56132.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/56132
+- `met-36500.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/36500
+- `met-56216.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/56216
+- `met-37193.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/37193
+- `met-54303.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/54303
+- `met-54435.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/54435
+- `met-54433.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/54433
+- `met-45816.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/45816
+- `met-49934.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/49934
+- `met-49937.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/49937
+- `met-61286.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/61286
+- `met-61031.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/61031
+- `met-61196.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/61196
+- `met-61279.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/61279
+- `met-53557.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/53557
+- `met-44831.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/44831
+- `met-244557.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/244557
+- `met-257506.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/257506
+- `met-329999.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/329999
+- `met-255361.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/255361
+- `met-251084.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/251084
+- `met-25653.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/25653
+- `met-27513.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/27513
+- `met-34806.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/34806
+- `met-25601.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/25601
+- `met-27458.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/27458
+- `met-25628.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/25628
+- `met-31116.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/31116
+- `met-24324.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/24324
+- `met-34339.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/34339
+- `met-26531.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/26531
+- `met-27936.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/27936

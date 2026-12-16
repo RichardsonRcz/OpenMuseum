@@ -1,0 +1,141 @@
+{
+  "title": ["Swords and Helmets of the World", "世界古兵器与头盔"],
+  "theme": "nile",
+  "items": [
+    {
+      "title": ["Warring States Bronze Sword", "战国青铜剑"],
+      "creator": "China · Warring States period",
+      "date": "5th–4th century BCE",
+      "image": "met-25653.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/25653",
+      "license": "CC0-1.0",
+      "text": [
+        "Notice the twin raised rings encircling the cylindrical bronze grip and the sharp central ridge running down the double-edged blade.",
+        "留意圆柱形剑柄上铸出的两道凸起圆箍（双箍），以及沿双面剑脊笔直贯穿至剑锋的中棱。"
+      ]
+    },
+    {
+      "title": ["Central European Bronze Age Sword", "中欧青铜时代长剑"],
+      "creator": "Central European · Bronze Age",
+      "date": "13th century BCE",
+      "image": "met-27513.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/27513",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the leaf-shaped swelling toward the lower third of the bronze blade—designed to shift balance forward for powerful cuts.",
+        "顺着青铜剑身看向下半段微微外鼓的柳叶形弧度——这是青铜兵器为了增强劈砍重心而做的经典设计。"
+      ]
+    },
+    {
+      "title": ["Carolingian Iron Sword", "加洛林王朝长剑"],
+      "creator": "Carolingian",
+      "date": "8th century",
+      "image": "met-34806.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/34806",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the short, straight crossguard and lobed pommel—the unmistakable silhouette of early medieval Frankish and Viking-age swords.",
+        "看短而笔直的十字护手与多瓣形剑首，这是八世纪加洛林与维京时代欧洲长剑的典型轮廓。"
+      ]
+    },
+    {
+      "title": ["Medieval Knightly Sword", "中世纪欧洲骑士剑"],
+      "creator": "Western European",
+      "date": "12th–early 13th century",
+      "image": "met-25601.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/25601",
+      "license": "CC0-1.0",
+      "text": [
+        "Trace the wide fuller channel lightening the broad iron blade from the straight crossguard down to the tapering point.",
+        "沿着平直长护手向下看，宽阔剑身中央一道深邃的血槽在减轻重量的同时保持了抗弯刚度。"
+      ]
+    },
+    {
+      "title": ["Fifteenth-Century Italian Sword", "十五世纪意大利长剑"],
+      "creator": "Western European (possibly Italian)",
+      "date": "ca. 1450",
+      "image": "met-27458.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/27458",
+      "license": "CC0-1.0",
+      "text": [
+        "Compare the long, slender thrusting blade and gently curved guard with earlier broad cutting swords.",
+        "将这把瘦长尖锐、专攻刺击的十五世纪剑身，与中世纪早期宽刃劈砍剑做个对比。"
+      ]
+    },
+    {
+      "title": ["German Longsword", "十五世纪德意志长剑"],
+      "creator": "German",
+      "date": "15th century",
+      "image": "met-25628.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/25628",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the elongated grip long enough for two hands and the heavy wheel pommel acting as a counterweight.",
+        "留意足够双手握持的修长剑柄与厚重圆盘剑首——剑首既是锤击部，也是维持全剑平衡的配重。"
+      ]
+    },
+    {
+      "title": ["Chinese Sabre (Dao) with Scabbard", "清代佩刀与刀鞘"],
+      "creator": "China · Qing dynasty",
+      "date": "18th–19th century",
+      "image": "met-31116.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/31116",
+      "license": "CC0-1.0",
+      "text": [
+        "Inspect the pierced metalwork on the scabbard fittings and the gentle single-edged curve built for cavalry and infantry use.",
+        "细看刀鞘装具上的镂空金属雕饰与单刃微弧的刀身比例，兼顾马步实战与礼仪佩带。"
+      ]
+    },
+    {
+      "title": ["South Indian Sword (Khanda / Firangi)", "南印度铁柄长剑"],
+      "creator": "South Indian, possibly Deccan",
+      "date": "17th–18th century",
+      "image": "met-24324.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/24324",
+      "license": "CC0-1.0",
+      "text": [
+        "Notice the broad basket-like hilt with a spiked pommel extending behind the grip—characteristic of Deccan and South Indian swordsmithing.",
+        "看宽大护手盘后方斜伸出的长尖剑尾，这是南印度及德干高原古剑最具辨识度的握柄形制。"
+      ]
+    },
+    {
+      "title": ["German Burgonet Helmet", "十六世纪德意志轻盔（Burgonet）"],
+      "creator": "Germany",
+      "date": "ca. 1550",
+      "image": "met-34339.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/34339",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the peaked brow and hinged cheekpieces framing the open face—lighter and better ventilated than closed tournament helmets.",
+        "看额前挑出的帽檐与两侧活动的护颊片，这种开放式面门设计兼顾视野呼吸与面部侧防。"
+      ]
+    },
+    {
+      "title": ["Mongolian Conical Helmet", "十四至十七世纪蒙古圆锥形铁盔"],
+      "creator": "Mongolian",
+      "date": "14th–17th century",
+      "image": "met-26531.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/26531",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the multi-plate iron bowl riveted vertically into a pointed cone with an upturned brow peak.",
+        "看多片铁叶竖向铆接拼合而成的尖顶圆锥盔体，以及前方微微上翘的眉庇。"
+      ]
+    },
+    {
+      "title": [
+        "Ottoman Fluted Helmet (Chichak)",
+        "奥斯曼帝国鎏金铭文波纹头盔"
+      ],
+      "creator": "Turkish · probably Istanbul",
+      "date": "ca. 1560",
+      "image": "met-27936.webp",
+      "source": "https://www.metmuseum.org/art/collection/search/27936",
+      "license": "CC0-1.0",
+      "text": [
+        "Trace the vertical flutes down to the band of gold-inlaid Arabic script, and look at the sliding nasal bar guarding the center of the face.",
+        "顺着盔顶竖直波纹看到额际一圈精致的金错阿拉伯铭文，鼻梁正前方还装有一根可上下滑动的护鼻铁杆。"
+      ]
+    }
+  ]
+}
