@@ -1,0 +1,74 @@
+{
+  "title": ["Sacred Bells and Ancient Bronzes", "古刹铜器与礼乐金石"],
+  "theme": "nile",
+  "items": [
+    {
+      "title": ["Bronze Beetle-Shaped Weight", "青铜甲虫形镇纸"],
+      "creator": "Unknown",
+      "date": "Han–Six Dynasties style",
+      "image": "colbase-kyohaku-e-6.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%996",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Observe the rounded bronze carapace and tucked legs cast into a compact palm-sized weight. Ancient craftsmen turned a humble insect into a tactile desk or mat weight.",
+        "细观这座掌心大小的青铜甲虫镇子，隆起的背甲与贴腹伏足铸造浑实，古代工匠把寻常甲虫化为质感饱满的压席或镇纸小器。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%996)"
+    },
+    {
+      "title": ["Bronze Horse Bell (Bataku)", "青铜马铎"],
+      "creator": "Unknown",
+      "date": "Kofun period",
+      "image": "colbase-kyohaku-j-495.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/J%E7%94%B2495",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look at the flared trapezoidal bell body and loop handle at the crown. Excavated horse bells like this rang out during ritual processions and equestrian displays in ancient Japan.",
+        "先看梯形宽阔的钟身与顶部铸造的半环钮，这类出土青铜马铎曾挂于古坟时代骏马胸前，在仪仗行进间发出清亮金属铃声。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/J%E7%94%B2495)"
+    },
+    {
+      "title": ["Gilt-Bronze Ritual Tray (Kongoban)", "金铜金刚盘"],
+      "creator": "Unknown",
+      "date": "Heian–Kamakura period",
+      "image": "colbase-kyohaku-e-292.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2292",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Notice the raised lotus-petal border supporting the flat circular tray, designed to hold esoteric Buddhist vajras and bells. Worn gilding still glints along the scalloped rim.",
+        "注意盘底承托平盘的莲瓣造型与波曲盘沿，密教修法时用于陈设金刚杵与金刚铃，沿口微褪的金箔至今仍闪耀温和金光。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2292)"
+    },
+    {
+      "title": ["Bronze Leaf-Shaped Dish", "青铜叶形皿"],
+      "creator": "Unknown",
+      "date": "Nara–Heian period",
+      "image": "colbase-kyohaku-e-7.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%997",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the crisp leaf veins incised across the shallow hammered bronze dish. The softly curled stem forms a natural handle on one side.",
+        "顺着浅盘内精细錾刻的叶脉纹路看去，一端自然卷曲成枝梗握柄，把植物叶片的柔韧生机凝固在古铜器物之上。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%997)"
+    },
+    {
+      "title": [
+        "Seated Bhaisajyaguru (Yakushi Nyorai) in Bronze",
+        "铜造药师如来坐像"
+      ],
+      "creator": "Unknown",
+      "date": "Nara–Heian period",
+      "image": "colbase-kyohaku-c-92.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/C%E7%94%B292",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look at the medicine jar resting gently in the Buddha's left palm and the calm drapery cascading across his crossed legs. Centuries of patina lend soft green and bronze tones to the cast figure.",
+        "先看如来左手掌心稳稳托举的药壶，再沿双膝间流畅舒展的衣褶扫视，经年积淀的铜绿古锈赋予造像庄严安详的气息。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/C%E7%94%B292)"
+    }
+  ]
+}

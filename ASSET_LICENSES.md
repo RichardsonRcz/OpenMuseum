@@ -716,3 +716,207 @@ Images `met-*.webp` below (`ukiyo-e`: 11, `ancient-bronzes`: 11, `arms-and-armor
 - `met-34339.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/34339
 - `met-26531.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/26531
 - `met-27936.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/27936
+
+## 2026 open-access expansion: Ceramics, Bronzes & Calligraphy/Paintings (176 works)
+
+The 176 resized WebP reproductions listed below were gathered across 8 official open-access museum APIs (`CC0-1.0` and `CC-BY-4.0`) into 18 new themed exhibitions covering ceramics/porcelain, bronzes, and calligraphy/paintings. All titles and bilingual viewing prompts are independent editorial work.
+
+### Tokyo National Museum · 东京国立博物馆 (ColBase / Japan Search, CC BY 4.0)
+
+- `colbase-tnm-j-37235.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/J-37235 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/J-37235)
+- `colbase-tnm-g-621.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/G-621 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-621)
+- `colbase-tnm-g-999.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/G-999 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-999)
+- `colbase-tnm-g-3661.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/G-3661 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-3661)
+- `colbase-tnm-a-217.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-217 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-217)
+- `colbase-tnm-h-4471.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/H-4471 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/H-4471)
+- `colbase-tnm-a-5432.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-5432 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-5432)
+- `colbase-tnm-a-1607.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-1607 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-1607)
+- `colbase-tnm-a-2267.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/tnm/A-2267 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-2267)
+
+### Kyoto National Museum · 京都国立博物馆 (ColBase / Japan Search, CC BY 4.0)
+
+- `colbase-kyohaku-g-103.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2103 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2103)
+- `colbase-kyohaku-g-105.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2105 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2105)
+- `colbase-kyohaku-g-985.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2985 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2985)
+- `colbase-kyohaku-g-992.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2992 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2992)
+- `colbase-kyohaku-g-655.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2655 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2655)
+- `colbase-kyohaku-g-797.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2797 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2797)
+- `colbase-kyohaku-g-748.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2748 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2748)
+- `colbase-kyohaku-g-917.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2917 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B2917)
+- `colbase-kyohaku-g-1005.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B21005 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/G%E7%94%B21005)
+- `colbase-kyohaku-e-6.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%996 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%996)
+- `colbase-kyohaku-j-495.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/J%E7%94%B2495 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/J%E7%94%B2495)
+- `colbase-kyohaku-e-292.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2292 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/E%E7%94%B2292)
+- `colbase-kyohaku-e-7.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%997 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/E%E4%B9%997)
+- `colbase-kyohaku-c-92.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/C%E7%94%B292 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/C%E7%94%B292)
+- `colbase-kyohaku-a-1690.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21690 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21690)
+- `colbase-kyohaku-a-1676.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21676 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21676)
+- `colbase-kyohaku-a-1479.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21479 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21479)
+- `colbase-kyohaku-a-1338.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21338 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21338)
+- `colbase-kyohaku-a-970.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2970 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2970)
+- `colbase-kyohaku-a-921.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2921 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2921)
+- `colbase-kyohaku-a-656.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2656 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2656)
+- `colbase-kyohaku-a-1478.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21478 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21478)
+- `colbase-kyohaku-a-1662.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21662 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21662)
+
+### Nara National Museum · 奈良国立博物馆 (ColBase / Japan Search, CC BY 4.0)
+
+- `colbase-narahaku-603-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/603-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/603-0)
+- `colbase-narahaku-1161-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1161-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1161-0)
+- `colbase-narahaku-1555-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1555-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1555-0)
+- `colbase-narahaku-1169-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1169-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1169-0)
+- `colbase-narahaku-555-1.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/555-1 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/555-1)
+- `colbase-narahaku-1394-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1394-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1394-0)
+- `colbase-narahaku-1218-2.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1218-2 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1218-2)
+- `colbase-narahaku-1218-1.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1218-1 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1218-1)
+- `colbase-narahaku-1361-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1361-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1361-0)
+- `colbase-narahaku-1462-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1462-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1462-0)
+- `colbase-narahaku-1262-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1262-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1262-0)
+- `colbase-narahaku-871-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/871-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/871-0)
+- `colbase-narahaku-726-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/726-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/726-0)
+- `colbase-narahaku-797-8.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/797-8 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/797-8)
+- `colbase-narahaku-1172-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1172-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1172-0)
+- `colbase-narahaku-1178-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/1178-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/1178-0)
+- `colbase-narahaku-813-0.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/narahaku/813-0 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/narahaku/813-0)
+
+### Kyushu National Museum · 九州国立博物馆 (ColBase / Japan Search, CC BY 4.0)
+
+- `colbase-kyuhaku-yg13.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/YG13 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/YG13)
+- `colbase-kyuhaku-g95.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/G95 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G95)
+- `colbase-kyuhaku-g49.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/G49 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G49)
+- `colbase-kyuhaku-g24.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/G24 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G24)
+- `colbase-kyuhaku-g34.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/G34 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G34)
+- `colbase-kyuhaku-e234.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/E234 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/E234)
+- `colbase-kyuhaku-k665.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/K665 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/K665)
+- `colbase-kyuhaku-e200.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/E200 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/E200)
+- `colbase-kyuhaku-k666.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/K666 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/K666)
+- `colbase-kyuhaku-j403.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/J403 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/J403)
+- `colbase-kyuhaku-j235.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/J235 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/J235)
+- `colbase-kyuhaku-yj49.webp` · CC-BY-4.0 · https://colbase.nich.go.jp/collection_items/kyuhaku/YJ49 · attribution: Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/YJ49)
+
+### The Cleveland Museum of Art · 克利夫兰艺术博物馆 (Open Access API, CC0 1.0)
+
+- `cma-1938-331.webp` · CC0-1.0 · https://clevelandart.org/art/1938.331
+- `cma-1947-62.webp` · CC0-1.0 · https://clevelandart.org/art/1947.62
+- `cma-1947-177.webp` · CC0-1.0 · https://clevelandart.org/art/1947.177
+- `cma-1917-626.webp` · CC0-1.0 · https://clevelandart.org/art/1917.626
+- `cma-1966-235.webp` · CC0-1.0 · https://clevelandart.org/art/1966.235
+- `cma-1944-225.webp` · CC0-1.0 · https://clevelandart.org/art/1944.225
+- `cma-1966-233.webp` · CC0-1.0 · https://clevelandart.org/art/1966.233
+- `cma-1947-63.webp` · CC0-1.0 · https://clevelandart.org/art/1947.63
+- `cma-1984-58.webp` · CC0-1.0 · https://clevelandart.org/art/1984.58
+- `cma-1945-37.webp` · CC0-1.0 · https://clevelandart.org/art/1945.37
+- `cma-2020-188.webp` · CC0-1.0 · https://clevelandart.org/art/2020.188
+- `cma-1961-92.webp` · CC0-1.0 · https://clevelandart.org/art/1961.92
+- `cma-1985-109.webp` · CC0-1.0 · https://clevelandart.org/art/1985.109
+- `cma-1989-117.webp` · CC0-1.0 · https://clevelandart.org/art/1989.117
+- `cma-2018-293.webp` · CC0-1.0 · https://clevelandart.org/art/2018.293
+- `cma-1972-189.webp` · CC0-1.0 · https://clevelandart.org/art/1972.189
+- `cma-1978-7.webp` · CC0-1.0 · https://clevelandart.org/art/1978.7
+- `cma-1975-75.webp` · CC0-1.0 · https://clevelandart.org/art/1975.75
+- `cma-1982-68-10.webp` · CC0-1.0 · https://clevelandart.org/art/1982.68.10
+- `cma-1979-71.webp` · CC0-1.0 · https://clevelandart.org/art/1979.71
+- `cma-1959-348.webp` · CC0-1.0 · https://clevelandart.org/art/1959.348
+- `cma-2015-517.webp` · CC0-1.0 · https://clevelandart.org/art/2015.517
+- `cma-1985-18.webp` · CC0-1.0 · https://clevelandart.org/art/1985.18
+- `cma-1987-187.webp` · CC0-1.0 · https://clevelandart.org/art/1987.187
+- `cma-1954-582.webp` · CC0-1.0 · https://clevelandart.org/art/1954.582
+- `cma-1964-371-1.webp` · CC0-1.0 · https://clevelandart.org/art/1964.371.1
+- `cma-1997-101.webp` · CC0-1.0 · https://clevelandart.org/art/1997.101
+- `cma-1964-371-8.webp` · CC0-1.0 · https://clevelandart.org/art/1964.371.8
+
+### The Metropolitan Museum of Art · 大都会艺术博物馆 (Open Access API, CC0 1.0)
+
+- `met-451833.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/451833
+- `met-460669.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/460669
+- `met-207886.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/207886
+- `met-203344.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/203344
+- `met-659124.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/659124
+- `met-7662.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/7662
+- `met-239989.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/239989
+- `met-254315.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/254315
+- `met-251469.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/251469
+- `met-254944.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/254944
+- `met-40001.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/40001
+- `met-199761.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/199761
+- `met-198704.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/198704
+- `met-707887.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/707887
+- `met-447269.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/447269
+- `met-57415.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/57415
+- `met-37818.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/37818
+- `met-45329.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/45329
+- `met-60002.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/60002
+- `met-816206.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/816206
+- `met-45639.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/45639
+- `met-733689.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/733689
+- `met-816217.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/816217
+- `met-826899.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/826899
+- `met-48953.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/48953
+- `met-48949.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/48949
+- `met-41480.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/41480
+- `met-48954.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/48954
+- `met-48950.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/48950
+- `met-40507.webp` · CC0-1.0 · https://www.metmuseum.org/art/collection/search/40507
+
+### Rijksmuseum · 荷兰国立博物馆 (Data Services & IIIF, CC0 1.0)
+
+- `rijks-ak-rbk-15621.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/AK-RBK-15621--5a73bc2f66bc47932373d317b977280b
+- `rijks-ak-rbk-14726.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/AK-RBK-14726--0806233f6137a3ba5bb98a1ac2ec17f1
+- `rijks-ak-nm-6417-a.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/AK-NM-6417-A--c9739fe494431195fa0279a04aa7a120
+- `rijks-bk-br-316.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/BK-BR-316--96ecbdcdfac65b0a7a0c1421864a127d
+- `rijks-bk-kog-2409.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/BK-KOG-2409--b68f947e52823f62750c1bdd8fb7ad3c
+- `rijks-bk-kog-2410.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/BK-KOG-2410--84fa088a114de8db30a721d20ef850b0
+- `rijks-bk-nm-4247.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/BK-NM-4247--a624516fa0d365c77b12592ba75b1697
+- `rijks-bk-nm-4248.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/BK-NM-4248--d7ad25ace04f9fbc306a69688f0bdc7e
+- `rijks-ak-nm-6465-a.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/AK-NM-6465-A--d41192ea89afe439c5ff15c5e2028bbe
+- `rijks-sk-c-1598.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-C-1598--e8ad3074fb4a615c3661ab30c76996f9
+- `rijks-sk-c-216.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-C-216--019c1265e6dbf108d4587ab2b7c02c66
+- `rijks-sk-a-4050.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-4050--4faa97ed774e6e3f81b76cf3aed6226d
+- `rijks-sk-a-1718.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-1718--918895dc18da94e357c6763adda8882f
+- `rijks-sk-a-1505.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-1505--3e97d6f21dd17609968549d9d3b76922
+- `rijks-sk-a-3262.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-3262--72f97ac66c33f86b161cd51d62f7d365
+- `rijks-sk-a-4.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-4--22040f90565e730131983a44a85b989f
+- `rijks-sk-a-133.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-133--29d98c79eda4e9d954f80ce0bb0c8b17
+- `rijks-sk-a-358.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-358--db2af2053d26fc2ba77654011ab57254
+- `rijks-sk-a-384.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-384--4e7e83f2ca92a1a3dba02fce8728d83f
+- `rijks-sk-a-180.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-180--5443ebda5154f908c56c0b357db9f53e
+- `rijks-sk-a-404.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-404--c7e6ee5e46db1ef891d311eff9f9b27e
+- `rijks-sk-c-1368.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-C-1368--85096e3de680b6501c44275b90dd97b7
+- `rijks-sk-a-334.webp` · CC0-1.0 · https://www.rijksmuseum.nl/nl/collectie/object/SK-A-334--bba555d6d346b5ebf8213f4adcbccf76
+
+### The J. Paul Getty Museum · 保罗·盖蒂博物馆 (Open Content & IIIF, CC0 1.0)
+
+- `getty-103t3q.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103T3Q
+- `getty-103tqt.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103TQT
+- `getty-103vhr.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103VHR
+- `getty-10408x.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/10408X
+- `getty-1060va.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/1060VA
+- `getty-10653q.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/10653Q
+- `getty-10653s.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/10653S
+- `getty-107vw9.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/107VW9
+- `getty-105ztf.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/105ZTF
+- `getty-103v8p.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103V8P
+- `getty-103tf2.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103TF2
+- `getty-105zw0.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/105ZW0
+- `getty-107vs9.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/107VS9
+- `getty-103tkz.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103TKZ
+- `getty-103va7.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103VA7
+- `getty-103va8.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103VA8
+- `getty-103v34.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103V34
+- `getty-10962y.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/10962Y
+- `getty-10408r.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/10408R
+- `getty-105xcb.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/105XCB
+- `getty-10a1ws.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/10A1WS
+- `getty-103srt.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103SRT
+- `getty-103qtm.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103QTM
+- `getty-103rdc.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RDC
+- `getty-109c60.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/109C60
+- `getty-103rer.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RER
+- `getty-107rjn.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/107RJN
+- `getty-103rca.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RCA
+- `getty-10987s.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/10987S
+- `getty-103rfj.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RFJ
+- `getty-103rdk.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RDK
+- `getty-103rjr.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RJR
+- `getty-103rc3.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RC3
+- `getty-103rc1.webp` · CC0-1.0 · https://www.getty.edu/art/collection/object/103RC1

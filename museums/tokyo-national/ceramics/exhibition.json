@@ -1,0 +1,64 @@
+{
+  "title": ["Kilns of East Asia", "东亚古窑陶磁"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Porcelain Fragments (Excavated)", "平安时代瓷器残片"],
+      "creator": "Unknown",
+      "date": "Heian period, 12th century",
+      "image": "colbase-tnm-j-37235.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/J-37235",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Compare the pale celadon and white-glazed rims across these excavated shards. Even in fragments, the crisp foot rings and wheel-throwing marks show how imported continental stoneware shaped Heian tablewares.",
+        "对比这组考古出土瓷片上的青釉与白釉口沿，即使残缺成片，规整的圈足与拉坯旋纹仍清晰透露出平安时代对大陆名窑瓷器的珍视与学习。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/J-37235)"
+    },
+    {
+      "title": [
+        "Karatsu Square Dish with Dragon in Iron Slip",
+        "唐津窑铁绘龙纹四方钵"
+      ],
+      "creator": "Unknown",
+      "date": "Edo period, 17th century",
+      "image": "colbase-tnm-g-621.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/G-621",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look inside the folded square rim at the sweeping iron-brown brushwork coiling around the center. The gritty pale slip and spontaneous dragon tail show classic 17th-century Karatsu vigor.",
+        "顺着四方折沿往钵心看，褐黑色铁彩如游龙盘旋，粗犷的浅胎化妆土与豪放的用笔极具十七世纪唐津烧的朴拙气象。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-621)"
+    },
+    {
+      "title": [
+        "Dish with Hibiscus in Cobalt on Iron Ground",
+        "铁地青花芙蓉纹钵"
+      ],
+      "creator": "Unknown",
+      "date": "Edo period, 19th century",
+      "image": "colbase-tnm-g-999.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/G-999",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Notice how dark iron glaze frames the reserved white and cobalt-blue hibiscus blossoms in the basin. The contrast between warm roasted brown and crisp underglaze blue gives the shallow bowl its quiet depth.",
+        "深褐铁釉地与中心留白渲染的青花芙蓉花叶形成鲜明对照，暖褐沉稳而青花清雅，衬出浅钵沉静温润的层次。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-999)"
+    },
+    {
+      "title": ["Tea Storage Jar (Chatsu-bo)", "信乐或备前系四耳茶壶"],
+      "creator": "Unknown",
+      "date": "Edo period, 17th century",
+      "image": "colbase-tnm-g-3661.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/G-3661",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the warm ash-glazed shoulder flowing down over the rough clay body. The four small lug handles around the high neck were built for tying cloth covers over prized tea leaves.",
+        "留意高肩处自然垂落的温润灰釉与粗糙胎土之间的过渡，颈肩四周的四只小耳原用于穿系绳索封护名贵茶叶。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/G-3661)"
+    }
+  ]
+}

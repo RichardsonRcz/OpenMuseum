@@ -1,0 +1,74 @@
+{
+  "title": ["Ink, Pine, and Brushwork", "笔墨丹青与名家画迹"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": [
+        "Album of Lacquer Paintings (Urushi-e)",
+        "柴田是真《漆绘画帖》"
+      ],
+      "creator": "Shibata Zeshin (1807 - 91)",
+      "date": "Meiji period, 19th century",
+      "image": "colbase-tnm-a-217.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-217",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look closely at the glossy raised strokes painted not with ink, but with colored lacquer on paper. Shibata Zeshin turned traditional lacquer craft into luminous, quick-brushed album leaves.",
+        "细看画面光泽与微凸的质感——作者并非以水墨作画，而是把漆艺调色直接运用于纸本之上，化繁复漆工为灵动清雅的画帖小品。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-217)"
+    },
+    {
+      "title": ["Lacquer Painting Album Leaf", "柴田是真《漆绘画帖》另一开"],
+      "creator": "Shibata Zeshin (1807–91)",
+      "date": "Meiji era, 19th century",
+      "image": "colbase-tnm-h-4471.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/H-4471",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Trace the subtle sheen where dark lacquer meets matte paper ground. Each leaf tests how viscous tree sap can mimic ink wash mist, crisp flora, and metallic highlights.",
+        "沿着纸面暗光与漆墨交界细看，黏稠生漆竟在画师腕底化作水墨般的烟岚晕染、挺拔枝叶与金属光泽，令人称奇。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/H-4471)"
+    },
+    {
+      "title": ["Peach Blossom Spring (after Muqi)", "传牧溪《桃源图》"],
+      "creator": "Attributed to Muqi",
+      "date": "Southern Song–Yuan tradition",
+      "image": "colbase-tnm-a-5432.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-5432",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Step back to let the soft ink mists divide riverbanks, thatched roofs, and distant peaks. Soft wet washes give the legendary hidden valley an atmosphere of timeless stillness.",
+        "先退远感受淡墨烟岚隔出的溪岸、茅舍与远岫，湿润而松弛的墨晕把桃花源般的隐逸山谷烘托出静谧深远的禅意。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-5432)"
+    },
+    {
+      "title": ["Story of a Painter (Eshi-zoshi)", "藤原信实《绘师草纸》"],
+      "creator": "Attributed to Fujiwara no Nobuzane",
+      "date": "Kamakura period, 14th century",
+      "image": "colbase-tnm-a-1607.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-1607",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the lively figures across the horizontal handscroll, where comic gestures and sparse interior props tell the story of a struggling court painter. Crisp line drawing drives every facial expression.",
+        "顺着横卷展开的剧情看去，人物夸张生动的神态与简洁的室内陈设相互呼应，利落的铁线白描讲活了落魄画师的生活百态。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-1607)"
+    },
+    {
+      "title": ["Horse in Ink", "雪舟等杨《马图》"],
+      "creator": "Sesshū Tōyō",
+      "date": "Muromachi period, 15th–16th century",
+      "image": "colbase-tnm-a-2267.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/tnm/A-2267",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Watch how bold, angular brushstrokes carve the horse's arched neck and muscular flank in just a few strokes. Negative space around the hoofs carries the sense of sudden movement.",
+        "看雪舟如何用寥寥数笔刚劲折笔勾勒出骏马拱起的颈项与饱满躯干，蹄边大块留白更衬出蓄势欲奔的张力。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/tnm/A-2267)"
+    }
+  ]
+}

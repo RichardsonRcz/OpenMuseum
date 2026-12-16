@@ -1,0 +1,77 @@
+{
+  "title": ["Maritime Ceramics of Asia", "海上丝路瓷器精华"],
+  "theme": "jade",
+  "items": [
+    {
+      "title": ["Blue-and-White Dish with Running Hare", "伊万里染付玉兔纹盘"],
+      "creator": "Arita / Imari kilns",
+      "date": "Edo period, 17th century",
+      "image": "colbase-kyuhaku-yg13.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyuhaku/YG13",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look at the white rabbit leaping beside grasses against deep cobalt strokes across the shallow dish. Bold folk brushwork gives early Arita porcelain unmistakable charm.",
+        "看浅盘中央青花晕染的草叶间矫健跃起的白兔，拙朴果断的民间笔意正是早期伊万里青花瓷最打动人心的鲜活生机。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/YG13)"
+    },
+    {
+      "title": ["Sea-Bream Shaped Blue-and-White Dish", "染付鲷鱼形皿"],
+      "creator": "Japanese kilns",
+      "date": "Early 19th century",
+      "image": "colbase-kyuhaku-g95.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyuhaku/G95",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Trace the molded scales, dorsal fin, and curved tail turning an auspicious sea bream into a serving dish. Cobalt wash deepens neatly along the embossed fin ridges.",
+        "顺着印模成形的鱼鳞、背鳍与微翘鱼尾细看，工匠把寓意吉庆的鲷鱼化作餐盘，青花彩料沿着凸起纹路深浅晕开，生动立体。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G95)"
+    },
+    {
+      "title": [
+        "White Porcelain Dish with Rolled Rim (Tamabuchi)",
+        "唐代白瓷玉璧底玉缘碗盘"
+      ],
+      "creator": "Chinese kilns",
+      "date": "Tang dynasty, 8th century",
+      "image": "colbase-kyuhaku-g49.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyuhaku/G49",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Notice the thick rounded 'jade rim' catching soft specular light around the crisp cream-white dish. Tang-dynasty white wares like this reached Kyushu via ancient maritime trade.",
+        "留意碗口厚实饱满的圆润“玉缘”边沿与泛着暖牙白色的洁净白釉，这件唐代北方名窑白瓷正是经由海上贸易流传至九州的实证。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G49)"
+    },
+    {
+      "title": ["Yue Celadon Bowl", "唐代越窑青瓷碗"],
+      "creator": "Yue kilns, China",
+      "date": "Tang dynasty, 8th–9th century",
+      "image": "colbase-kyuhaku-g24.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyuhaku/G24",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the olive-green glaze wrapping smoothly over the flared rim and delicate ring foot. Known in Japan as 'secret color' ware, Tang celadons set the standard for East Asian stoneware.",
+        "看温润清雅的青绿釉色均匀裹覆微敞碗壁，唐代越窑青瓷曾以“秘色”之名远渡重洋，深刻塑造了东亚早期瓷器审美。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G24)"
+    },
+    {
+      "title": [
+        "Celadon Bowl with Incised Thunder-Scroll Band",
+        "明代青瓷雷纹碗"
+      ],
+      "creator": "Longquan kilns, China",
+      "date": "Ming dynasty, 15th–16th century",
+      "image": "colbase-kyuhaku-g34.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyuhaku/G34",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look around the outer rim at the crisp geometric key-fret band carved beneath thick jade-green celadon glaze. Lighter green highlights trace each ridge of the incised pattern.",
+        "绕碗腹外壁细观肥厚翠青釉下刻划的回纹（雷纹）带，凹槽与阳线处釉层厚薄变化自然衬出明亮的浅青轮廓。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyuhaku/G34)"
+    }
+  ]
+}

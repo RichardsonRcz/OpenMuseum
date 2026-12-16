@@ -1,0 +1,165 @@
+{
+  "title": ["European Master Paintings", "西方大师油画人物风景"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": ["Rembrandt Laughing", "伦勃朗《大笑的青年自画像》"],
+      "creator": "Rembrandt Harmensz. van Rijn",
+      "date": "about 1628",
+      "image": "getty-103qtm.webp",
+      "source": "https://www.getty.edu/art/collection/object/103QTM",
+      "license": "CC0-1.0",
+      "text": [
+        "Catch the gleaming highlight along the polished steel gorget collar right beneath the young Rembrandt's open laugh—loose, confident strokes painted on copper around 1628.",
+        "先看青年伦勃朗仰首大笑下巴底下锃亮闪光的金属护颈（Gorget），二十二岁的画师在铜板上用果断豪放的笔触捕捉下转瞬即逝的狂喜表情。"
+      ]
+    },
+    {
+      "title": ["The Penitent Magdalene", "米凯莱·罗卡《忏悔的抹大拉》"],
+      "creator": "Michele Rocca",
+      "date": "about 1698",
+      "image": "getty-103rdc.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RDC",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the warm golden light spilling diagonally across pale shoulders and flowing drapery while cherubs hover quietly in the shadowed upper corner.",
+        "顺着斜射下来的暖金色光束望向俯首沉思的人物肩颈与柔和衣褶，阴影上角隐约浮现的小天使烘托出十八世纪意大利洛可可的柔婉情调。"
+      ]
+    },
+    {
+      "title": [
+        "View in the Île-de-France",
+        "让-维克多·贝尔坦《法兰西岛风景》"
+      ],
+      "creator": "Jean-Victor Bertin",
+      "date": "about 1810–1813",
+      "image": "getty-109c60.webp",
+      "source": "https://www.getty.edu/art/collection/object/109C60",
+      "license": "CC0-1.0",
+      "text": [
+        "Let your eye drift along the winding road past sunlit poplars toward calm hills bathed in crisp morning light—classical French plein-air study just before Impressionism.",
+        "顺着乡间土路越过沐浴晨光的高大杨树望向远方淡雅山峦，贝尔坦清澈严谨的外光写生孕育了十九世纪法国风景画的现代觉醒。"
+      ]
+    },
+    {
+      "title": ["Portrait of a Woman", "扬·迈滕斯《贵族女子肖像》"],
+      "creator": "Jan Mytens",
+      "date": "1660s",
+      "image": "getty-103rer.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RER",
+      "license": "CC0-1.0",
+      "text": [
+        "Inspect the crisp lace collar, pearl drops, and shimmering silk bodice against the muted park backdrop—17th-century Dutch elegance in cool silver tones.",
+        "细看精巧通透的白色蕾丝领圈、珍珠坠饰与泛着冷银光泽的丝绸礼服，背景幽暗的树影静静衬出荷兰黄金时代女子的矜持优雅。"
+      ]
+    },
+    {
+      "title": [
+        "The Temptation of Saint Anthony",
+        "莱利奥·奥尔西《圣安东尼的诱惑》"
+      ],
+      "creator": "Lelio Orsi",
+      "date": "1570s",
+      "image": "getty-107rjn.webp",
+      "source": "https://www.getty.edu/art/collection/object/107RJN",
+      "license": "CC0-1.0",
+      "text": [
+        "Scan the swirling dark Mannerist drama as fantastical winged beasts and leaping flames crowd the praying hermit bathed in sudden chiaroscuro light.",
+        "扫视强光与幽暗剧烈碰撞的矫饰主义画面：长翼异兽与鬼魅火光在夜色中围拢祈祷的圣安东尼，紧张动势充盈每一寸画板。"
+      ]
+    },
+    {
+      "title": ["A Roman Feast", "罗伯托·邦皮亚尼《罗马盛宴》"],
+      "creator": "Roberto Bompiani",
+      "date": "late 19th century",
+      "image": "getty-103rca.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RCA",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the reclining diners draped in pastel tunics beside marble colonnades, silver wine vessels, and scattered rose petals—19th-century nostalgia for imperial Rome.",
+        "顺着大理石列柱、银制酒器与散落玫瑰花瓣间斜卧谈笑的红蓝长袍宾客看去，十九世纪学院派对古罗马奢华生活的精密复原一目了然。"
+      ]
+    },
+    {
+      "title": [
+        "Paris Being Admitted to the Bedchamber of Helen",
+        "雅各布·德·巴克《帕里斯步入海伦寝宫》"
+      ],
+      "creator": "Jacob de Backer",
+      "date": "about 1585–1590",
+      "image": "getty-10987s.webp",
+      "source": "https://www.getty.edu/art/collection/object/10987S",
+      "license": "CC0-1.0",
+      "text": [
+        "Look at the sculpted serpentine postures and warm Venetian colors crowding the ornate Mannerist interior where Winged Cupid guides Paris forward.",
+        "看爱神丘比特牵引帕里斯步入华丽卧榻的瞬间，拉长扭转的矫饰主义人体动态与暖金赤红设色交织出戏剧性的神话序幕。"
+      ]
+    },
+    {
+      "title": ["The Signal", "约翰·威廉·戈德沃德《信号》"],
+      "creator": "John William Godward",
+      "date": "1899",
+      "image": "getty-103rfj.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RFJ",
+      "license": "CC0-1.0",
+      "text": [
+        "Notice how every translucent curl, rose petal, and veined marble terrace glows with porcelain-like smoothness as the young woman peers out past the rail.",
+        "注意阳光下近乎瓷釉般光滑细腻的大理石露台、散落玫瑰花瓣与女子轻纱褶皱，戈德沃德以极致的维多利亚新古典工笔定格期待一瞬。"
+      ]
+    },
+    {
+      "title": [
+        "Interior of a Roman Building with Figures",
+        "埃托雷·福尔蒂《古罗马室内风俗群像》"
+      ],
+      "creator": "Ettore Forti",
+      "date": "late 19th century",
+      "image": "getty-103rdk.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RDK",
+      "license": "CC0-1.0",
+      "text": [
+        "Step visually inside the coffered frescoed hall where citizens admire a marble statue and scroll beneath high sunlit clerestory arches.",
+        "仿佛步入高大明净的古罗马彩绘藻井大厅，看几位身穿托加袍的市民在阳光斜照下鉴赏雕塑与书卷，细节考据精微至极。"
+      ]
+    },
+    {
+      "title": ["The Death of Samson", "《参孙之死》"],
+      "creator": "Unknown",
+      "date": "about 1650",
+      "image": "getty-103rjr.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RJR",
+      "license": "CC0-1.0",
+      "text": [
+        "Follow the chaotic tumble of crashing stone pillars and startled figures caught mid-collapse as blinding diagonal light cuts across the dark temple hall.",
+        "紧随斜切而下的强光看石柱倾颓、殿堂崩塌与惊恐奔逃的混乱人群，英雄参孙推倒神殿的最后时刻在巴洛克暗调中极具震撼。"
+      ]
+    },
+    {
+      "title": [
+        "Landscape with Mercury and Argus",
+        "《墨丘利与百眼巨人阿耳戈斯风景》"
+      ],
+      "creator": "Unknown",
+      "date": "about 1530–1550",
+      "image": "getty-103rc3.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RC3",
+      "license": "CC0-1.0",
+      "text": [
+        "Let your gaze wander from the reclining herdsman beside pale cattle up through feathery green river trees to fantastic jagged Renaissance blue mountains.",
+        "视线先落在林间树下歇息的牧者与白色牛群，再沿着枝叶繁茂的河谷望向远方奇崛梦幻的文艺复兴“世界风景”青蓝群峰。"
+      ]
+    },
+    {
+      "title": ["Landscape with Orpheus", "《俄耳甫斯弹琴驯兽风景》"],
+      "creator": "Unknown",
+      "date": "about 1530–1550",
+      "image": "getty-103rc1.webp",
+      "source": "https://www.getty.edu/art/collection/object/103RC1",
+      "license": "CC0-1.0",
+      "text": [
+        "Spot the tiny figure of Orpheus playing his lyre near the edge of the forest while curious stags, birds, and wild beasts gather around the glowing clearing.",
+        "在繁茂森林与开阔林间空地交界处寻找怀抱里拉琴的俄耳甫斯，细看鹿群、走兽与飞禽如何静静围拢聆听仙乐。"
+      ]
+    }
+  ]
+}

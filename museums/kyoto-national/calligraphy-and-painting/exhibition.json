@@ -1,0 +1,129 @@
+{
+  "title": ["Screens and Scrolls of Kyoto", "京都国立名画墨迹"],
+  "theme": "salon",
+  "items": [
+    {
+      "title": [
+        "Nanban Byobu (Southern Barbarian Screen)",
+        "南蛮屏风（葡萄牙商船来航图）"
+      ],
+      "creator": "Kanō School tradition",
+      "date": "Momoyama–Edo period, 17th century",
+      "image": "colbase-kyohaku-a-1690.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21690",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look at the billowing sails of the European carrack docking beside golden clouds, then trace the procession of silk-robed traders under crimson parasols. Gold leaf frames one of Japan's earliest encounters with ocean trade.",
+        "先看金色云雾旁靠岸的帆船与忙碌水手，再顺着岸边撑红伞、着奇装异服的南蛮商队缓步前行，绚丽金箔生动定格了十六世纪末东西方海上相遇的场景。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21690)"
+    },
+    {
+      "title": ["Toad and Blowfish Wrestling", "《虾蟆河豚相扑图》"],
+      "creator": "Unknown",
+      "date": "Edo period",
+      "image": "colbase-kyohaku-a-1676.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21676",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Notice the puffed belly of the blowfish facing down a crouching toad in a playful parody of a sumo ring. Quick ink washes turn aquatic creatures into comic human rivals.",
+        "看圆鼓肚皮的河豚正与蹲踞蓄势的青蛙面对面“对峙”，水墨画家以戏谑拟人笔法将水中生灵画成相扑擂台上的滑稽对手。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21676)"
+    },
+    {
+      "title": ["View of Sekiho-ji Temple", "伊藤若冲系《石峰寺图》"],
+      "creator": "Unknown",
+      "date": "Mid-Edo period, 18th century",
+      "image": "colbase-kyohaku-a-1479.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21479",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the winding stone steps climbing past temple halls into rocky hillside groves. Fine ink shading maps the Kyoto temple garden associated with Ito Jakuchu's stone arhats.",
+        "沿着山坡石阶向上穿过殿宇与松林岩壁，细密的墨色皴染勾勒出与京都画师伊藤若冲渊源深厚的石峰寺山林景致。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21479)"
+    },
+    {
+      "title": ["Willows, Egrets, and Waterbirds", "《柳鹭群禽图》"],
+      "creator": "Unknown",
+      "date": "Edo period",
+      "image": "colbase-kyohaku-a-1338.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21338",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look from the trailing willow strands at top down to white egrets perched and wading among reeds. Soft ink tones and delicate plumage convey a quiet dawn by the marsh.",
+        "自上方垂落的柔细柳丝望向芦苇丛间或立或涉的白鹭与水禽，淡雅墨色配合细腻羽毫，写出水泽清晨的宁静生趣。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21338)"
+    },
+    {
+      "title": ["Autumn Maple Leaves and Bush Clover", "《枫叶萩花秋瑟瑟图》"],
+      "creator": "Chinese painting",
+      "date": "Early 20th century",
+      "image": "colbase-kyohaku-a-970.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2970",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Follow the crimson maple branch leaning across pale bush-clover blossoms in crisp autumn light. Slender calligraphic stalks balance the bright red leaves.",
+        "顺着斜出画面的红叶枝干扫向清淡摇曳的萩花花穗，书法般柔韧的草茎与霜红枫叶相映成趣，秋意萧瑟而清俊。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2970)"
+    },
+    {
+      "title": ["Clearing After Rain in Autumn Woods", "《秋林雨霁图》"],
+      "creator": "Chinese painting",
+      "date": "20th century",
+      "image": "colbase-kyohaku-a-921.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2921",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Notice how misty washes separate overlapping mountain ridges while crisp dots mark damp autumn trees along the path. A lone scholar bridge or pavilion anchors the vertical composition.",
+        "留意湿润墨岚在重峦之间拉出的层层空间，雨后苍翠润泽的秋树点苔密布山径，使瘦长立轴显得气象深秀。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2921)"
+    },
+    {
+      "title": ["Ushiwakamaru and Cherry Blossoms", "《牛若丸·樱图》"],
+      "creator": "Unknown",
+      "date": "Edo period",
+      "image": "colbase-kyohaku-a-656.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2656",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Look upward at the blooming pale cherry canopy showering petals over the young warrior-hero below. Delicate mineral pigments catch the spring air of Edo court storytelling.",
+        "抬头先看繁盛舒展的淡粉樱枝花瓣雨，再落回林下驻足的少年英雄牛若丸身姿，清丽矿彩透出江户故事画特有的春风诗意。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B2656)"
+    },
+    {
+      "title": [
+        "Illustrated Tale of Horie (Horie Monogatari)",
+        "《堀江物语绘卷》"
+      ],
+      "creator": "Unknown",
+      "date": "Edo period, 17th century",
+      "image": "colbase-kyohaku-a-1478.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21478",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Read the scene horizontally as diagonal wooden roofs open interior rooms to view, a classic yamato-e device for continuous narrative.",
+        "以“吹拔屋台”式斜角屋檐俯视室内人物互动，鲜明艳丽的传统大和绘设色带领观者沿长卷阅读情节起伏。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21478)"
+    },
+    {
+      "title": ["Bamboo Shoots in Ink", "《笋图》"],
+      "creator": "Unknown",
+      "date": "Edo period",
+      "image": "colbase-kyohaku-a-1662.webp",
+      "source": "https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21662",
+      "license": "CC-BY-4.0",
+      "text": [
+        "Watch how layered wet ink strokes capture the overlapping sheaths of fresh spring bamboo shoots emerging from damp soil. Bare paper around the shoots acts as quiet morning mist.",
+        "看画家用浓淡交错的湿墨一笔笔裹出破土春笋紧致的笋衣质感，四周大面积留白恰如清晨林间的薄雾微光。"
+      ],
+      "attribution": "Source: ColBase (https://colbase.nich.go.jp/collection_items/kyohaku/A%E7%94%B21662)"
+    }
+  ]
+}
