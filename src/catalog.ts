@@ -9,6 +9,14 @@ export type Theme = keyof typeof themes;
 export const licenses = {
   "CC0-1.0": ["CC0 1.0 · Public Domain", "CC0 1.0 · 公共领域"],
   "CC-BY-4.0": ["CC BY 4.0 · Attribution", "CC BY 4.0 · 署名授权"],
+  "CC-BY-SA-4.0": [
+    "CC BY-SA 4.0 · ShareAlike",
+    "CC BY-SA 4.0 · 署名-相同方式共享",
+  ],
+  "CC-BY-SA-3.0": [
+    "CC BY-SA 3.0 · ShareAlike",
+    "CC BY-SA 3.0 · 署名-相同方式共享",
+  ],
   "MUSEUM-TERMS": [
     "Museum terms · attribution required",
     "馆方条款 · 需注明出处",
@@ -16,6 +24,12 @@ export const licenses = {
   "PUBLIC-DOMAIN": ["Public domain · verified", "公有领域 · 已核实"],
 } satisfies Record<string, Pair>;
 export type License = keyof typeof licenses;
+
+export const needsRightsLink = (lic: string): boolean =>
+  lic === "MUSEUM-TERMS" ||
+  lic === "PUBLIC-DOMAIN" ||
+  lic === "CC-BY-SA-3.0" ||
+  lic === "CC-BY-SA-4.0";
 export interface WorkView {
   image: string;
   label: Pair;
@@ -164,8 +178,7 @@ export function validate(e: Exhibition, has: (path: string) => boolean) {
       (a.rights !== undefined &&
         (typeof a.rights !== "string" || !validLink(a.rights))) ||
       (a.license !== "CC0-1.0" && !a.attribution?.trim()) ||
-      ((a.license === "MUSEUM-TERMS" || a.license === "PUBLIC-DOMAIN") &&
-        !a.rights?.trim()) ||
+      (needsRightsLink(a.license) && !a.rights?.trim()) ||
       !/^[a-zA-Z0-9_-]+\.(webp|jpe?g|png)$/i.test(a.image) ||
       !has("art/" + a.image) ||
       (a.model !== undefined &&
@@ -192,8 +205,7 @@ export function validate(e: Exhibition, has: (path: string) => boolean) {
               (v.rights === undefined ||
                 (typeof v.rights === "string" && validLink(v.rights))) &&
               (lic === "CC0-1.0" || !!attr?.trim()) &&
-              ((lic !== "MUSEUM-TERMS" && lic !== "PUBLIC-DOMAIN") ||
-                !!rts?.trim())
+              (!needsRightsLink(lic) || !!rts?.trim())
             );
           }))) ||
       (a.review !== undefined && a.review !== "pending")

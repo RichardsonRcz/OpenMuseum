@@ -31,5 +31,5 @@ Content Scope & Third-Party Museum Assets:
    artworks, photographs, thumbnails, 3D models, or room backdrops under
    `public/art/`, `public/thumbs/`, `public/models/`, and `public/rooms/`.
    Every collection asset retains the specific license (`CC0-1.0`, `CC-BY-4.0`,
-   or `MUSEUM-TERMS`) recorded in its `exhibition.json` entry and documented in
-   `ASSET_LICENSES.md`.
+   `CC-BY-SA-3.0`, `CC-BY-SA-4.0`, `MUSEUM-TERMS`, or `PUBLIC-DOMAIN`) recorded
+   in its `exhibition.json` entry and documented in `ASSET_LICENSES.md`.

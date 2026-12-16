@@ -290,9 +290,13 @@ function showProvenance(
       ? "CC0"
       : lic === "CC-BY-4.0"
         ? "CC BY 4.0"
-        : lic === "MUSEUM-TERMS"
-          ? t("Museum terms", "馆方条款")
-          : t("Public domain", "公有领域");
+        : lic === "CC-BY-SA-4.0"
+          ? "CC BY-SA 4.0"
+          : lic === "CC-BY-SA-3.0"
+            ? "CC BY-SA 3.0"
+            : lic === "MUSEUM-TERMS"
+              ? t("Museum terms", "馆方条款")
+              : t("Public domain", "公有领域");
   $("source").textContent =
     t("Collection record", "馆藏档案") + "　·　" + badge + " ↗";
   const credit = $("credit");

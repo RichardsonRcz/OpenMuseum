@@ -8,8 +8,8 @@
 # ///
 """Unified local curation CLI for OpenMuseum.
 
-Fetch verified open-access (CC0-1.0 / CC-BY-4.0 / MUSEUM-TERMS / PUBLIC-DOMAIN)
-artworks from world museums, resize & convert CC0/CC-BY and PUBLIC-DOMAIN images
+Fetch verified open-access (CC0-1.0 / CC-BY-4.0 / CC-BY-SA-3.0 / CC-BY-SA-4.0 / MUSEUM-TERMS / PUBLIC-DOMAIN)
+artworks from world museums, resize & convert non-MUSEUM-TERMS images
 to WebP, preserve original bytes for MUSEUM-TERMS, check duplicates, and
 scaffold/update museums/<museum>/<exhibition>/exhibition.json.
 """
@@ -50,7 +50,20 @@ UA = "OpenMuseum-Curator/0.2 (+https://github.com/RichardsonRcz/OpenMuseum)"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 THEMES = ("jade", "nile", "salon")
 TRACKING_PARAMS = {"fbclid", "gclid", "searchfield", "ft", "offset", "pos", "rpp"}
-ALLOWED_LICENSES = {"CC0-1.0", "CC-BY-4.0", "MUSEUM-TERMS", "PUBLIC-DOMAIN"}
+ALLOWED_LICENSES = {
+    "CC0-1.0",
+    "CC-BY-4.0",
+    "CC-BY-SA-3.0",
+    "CC-BY-SA-4.0",
+    "MUSEUM-TERMS",
+    "PUBLIC-DOMAIN",
+}
+RIGHTS_REQUIRED_LICENSES = {
+    "MUSEUM-TERMS",
+    "PUBLIC-DOMAIN",
+    "CC-BY-SA-3.0",
+    "CC-BY-SA-4.0",
+}
 ORIGINAL_EXTS = {"webp", "jpg", "jpeg", "png"}
 MAX_ORIGINAL_BYTES = 20 * 1024 * 1024
 SI_API_KEY: str | None = None
@@ -74,7 +87,7 @@ class Candidate:
     creator: str
     date: str
     source: str
-    license: str  # "CC0-1.0" | "CC-BY-4.0" | "MUSEUM-TERMS" | "PUBLIC-DOMAIN"
+    license: str  # "CC0-1.0" | "CC-BY-4.0" | "CC-BY-SA-3.0" | "CC-BY-SA-4.0" | "MUSEUM-TERMS" | "PUBLIC-DOMAIN"
     attribution: str | None
     image_url: str = ""
     image_slug: str = "item"
@@ -910,8 +923,8 @@ def cmd_fetch(args: argparse.Namespace) -> int:
                 raise ValueError(f"{ref_label}: {cand.license} requires attribution")
             if rights and not is_valid_https(rights):
                 raise ValueError(f"{ref_label}: rights/terms URL must be HTTPS")
-            if cand.license in {"MUSEUM-TERMS", "PUBLIC-DOMAIN"} and not rights:
-                raise ValueError(f"{ref_label}: {cand.license} requires a rights/evidence URL")
+            if cand.license in RIGHTS_REQUIRED_LICENSES and not rights:
+                raise ValueError(f"{ref_label}: {cand.license} requires a rights/license/evidence URL")
 
             norm = normalize_source(cand.source)
             if norm in existing_sources:
@@ -1131,8 +1144,9 @@ def main() -> int:
         help=(
             "JSON file containing a list of refs or objects. Manual objects may "
             "provide image_url, source, license, title_en, title_zh, creator, "
-            "date, attribution, rights and image_slug; MUSEUM-TERMS and "
-            "PUBLIC-DOMAIN require attribution and an HTTPS rights/evidence URL."
+            "date, attribution, rights and image_slug; CC-BY-SA-3.0, CC-BY-SA-4.0, "
+            "MUSEUM-TERMS and PUBLIC-DOMAIN require attribution and an HTTPS "
+            "rights/license/evidence URL."
         ),
     )
     p_fetch.add_argument("--museum", required=True, help="Target museum slug (e.g. tokyo-national-museum)")
@@ -1149,7 +1163,7 @@ def main() -> int:
     p_fetch.add_argument("--source", help="Collection record HTTPS URL (with --image-url or --local-file)")
     p_fetch.add_argument("--license", choices=sorted(ALLOWED_LICENSES), help="License for manual entry")
     p_fetch.add_argument("--attribution", help="Attribution text (required for non-CC0 works)")
-    p_fetch.add_argument("--rights", help="Rights/evidence HTTPS URL (required for MUSEUM-TERMS / PUBLIC-DOMAIN)")
+    p_fetch.add_argument("--rights", help="Rights/license/evidence HTTPS URL (required for CC-BY-SA / MUSEUM-TERMS / PUBLIC-DOMAIN)")
     p_fetch.add_argument("--creator")
     p_fetch.add_argument("--date")
     p_fetch.add_argument("--text-en")

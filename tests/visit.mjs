@@ -199,7 +199,14 @@ try {
   await p.waitForFunction(() => document.getElementById("sample").hidden);
   await p.click("#export");
   await p.waitForSelector("#status.error");
-  await p.fill("#rightsInput", "https://asia.si.edu/rights");
+  await p.selectOption("#licenseSelect", "CC-BY-SA-4.0");
+  await p.waitForSelector("#rightsInput:visible");
+  await p.click("#export");
+  await p.waitForSelector("#status.error");
+  await p.fill(
+    "#rightsInput",
+    "https://creativecommons.org/licenses/by-sa/4.0/",
+  );
   await p.selectOption("#licenseSelect", "CC-BY-4.0");
   await p.setInputFiles("#modelFile", "public/models/cosmic.glb");
   await p.waitForSelector('#sample[src^="blob:"]:visible');
