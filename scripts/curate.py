@@ -21,6 +21,7 @@ import hashlib
 import html
 import io
 import json
+import os
 import re
 import sys
 import time
@@ -50,6 +51,16 @@ TRACKING_PARAMS = {"fbclid", "gclid", "searchfield", "ft", "offset", "pos", "rpp
 ALLOWED_LICENSES = {"CC0-1.0", "CC-BY-4.0", "MUSEUM-TERMS"}
 ORIGINAL_EXTS = {"webp", "jpg", "jpeg", "png"}
 MAX_ORIGINAL_BYTES = 20 * 1024 * 1024
+SI_API_KEY: str | None = None
+
+
+def smithsonian_api_key() -> str:
+    return (
+        SI_API_KEY
+        or os.environ.get("SMITHSONIAN_API_KEY")
+        or os.environ.get("DATA_GOV_API_KEY")
+        or "DEMO_KEY"
+    ).strip()
 
 
 @dataclass
@@ -92,7 +103,10 @@ def http_get_bytes(url: str, timeout: int = 25, method: str = "GET", retries: in
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read()
-        except urllib.error.HTTPError:
+        except urllib.error.HTTPError as exc:
+            if exc.code == 429 and attempt < retries:
+                time.sleep(2.0 * (attempt + 1))
+                continue
             raise
         except (urllib.error.URLError, TimeoutError, OSError):
             if attempt >= retries:
@@ -530,12 +544,124 @@ def colbase_search(query: str, limit: int) -> list[Candidate]:
     return out
 
 
+def smithsonian_from_row(row: dict[str, Any]) -> Candidate:
+    c = row.get("content") or {}
+    dnr = c.get("descriptiveNonRepeating") or {}
+    ft = c.get("freetext") or {}
+    media_list = (dnr.get("online_media") or {}).get("media") or []
+
+    chosen: dict[str, Any] | None = None
+    for m in media_list:
+        mtype = (m.get("type") or "").lower()
+        access = ((m.get("usage") or {}).get("access") or "").upper()
+        if mtype == "images" and access == "CC0" and (m.get("content") or m.get("idsId")):
+            chosen = m
+            break
+    if not chosen:
+        raise ValueError(f"smithsonian:{row.get('url') or row.get('id')} has no CC0 image media")
+
+    if chosen.get("idsId"):
+        img_url = f"https://ids.si.edu/ids/deliveryService?id={urllib.parse.quote(str(chosen['idsId']))}&max=1800"
+    else:
+        img_url = str(chosen["content"]).strip()
+        if "ids.si.edu/ids/deliveryService" in img_url and "max=" not in img_url:
+            img_url += ("&" if "?" in img_url else "?") + "max=1800"
+
+    raw_title = (dnr.get("title") or {}).get("content") or row.get("title") or row.get("id") or "Untitled"
+    title = html.unescape(re.sub(r"<[^>]+>", "", str(raw_title))).strip()
+
+    names = ft.get("name") or []
+    preferred_names = [
+        n.get("content", "").strip()
+        for n in names
+        if n.get("content") and not any(bad in (n.get("label") or "").lower() for bad in ("donor", "collector", "owner"))
+    ]
+    creator = preferred_names[0] if preferred_names else ""
+    if not creator:
+        places = [p.get("content", "").strip() for p in (ft.get("place") or []) if p.get("content")]
+        creator = places[0] if places else str(dnr.get("data_source") or "Smithsonian Institution")
+    creator = html.unescape(re.sub(r"<[^>]+>", "", creator)).strip()
+
+    dates = ft.get("date") or []
+    preferred_dates = [
+        d.get("content", "").strip()
+        for d in dates
+        if d.get("content") and "accession" not in (d.get("label") or "").lower()
+    ]
+    date = preferred_dates[0] if preferred_dates else (dates[0].get("content", "").strip() if dates and dates[0].get("content") else "Date unknown")
+    date = html.unescape(re.sub(r"<[^>]+>", "", date)).strip()
+
+    url_id = str(row.get("url") or dnr.get("record_ID") or row.get("id") or "item")
+    rec_slug = url_id.removeprefix("edanmdm:")
+
+    src = str(dnr.get("record_link") or dnr.get("guid") or "").strip()
+    if src.startswith("http://") and any(host in src for host in ("n2t.net/", ".si.edu/")):
+        src = "https://" + src[7:]
+    if not is_valid_https(src):
+        src = f"https://collections.si.edu/search/detail/{urllib.parse.quote(url_id)}"
+
+    return Candidate(
+        provider="smithsonian",
+        ref_id=url_id,
+        title_en=title,
+        title_zh=title,
+        creator=creator,
+        date=date,
+        source=src,
+        license="CC0-1.0",
+        attribution=None,
+        image_url=img_url,
+        image_slug=f"si-{to_slug(rec_slug)}",
+    )
+
+
+def _si_get_json(url: str) -> Any:
+    try:
+        return http_get_json(url)
+    except urllib.error.HTTPError as exc:
+        if exc.code == 429:
+            raise RuntimeError(
+                "Smithsonian Open Access API rate limit reached (HTTP 429). "
+                "Register a free key at https://api.data.gov/signup and pass --si-key or set SMITHSONIAN_API_KEY."
+            ) from exc
+        raise
+
+
+def smithsonian_resolve(ref_id: str) -> Candidate:
+    qid = ref_id if (":" in ref_id or ref_id.startswith(("ld1-", "sro-"))) else f"edanmdm:{ref_id}"
+    d = _si_get_json(
+        f"https://api.si.edu/openaccess/api/v1.0/content/{urllib.parse.quote(qid)}?api_key={urllib.parse.quote(smithsonian_api_key())}"
+    )
+    resp = d.get("response")
+    if not isinstance(resp, dict):
+        raise ValueError(f"smithsonian:{ref_id} returned empty response")
+    return smithsonian_from_row(resp)
+
+
+def smithsonian_search(query: str, limit: int) -> list[Candidate]:
+    rows_n = min(max(limit * 3, 10), 50)
+    d = _si_get_json(
+        f"https://api.si.edu/openaccess/api/v1.0/category/art_design/search?rows={rows_n}&api_key={urllib.parse.quote(smithsonian_api_key())}&q="
+        + urllib.parse.quote(query)
+    )
+    out: list[Candidate] = []
+    for row in (d.get("response") or {}).get("rows") or []:
+        if len(out) >= limit:
+            break
+        try:
+            out.append(smithsonian_from_row(row))
+        except Exception:
+            continue
+    return out
+
+
 PROVIDERS = {
     "met": (met_search, met_resolve),
     "cleveland": (cleveland_search, cleveland_resolve),
     "rijksmuseum": (rijksmuseum_search, rijksmuseum_resolve),
     "getty": (getty_search, getty_resolve),
     "colbase": (colbase_search, colbase_resolve),
+    "smithsonian": (smithsonian_search, smithsonian_resolve),
 }
 
 
@@ -673,7 +799,11 @@ def cmd_search(args: argparse.Namespace) -> int:
         print(f"Unsupported provider {provider!r}; choose from {', '.join(PROVIDERS)}", file=sys.stderr)
         return 2
     search_fn, _ = PROVIDERS[provider]
-    results = search_fn(args.query, args.limit)
+    try:
+        results = search_fn(args.query, args.limit)
+    except RuntimeError as exc:
+        print(f"Error: {exc}", file=sys.stderr)
+        return 1
     if not results:
         print("No open-access matches found.")
         return 0
@@ -898,10 +1028,11 @@ def main() -> int:
     p_search.add_argument("provider", choices=sorted(PROVIDERS))
     p_search.add_argument("query", help="Search keywords")
     p_search.add_argument("--limit", type=int, default=5)
+    p_search.add_argument("--si-key", help="Optional api.data.gov key for Smithsonian Open Access (defaults to SMITHSONIAN_API_KEY env or DEMO_KEY)")
     p_search.set_defaults(func=cmd_search)
 
     p_fetch = sub.add_parser("fetch", help="Fetch artworks into an exhibition")
-    p_fetch.add_argument("refs", nargs="*", help="Work references like met:45434 cleveland:136510 colbase:tnm/QB-2356")
+    p_fetch.add_argument("refs", nargs="*", help="Work references like met:45434 cleveland:136510 colbase:tnm/QB-2356 smithsonian:fsg_F1961.33a-b")
     p_fetch.add_argument(
         "--batch",
         help=(
@@ -935,10 +1066,13 @@ def main() -> int:
     p_fetch.add_argument("--quality", type=int, default=88, help="WebP quality (ignored for MUSEUM-TERMS)")
     p_fetch.add_argument("--reuse", action="store_true", help="Reuse existing catalog assets when source already exists")
     p_fetch.add_argument("--skip-errors", action="store_true", help="Continue processing batch items if one item fails to resolve/download")
+    p_fetch.add_argument("--si-key", help="Optional api.data.gov key for Smithsonian Open Access (defaults to SMITHSONIAN_API_KEY env or DEMO_KEY)")
     p_fetch.add_argument("--dry-run", action="store_true", help="Verify metadata & licenses without writing files")
     p_fetch.set_defaults(func=cmd_fetch)
 
     args = parser.parse_args()
+    global SI_API_KEY
+    SI_API_KEY = getattr(args, "si_key", None)
     return args.func(args)
 
 
