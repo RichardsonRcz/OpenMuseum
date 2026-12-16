@@ -455,7 +455,7 @@ export function openHall(
   );
   $("stepper").hidden = e.items.length === 1;
   $("spin").hidden = !work.model;
-  view("model");
+  view("flat");
 }
 export function stepWork(n: number) {
   const target = (pos + show.items.length + n) % show.items.length;

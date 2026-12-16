@@ -1,10 +1,5 @@
 import { openHall, leaveHall, stepWork } from "./hall";
-import {
-  setThumb,
-  themes,
-  type Exhibition,
-  type ExhibitionSummary,
-} from "./catalog";
+import { setThumb, type Exhibition, type ExhibitionSummary } from "./catalog";
 import "./style.css";
 import "./hall.css";
 const $ = (id: string) => document.getElementById(id)!;
@@ -53,7 +48,6 @@ interface MuseumShow {
   index: number;
   id: string;
   title: [string, string];
-  theme: keyof typeof themes;
   count: number;
 }
 interface MuseumGroup {
@@ -64,13 +58,11 @@ interface MuseumGroup {
   works: number;
   cover: string;
   shows: MuseumShow[];
-  themes: Set<string>;
 }
 const browse = {
   view: "exhibitions" as BrowseView,
   query: "",
   museum: "",
-  theme: "",
 };
 const museumGroups: MuseumGroup[] = (() => {
   const map = new Map<string, MuseumGroup>();
@@ -86,7 +78,6 @@ const museumGroups: MuseumGroup[] = (() => {
         works: 0,
         cover: e.cover.image,
         shows: [],
-        themes: new Set(),
       };
       map.set(id, group);
     }
@@ -96,10 +87,8 @@ const museumGroups: MuseumGroup[] = (() => {
       index,
       id: e.id,
       title: e.title,
-      theme: e.theme,
       count: e.count,
     });
-    group.themes.add(e.theme);
   });
   return [...map.values()];
 })();
@@ -118,7 +107,6 @@ const filteredExhibitions = () => {
       if (browse.view === "trails" && !e.id.startsWith("openmuseum-trails/"))
         return false;
       if (browse.museum && e.id.split("/")[0] !== browse.museum) return false;
-      if (browse.theme && e.theme !== browse.theme) return false;
       if (!q) return true;
       return [
         e.m.name[0],
@@ -127,8 +115,6 @@ const filteredExhibitions = () => {
         e.m.city[1],
         e.title[0],
         e.title[1],
-        themes[e.theme][0],
-        themes[e.theme][1],
       ]
         .join("\n")
         .toLowerCase()
@@ -139,7 +125,6 @@ const filteredMuseums = () => {
   const q = browse.query.trim().toLowerCase();
   return museumGroups.filter((g) => {
     if (browse.museum && g.id !== browse.museum) return false;
-    if (browse.theme && !g.themes.has(browse.theme)) return false;
     if (!q) return true;
     return [
       g.name[0],
@@ -251,7 +236,6 @@ const renderMuseumDirectory = (groups: MuseumGroup[]) => {
 const syncBrowseControls = () => {
   const search = $("searchInput") as HTMLInputElement;
   const museum = $("museumFilter") as HTMLSelectElement;
-  const theme = $("themeFilter") as HTMLSelectElement;
   const placeholder = t(
     "Search exhibitions, museums, cities…",
     "搜索展览、博物馆、城市…",
@@ -260,7 +244,6 @@ const syncBrowseControls = () => {
   search.setAttribute("aria-label", placeholder);
   txt("searchLabel", placeholder);
   txt("museumFilterLabel", t("Museum", "博物馆"));
-  txt("themeFilterLabel", t("Space theme", "空间主题"));
   txt("clearFilters", t("Clear", "清空"));
   txt("tabExhibitions", t("Exhibitions", "展览"));
   txt("tabTrails", t("Cross-museum trails", "跨馆主题路线"));
@@ -283,21 +266,6 @@ const syncBrowseControls = () => {
     browse.museum = "";
   }
   museum.value = browse.museum;
-
-  const previousTheme = browse.theme;
-  theme.replaceChildren();
-  const allThemes = document.createElement("option");
-  allThemes.value = "";
-  allThemes.textContent = t("All space themes", "全部空间主题");
-  theme.append(allThemes);
-  for (const [key, label] of Object.entries(themes)) {
-    const option = document.createElement("option");
-    option.value = key;
-    option.textContent = label[lang];
-    theme.append(option);
-  }
-  if (previousTheme && !Object.hasOwn(themes, previousTheme)) browse.theme = "";
-  theme.value = browse.theme;
 
   for (const [id, view] of [
     ["tabExhibitions", "exhibitions"],
@@ -340,7 +308,7 @@ const renderBrowse = () => {
         t(" works", " 件作品"),
     );
   }
-  const active = Boolean(browse.query.trim() || browse.museum || browse.theme);
+  const active = Boolean(browse.query.trim() || browse.museum);
   const summary = $("filterSummary");
   summary.hidden = !active;
   summary.textContent = "";
@@ -354,12 +322,6 @@ const renderBrowse = () => {
         t("Museum", "博物馆") + ": " + (g ? g.name[lang] : browse.museum),
       );
     }
-    if (browse.theme)
-      parts.push(
-        t("Space theme", "空间主题") +
-          ": " +
-          themes[browse.theme as keyof typeof themes][lang],
-      );
     summary.textContent = parts.join("　·　");
   }
 };
@@ -374,15 +336,9 @@ const bindBrowseControls = () => {
     browse.museum = museum.value;
     renderBrowse();
   };
-  const theme = $("themeFilter") as HTMLSelectElement;
-  theme.onchange = () => {
-    browse.theme = theme.value;
-    renderBrowse();
-  };
   $("clearFilters").onclick = () => {
     browse.query = "";
     browse.museum = "";
-    browse.theme = "";
     syncBrowseControls();
     renderBrowse();
   };

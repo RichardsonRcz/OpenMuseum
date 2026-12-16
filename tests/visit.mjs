@@ -61,8 +61,31 @@ try {
       }),
     );
   }
+  assert.equal(await p.locator("#themeFilter").count(), 0);
   await p.click('a[href="#/smithsonian/relief/0"].card');
+  await p.waitForFunction(() => {
+    const flat = document.querySelector("#flat");
+    const model = document.querySelector("#model");
+    const camera = document.querySelector("#camera");
+    return (
+      flat?.getAttribute("aria-pressed") === "true" &&
+      model?.getAttribute("aria-pressed") === "false" &&
+      camera?.getAttribute("aria-pressed") === "false" &&
+      getComputedStyle(flat).color === "rgb(0, 0, 0)" &&
+      getComputedStyle(model).color === "rgb(255, 255, 255)" &&
+      getComputedStyle(camera).color === "rgb(255, 255, 255)" &&
+      !document.querySelector("#photo").hidden
+    );
+  });
+  await p.click("#model");
   await p.waitForSelector("#parts:visible");
+  await p.waitForFunction(
+    () =>
+      getComputedStyle(document.querySelector("#model")).color ===
+        "rgb(0, 0, 0)" &&
+      getComputedStyle(document.querySelector("#flat")).color ===
+        "rgb(255, 255, 255)",
+  );
   await p.click("[data-part=lid]");
   await p.click("[data-part=body]");
   await p.selectOption("#theme", "nile");
@@ -77,15 +100,21 @@ try {
   await p.waitForFunction(
     () =>
       !document.querySelector("video").srcObject &&
-      location.hash.endsWith("/1"),
+      location.hash.endsWith("/1") &&
+      document.querySelector("#flat")?.getAttribute("aria-pressed") === "true",
   );
+  await p.click("#model");
   await p.waitForSelector("#parts:visible");
   await p.click("#right");
   await p.waitForFunction(
     () =>
       location.hash.endsWith("/2") &&
       document.querySelector("#work")?.textContent?.includes("Cosmic Buddha") &&
-      document.querySelector("#hint").textContent.includes("3D scan"),
+      document.querySelector("#flat")?.getAttribute("aria-pressed") === "true",
+  );
+  await p.click("#model");
+  await p.waitForFunction(() =>
+    document.querySelector("#hint").textContent.includes("3D scan"),
   );
   assert(await p.locator("#parts").isHidden());
   await p.goto(home + "#/national-treasures-195/prohibited-from-export/2");
@@ -146,6 +175,8 @@ try {
   assert.equal(await p.locator("#list button").count(), 2);
   assert.match(await p.locator("#list button").first().textContent(), /方彝/);
   await p.click("#preview");
+  await p.waitForSelector("#model:visible");
+  await p.click("#model");
   await p.waitForSelector("#parts:visible");
   assert.equal(await p.locator("#hall").getAttribute("data-theme"), "salon");
   await p.click("#back");
@@ -231,6 +262,8 @@ try {
   await p.waitForSelector("#list button");
   await p.setViewportSize({ width: 390, height: 844 });
   await p.click("#preview");
+  await p.waitForSelector("#model:visible");
+  await p.click("#model");
   await p.waitForFunction(
     () =>
       document.querySelector("#photo").hidden &&
