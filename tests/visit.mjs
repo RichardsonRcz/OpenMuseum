@@ -73,6 +73,7 @@ try {
   await p.waitForFunction(
     () =>
       location.hash.endsWith("/2") &&
+      document.querySelector("#work")?.textContent?.includes("Cosmic Buddha") &&
       document.querySelector("#hint").textContent.includes("3D scan"),
   );
   assert(await p.locator("#parts").isHidden());

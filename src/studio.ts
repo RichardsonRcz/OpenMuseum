@@ -134,7 +134,8 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
           "Storage unavailable. Export before leaving.",
           "本机存储不可用，离开前请导出。",
         );
-  function note(text: string, error = false) {
+  function note(text: string, error = false, internal = false) {
+    if (!internal) version++;
     const el = get("status");
     el.textContent = text;
     el.classList.toggle("error", error);
@@ -142,12 +143,12 @@ export function edit(root: HTMLElement, catalog: Exhibition[], lang: number) {
   function save() {
     sync();
     const ticket = ++version;
-    note(t("Saving…", "保存中…"));
+    note(t("Saving…", "保存中…"), false, true);
     dbRequest((s) => s.put(draft, "current"))
       .then(() => (storage = true))
       .catch(() => (storage = false))
       .finally(() => {
-        if (!stale && ticket === version) note(saved(), !storage);
+        if (!stale && ticket === version) note(saved(), !storage, true);
       });
   }
   function confirmReset() {
