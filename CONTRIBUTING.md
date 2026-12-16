@@ -26,13 +26,13 @@ Use lowercase ASCII names with hyphens. Keep translated display names in the exh
 ## Studio · 不写代码也能策展
 
 1. Open **Create** (#studio). Choose an institution or create one. Use the **Collection pool** filter or search bar to reuse existing works across all museums, or add your own. First work = cover. New and switching institutions replace the draft. Export first to keep your edits.
-2. Complete both languages and choose a unique lowercase exhibition ID like `bronze-animals`. Use original descriptions and an HTTPS record for each work. Studio checks for matching collection links or visually similar images so you can reuse existing assets with one click. Confirm `CC0-1.0` or `CC-BY-4.0` (with required attribution) independently for every added image and model.
-3. Upload JPEG, PNG or WebP up to 20 MiB per image, or a self-contained GLB 2.0 with embedded textures (plain or Meshopt, no Draco). A model can generate its own preview. Only choose “Documented 3D scan” with supporting evidence. New files together must fit 48 MiB.
+2. Complete both languages and choose a unique lowercase exhibition ID like `bronze-animals`. Use original descriptions and an HTTPS record for each work. Studio checks for matching collection links or visually similar images so you can reuse existing assets with one click. Confirm `CC0-1.0`, `CC-BY-4.0` (with required attribution), or `MUSEUM-TERMS` (with attribution and a rights/terms URL) independently for every added image and model.
+3. Upload JPEG, PNG or WebP up to 20 MiB per image, or a self-contained GLB 2.0 with embedded textures (plain or Meshopt, no Draco). `MUSEUM-TERMS` works keep the original file bytes and format; `CC0-1.0` and `CC-BY-4.0` images are resized to WebP unless already WebP. A model can generate its own preview. Only choose “Documented 3D scan” with supporting evidence. New files together must fit 48 MiB.
 4. Select a room and preview. Export ZIP writes a contribution package, not a standalone site. The editor can reopen its own unmodified ZIP. Existing works refer to the repository’s shared files. Submit the ZIP in a Pull Request or attach it to a GitHub Issue. Avoid modifying or overwriting existing files.
 
 打开“我要策展”，选择或新建一家博物馆。可通过“馆藏选件”切换全站藏品或关键词搜索，一键跨馆复用已有作品；也可上传自己的作品。箭头调整顺序，第一件为封面。切换博物馆或新建会替换当前草稿。草稿存于当前浏览器和站点，换端口或设备前先导出。
 
-填写双语展名、标签、导览和 HTTPS 来源，目录名用小写英文、数字和连字符。工作台会在填入来源或上传图片时自动查重并提示一键复用。新增素材仅接收明确开放为 `CC0-1.0` 或规范署名的 `CC-BY-4.0`（需填写署名）。单张图片限 20 MiB；可用内嵌纹理的普通或 Meshopt GLB，不支持 Draco。没有图片时，导入模型会生成预览图。新增素材合计限 48 MiB。
+填写双语展名、标签、导览和 HTTPS 来源，目录名用小写英文、数字和连字符。工作台会在填入来源或上传图片时自动查重并提示一键复用。每件新增图片和模型需独立确认授权：`CC0-1.0`、`CC-BY-4.0`（需填写署名），或仅在馆方条款允许当前用途时使用的 `MUSEUM-TERMS`（需同时填写署名与 HTTPS 条款链接）。单张图片限 20 MiB；`MUSEUM-TERMS` 作品务必先选择“馆方条款”再上传，以保留原始文件字节与格式（JPEG / PNG / WebP）；其余授权的 PNG / JPEG 会自动缩放转为 WebP。可用内嵌纹理的普通或 Meshopt GLB，不支持 Draco。没有图片时，导入模型会生成预览图。新增素材合计限 48 MiB。
 
 选择主题并预览。导出的 ZIP 是投稿包，已有资源复用仓库文件。可在本站“打开 ZIP”继续编辑。可通过 GitHub PR 提交，或直接将 ZIP 附在 GitHub Issue 中请维护者协助入库。提交前核对内容和许可，不要修改或覆盖已有文件。
 
@@ -40,7 +40,7 @@ Use lowercase ASCII names with hyphens. Keep translated display names in the exh
 
 1. Copy museums/the-met/water/exhibition.json into a new folder beside water. Use a unique lowercase slug. For another institution, also copy and edit museum.json.
 2. Keep the English and Simplified Chinese strings in that order. Write your own short viewing prompt. If you only speak one language, open an issue and ask for a translation partner.
-3. Use `CC0-1.0` or properly attributed `CC-BY-4.0` images only (never `CC BY-NC` or copyrighted press images). Add an optimized WebP under public/art with a unique filename. Include the exact collection URL, creator, date, license, and `attribution` (required for `CC-BY-4.0`). Document evidence in ASSET_LICENSES.md.
+3. Use `CC0-1.0`, properly attributed `CC-BY-4.0`, or `MUSEUM-TERMS` with attribution and an HTTPS rights/terms link only when the museum terms permit your exact use. Never label restricted museum material as CC0 or CC BY. Add the image under public/art with a unique filename (`.webp`, `.jpg`, `.jpeg`, or `.png`). For `MUSEUM-TERMS`, store the original file bytes without resizing or format conversion unless written permission for modification is documented. Include the exact collection URL, creator, date, license, `attribution`, and `rights` for `MUSEUM-TERMS`. Document evidence in ASSET_LICENSES.md.
 4. Run `npm run check` and `npm run build` (which validate schema, GLB safety, and duplicate assets/sources). Check both languages and include a screenshot and rights link in your PR. Reviewers check provenance manually.
 
-复制 museums/the-met/water 下的展览配置到同级新目录。每组文字依次填写英文和简体中文。新增素材支持 `CC0-1.0` 或需署名的 `CC-BY-4.0`（选择 `CC-BY-4.0` 时必须填写 `attribution` 署名字段），请在 public/art 添加不重名的 WebP，补充来源和授权记录。运行 `npm run check` 和 `npm run build` 检查两种语言、结构与去重校验，提交截图和授权链接。暂时没有翻译也可以先发 Issue。
+复制 museums/the-met/water 下的展览配置到同级新目录。每组文字依次填写英文和简体中文。新增素材支持 `CC0-1.0`、需署名的 `CC-BY-4.0`，以及需署名和 HTTPS 条款链接的 `MUSEUM-TERMS`（仅当馆方条款允许你的具体用途时使用）。不要将受限馆方素材标为 CC0 或 CC BY。请在 public/art 添加不重名的 `.webp`、`.jpg`、`.jpeg` 或 `.png` 文件；`MUSEUM-TERMS` 素材必须保留原始文件字节和格式，除非已有书面修改许可，否则不得缩放或转换格式。补充来源、授权记录和条款链接，运行 `npm run check` 和 `npm run build` 检查两种语言、结构与去重校验，提交截图和授权链接。暂时没有翻译也可以先发 Issue。

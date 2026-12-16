@@ -36,6 +36,38 @@ export function checkSize(assets: Map<string, Blob>) {
   for (const blob of assets.values()) total += blob.size;
   if (total > max) throw Error("48 MB");
 }
+export const imageExt = (type: string) =>
+  type === "image/jpeg" ? "jpg" : type === "image/png" ? "png" : type === "image/webp" ? "webp" : "";
+export const imageType = (ext: string) =>
+  ext === "png" ? "image/png" : ext === "webp" ? "image/webp" : "image/jpeg";
+export function sniffImage(data: Uint8Array) {
+  if (
+    data.length >= 12 &&
+    data[0] === 0x52 &&
+    data[1] === 0x49 &&
+    data[2] === 0x46 &&
+    data[3] === 0x46 &&
+    data[8] === 0x57 &&
+    data[9] === 0x45 &&
+    data[10] === 0x42 &&
+    data[11] === 0x50
+  )
+    return "webp";
+  if (
+    data.length >= 8 &&
+    data[0] === 0x89 &&
+    data[1] === 0x50 &&
+    data[2] === 0x4e &&
+    data[3] === 0x47 &&
+    data[4] === 0x0d &&
+    data[5] === 0x0a &&
+    data[6] === 0x1a &&
+    data[7] === 0x0a
+  )
+    return "png";
+  if (data.length >= 3 && data[0] === 0xff && data[1] === 0xd8 && data[2] === 0xff)
+    return "jpg";
+}
 export async function toWebp(file: Blob) {
   if (
     file.size > 20 * 1024 * 1024 ||
@@ -124,7 +156,7 @@ export async function importZip(file: File, library: Exhibition[]) {
     filter: (f) =>
       f.compression === 0 &&
       f.size === f.originalSize &&
-      /^(museums\/[a-z0-9-]+\/(museum|[a-z0-9-]+\/exhibition)\.json|public\/(art|models)\/[a-zA-Z0-9_-]+\.(webp|glb))$/.test(
+      /^(museums\/[a-z0-9-]+\/(museum|[a-z0-9-]+\/exhibition)\.json|public\/art\/[a-zA-Z0-9_-]+\.(webp|jpe?g|png)|public\/models\/[a-zA-Z0-9_-]+\.glb)$/.test(
         f.name,
       ),
   });
@@ -154,9 +186,9 @@ export async function importZip(file: File, library: Exhibition[]) {
       checkGLB(data);
       assets.set(path, new Blob([data], { type: "model/gltf-binary" }));
     } else {
-      const blob = new Blob([data], { type: "image/webp" });
-      const head = new TextDecoder().decode(data.slice(8, 12));
-      if (head !== "WEBP") throw Error("WebP");
+      const sniffed = sniffImage(new Uint8Array(data));
+      if (!sniffed) throw Error("Image");
+      const blob = new Blob([data], { type: imageType(sniffed) });
       const preview = await createImageBitmap(blob);
       preview.close();
       assets.set(path, blob);

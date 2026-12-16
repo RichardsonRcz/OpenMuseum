@@ -8,6 +8,7 @@ export type Theme = keyof typeof themes;
 export const licenses = {
   "CC0-1.0": ["CC0 1.0 · Public Domain", "CC0 1.0 · 公共领域"],
   "CC-BY-4.0": ["CC BY 4.0 · Attribution", "CC BY 4.0 · 署名授权"],
+  "MUSEUM-TERMS": ["Museum terms · attribution required", "馆方条款 · 需注明出处"],
 } satisfies Record<string, Pair>;
 export type License = keyof typeof licenses;
 export interface Work {
@@ -22,6 +23,7 @@ export interface Work {
   source: string;
   license: License;
   attribution?: string;
+  rights?: string;
 }
 export interface Museum {
   name: Pair;
@@ -136,8 +138,11 @@ export function validate(e: Exhibition, has: (path: string) => boolean) {
       !validLink(a.source) ||
       !Object.hasOwn(licenses, a.license) ||
       (a.attribution !== undefined && typeof a.attribution !== "string") ||
+      (a.rights !== undefined &&
+        (typeof a.rights !== "string" || !validLink(a.rights))) ||
       (a.license !== "CC0-1.0" && !a.attribution?.trim()) ||
-      !/^[a-zA-Z0-9_-]+\.webp$/.test(a.image) ||
+      (a.license === "MUSEUM-TERMS" && !a.rights?.trim()) ||
+      !/^[a-zA-Z0-9_-]+\.(webp|jpe?g|png)$/i.test(a.image) ||
       !has("art/" + a.image) ||
       (a.model !== undefined &&
         (!/^[a-zA-Z0-9_-]+\.glb$/.test(a.model) ||

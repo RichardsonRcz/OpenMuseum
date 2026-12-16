@@ -162,13 +162,29 @@ export function openHall(
   $("meta").textContent = work.creator + "　·　" + work.date;
   hall.querySelector("aside p")!.textContent = work.text[l];
   $("source").setAttribute("href", work.source);
-  const badge = work.license === "CC0-1.0" ? "CC0" : "CC BY 4.0";
+  const badge =
+    work.license === "CC0-1.0"
+      ? "CC0"
+      : work.license === "CC-BY-4.0"
+        ? "CC BY 4.0"
+        : t("Museum terms", "馆方条款");
   $("source").textContent =
     t("Collection record", "馆藏档案") + "　·　" + badge + " ↗";
   const credit = $("credit");
   const attr = work.attribution?.trim();
-  credit.hidden = !attr;
-  credit.textContent = attr ? t("Attribution · ", "署名 · ") + attr : "";
+  const rights = work.rights?.trim();
+  credit.hidden = !attr && !rights;
+  credit.replaceChildren();
+  if (attr) credit.append(t("Attribution · ", "署名 · ") + attr);
+  if (rights) {
+    if (attr) credit.append("　·　");
+    const link = document.createElement("a");
+    link.href = rights;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = t("Rights terms ↗", "许可条款 ↗");
+    credit.append(link);
+  }
   $("flat").textContent = work.model ? t("Still", "静帧") : t("Photo", "原图");
   $("index").textContent =
     String(i + 1).padStart(2, "0") +
