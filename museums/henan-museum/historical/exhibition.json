@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Temple and Canal in Honan", "河南寺庙与运河"],
+      "title": [
+        "Temple and Canal in Honan",
+        "河南寺庙与运河"
+      ],
       "creator": "Arnold Wright (The Chinese Empire, 1908)",
       "date": "1908",
       "image": "pd-henan-museum.jpg",
@@ -19,25 +22,28 @@
       ]
     },
     {
-      "title": ["Broomhall-The-baptism-of-a-Chinese-Moslem", "河南历史影像"],
-      "creator": "Photo by Rev. W.W. Lawton (as per the caption)",
-      "date": "Photo taken no earlier than 1908; published in 1",
+      "title": [
+        "Baptism of a Chinese Muslim",
+        "一位中国穆斯林的受洗"
+      ],
+      "creator": "Rev. W. W. Lawton",
+      "date": "c. 1908",
       "image": "pd-henan-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Broomhall-The-baptism-of-a-Chinese-Moslem.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Photo by Rev. W.W. Lawton (as per the caption) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Broomhall-The-baptism-of-a-Chinese-Moslem.png",
       "text": [
-        "This historical image, dated Photo taken no earlier than 1908; published in 1, shows Broomhall-The-baptism-of-a-Chinese-Moslem. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（Photo taken no earlier than 1908; published in 1）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A group gathers around an elderly Chinese Muslim seated on a stool beside the water, with a caption reading “The Baptism of a Chinese Moslem”. Look at the seated man in white, the onlookers behind him and the quiet riverbank setting.",
+        "一群人在水边围坐着一位身穿白衣的中国穆斯林长者，照片下方印有英文说明“The Baptism of a Chinese Moslem”。留意坐在前方的老人、身后围观的人群与安静的水岸环境。"
       ]
     },
     {
       "title": [
-        "Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0068 of 1602)",
-        "河南历史影像"
+        "Map of Henan from the Description de la Chine (I)",
+        "《中国志》河南地图（一）（1707）"
       ],
-      "creator": "Lu Yingyang (17..-17..?). Auteur du texte",
+      "creator": "Lu Yingyang / 陆应阳",
       "date": "1707",
       "image": "pd-henan-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280068_of_1602%29.jpg",
@@ -45,16 +51,16 @@
       "attribution": "Lu Yingyang (17..-17..?). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280068_of_1602%29.jpg",
       "text": [
-        "This historical image, dated 1707, shows Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0068 of 1602). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1707）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This woodblock map of Henan comes from the 1707 Description de la Chine. Look at the vertical label “河南省”, the mountain symbols and the rivers winding across the page; towns are marked with small labels.",
+        "这幅河南地图出自1707年《中国志》。留意竖排的“河南省”字样、山形符号与蜿蜒的河流；城镇分布在小字标注之间。"
       ]
     },
     {
       "title": [
-        "Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0069 of 1602)",
-        "河南历史影像"
+        "Map of Henan from the Description de la Chine (II)",
+        "《中国志》河南地图（二）（1707）"
       ],
-      "creator": "Lu Yingyang (17..-17..?). Auteur du texte",
+      "creator": "Lu Yingyang / 陆应阳",
       "date": "1707",
       "image": "pd-henan-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280069_of_1602%29.jpg",
@@ -62,14 +68,14 @@
       "attribution": "Lu Yingyang (17..-17..?). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280069_of_1602%29.jpg",
       "text": [
-        "This historical image, dated 1707, shows Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0069 of 1602). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1707）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A second map page from the 1707 Description de la Chine shows Henan with fine river lines and scattered town names. Look at the arrangement of mountains and waterways and compare it with the companion page.",
+        "这是1707年《中国志》中的另一幅河南地图，细线描绘河流，城镇名称散布其间。观察山脉与水系的布局，并与同书的另一幅对照。"
       ]
     },
     {
       "title": [
-        "Honan -Henan- - Costumes des quatre parties du monde, gravés dans la manière de Luycken (1670)",
-        "河南历史影像"
+        "Figures of Henan in Costumes des quatre parties du monde (1670)",
+        "《世界四方服饰图》中的河南人物（1670）"
       ],
       "creator": "Luycken",
       "date": "1670",
@@ -79,16 +85,16 @@
       "attribution": "Luycken · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Honan_-Henan-_-_Costumes_des_quatre_parties_du_monde%2C_grav%C3%A9s_dans_la_mani%C3%A8re_de_Luycken_%281670%29.jpg",
       "text": [
-        "This historical image, dated 1670, shows Honan -Henan- - Costumes des quatre parties du monde, gravés dans la manière de Luycken (1670). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1670）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1670 engraving shows two figures in Chinese dress framed by the banner “HONAN”, with a walled city and a sailing boat in the distance. Look at the embroidered robes, the folded hands and the skyline across the water.",
+        "这幅1670年的版画描绘了两位身穿中国服饰的人物，上方飘带写着“HONAN”，远处是城郭与帆船。留意衣袍纹样、拱手的姿态以及隔水相望的城市天际线。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (03 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 3 (1831)",
+        "克拉普罗特《河南分图》第3幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2803_of_13%29.jpg",
@@ -96,16 +102,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2803_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (03 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 3 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第3幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (06 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 6 (1831)",
+        "克拉普罗特《河南分图》第6幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2806_of_13%29.jpg",
@@ -113,16 +119,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2806_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (06 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 6 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第6幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (04 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 4 (1831)",
+        "克拉普罗特《河南分图》第4幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2804_of_13%29.jpg",
@@ -130,16 +136,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2804_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (04 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 4 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第4幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (13 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 13 (1831)",
+        "克拉普罗特《河南分图》第13幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2813_of_13%29.jpg",
@@ -147,16 +153,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2813_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (13 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 13 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第13幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (01 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 1 (1831)",
+        "克拉普罗特《河南分图》第1幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2801_of_13%29.jpg",
@@ -164,16 +170,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2801_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (01 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 1 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第1幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (11 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 11 (1831)",
+        "克拉普罗特《河南分图》第11幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2811_of_13%29.jpg",
@@ -181,16 +187,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2811_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (11 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 11 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第11幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (12 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 12 (1831)",
+        "克拉普罗特《河南分图》第12幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2812_of_13%29.jpg",
@@ -198,16 +204,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2812_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (12 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 12 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第12幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (08 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 8 (1831)",
+        "克拉普罗特《河南分图》第8幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2808_of_13%29.jpg",
@@ -215,16 +221,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2808_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (08 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 8 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第8幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (09 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 9 (1831)",
+        "克拉普罗特《河南分图》第9幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2809_of_13%29.jpg",
@@ -232,16 +238,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2809_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (09 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 9 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第9幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (10 of 13)",
-        "河南历史影像"
+        "Klaproth's Henan Atlas, Sheet 10 (1831)",
+        "克拉普罗特《河南分图》第10幅（1831）"
       ],
-      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "creator": "Julius von Klaproth",
       "date": "1831",
       "image": "pd-henan-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2810_of_13%29.jpg",
@@ -249,13 +255,16 @@
       "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_treize_feuilles_de_cartes_particuli%C3%A8res_formant_2_grandes_feuilles_-_btv1b55004481b_%2810_of_13%29.jpg",
       "text": [
-        "This historical image, dated 1831, shows Province de Ho-nan - treize feuilles de cartes particulières formant 2 grandes feuilles - btv1b55004481b (10 of 13). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Sheet 10 of Julius von Klaproth's 1831 map of Henan shows a hand-drawn district with waterways, dotted boundaries and small settlement labels. Look at the rivers and roads linking the named towns; each sheet covers a different part of the province in fine detail.",
+        "这是尤利乌斯·冯·克拉普罗特1831年《河南分图》的第10幅，手绘线条描绘了水道、虚线边界与细小的聚落标注。观察连接各城镇的河流与道路；每一幅记录河南的不同区域。"
       ]
     },
     {
-      "title": ["East Market street, Kaifeng-1-", "河南历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "East Market Street, Kaifeng (1910)",
+        "开封东大街集市（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-henan-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:East_Market_street%2C_Kaifeng-1-.JPG",
@@ -263,16 +272,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:East_Market_street%2C_Kaifeng-1-.JPG",
       "text": [
-        "This historical image, dated 1910, shows East Market street, Kaifeng-1-. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A busy street in Kaifeng is lined with shop signs, including a large banner for a tea shop. Men stand by the shops while a cart and pedestrians move along the road; look at the wooden facades and vertical signboards on both sides.",
+        "开封一条热闹的街道两侧挂满店铺招牌，其中一块大横幅写着茶庄名号。男子站在店门前，推车与行人沿街而行；留意两侧的木质门面与竖排招牌。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - (tirée du P. Duhalde) ; gravé par F. Baillieul l'ainé - btv1b59630482",
-        "河南历史影像"
+        "Map of Henan from Du Halde's Description de la Chine (1735)",
+        "《中华帝国志》河南分省图（1735）"
       ],
-      "creator": "Jean-Baptiste du Halde (1674–1743). François Baillieul (c. 1697 – 1754).",
+      "creator": "Jean-Baptiste du Halde; engraved by François Baillieul",
       "date": "1735",
       "image": "pd-henan-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_%28tir%C3%A9e_du_P._Duhalde%29_%3B_grav%C3%A9_par_F._Baillieul_l%27ain%C3%A9_-_btv1b59630482.jpg",
@@ -280,16 +289,16 @@
       "attribution": "Jean-Baptiste du Halde (1674–1743). François Baillieul (c. 1697 – 1754). · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_%28tir%C3%A9e_du_P._Duhalde%29_%3B_grav%C3%A9_par_F._Baillieul_l%27ain%C3%A9_-_btv1b59630482.jpg",
       "text": [
-        "This historical image, dated 1735, shows Province de Ho-nan - (tirée du P. Duhalde) ; gravé par F. Baillieul l'ainé - btv1b59630482. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1735）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1735 map of Henan was engraved for Du Halde's Description de la Chine. Look at the province border, the mountain ranges and the rivers that cross the plain; small circles mark towns and post stations.",
+        "这幅1735年的河南分省图为杜赫德《中华帝国志》所刻。观察省界、山脉以及横穿平原的河流；小圆圈标出城镇与驿站。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - (tirée du P. Duhalde) - btv1b5963049g",
-        "河南历史影像"
+        "Another Map of Henan from Du Halde (1735)",
+        "《中华帝国志》河南分省图（另一版，1735）"
       ],
-      "creator": "Jean-Baptiste du Halde (1674-1743). Cartographe",
+      "creator": "Jean-Baptiste du Halde",
       "date": "1735",
       "image": "pd-henan-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_%28tir%C3%A9e_du_P._Duhalde%29_-_btv1b5963049g.jpg",
@@ -297,16 +306,16 @@
       "attribution": "Jean-Baptiste du Halde (1674-1743). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_%28tir%C3%A9e_du_P._Duhalde%29_-_btv1b5963049g.jpg",
       "text": [
-        "This historical image, dated 1735, shows Province de Ho-nan - (tirée du P. Duhalde) - btv1b5963049g. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1735）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This companion plate from Du Halde's 1735 Description de la Chine presents Henan with a different arrangement of rivers and settlements. Look at the line of towns along the waterways and the border of the province.",
+        "这是杜赫德1735年《中华帝国志》中的另一幅河南图版，河流与聚落的布局有所不同。留意沿水道分布的城镇与省界走向。"
       ]
     },
     {
       "title": [
-        "Province de Ho-nan - (par) J.-B. d'Anville - btv1b530326579",
-        "河南历史影像"
+        "Map of Henan by d'Anville (c. 1737)",
+        "当维尔《河南分省图》（约1737）"
       ],
-      "creator": "Jean-Baptiste Bourguignon d'Anville (1697-1782).",
+      "creator": "Jean-Baptiste Bourguignon d'Anville",
       "date": "c. 1737",
       "image": "pd-henan-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_%28par%29_J.-B._d%27Anville_-_btv1b530326579.jpg",
@@ -314,16 +323,16 @@
       "attribution": "Jean-Baptiste Bourguignon d'Anville (1697-1782). · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Ho-nan_-_%28par%29_J.-B._d%27Anville_-_btv1b530326579.jpg",
       "text": [
-        "This historical image, dated c. 1737, shows Province de Ho-nan - (par) J.-B. d'Anville - btv1b530326579. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（c. 1737）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This engraved map of Henan by d'Anville uses fine lines for rivers and shaded hachures for mountains. Look at the north-south mountain barrier on the west and the roads leading across the plain.",
+        "当维尔绘制的这幅河南地图以细线表示河流、以晕滃表现山脉。留意西部南北向的山地屏障，以及通向平原的道路。"
       ]
     },
     {
       "title": [
-        "Ho-nan - par Jean-Baptiste d'Anville - btv1b53009107t",
-        "河南历史影像"
+        "Map of Henan by d'Anville (1729)",
+        "当维尔《河南分省图》（1729）"
       ],
-      "creator": "Jean-Baptiste Bourguignon d'Anville (1697–1782).",
+      "creator": "Jean-Baptiste Bourguignon d'Anville",
       "date": "1729",
       "image": "pd-henan-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ho-nan_-_par_Jean-Baptiste_d%27Anville_-_btv1b53009107t.jpg",
@@ -331,16 +340,16 @@
       "attribution": "Jean-Baptiste Bourguignon d'Anville (1697–1782). · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ho-nan_-_par_Jean-Baptiste_d%27Anville_-_btv1b53009107t.jpg",
       "text": [
-        "This historical image, dated 1729, shows Ho-nan - par Jean-Baptiste d'Anville - btv1b53009107t. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1729）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "An earlier engraved map of Henan by d'Anville, with a simple border and dense place names. Find the Yellow River and the towns marked along its course.",
+        "当维尔较早绘制的河南地图，边框简朴、地名密集。找到黄河，并观察沿河标注的城镇。"
       ]
     },
     {
       "title": [
-        "Anville Nouvel atlas de la Chine - Page33 ho nan",
-        "河南历史影像"
+        "Henan in Anville's Nouvel Atlas de la Chine (1737)",
+        "《新中国地图集》河南图（1737）"
       ],
-      "creator": "Jean Baptiste Bourguignon d'Anville",
+      "creator": "Jean-Baptiste Bourguignon d'Anville",
       "date": "1737",
       "image": "pd-henan-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Anville_Nouvel_atlas_de_la_Chine_-_Page33_ho_nan.jpg",
@@ -348,12 +357,15 @@
       "attribution": "Jean Baptiste Bourguignon d'Anville · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Anville_Nouvel_atlas_de_la_Chine_-_Page33_ho_nan.jpg",
       "text": [
-        "This historical image, dated 1737, shows Anville Nouvel atlas de la Chine - Page33 ho nan. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1737）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This map of Henan is from d'Anville's Nouvel atlas de la Chine. Look at the neat grid border, the river systems and the scattered town symbols across the province.",
+        "这幅河南地图出自当维尔《新中国地图集》。观察规整的网格边框、河流系统以及散布全省的城镇符号。"
       ]
     },
     {
-      "title": ["Map of Henan Province by Tōjō Kindai", "河南历史影像"],
+      "title": [
+        "Map of Henan Province by Tōjō Kindai (1848)",
+        "《河南全省图》（1848）"
+      ],
       "creator": "Tōjō Kindai",
       "date": "1848",
       "image": "pd-henan-museum-22.webp",
@@ -362,13 +374,16 @@
       "attribution": "Tōjō Kindai · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Map_of_Henan_Province_by_T%C5%8Dj%C5%8D_Kindai.jpg",
       "text": [
-        "This historical image, dated 1848, shows Map of Henan Province by Tōjō Kindai. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1848）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1848 map of Henan uses colored areas for administrative divisions, with explanatory text beside the map. Look at the colored regions and the rivers flowing toward the eastern plain.",
+        "这幅1848年绘制的河南全省图以彩色区分行政区域，旁边配说明文字。观察不同色块的分布，以及流向东部平原的河流。"
       ]
     },
     {
-      "title": ["Henan quan tu LOC 96685909", "河南历史影像"],
-      "creator": "Hubei Official Press",
+      "title": [
+        "Complete Map of Henan (1864)",
+        "《河南全图》（1864）"
+      ],
+      "creator": "Hubei Official Press / 湖北官书局",
       "date": "1864",
       "image": "pd-henan-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Henan_quan_tu_LOC_96685909.jpg",
@@ -376,30 +391,33 @@
       "attribution": "Hubei Official Press · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Henan_quan_tu_LOC_96685909.jpg",
       "text": [
-        "This historical image, dated 1864, shows Henan quan tu LOC 96685909. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1864）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1864 woodblock map of Henan was printed by the Hubei Official Press. Look at the bold province name, the mountain chains along the western edge and the towns strung along the rivers.",
+        "这幅1864年《河南全图》由湖北官书局刻印。留意醒目的省名、西部边缘的山脉以及沿河串联的城镇。"
       ]
     },
     {
-      "title": ["邓州州治", "邓州州治"],
-      "creator": "神的邻居",
-      "date": "1700",
+      "title": [
+        "Plan of Dengzhou Prefecture (Qing dynasty)",
+        "邓州州治图（清代）"
+      ],
+      "creator": "Anonymous (Qing dynasty) / 佚名（清代）",
+      "date": "Qing dynasty, c. 18th century",
       "image": "pd-henan-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%82%93%E5%B7%9E%E5%B7%9E%E6%B2%BB.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "神的邻居 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%82%93%E5%B7%9E%E5%B7%9E%E6%B2%BB.jpg",
       "text": [
-        "This historical image, dated 1700, shows 邓州州治. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了邓州州治（1700）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This old plan shows the walled compound of Dengzhou's prefectural administration. Look at the gates, courtyards and rows of official buildings arranged along a central axis; simple lines and labels map the offices.",
+        "这幅旧图描绘了邓州州治的围墙与官署院落。留意沿中轴线排列的仪门、庭院与成排建筑；图以简洁线条和标注勾画出官署布局。"
       ]
     },
     {
       "title": [
-        "Territories of relief during the famine in China around 1880",
-        "河南历史影像"
+        "Map of Famine Relief Areas in North China (1889)",
+        "1880年代华北大饥荒赈济区域图（1889）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1889",
       "image": "pd-henan-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Territories_of_relief_during_the_famine_in_China_around_1880.jpg",
@@ -407,16 +425,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Territories_of_relief_during_the_famine_in_China_around_1880.jpg",
       "text": [
-        "This historical image, dated 1889, shows Territories of relief during the famine in China around 1880. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河南历史影像（1889）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1889 map marks the area over which famine relief was distributed in north China. Colored regions in red and orange stand out against green and yellow provinces, while rivers and roads connect the towns; read the note along the bottom explaining the red area.",
+        "这幅1889年的地图标出了华北饥荒赈济的覆盖区域。红橙色区块在绿黄两色的省份中格外醒目，河流与道路连接各城镇；可阅读底部注释了解红色区域的含义。"
       ]
     },
     {
       "title": [
-        "亚新地学社1936年《袖珍中华全图》--20河南省",
-        "亚新地学社1936年《袖珍中华全图》--20河南省"
+        "Henan in the 1936 Pocket Atlas of China",
+        "《袖珍中华全图》河南省图（1936）"
       ],
-      "creator": "武昌亚新地学社",
+      "creator": "Wuchang Yaxin Geographical Society / 武昌亚新地学社",
       "date": "1936",
       "image": "pd-henan-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--20%E6%B2%B3%E5%8D%97%E7%9C%81.jpg",
@@ -424,16 +442,16 @@
       "attribution": "武昌亚新地学社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--20%E6%B2%B3%E5%8D%97%E7%9C%81.jpg",
       "text": [
-        "This historical image, dated 1936, shows 亚新地学社1936年《袖珍中华全图》--20河南省. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了亚新地学社1936年《袖珍中华全图》--20河南省（1936）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1936 provincial map of Henan shows administrative divisions in color, with railways and rivers drawn across the plain. Look at the inset city plan at the bottom and the scale bar beneath the main map.",
+        "这幅1936年河南省图以彩色区分行政区域，平原上绘有铁路与河流。留意底部的城市插图和主图下方的比例尺。"
       ]
     },
     {
       "title": [
-        "Archaeologists excavating YH127 pit in Yinxu, 1936",
-        "安阳历史风光旧影（1936）"
+        "Excavation of Pit YH127 at Yinxu (1936)",
+        "殷墟 YH127 坑发掘现场（1936）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-henan-museum-027.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Archaeologists_excavating_YH127_pit_in_Yinxu%2C_1936.jpg",
@@ -441,8 +459,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Archaeologists_excavating_YH127_pit_in_Yinxu%2C_1936.jpg",
       "text": [
-        "Public-domain historical record depicting Archaeologists excavating YH127 pit in Yinxu, 1936 (1936, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「安阳历史风光旧影（1936）」（1936，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Archaeologists work inside a rectangular excavation pit at Yinxu, sorting fragments and recording finds. Look at the wooden frame, the baskets of sherds and the people leaning over the dig; the photograph dates from 1936.",
+        "考古人员在殷墟一处长方形发掘坑中清理并记录出土物。留意木框、装满碎片的筐以及俯身工作的队员；照片摄于1936年。"
       ]
     },
     {
@@ -460,107 +478,117 @@
       "text": [
         "Public-domain historical record depicting Celebrating the foundation of Pingyuan province (1949, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「河南历史风光旧影（1949）」（1949，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Kaifeng 114.34853E 34.80060N", "开封历史风光旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Satellite View of Kaifeng",
+        "开封卫星影像"
+      ],
+      "creator": "Public-domain satellite imagery",
+      "date": "contemporary",
       "image": "pd-henan-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kaifeng_114.34853E_34.80060N.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaifeng_114.34853E_34.80060N.jpg",
       "text": [
-        "Public-domain historical record depicting Kaifeng 114.34853E 34.80060N (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「开封历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This public-domain satellite image shows the urban area of Kaifeng beside the broad, yellow-brown course of the Yellow River. Look at the dense gray city core and the patchwork of fields and villages surrounding it.",
+        "这张公有领域卫星影像展示了开封城区与旁边宽阔的黄褐色黄河河道。留意灰色的城市核心区，以及周边田地与村庄交织的纹理。"
       ]
     },
     {
       "title": [
-        "Eastern han husband and wife banquet mural BM2 Zhucun Luoyang 洛阳朱村东汉墓BM2夫妇宴饮图",
-        "洛阳朱村东汉墓"
+        "Banquet Scene from a Han Tomb at Zhucun, Luoyang",
+        "洛阳朱村东汉墓夫妇宴饮图"
       ],
-      "creator": "马学曾",
-      "date": "Early 20th century",
+      "creator": "Ma Xuezeng (copy) / 马学曾（摹绘）",
+      "date": "Eastern Han dynasty; modern copy",
       "image": "pd-henan-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Eastern_han_husband_and_wife_banquet_mural_BM2_Zhucun_Luoyang_%E6%B4%9B%E9%98%B3%E6%9C%B1%E6%9D%91%E4%B8%9C%E6%B1%89%E5%A2%93BM2%E5%A4%AB%E5%A6%87%E5%AE%B4%E9%A5%AE%E5%9B%BE.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "马学曾 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Eastern_han_husband_and_wife_banquet_mural_BM2_Zhucun_Luoyang_%E6%B4%9B%E9%98%B3%E6%9C%B1%E6%9D%91%E4%B8%9C%E6%B1%89%E5%A2%93BM2%E5%A4%AB%E5%A6%87%E5%AE%B4%E9%A5%AE%E5%9B%BE.jpg",
       "text": [
-        "Public-domain historical record depicting Eastern han husband and wife banquet mural BM2 Zhucun Luoyang 洛阳朱村东汉墓BM2夫妇宴饮图 (Early 20th century, 马学曾). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「洛阳朱村东汉墓」（Early 20th century，马学曾）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This copy of a mural from a tomb at Zhucun in Luoyang shows a husband and wife seated beneath a canopy, with dishes and attendants around them. Look at the low table, the layered robes and the faded reds and ochres of the painting.",
+        "这幅摹本描绘了洛阳朱村东汉墓中的夫妇宴饮场景：二人坐在帷帐下，面前摆着食器，身旁有侍者。留意矮桌、层叠的衣袍以及褪色的朱红与赭石颜料。"
       ]
     },
     {
-      "title": ["Luoyang 112.47124E 34.66579N", "洛阳历史风光旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Satellite View of Luoyang",
+        "洛阳卫星影像"
+      ],
+      "creator": "Public-domain satellite imagery",
+      "date": "contemporary",
       "image": "pd-henan-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Luoyang_112.47124E_34.66579N.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Luoyang_112.47124E_34.66579N.jpg",
       "text": [
-        "Public-domain historical record depicting Luoyang 112.47124E 34.66579N (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「洛阳历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This public-domain satellite image shows the city of Luoyang and the surrounding plains and hills. Look at the dense urban center, the river valleys and the transportation lines crossing the surrounding landscape.",
+        "这张公有领域卫星影像展示了洛阳城区及周边的平原与丘陵。留意密集的城市中心、河谷以及穿行于周边地貌的交通线。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 26 Henan 2",
-        "西安历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Henan (II) (1558)",
+        "《广舆图》河南图页（二）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-henan-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_26_Henan_2.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_26_Henan_2.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 26 Henan 2 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This woodblock page from the 1558 Guang Yutu belongs to the Henan section of Luo Hongxian's atlas. Look at the ruled frame, the vertical text and the map details; compare its layout with the other Henan pages in this gallery.",
+        "这一页出自罗洪先1558年增补本《广舆图》的河南部分。留意界栏、竖排文字与地图细节，并与同展厅的其他河南图页对照。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 27 Henan 3",
-        "西安历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Henan (III) (1558)",
+        "《广舆图》河南图页（三）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-henan-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_27_Henan_3.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_27_Henan_3.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 27 Henan 3 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This woodblock page from the 1558 Guang Yutu belongs to the Henan section of Luo Hongxian's atlas. Look at the ruled frame, the vertical text and the map details; compare its layout with the other Henan pages in this gallery.",
+        "这一页出自罗洪先1558年增补本《广舆图》的河南部分。留意界栏、竖排文字与地图细节，并与同展厅的其他河南图页对照。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 28 Henan 4",
-        "西安历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Henan (IV) (1558)",
+        "《广舆图》河南图页（四）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-henan-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_28_Henan_4.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_28_Henan_4.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 28 Henan 4 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This woodblock page from the 1558 Guang Yutu belongs to the Henan section of Luo Hongxian's atlas. Look at the ruled frame, the vertical text and the map details; compare its layout with the other Henan pages in this gallery.",
+        "这一页出自罗洪先1558年增补本《广舆图》的河南部分。留意界栏、竖排文字与地图细节，并与同展厅的其他河南图页对照。"
       ]
     },
     {
-      "title": ["1925年 开封中州大学东一斋", "开封中州大学东一斋"],
-      "creator": "《教育杂志》 1925",
+      "title": [
+        "Dongyizhai, Zhongzhou University, Kaifeng (1925)",
+        "开封中州大学东一斋（1925）"
+      ],
+      "creator": "《教育杂志》（1925）",
       "date": "1925",
       "image": "pd-henan-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1925%E5%B9%B4_%E5%BC%80%E5%B0%81%E4%B8%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E4%B8%9C%E4%B8%80%E6%96%8B.jpg",
@@ -568,43 +596,49 @@
       "attribution": "《教育杂志》 1925 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1925%E5%B9%B4_%E5%BC%80%E5%B0%81%E4%B8%AD%E5%B7%9E%E5%A4%A7%E5%AD%A6%E4%B8%9C%E4%B8%80%E6%96%8B.jpg",
       "text": [
-        "Public-domain historical record depicting 1925年 开封中州大学东一斋 (1925, 《教育杂志》 1925). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「开封中州大学东一斋」（1925，《教育杂志》 1925）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A three-storey brick building with three gabled roofs stands behind a fence and trees. The photograph shows the east building of Zhongzhou University in Kaifeng; look at the rows of windows and the bare branches in front.",
+        "一座三层砖楼带着三个山墙屋顶，立在围栏与树木之后。照片记录了开封中州大学的东一斋；留意成排的窗户与楼前的枯枝。"
       ]
     },
     {
-      "title": ["亜細亜大観 09 051 \"陝州城門 （河南省陝縣）\"", "河南省陝縣"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "City Gate of Shanzhou (from Ajia Taikan)",
+        "陕州城门（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-henan-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_051_%22%E9%99%9D%E5%B7%9E%E5%9F%8E%E9%96%80_%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%E9%99%9D%E7%B8%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_051_%22%E9%99%9D%E5%B7%9E%E5%9F%8E%E9%96%80_%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%E9%99%9D%E7%B8%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 09 051 \"陝州城門 （河南省陝縣）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河南省陝縣」（Early 20th century，Black Dragon Society）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A high earthen city wall with a vaulted gate rises above rough ground, with several figures standing near the entrance. Look at the crenellated parapet and the small figures below; the photograph was published in Ajia Taikan.",
+        "高耸的土筑城墙与拱形城门立在崎岖的地面上，门前站着几个人。留意城墙的垛口与门下的小小人影；这张照片收录于《亚洲大观》。"
       ]
     },
     {
       "title": [
-        "亜細亜大観 09 055 \"省境金陡關 （陝西河南省境）\"",
-        "陝西河南省境"
+        "Jindou Pass on the Shaanxi–Henan Border",
+        "金陡关（陕豫省界，《亚洲大观》）"
       ],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-henan-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_055_%22%E7%9C%81%E5%A2%83%E9%87%91%E9%99%A1%E9%97%9C_%EF%BC%88%E9%99%9D%E8%A5%BF%E6%B2%B3%E5%8D%97%E7%9C%81%E5%A2%83%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_09_055_%22%E7%9C%81%E5%A2%83%E9%87%91%E9%99%A1%E9%97%9C_%EF%BC%88%E9%99%9D%E8%A5%BF%E6%B2%B3%E5%8D%97%E7%9C%81%E5%A2%83%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 09 055 \"省境金陡關 （陝西河南省境）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「陝西河南省境」（Early 20th century，Black Dragon Society）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Two travellers walk along a dusty road toward a gate set into a mountain wall. Look at the steep cliff on the left, the crenellated wall above the gate and the long shadows on the road.",
+        "两名旅人沿着土路走向嵌在山体中的关城。留意左侧陡峭的山崖、关门上方的城墙垛口以及路上的长长影子。"
       ]
     },
     {
-      "title": ["大中日报19470502 汤阴保卫战", "大中日报19470502"],
+      "title": [
+        "大中日报19470502 汤阴保卫战",
+        "大中日报19470502"
+      ],
       "creator": "《大中日報》（河南）",
       "date": "1947",
       "image": "pd-henan-museum-038.webp",
@@ -615,10 +649,14 @@
       "text": [
         "Public-domain historical record depicting 大中日报19470502 汤阴保卫战 (1947, 《大中日報》（河南）). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大中日报19470502」（1947，《大中日報》（河南））。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["大中日报19470508", "大中日报19470508"],
+      "title": [
+        "大中日报19470508",
+        "大中日报19470508"
+      ],
       "creator": "《大中日報》（河南）",
       "date": "1947",
       "image": "pd-henan-museum-039.webp",
@@ -629,110 +667,117 @@
       "text": [
         "Public-domain historical record depicting 大中日报19470508 (1947, 《大中日報》（河南）). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大中日报19470508」（1947，《大中日報》（河南））。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Figure Driving a Dragon", "河南历史风光旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Figure Driving a Dragon",
+        "驱龙图"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "date unknown",
       "image": "pd-henan-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Figure_Driving_a_Dragon_-_Google_Art_Project.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Figure_Driving_a_Dragon_-_Google_Art_Project.jpg",
       "text": [
-        "Public-domain historical record depicting Figure Driving a Dragon (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河南历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This reddish-brown painting shows a figure holding a long pole above a curling dragon-like form. Look at the circular coils of the creature, the fish in the lower left corner and the dark outlines against the worn surface.",
+        "这幅赭红色画作中，一位人物手持长杆，脚下环绕着弯曲的龙形图案。留意龙身的盘曲、左下角的鱼纹，以及残旧底色上的墨线。"
       ]
     },
     {
       "title": [
-        "Comprehensive Mirror to Aid in Government",
-        "河南历史风光旧影"
+        "Page from the Comprehensive Mirror to Aid in Government",
+        "《资治通鉴》古籍书页"
       ],
-      "creator": "Sima, Guang, 1019-1086",
-      "date": "Early 20th century",
+      "creator": "Sima Guang / 司马光",
+      "date": "date unknown",
       "image": "pd-henan-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Comprehensive_Mirror_to_Aid_in_Government_WDL11381.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Sima, Guang, 1019-1086 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Comprehensive_Mirror_to_Aid_in_Government_WDL11381.jpg",
       "text": [
-        "Public-domain historical record depicting Comprehensive Mirror to Aid in Government (Early 20th century, Sima, Guang, 1019-1086). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河南历史风光旧影」（Early 20th century，Sima, Guang, 1019-1086）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This page from the Zizhi Tongjian is printed in vertical columns with a ruled border and several red collector seals. Look at the title column, the small characters between lines and the layers of red stamps along the margins.",
+        "这一页《资治通鉴》以竖排文字刻印，四周有界栏，并钤有多枚红色藏书印。留意卷端题名、行间小字以及页边层叠的朱印。"
       ]
     },
     {
-      "title": ["Fanli", "河南历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Portrait of Fan Li",
+        "范蠡像"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "date unknown",
       "image": "pd-henan-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Fanli.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Fanli.jpg",
       "text": [
-        "Public-domain historical record depicting Fanli (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河南历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This painted portrait shows Fan Li in a mustard-yellow robe and dark headcloth, with a thin moustache and a calm expression. A vertical inscription on the right identifies him; look at the folds of the collar and the aged colour of the background.",
+        "这幅范蠡像中，人物着土黄色长袍、戴深色头巾，留着细须，神情平静。右侧竖写题识标明身份；留意衣领的层次与泛旧底色。"
       ]
     },
     {
       "title": [
-        "Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\"",
-        "洛阳历史风光旧影"
+        "Figures from a Tomb Lintel (I)",
+        "墓葬门楣人物图（一）"
       ],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "creator": "Unknown artist / 佚名",
+      "date": "date unknown",
       "image": "pd-henan-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chinesischer_Maler_des_3._Jahrhunderts_v._Chr._001.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chinesischer_Maler_des_3._Jahrhunderts_v._Chr._001.jpg",
       "text": [
-        "Public-domain historical record depicting Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\" (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「洛阳历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Two robed figures face one another on a painted tomb lintel; one holds a round fan, the other a staff. Look at the long sleeves, the worn pigment and the few objects between them.",
+        "墓葬门楣上绘有两位相对而立的长袍人物，一人持团扇，一人持杖。留意宽袖、剥落的颜料与两人之间的小物件。"
       ]
     },
     {
       "title": [
-        "Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\"",
-        "洛阳历史风光旧影"
+        "Figures from a Tomb Lintel (II)",
+        "墓葬门楣人物图（二）"
       ],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "creator": "Unknown artist / 佚名",
+      "date": "date unknown",
       "image": "pd-henan-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gentlemen_in_conversation%2C_Eastern_Han_Dynasty.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gentlemen_in_conversation%2C_Eastern_Han_Dynasty.jpg",
       "text": [
-        "Public-domain historical record depicting Lintel and pediment of a tomb label QS:Len,\"Lintel and pediment of a tomb\" (Early 20th century, Historical Archive). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「洛阳历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Four robed figures appear on this companion tomb painting, arranged in two facing pairs. Look at the differing robes, the fan held by one figure and the dark red and ochre pigments that remain.",
+        "这幅同组墓葬壁画中有四位长袍人物，分成两组相对而立。留意图中不同的衣袍、人物手中的团扇，以及残留的暗红与赭色颜料。"
       ]
     },
     {
       "title": [
-        "Blatt Honan. Tafel 19. Situationszeichmung nach den originalen des Verfassers und anderen Quellen von...",
-        "河南港口江河旧影"
+        "Relief Map of Henan (Plate 19)",
+        "河南地势图（《中国》图版19）"
       ],
-      "creator": "Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold",
-      "date": "Early 20th century",
+      "creator": "Ferdinand von Richthofen; Richard Kiepert; Leopold Kraatz",
+      "date": "late 19th century",
       "image": "pd-henan-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Blatt_Honan._Tafel_19._Situationszeichmung_nach_den_originalen_des_Verfassers_und_anderen_Quellen_von_Richard_Kiepert_%28IA_dr_blatt-honan-tafel-19-situationszeichmung-nach-den-originalen-des-verfasse-13032026%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Blatt_Honan._Tafel_19._Situationszeichmung_nach_den_originalen_des_Verfassers_und_anderen_Quellen_von_Richard_Kiepert_%28IA_dr_blatt-honan-tafel-19-situationszeichmung-nach-den-originalen-des-verfasse-13032026%29.jpg",
       "text": [
-        "Public-domain historical record depicting Blatt Honan. Tafel 19. Situationszeichmung nach den originalen des Verfassers und anderen Quellen von... (Early 20th century, Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河南港口江河旧影」（Early 20th century，Richthofen, Ferdinand von, 1833-1905 Kiepert, Richard Kraatz, Leopold）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This German relief map of Henan uses hachures to show mountain ranges and fine lines for rivers and roads. Look at the dense mountain shading in the west and the place names scattered across the eastern plain.",
+        "这幅德文河南地势图以晕滃描绘山脉，以细线表示河流与道路。留意西部密集的山地阴影，以及散布在东部平原上的地名。"
       ]
     },
     {
       "title": [
-        "Honan imperii sinarum provincia quinta / [tiré du P. Martini]",
-        "河南历史风光旧影（1655）"
+        "Map of Honan from the New Atlas of China (1655)",
+        "《中国新图志》河南分省图（1655）"
       ],
-      "creator": "Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É",
+      "creator": "Martino Martini; Joan Blaeu",
       "date": "1655",
       "image": "pd-henan-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Honan_imperii_sinarum_provincia_quinta_-_tir%C3%A9_du_P._Martini_-_btv1b10101756p.jpg",
@@ -740,22 +785,25 @@
       "attribution": "Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Honan_imperii_sinarum_provincia_quinta_-_tir%C3%A9_du_P._Martini_-_btv1b10101756p.jpg",
       "text": [
-        "Public-domain historical record depicting Honan imperii sinarum provincia quinta / [tiré du P. Martini] (1655, Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河南历史风光旧影（1655）」（1655，Martini, Martino (1614-1661). Auteur adapté Blaeu, Joan (1596-1673). É）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1655 engraved map of Honan features a decorative cartouche held by two figures at the upper left. Look at the shaded mountains, the branching rivers and the Latin and Chinese place names across the province.",
+        "这幅1655年河南地图的左上方有由两位人物托举的装饰性图题框。留意晕滃山脉、分叉的河流以及散布全省的拉丁文与中文地名。"
       ]
     },
     {
-      "title": ["Trädgårdspallar, 2 st.", "河南历史风光旧影（1800）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1850",
+      "title": [
+        "Pair of Green-Glazed Garden Stools",
+        "绿釉鼓凳一对"
+      ],
+      "creator": "Unknown workshop / 佚名",
+      "date": "c. 19th century",
       "image": "pd-henan-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tr%C3%A4dg%C3%A5rdspallar_fr%C3%A5n_Honan_i_Kina%2C_1800-tal_-_Hallwylska_museet_-_99442.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tr%C3%A4dg%C3%A5rdspallar_fr%C3%A5n_Honan_i_Kina%2C_1800-tal_-_Hallwylska_museet_-_99442.tif",
       "text": [
-        "Public-domain historical record depicting Trädgårdspallar, 2 st. (1850, Unknown author Unknown author). Selected independently as visual heritage context for 河南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河南历史风光旧影（1800）」（1850，Unknown author Unknown author）。本展厅为独立策展的河南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Two barrel-shaped ceramic garden stools are covered in a turquoise-green glaze. Each stool has a large openwork medallion in the round body and small raised bosses around the rim; look at the crackle and pooled glaze.",
+        "两只鼓形瓷凳通体施青绿色釉。每只凳身中央都有镂空开光，口沿与底部点缀乳钉；留意釉面的开片与积釉。"
       ]
     }
   ],
