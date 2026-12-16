@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Wuhu from the Yangtze", "从长江看芜湖"],
+      "title": [
+        "Wuhu from the Yangtze",
+        "从长江看芜湖"
+      ],
       "creator": "Fortepan / Hungarian Geographical Museum (Károssy Csaba)",
       "date": "1910",
       "image": "pd-anhui-museum.jpg",
@@ -19,7 +22,10 @@
       ]
     },
     {
-      "title": ["AnkingZhenfengPagoda 安庆市振风塔 1929", "安庆市振风塔"],
+      "title": [
+        "AnkingZhenfengPagoda 安庆市振风塔 1929",
+        "安庆市振风塔"
+      ],
       "creator": "local photographer",
       "date": "1929",
       "image": "pd-anhui-museum-002.webp",
@@ -50,7 +56,10 @@
       ]
     },
     {
-      "title": ["Gate of Anhui College", "安徽城门旧影（1943）"],
+      "title": [
+        "Gate of Anhui College",
+        "安徽城门旧影（1943）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1943",
       "image": "pd-anhui-museum-004.webp",
@@ -64,7 +73,10 @@
       ]
     },
     {
-      "title": ["Gate of Anhui Normal College", "安徽城门旧影（1954）"],
+      "title": [
+        "Gate of Anhui Normal College",
+        "安徽城门旧影（1954）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1954",
       "image": "pd-anhui-museum-005.webp",
@@ -146,7 +158,10 @@
       ]
     },
     {
-      "title": ["亜細亜大観 03 011 \"演戲\"", "亜細亜大観"],
+      "title": [
+        "亜細亜大観 03 011 \"演戲\"",
+        "亜細亜大観"
+      ],
       "creator": "Black Dragon Society",
       "date": "Early 20th century",
       "image": "pd-anhui-museum-010.webp",
@@ -157,6 +172,346 @@
       "text": [
         "Public-domain historical record depicting 亜細亜大観 03 011 \"演戲\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 安徽 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的安徽历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+      ]
+    },
+    {
+      "title": [
+        "Zhi li ge sheng yu di quan tu - Zhang zong jing - btv1b55009450c (06 of 22)",
+        "安徽历史影像"
+      ],
+      "creator": "Chang-Tsung-ching (17..-18.. ; cartographe). Auteur du texte",
+      "date": "1806",
+      "image": "pd-anhui-museum-011.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhi_li_ge_sheng_yu_di_quan_tu_-_Zhang_zong_jing_-_btv1b55009450c_%2806_of_22%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Chang-Tsung-ching (17..-18.. ; cartographe). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Zhi_li_ge_sheng_yu_di_quan_tu_-_Zhang_zong_jing_-_btv1b55009450c_%2806_of_22%29.jpg",
+      "text": [
+        "This historical image, dated 1806, shows Zhi li ge sheng yu di quan tu - Zhang zong jing - btv1b55009450c (06 of 22). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1806）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Bengbu Huaihe Railway Bridge",
+        "安徽历史影像"
+      ],
+      "creator": "个人",
+      "date": "Date unknown",
+      "image": "pd-anhui-museum-012.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Bengbu_Huaihe_Railway_Bridge.JPG",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "个人 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Bengbu_Huaihe_Railway_Bridge.JPG",
+      "text": [
+        "This historical image, dated Date unknown, shows Bengbu Huaihe Railway Bridge. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "亚新地学社1936年《袖珍中华全图》--08安徽省",
+        "亚新地学社1936年《袖珍中华全图》--08安徽省"
+      ],
+      "creator": "武昌亚新地学社",
+      "date": "1936",
+      "image": "pd-anhui-museum-013.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--08%E5%AE%89%E5%BE%BD%E7%9C%81.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "武昌亚新地学社 · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--08%E5%AE%89%E5%BE%BD%E7%9C%81.jpg",
+      "text": [
+        "This historical image, dated 1936, shows 亚新地学社1936年《袖珍中华全图》--08安徽省. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了亚新地学社1936年《袖珍中华全图》--08安徽省（1936）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "张治中夫妇",
+        "张治中夫妇"
+      ],
+      "creator": "Unknown photographer",
+      "date": "1937",
+      "image": "pd-anhui-museum-014.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B2%BB%E4%B8%AD%E5%A4%AB%E5%A6%87.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E6%B2%BB%E4%B8%AD%E5%A4%AB%E5%A6%87.jpg",
+      "text": [
+        "This historical image, dated 1937, shows 张治中夫妇. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了张治中夫妇（1937）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Da Qing fen sheng yu tu LOC 2002626726-9",
+        "安徽历史影像"
+      ],
+      "creator": "Unknown author Unknown author",
+      "date": "1754",
+      "image": "pd-anhui-museum-015.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Da_Qing_fen_sheng_yu_tu_LOC_2002626726-9.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Da_Qing_fen_sheng_yu_tu_LOC_2002626726-9.jpg",
+      "text": [
+        "This historical image, dated 1754, shows Da Qing fen sheng yu tu LOC 2002626726-9. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1754）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Anville Nouvel atlas de la Chine - Page22 Kiang nan",
+        "安徽历史影像"
+      ],
+      "creator": "Jean Baptiste Bourguignon d'Anville",
+      "date": "1737",
+      "image": "pd-anhui-museum-016.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Anville_Nouvel_atlas_de_la_Chine_-_Page22_Kiang_nan.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Jean Baptiste Bourguignon d'Anville · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Anville_Nouvel_atlas_de_la_Chine_-_Page22_Kiang_nan.jpg",
+      "text": [
+        "This historical image, dated 1737, shows Anville Nouvel atlas de la Chine - Page22 Kiang nan. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1737）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Map of Anhui Province by Tōjō Kindai",
+        "安徽历史影像"
+      ],
+      "creator": "Tōjō Kindai",
+      "date": "1848",
+      "image": "pd-anhui-museum-017.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Map_of_Anhui_Province_by_T%C5%8Dj%C5%8D_Kindai.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Tōjō Kindai · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Map_of_Anhui_Province_by_T%C5%8Dj%C5%8D_Kindai.jpg",
+      "text": [
+        "This historical image, dated 1848, shows Map of Anhui Province by Tōjō Kindai. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1848）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (20 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-018.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2820_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2820_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (20 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (22 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-019.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2822_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2822_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (22 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "HefeiWallMap",
+        "安徽历史影像"
+      ],
+      "creator": "Unknown author Unknown author",
+      "date": "1803,Qing Dynasty(About 200 years ago) 清朝嘉庆年间",
+      "image": "pd-anhui-museum-020.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:HefeiWallMap.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:HefeiWallMap.jpg",
+      "text": [
+        "This historical image, dated 1803,Qing Dynasty(About 200 years ago) 清朝嘉庆年间, shows HefeiWallMap. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1803,Qing Dynasty(About 200 years ago) 清朝嘉庆年间）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (16 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-021.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2816_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2816_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (16 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (10 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-022.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2810_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2810_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (10 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (23 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-023.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2823_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2823_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (23 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (09 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-024.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2809_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2809_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (09 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (06 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-025.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2806_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2806_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (06 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (11 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-026.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2811_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2811_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (11 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (13 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-027.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2813_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2813_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (13 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (07 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-028.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2807_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2807_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (07 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (19 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-029.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2819_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2819_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (19 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+      ]
+    },
+    {
+      "title": [
+        "Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (21 of 24)",
+        "安徽历史影像"
+      ],
+      "creator": "Klaproth, Julius von (1783-1835). Cartographe",
+      "date": "1831",
+      "image": "pd-anhui-museum-030.webp",
+      "source": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2821_of_24%29.jpg",
+      "license": "PUBLIC-DOMAIN",
+      "attribution": "Klaproth, Julius von (1783-1835). Cartographe · Public domain / 公有领域 · via Wikimedia Commons",
+      "rights": "https://commons.wikimedia.org/wiki/File:Province_de_Kiang-nan_-_vingt_quatre_cartes_particuli%C3%A8res_formant_3_grandes_feuilles_-_btv1b550051140_%2821_of_24%29.jpg",
+      "text": [
+        "This historical image, dated 1831, shows Province de Kiang-nan - vingt quatre cartes particulières formant 3 grandes feuilles - btv1b550051140 (21 of 24). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
+        "这张历史图像记录了安徽历史影像（1831）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
       ]
     }
   ],
