@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Mennie Bridge at Wan-Hsien", "万州孟尼桥"],
+      "title": [
+        "Mennie Bridge at Wan-Hsien",
+        "万州孟尼桥"
+      ],
       "creator": "Donald Mennie (The Grandeur of the Gorges, 1926)",
       "date": "before 1926",
       "image": "pd-chongqing-three-gorges-museum.jpg",
@@ -19,31 +22,37 @@
       ]
     },
     {
-      "title": ["0964.a", "重庆教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church Building in Chongqing (I) (0964.a)",
+        "重庆教堂旧影（一）（编号0964.a）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-chongqing-three-gorges-museum-002.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2384.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2384.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "An archival photograph numbered 0964.a shows a church building in Chongqing. Look at the facade, the roofline and the neighbouring buildings.",
+        "编号0964.a的档案照片记录重庆一处教堂建筑。留意建筑立面、屋顶轮廓与周边房屋。"
       ]
     },
     {
-      "title": ["0964.a", "重庆教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church Building in Chongqing (II) (0964.a)",
+        "重庆教堂旧影（二）（编号0964.a）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-chongqing-three-gorges-museum-003.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2386.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2386.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion archival view of the church in Chongqing, numbered 0964.a. Look at the entrance, the walls and the trees or courtyard around it.",
+        "编号0964.a的重庆教堂另一幅档案影像。留意入口、墙体与周围树木或院落。"
       ]
     },
     {
@@ -61,7 +70,8 @@
       "text": [
         "Public-domain historical record depicting 1922年10月中国社会主义青年团重庆地方执行委员会领导合影 (1922, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「年10月中国社会主义青年团重庆地方执行委员会领导合」（1922，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -78,7 +88,8 @@
       "text": [
         "Public-domain historical record depicting 3 September 1945 - Chungking Victory Parade Banner (1945, Ministry of Propaganda, Republic of China, 1945). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1945）」（1945，Ministry of Propaganda, Republic of China, 1945）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -95,7 +106,8 @@
       "text": [
         "Public-domain historical record depicting 3 September 1945 - Chungking Victory Parade Dragon (1945, Ministry of Propaganda, Republic of China, 1945). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1945）」（1945，Ministry of Propaganda, Republic of China, 1945）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -112,7 +124,8 @@
       "text": [
         "Public-domain historical record depicting 3 September 1945 - Chungking Victory Parade (1945, Ministry of Propaganda, Republic of China, 1945). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1945）」（1945，Ministry of Propaganda, Republic of China, 1945）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -129,7 +142,8 @@
       "text": [
         "Public-domain historical record depicting 40年代 张治中夫妇与岳母赵太夫人在重庆时的合影 (1940, Historical Archive). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「张治中夫妇与岳母赵太夫人在重庆时的合影」（1940，Historical Archive）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -146,11 +160,15 @@
       "text": [
         "Public-domain historical record depicting Casualties of a mass panic - Chungking, China (Early 20th century, Carl Mydans). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影」（Early 20th century，Carl Mydans）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Chaotianmen1941", "重庆历史风光旧影（1941）"],
-      "creator": "Historical Archive",
+      "title": [
+        "Chaotianmen, Chongqing (1941)",
+        "朝天门（1941）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1941",
       "image": "pd-chongqing-three-gorges-museum-010.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chaotianmen1941.jpg",
@@ -158,16 +176,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chaotianmen1941.jpg",
       "text": [
-        "Public-domain historical record depicting Chaotianmen1941 (1941, Historical Archive). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1941）」（1941，Historical Archive）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1941 view of Chaotianmen at the tip of the Chongqing peninsula. Look at the broad river, the boats moored below the steps and the clustered buildings along the slope.",
+        "1941年重庆半岛尖端的朝天门。留意宽阔江面、石阶下停泊的船只与沿坡排列的房屋。"
       ]
     },
     {
       "title": [
-        "Child reading, while Pastor Wang Lieh-guang and missionaries look on",
-        "重庆历史风光旧影（1920）"
+        "Child Reading with Pastor Wang Lieh-guang and Missionaries (1920)",
+        "儿童阅读与王烈光牧师及传教士（1920）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-chongqing-three-gorges-museum-011.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Child_reading%2C_while_Pastor_Wang_Lieh-guang_and_missionaries_look_on.jpg",
@@ -175,8 +193,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Child_reading%2C_while_Pastor_Wang_Lieh-guang_and_missionaries_look_on.jpg",
       "text": [
-        "Public-domain historical record depicting Child reading, while Pastor Wang Lieh-guang and missionaries look on (1920, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A child sits reading while Pastor Wang Lieh-guang and other missionaries watch in a room in Chongqing. Look at the open book, the attentive onlookers and the simple furnishings.",
+        "一名儿童坐着阅读，王烈光牧师与其他传教士在旁观看。留意摊开的书本、注视的成人与简朴的室内陈设。"
       ]
     },
     {
@@ -194,7 +212,8 @@
       "text": [
         "Public-domain historical record depicting China 10th Anniversary Parade in Chongqing (1959, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1959）」（1959，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -211,7 +230,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 46 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -228,7 +248,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 47 (1945, Allen Larsen). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆港口旧影（1944）」（1945，Allen Larsen）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -245,7 +266,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 48 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -262,7 +284,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 50 (1945, Allen Larsen). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1944）」（1945，Allen Larsen）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -279,7 +302,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 51 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆桥梁驻防旧影旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -296,7 +320,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 52 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆街景旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -313,7 +338,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 53 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -330,7 +356,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 54 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -347,7 +374,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 55 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆街道市井旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -364,7 +392,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 56 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆桥梁旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -381,7 +410,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 57 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆街道市井旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -398,11 +428,15 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 58 (1945, William L. Dibble). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1944）」（1945，William L. Dibble）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Chungking Japanese Concession", "重庆历史风光旧影（1931）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Chungking Japanese Concession (1931)",
+        "重庆日租界江岸建筑（1931）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-chongqing-three-gorges-museum-025.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chungking_Japanese_Concession.jpg",
@@ -410,13 +444,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chungking_Japanese_Concession.jpg",
       "text": [
-        "Public-domain historical record depicting Chungking Japanese Concession (1931, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1931）」（1931，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1931 view over the Japanese concession area in Chongqing shows a Western-style building above the river, with hills across the water. Look at the tiled roofs, the veranda and the broad river beyond.",
+        "1931年俯瞰重庆日租界一带：近处为临江的西式建筑，隔水是层叠山城。留意瓦顶、外廊与宽阔江面。"
       ]
     },
     {
-      "title": ["Chungking University", "重慶大學校門上鐫刻的林森的題字"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Chongqing University Gate (1930)",
+        "重庆大学校门（1930）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-chongqing-three-gorges-museum-026.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chungking_University.jpg",
@@ -424,16 +461,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chungking_University.jpg",
       "text": [
-        "Public-domain historical record depicting Chungking University (1930, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶大學校門上鐫刻的林森的題字」（1930，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The gate of Chongqing University is shown in 1930 with an inscription carved above the entrance. Look at the pillars, the wall and the trees beside the campus entrance.",
+        "1930年的重庆大学校门，门楣上镌刻题字。留意校门立柱、围墙与校园入口旁的树木。"
       ]
     },
     {
       "title": [
-        "F. L. Yang, Alfred Davidson, K. P. Yang",
-        "重庆学堂旧影（1925）"
+        "F. L. Yang, Alfred Davidson and K. P. Yang (1925)",
+        "杨氏与戴维森等人在重庆（1925）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1925",
       "image": "pd-chongqing-three-gorges-museum-027.webp",
       "source": "https://commons.wikimedia.org/wiki/File:F._L._Yang%2C_Alfred_Davidson%2C_K._P._Yang.jpg",
@@ -441,13 +478,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:F._L._Yang%2C_Alfred_Davidson%2C_K._P._Yang.jpg",
       "text": [
-        "Public-domain historical record depicting F. L. Yang, Alfred Davidson, K. P. Yang (1925, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆学堂旧影（1925）」（1925，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1925 photograph of F. L. Yang, Alfred Davidson and K. P. Yang in Chongqing. Look at the three figures, their Western and Chinese dress and the building behind them.",
+        "1925年F. L. 杨、阿尔弗雷德·戴维森与K. P. 杨在重庆的合影。留意三人的中式与西式衣着及身后建筑。"
       ]
     },
     {
-      "title": ["Gellhorn Hemingway 1941", "重庆历史风光旧影（1941）"],
-      "creator": "Historical Archive",
+      "title": [
+        "Hemingway and Gellhorn in Chongqing (1941)",
+        "海明威与盖尔霍恩在重庆（1941）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1941",
       "image": "pd-chongqing-three-gorges-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gellhorn_Hemingway_1941.jpg",
@@ -455,8 +495,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gellhorn_Hemingway_1941.jpg",
       "text": [
-        "Public-domain historical record depicting Gellhorn Hemingway 1941 (1941, Historical Archive). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1941）」（1941，Historical Archive）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Ernest Hemingway and Martha Gellhorn are photographed during their wartime visit to Chongqing in 1941. Look at their travelling clothes and the busy street or building setting around them.",
+        "1941年欧内斯特·海明威与玛莎·盖尔霍恩战时访问重庆的影像。留意他们的旅行装束与周围街景建筑。"
       ]
     },
     {
@@ -474,14 +514,15 @@
       "text": [
         "Public-domain historical record depicting Tomb of Yi Dong-nyung(Qijiang County) (1940-1948, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「重庆历史风光旧影（1940）」（1940-1948，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Vangulikwithshifanginchongqing1946",
-        "重庆历史风光旧影（1946）"
+        "Foreign Visitor and Companion outside a Chongqing Residence (1946)",
+        "外国访客与友人在重庆住宅前（1946）"
       ],
-      "creator": "中央社記者羅寄梅",
+      "creator": "Unknown author / 佚名",
       "date": "1946",
       "image": "pd-chongqing-three-gorges-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Vangulikwithshifanginchongqing1946.jpg",
@@ -489,13 +530,16 @@
       "attribution": "中央社記者羅寄梅 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Vangulikwithshifanginchongqing1946.jpg",
       "text": [
-        "Public-domain historical record depicting Vangulikwithshifanginchongqing1946 (1946, 中央社記者羅寄梅). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1946）」（1946，中央社記者羅寄梅）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A Western man in a light shirt and shorts stands with a Chinese woman in a white dress before a dark wooden house in Chongqing in 1946. Look at the plaque above the door and the banana plants beside them.",
+        "1946年，重庆一座深色木屋前，一位穿浅色衬衫短裤的西人男子与一位着白色旗袍的中国女子并肩而立。留意门楣匾额与两侧芭蕉。"
       ]
     },
     {
-      "title": ["Xia Peisu", "重庆历史风光旧影（1946）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Xia Peisu (1946)",
+        "夏培肃（1946）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1946",
       "image": "pd-chongqing-three-gorges-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Xia_Peisu.jpg",
@@ -503,13 +547,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Xia_Peisu.jpg",
       "text": [
-        "Public-domain historical record depicting Xia Peisu (1946, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1946）」（1946，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1946 portrait of Xia Peisu, who later became a pioneer of computer science in China, taken in Chongqing. Look at her youthful expression, simple dress and the plain background.",
+        "1946年在重庆拍摄的夏培肃肖像，她后来成为中国计算机科学的先驱。留意年轻的面容、朴素衣着与素净背景。"
       ]
     },
     {
-      "title": ["上半城精華之都郵街", "上半城精華之都郵街"],
-      "creator": "鄭璧成",
+      "title": [
+        "Duyou Street, Upper Chongqing (1935)",
+        "重庆上半城都邮街（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E5%8D%8A%E5%9F%8E%E7%B2%BE%E8%8F%AF%E4%B9%8B%E9%83%BD%E9%83%B5%E8%A1%97.jpg",
@@ -517,13 +564,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E5%8D%8A%E5%9F%8E%E7%B2%BE%E8%8F%AF%E4%B9%8B%E9%83%BD%E9%83%B5%E8%A1%97.jpg",
       "text": [
-        "Public-domain historical record depicting 上半城精華之都郵街 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上半城精華之都郵街」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents the commercial heart of upper Chongqing, lined with shops and crowded with pedestrians. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了上半城商铺林立、行人如织的都邮街。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["下半城精華之第一模範市場", "下半城精華之第一模範市場"],
-      "creator": "鄭璧成",
+      "title": [
+        "First Model Market, Lower Chongqing (1935)",
+        "重庆下半城第一模范市场（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E5%8D%8A%E5%9F%8E%E7%B2%BE%E8%8F%AF%E4%B9%8B%E7%AC%AC%E4%B8%80%E6%A8%A1%E7%AF%84%E5%B8%82%E5%A0%B4.jpg",
@@ -531,13 +581,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E5%8D%8A%E5%9F%8E%E7%B2%BE%E8%8F%AF%E4%B9%8B%E7%AC%AC%E4%B8%80%E6%A8%A1%E7%AF%84%E5%B8%82%E5%A0%B4.jpg",
       "text": [
-        "Public-domain historical record depicting 下半城精華之第一模範市場 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「下半城精華之第一模範市場」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents the first model market in the lower city, with neat shop rows and shoppers. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了下半城第一模范市场的整齐店铺与往来顾客。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["八陣圖蹟俗呼臭鹽蹟", "八陣圖蹟俗呼臭鹽蹟"],
-      "creator": "鄭璧成",
+      "title": [
+        "Eight-Trigram Formation Site (1935)",
+        "八阵图遗迹（俗称臭盐迹，1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E9%99%A3%E5%9C%96%E8%B9%9F%E4%BF%97%E5%91%BC%E8%87%AD%E9%B9%BD%E8%B9%9F.jpg",
@@ -545,13 +598,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E9%99%A3%E5%9C%96%E8%B9%9F%E4%BF%97%E5%91%BC%E8%87%AD%E9%B9%BD%E8%B9%9F.jpg",
       "text": [
-        "Public-domain historical record depicting 八陣圖蹟俗呼臭鹽蹟 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「八陣圖蹟俗呼臭鹽蹟」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents the rocky river site traditionally identified with the Eight-Trigram Formation. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了江边被传为八阵图遗迹的岩石地带。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["北碚西部科學院之一部", "北碚西部科學院之一部"],
-      "creator": "鄭璧成",
+      "title": [
+        "Western China Academy of Sciences, Beibei (1935)",
+        "北碚西部科学院一角（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E7%A2%9A%E8%A5%BF%E9%83%A8%E7%A7%91%E5%AD%B8%E9%99%A2%E4%B9%8B%E4%B8%80%E9%83%A8.jpg",
@@ -559,13 +615,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E7%A2%9A%E8%A5%BF%E9%83%A8%E7%A7%91%E5%AD%B8%E9%99%A2%E4%B9%8B%E4%B8%80%E9%83%A8.jpg",
       "text": [
-        "Public-domain historical record depicting 北碚西部科學院之一部 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北碚西部科學院之一部」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents part of the Western China Academy of Sciences at Beibei, with its buildings and grounds. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了北碚西部科学院的部分建筑与院落。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["嘉陵碼頭", "嘉陵碼頭"],
-      "creator": "鄭璧成",
+      "title": [
+        "Jialing Wharf (1935)",
+        "嘉陵码头（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E9%99%B5%E7%A2%BC%E9%A0%AD.jpg",
@@ -573,13 +632,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%98%89%E9%99%B5%E7%A2%BC%E9%A0%AD.jpg",
       "text": [
-        "Public-domain historical record depicting 嘉陵碼頭 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「嘉陵碼頭」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents the busy Jialing wharf with steps descending to the river and boats along the bank. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了嘉陵江边通往码头的石阶与沿岸舟船。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["夏溪口運河", "夏溪口運河"],
-      "creator": "鄭璧成",
+      "title": [
+        "Xiashikou Canal (1935)",
+        "夏溪口运河（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%8F%E6%BA%AA%E5%8F%A3%E9%81%8B%E6%B2%B3.jpg",
@@ -587,13 +649,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%8F%E6%BA%AA%E5%8F%A3%E9%81%8B%E6%B2%B3.jpg",
       "text": [
-        "Public-domain historical record depicting 夏溪口運河 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「夏溪口運河」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents the canal at Xiashikou, with water, banks and small boats passing through. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了夏溪口运河的水道、两岸与小船。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["夔府白帝城", "夔府白帝城"],
-      "creator": "鄭璧成",
+      "title": [
+        "Baidicheng at Kuifu (1935)",
+        "夔府白帝城（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%94%E5%BA%9C%E7%99%BD%E5%B8%9D%E5%9F%8E.jpg",
@@ -601,13 +666,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%94%E5%BA%9C%E7%99%BD%E5%B8%9D%E5%9F%8E.jpg",
       "text": [
-        "Public-domain historical record depicting 夔府白帝城 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「夔府白帝城」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents Baidicheng, the historic walled town on its hill above the Yangtze at Kuifu. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了峡江之畔高踞山头的夔府白帝城。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["夔門", "鄭璧成著四川導遊插圖"],
-      "creator": "鄭璧成",
+      "title": [
+        "Kui Gate (1935)",
+        "夔门（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%94%E9%96%80.jpg",
@@ -615,12 +683,15 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%94%E9%96%80.jpg",
       "text": [
-        "Public-domain historical record depicting 夔門 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「鄭璧成著四川導遊插圖」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1935 photograph documents the towering cliffs of Kui Gate narrowing the Yangtze River. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1935年的照片记录了夹江对峙、气势雄险的夔门峭壁。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["李宏錕", "李宏錕"],
+      "title": [
+        "李宏錕",
+        "李宏錕"
+      ],
       "creator": "《市政評論》",
       "date": "1937",
       "image": "pd-chongqing-three-gorges-museum-040.webp",
@@ -631,14 +702,15 @@
       "text": [
         "Public-domain historical record depicting 李宏錕 (1937, 《市政評論》). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「李宏錕」（1937，《市政評論》）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "民國十八年十月十二日重慶大學開課留影",
-        "民國十八年十月十二日重慶大學開課留影"
+        "Chongqing University Class Opening (1933)",
+        "重庆大学开课留念（1933）"
       ],
-      "creator": "民國二十二年版重庆大學一覽編輯",
+      "creator": "Unknown author / 佚名",
       "date": "1933",
       "image": "pd-chongqing-three-gorges-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B0%91%E5%9C%8B%E5%8D%81%E5%85%AB%E5%B9%B4%E5%8D%81%E6%9C%88%E5%8D%81%E4%BA%8C%E6%97%A5%E9%87%8D%E6%85%B6%E5%A4%A7%E5%AD%B8%E9%96%8B%E8%AA%B2%E7%95%99%E5%BD%B1.jpg",
@@ -646,13 +718,16 @@
       "attribution": "民國二十二年版重庆大學一覽編輯 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B0%91%E5%9C%8B%E5%8D%81%E5%85%AB%E5%B9%B4%E5%8D%81%E6%9C%88%E5%8D%81%E4%BA%8C%E6%97%A5%E9%87%8D%E6%85%B6%E5%A4%A7%E5%AD%B8%E9%96%8B%E8%AA%B2%E7%95%99%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 民國十八年十月十二日重慶大學開課留影 (1933, 民國二十二年版重庆大學一覽編輯). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「民國十八年十月十二日重慶大學開課留影」（1933，民國二十二年版重庆大學一覽編輯）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A formal group photograph marks the opening of classes at Chongqing University on 12 October 1933. Look at the rows of faculty and students, their gowns and uniforms and the banners behind them.",
+        "1933年10月12日重庆大学开课留念的正式合影。留意成排的师生、长衫与制服以及身后的旗帜横幅。"
       ]
     },
     {
-      "title": ["溫泉公園鳥瞰", "溫泉公園鳥瞰"],
-      "creator": "鄭璧成",
+      "title": [
+        "Aerial View of Hot Spring Park (1935)",
+        "温泉公园鸟瞰（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%BA%AB%E6%B3%89%E5%85%AC%E5%9C%92%E9%B3%A5%E7%9E%B0.jpg",
@@ -660,13 +735,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%BA%AB%E6%B3%89%E5%85%AC%E5%9C%92%E9%B3%A5%E7%9E%B0.jpg",
       "text": [
-        "Public-domain historical record depicting 溫泉公園鳥瞰 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「溫泉公園鳥瞰」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1935 bird's-eye photograph of the hot spring park in Chongqing shows pavilions, gardens and paths beside the river. Look at the tiled roofs among trees and the wooded hills behind.",
+        "1935年重庆温泉公园的鸟瞰照片，园中亭台、花木与步道临水展开。留意林木间的瓦顶与后方青山。"
       ]
     },
     {
-      "title": ["溫泉峽門之大沱口", "溫泉峽門之大沱口"],
-      "creator": "鄭璧成",
+      "title": [
+        "Datuokou, Gate of the Hot Spring Gorge (1935)",
+        "温泉峡门之大沱口（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%BA%AB%E6%B3%89%E5%B3%BD%E9%96%80%E4%B9%8B%E5%A4%A7%E6%B2%B1%E5%8F%A3.jpg",
@@ -674,13 +752,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%BA%AB%E6%B3%89%E5%B3%BD%E9%96%80%E4%B9%8B%E5%A4%A7%E6%B2%B1%E5%8F%A3.jpg",
       "text": [
-        "Public-domain historical record depicting 溫泉峽門之大沱口 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「溫泉峽門之大沱口」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The gorge entrance at Datuokou near the hot springs is shown in 1935. Look at the narrowing cliffs, the river flowing through and the boats along the bank.",
+        "1935年温泉峡门大沱口的景象。留意夹峙的峭壁、穿峡而过的江水与岸边舟船。"
       ]
     },
     {
-      "title": ["縉雲寺", "縉雲寺"],
-      "creator": "鄭璧成",
+      "title": [
+        "Jinyun Temple (1935)",
+        "缙云寺（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E7%B8%89%E9%9B%B2%E5%AF%BA.jpg",
@@ -688,13 +769,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%B8%89%E9%9B%B2%E5%AF%BA.jpg",
       "text": [
-        "Public-domain historical record depicting 縉雲寺 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「縉雲寺」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Jinyun Temple sits in the mountains near Chongqing, photographed in 1935. Look at the temple roofs, the surrounding forest and the mountain slopes behind.",
+        "1935年拍摄的重庆缙云寺。留意寺院屋顶、四周林木与后方山坡。"
       ]
     },
     {
-      "title": ["萬縣", "鄭璧成著四川導遊插圖"],
-      "creator": "鄭璧成",
+      "title": [
+        "Wanxian (from a Sichuan Guide, 1935)",
+        "万县（《四川导游》插图，1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E8%90%AC%E7%B8%A3.jpg",
@@ -702,13 +786,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%90%AC%E7%B8%A3.jpg",
       "text": [
-        "Public-domain historical record depicting 萬縣 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「鄭璧成著四川導遊插圖」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "An illustration from a 1935 Sichuan guide shows the riverside town of Wanxian. Look at the crowded buildings climbing the slopes and the boats on the river below.",
+        "1935年《四川导游》中的万县插图。留意沿山坡层叠的房屋与下方江面的舟船。"
       ]
     },
     {
-      "title": ["重庆中央大学", "重庆中央大学"],
-      "creator": "重庆大学校史馆",
+      "title": [
+        "National Central University in Chongqing (1942)",
+        "重庆中央大学（1942）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1942",
       "image": "pd-chongqing-three-gorges-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6.jpg",
@@ -716,13 +803,16 @@
       "attribution": "重庆大学校史馆 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%A6.jpg",
       "text": [
-        "Public-domain historical record depicting 重庆中央大学 (1942, 重庆大学校史馆). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆中央大学」（1942，重庆大学校史馆）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1942 photograph shows the campus of National Central University during its wartime years in Chongqing. Look at the simple teaching buildings, the open ground and the trees around them.",
+        "1942年的重庆中央大学校园影像。留意简朴的教学建筑、开阔场地与周围树木。"
       ]
     },
     {
-      "title": ["重慶全景", "重慶全景"],
-      "creator": "鄭璧成",
+      "title": [
+        "Panorama of Chongqing (1935)",
+        "重庆全景（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%85%A8%E6%99%AF.jpg",
@@ -730,16 +820,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%85%A8%E6%99%AF.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶全景 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶全景」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1935 panorama looks across the hills and river at Chongqing. Look at the dense houses along the slopes, the long waterfront and the distant ridges.",
+        "1935年俯瞰重庆全城的全景照片。留意依山密集的房屋、长长的江岸与远处山脊。"
       ]
     },
     {
       "title": [
-        "重慶大學第二週年紀念日全體教職員學生攝影民國二十年十月十二日",
-        "重慶大學第二週年紀念日全體教職員學生攝影民國二十年"
+        "Chongqing University Faculty and Students, Second Anniversary (1933)",
+        "重庆大学建校二周年全体师生合影（1933）"
       ],
-      "creator": "民國二十二年版重庆大學一覽編輯",
+      "creator": "Unknown author / 佚名",
       "date": "1933",
       "image": "pd-chongqing-three-gorges-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%A4%A7%E5%AD%B8%E7%AC%AC%E4%BA%8C%E9%80%B1%E5%B9%B4%E7%B4%80%E5%BF%B5%E6%97%A5%E5%85%A8%E9%AB%94%E6%95%99%E8%81%B7%E5%93%A1%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%B0%91%E5%9C%8B%E4%BA%8C%E5%8D%81%E5%B9%B4%E5%8D%81%E6%9C%88%E5%8D%81%E4%BA%8C%E6%97%A5.jpg",
@@ -747,13 +837,16 @@
       "attribution": "民國二十二年版重庆大學一覽編輯 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%A4%A7%E5%AD%B8%E7%AC%AC%E4%BA%8C%E9%80%B1%E5%B9%B4%E7%B4%80%E5%BF%B5%E6%97%A5%E5%85%A8%E9%AB%94%E6%95%99%E8%81%B7%E5%93%A1%E5%AD%B8%E7%94%9F%E6%94%9D%E5%BD%B1%E6%B0%91%E5%9C%8B%E4%BA%8C%E5%8D%81%E5%B9%B4%E5%8D%81%E6%9C%88%E5%8D%81%E4%BA%8C%E6%97%A5.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶大學第二週年紀念日全體教職員學生攝影民國二十年十月十二日 (1933, 民國二十二年版重庆大學一覽編輯). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶大學第二週年紀念日全體教職員學生攝影民國二十年」（1933，民國二十二年版重庆大學一覽編輯）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Faculty and students of Chongqing University gather for the second anniversary on 12 October 1933. Look at the many rows of faces, the mix of traditional gowns and modern suits and the building behind them.",
+        "1933年10月12日重庆大学建校二周年全体师生合影。留意成排的面孔、传统长衫与西装的混搭及身后建筑。"
       ]
     },
     {
-      "title": ["重慶小南海", "重慶小南海"],
-      "creator": "鄭璧成",
+      "title": [
+        "Xiaonanhai, Chongqing (1935)",
+        "重庆小南海（1935）"
+      ],
+      "creator": "《四川导游》插图（郑璧成）",
       "date": "1935",
       "image": "pd-chongqing-three-gorges-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B0%8F%E5%8D%97%E6%B5%B7.jpg",
@@ -761,13 +854,16 @@
       "attribution": "鄭璧成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B0%8F%E5%8D%97%E6%B5%B7.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶小南海 (1935, 鄭璧成). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶小南海」（1935，鄭璧成）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1935 photograph shows Xiaonanhai, a small rocky island covered in trees in the river near Chongqing. Look at the dark foliage, the reflection in the water and the low hills behind.",
+        "1935年拍摄的重庆小南海：江中一座树木覆盖的小岛。留意浓密树冠、水面倒影与后方低丘。"
       ]
     },
     {
-      "title": ["重慶市中央公園事務所全景", "重慶市中央公園事務所全景"],
-      "creator": "不詳",
+      "title": [
+        "Central Park Office, Chongqing (1936)",
+        "重庆市中央公园事务所全景（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E4%BA%8B%E5%8B%99%E6%89%80%E5%85%A8%E6%99%AF.jpg",
@@ -775,13 +871,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E4%BA%8B%E5%8B%99%E6%89%80%E5%85%A8%E6%99%AF.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園事務所全景 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園事務所全景」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The office of Chongqing's Central Park is shown in 1936 with its low building, walls and garden. Look at the entrance, the trees and the paved ground in front.",
+        "1936年重庆市中央公园事务所的全景。留意入口、低矮建筑、树木与前方铺地。"
       ]
     },
     {
-      "title": ["重慶市中央公園大草坪", "重慶市中央公園大草坪"],
-      "creator": "不詳",
+      "title": [
+        "Central Park Lawn (1936)",
+        "中央公园大草坪（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E5%A4%A7%E8%8D%89%E5%9D%AA.jpg",
@@ -789,13 +888,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E5%A4%A7%E8%8D%89%E5%9D%AA.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園大草坪 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園大草坪」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the broad lawn of Chongqing Central Park, surrounded by paths and trees. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了重庆中央公园开阔的草坪、园路与树木。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園巴岩延秀全景", "重慶市中央公園巴岩延秀全景"],
-      "creator": "不詳",
+      "title": [
+        "Bayan Yuanxiu View, Central Park (1936)",
+        "中央公园巴岩延秀全景（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E5%B7%B4%E5%B2%A9%E5%BB%B6%E7%A7%80%E5%85%A8%E6%99%AF.jpg",
@@ -803,13 +905,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E5%B7%B4%E5%B2%A9%E5%BB%B6%E7%A7%80%E5%85%A8%E6%99%AF.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園巴岩延秀全景 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園巴岩延秀全景」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the Bayan Yuanxiu rockery and garden view in Central Park. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了中央公园内巴岩延秀的假山园景。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園悠然亭全景", "重慶市中央公園悠然亭全景"],
-      "creator": "不詳",
+      "title": [
+        "Panorama of Youran Pavilion (1936)",
+        "中央公园悠然亭全景（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%82%A0%E7%84%B6%E4%BA%AD%E5%85%A8%E6%99%AF.jpg",
@@ -817,16 +922,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%82%A0%E7%84%B6%E4%BA%AD%E5%85%A8%E6%99%AF.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園悠然亭全景 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園悠然亭全景」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the Youran Pavilion standing among trees and garden paths. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了林木园路之间的悠然亭。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
       "title": [
-        "重慶市中央公園悠然亭望球場之一部",
-        "重慶市中央公園悠然亭望球場之一部"
+        "View of the Ball Court from Youran Pavilion (1936)",
+        "悠然亭望球场之一部（1936）"
       ],
-      "creator": "不詳",
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%82%A0%E7%84%B6%E4%BA%AD%E6%9C%9B%E7%90%83%E5%A0%B4%E4%B9%8B%E4%B8%80%E9%83%A8.jpg",
@@ -834,13 +939,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%82%A0%E7%84%B6%E4%BA%AD%E6%9C%9B%E7%90%83%E5%A0%B4%E4%B9%8B%E4%B8%80%E9%83%A8.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園悠然亭望球場之一部 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園悠然亭望球場之一部」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents part of the ball court seen from the Youran Pavilion. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了从悠然亭望见的球场一角。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園東望江天煙雨閣", "重慶市中央公園東望江天煙雨閣"],
-      "creator": "不詳",
+      "title": [
+        "Yanyu Pavilion Looking East over the River (1936)",
+        "中央公园东望江天烟雨阁（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%9D%B1%E6%9C%9B%E6%B1%9F%E5%A4%A9%E7%85%99%E9%9B%A8%E9%96%A3.jpg",
@@ -848,13 +956,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%9D%B1%E6%9C%9B%E6%B1%9F%E5%A4%A9%E7%85%99%E9%9B%A8%E9%96%A3.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園東望江天煙雨閣 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園東望江天煙雨閣」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the Yanyu Pavilion with a view eastward over the river and sky. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了烟雨阁及东望江天的开阔景致。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園正門", "重慶市中央公園正門"],
-      "creator": "不詳",
+      "title": [
+        "Main Gate of Central Park (1936)",
+        "中央公园正门（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%AD%A3%E9%96%80.jpg",
@@ -862,13 +973,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%AD%A3%E9%96%80.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園正門 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園正門」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the main entrance gate of Chongqing Central Park. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了重庆中央公园的正门。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園漲秋山館", "重慶市中央公園漲秋山館"],
-      "creator": "不詳",
+      "title": [
+        "Zhangqiu Mountain Hall, Central Park (1936)",
+        "中央公园涨秋山馆（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%BC%B2%E7%A7%8B%E5%B1%B1%E9%A4%A8.jpg",
@@ -876,13 +990,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E6%BC%B2%E7%A7%8B%E5%B1%B1%E9%A4%A8.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園漲秋山館 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園漲秋山館」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the Zhangqiu Mountain Hall set in the park grounds. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了公园中的涨秋山馆建筑。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園遊覽路道之一段", "重慶市中央公園遊覽路道之一段"],
-      "creator": "不詳",
+      "title": [
+        "A Section of the Park Walk (I) (1936)",
+        "中央公园游览路道之一段（一）（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%81%8A%E8%A6%BD%E8%B7%AF%E9%81%93%E4%B9%8B%E4%B8%80%E6%AE%B5.jpg",
@@ -890,13 +1007,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%81%8A%E8%A6%BD%E8%B7%AF%E9%81%93%E4%B9%8B%E4%B8%80%E6%AE%B5.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園遊覽路道之一段 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園遊覽路道之一段」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents a section of the walking path in Central Park. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了中央公园的一段游览步道。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園遊覽道之一段", "重慶市中央公園遊覽道之一段"],
-      "creator": "不詳",
+      "title": [
+        "A Section of the Park Walk (II) (1936)",
+        "中央公园游览路道之一段（二）（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%81%8A%E8%A6%BD%E9%81%93%E4%B9%8B%E4%B8%80%E6%AE%B5.jpg",
@@ -904,13 +1024,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%81%8A%E8%A6%BD%E9%81%93%E4%B9%8B%E4%B8%80%E6%AE%B5.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園遊覽道之一段 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園遊覽道之一段」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents another section of the park path winding among trees. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了林木间蜿蜒的另一段园路。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園遊覽道路之一段", "重慶市中央公園遊覽道路之一段"],
-      "creator": "不詳",
+      "title": [
+        "A Section of the Park Walk (III) (1936)",
+        "中央公园游览路道之一段（三）（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%81%8A%E8%A6%BD%E9%81%93%E8%B7%AF%E4%B9%8B%E4%B8%80%E6%AE%B5.jpg",
@@ -918,13 +1041,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%81%8A%E8%A6%BD%E9%81%93%E8%B7%AF%E4%B9%8B%E4%B8%80%E6%AE%B5.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園遊覽道路之一段 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園遊覽道路之一段」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents a further view of the park walk and its landscaped edges. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了公园步道与两侧绿化景观。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市中央公園金碧山堂正面景", "重慶市中央公園金碧山堂正面景"],
-      "creator": "不詳",
+      "title": [
+        "Front View of Jinbi Mountain Hall (1936)",
+        "中央公园金碧山堂正面（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%87%91%E7%A2%A7%E5%B1%B1%E5%A0%82%E6%AD%A3%E9%9D%A2%E6%99%AF.jpg",
@@ -932,13 +1058,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%85%AC%E5%9C%92%E9%87%91%E7%A2%A7%E5%B1%B1%E5%A0%82%E6%AD%A3%E9%9D%A2%E6%99%AF.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市中央公園金碧山堂正面景 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市中央公園金碧山堂正面景」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the front facade of the Jinbi Mountain Hall. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了金碧山堂的正面立面。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市公共體育場籃球場", "重慶市公共體育場籃球場"],
-      "creator": "不詳",
+      "title": [
+        "Basketball Court, Chongqing Public Stadium (1936)",
+        "重庆市公共体育场篮球场（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%85%AC%E5%85%B1%E9%AB%94%E8%82%B2%E5%A0%B4%E7%B1%83%E7%90%83%E5%A0%B4.jpg",
@@ -946,13 +1075,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%85%AC%E5%85%B1%E9%AB%94%E8%82%B2%E5%A0%B4%E7%B1%83%E7%90%83%E5%A0%B4.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市公共體育場籃球場 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市公共體育場籃球場」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the basketball court at the Chongqing public stadium. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了重庆市公共体育场的篮球场地。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市嘉陵碼頭三洞橋正面攝影", "重慶市嘉陵碼頭三洞橋正面攝影"],
-      "creator": "不詳",
+      "title": [
+        "Front View of Sandong Bridge at Jialing Wharf (1936)",
+        "嘉陵码头三洞桥正面（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%98%89%E9%99%B5%E7%A2%BC%E9%A0%AD%E4%B8%89%E6%B4%9E%E6%A9%8B%E6%AD%A3%E9%9D%A2%E6%94%9D%E5%BD%B1.jpg",
@@ -960,13 +1092,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%98%89%E9%99%B5%E7%A2%BC%E9%A0%AD%E4%B8%89%E6%B4%9E%E6%A9%8B%E6%AD%A3%E9%9D%A2%E6%94%9D%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市嘉陵碼頭三洞橋正面攝影 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市嘉陵碼頭三洞橋正面攝影」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the three-arched bridge at Jialing Wharf viewed from the front. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了嘉陵码头三洞桥的正面景象。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市城區公路兩旁建築之情形", "重慶市城區公路兩旁建築之情形"],
-      "creator": "不詳",
+      "title": [
+        "Buildings along a New City Road (1936)",
+        "城区公路两旁建筑（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%9F%8E%E5%8D%80%E5%85%AC%E8%B7%AF%E5%85%A9%E6%97%81%E5%BB%BA%E7%AF%89%E4%B9%8B%E6%83%85%E5%BD%A2.jpg",
@@ -974,13 +1109,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%9F%8E%E5%8D%80%E5%85%AC%E8%B7%AF%E5%85%A9%E6%97%81%E5%BB%BA%E7%AF%89%E4%B9%8B%E6%83%85%E5%BD%A2.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市城區公路兩旁建築之情形 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市城區公路兩旁建築之情形」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents new buildings rising along both sides of a city road. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了城区公路两侧正在形成的建筑。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市城區公路壓路工作情形", "重慶市城區公路壓路工作情形"],
-      "creator": "不詳",
+      "title": [
+        "Road Roller at Work on a City Road (1936)",
+        "城区公路压路施工（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%9F%8E%E5%8D%80%E5%85%AC%E8%B7%AF%E5%A3%93%E8%B7%AF%E5%B7%A5%E4%BD%9C%E6%83%85%E5%BD%A2.jpg",
@@ -988,13 +1126,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%9F%8E%E5%8D%80%E5%85%AC%E8%B7%AF%E5%A3%93%E8%B7%AF%E5%B7%A5%E4%BD%9C%E6%83%85%E5%BD%A2.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市城區公路壓路工作情形 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市城區公路壓路工作情形」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents workers and a road roller compacting a new city road. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了压路机与工人正在施工的城区道路。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市城區公路第一模範市場", "重慶市城區公路第一模範市場"],
-      "creator": "不詳",
+      "title": [
+        "First Model Market on a City Road (1936)",
+        "城区公路第一模范市场（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%9F%8E%E5%8D%80%E5%85%AC%E8%B7%AF%E7%AC%AC%E4%B8%80%E6%A8%A1%E7%AF%84%E5%B8%82%E5%A0%B4.jpg",
@@ -1002,13 +1143,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%9F%8E%E5%8D%80%E5%85%AC%E8%B7%AF%E7%AC%AC%E4%B8%80%E6%A8%A1%E7%AF%84%E5%B8%82%E5%A0%B4.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市城區公路第一模範市場 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市城區公路第一模範市場」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the first model market built along a new city road. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了城区公路旁的第一模范市场。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市市立初級中學校學生寢室", "重慶市市立初級中學校學生寢室"],
-      "creator": "不詳",
+      "title": [
+        "Junior Middle School Dormitory (1936)",
+        "市立初级中学学生寝室（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E5%88%9D%E7%B4%9A%E4%B8%AD%E5%AD%B8%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%AF%A2%E5%AE%A4.jpg",
@@ -1016,13 +1160,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E5%88%9D%E7%B4%9A%E4%B8%AD%E5%AD%B8%E6%A0%A1%E5%AD%B8%E7%94%9F%E5%AF%A2%E5%AE%A4.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市市立初級中學校學生寢室 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市市立初級中學校學生寢室」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the students' dormitory of the municipal junior middle school. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了市立初级中学的学生寝室。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市市立初級中學校講室", "重慶市市立初級中學校講室"],
-      "creator": "不詳",
+      "title": [
+        "Junior Middle School Classroom (1936)",
+        "市立初级中学讲室（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E5%88%9D%E7%B4%9A%E4%B8%AD%E5%AD%B8%E6%A0%A1%E8%AC%9B%E5%AE%A4.jpg",
@@ -1030,13 +1177,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E5%88%9D%E7%B4%9A%E4%B8%AD%E5%AD%B8%E6%A0%A1%E8%AC%9B%E5%AE%A4.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市市立初級中學校講室 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市市立初級中學校講室」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents a classroom of the municipal junior middle school. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了市立初级中学的讲室。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市市立初級中學校食堂", "重慶市市立初級中學校食堂"],
-      "creator": "不詳",
+      "title": [
+        "Junior Middle School Dining Hall (1936)",
+        "市立初级中学食堂（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E5%88%9D%E7%B4%9A%E4%B8%AD%E5%AD%B8%E6%A0%A1%E9%A3%9F%E5%A0%82.jpg",
@@ -1044,13 +1194,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E5%88%9D%E7%B4%9A%E4%B8%AD%E5%AD%B8%E6%A0%A1%E9%A3%9F%E5%A0%82.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市市立初級中學校食堂 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市市立初級中學校食堂」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the dining hall of the municipal junior middle school. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了市立初级中学的学生食堂。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市市立第一書報社", "重慶市市立第一書報社"],
-      "creator": "不詳",
+      "title": [
+        "Municipal First Reading Room (1936)",
+        "市立第一书报社（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E7%AC%AC%E4%B8%80%E6%9B%B8%E5%A0%B1%E7%A4%BE.jpg",
@@ -1058,13 +1211,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E7%AC%AC%E4%B8%80%E6%9B%B8%E5%A0%B1%E7%A4%BE.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市市立第一書報社 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市市立第一書報社」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the municipal first reading room and newspaper library. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了市立第一书报社的馆舍。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市市立第三小學校禮堂", "重慶市市立第三小學校禮堂"],
-      "creator": "不詳",
+      "title": [
+        "Auditorium of the Municipal Third Primary School (1936)",
+        "市立第三小学礼堂（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E7%AC%AC%E4%B8%89%E5%B0%8F%E5%AD%B8%E6%A0%A1%E7%A6%AE%E5%A0%82.jpg",
@@ -1072,13 +1228,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E7%AC%AC%E4%B8%89%E5%B0%8F%E5%AD%B8%E6%A0%A1%E7%A6%AE%E5%A0%82.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市市立第三小學校禮堂 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市市立第三小學校禮堂」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the auditorium of the municipal third primary school. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了市立第三小学校的礼堂。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市市立通俗圖書館", "重慶市市立通俗圖書館"],
-      "creator": "不詳",
+      "title": [
+        "Municipal Popular Library (1936)",
+        "市立通俗图书馆（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E9%80%9A%E4%BF%97%E5%9C%96%E6%9B%B8%E9%A4%A8.jpg",
@@ -1086,13 +1245,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E5%B8%82%E7%AB%8B%E9%80%9A%E4%BF%97%E5%9C%96%E6%9B%B8%E9%A4%A8.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市市立通俗圖書館 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市市立通俗圖書館」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the municipal popular library building. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了市立通俗图书馆建筑。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市整理陝西街舊街道攝影", "重慶市整理陝西街舊街道攝影"],
-      "creator": "不詳",
+      "title": [
+        "Renovation of Shaanxi Street (1936)",
+        "整理陕西街旧街道（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%95%B4%E7%90%86%E9%99%9D%E8%A5%BF%E8%A1%97%E8%88%8A%E8%A1%97%E9%81%93%E6%94%9D%E5%BD%B1.jpg",
@@ -1100,13 +1262,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%95%B4%E7%90%86%E9%99%9D%E8%A5%BF%E8%A1%97%E8%88%8A%E8%A1%97%E9%81%93%E6%94%9D%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市整理陝西街舊街道攝影 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市整理陝西街舊街道攝影」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the old Shaanxi Street during street improvement works. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了正在整理改造的陕西街旧街道。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市新南區幹路文覺寺毛保坎", "重慶市新南區幹路文覺寺毛保坎"],
-      "creator": "不詳",
+      "title": [
+        "Wenjue Temple Retaining Wall (1936)",
+        "新南区干路文觉寺毛保坎（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%8D%97%E5%8D%80%E5%B9%B9%E8%B7%AF%E6%96%87%E8%A6%BA%E5%AF%BA%E6%AF%9B%E4%BF%9D%E5%9D%8E.jpg",
@@ -1114,13 +1279,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%8D%97%E5%8D%80%E5%B9%B9%E8%B7%AF%E6%96%87%E8%A6%BA%E5%AF%BA%E6%AF%9B%E4%BF%9D%E5%9D%8E.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市新南區幹路文覺寺毛保坎 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市新南區幹路文覺寺毛保坎」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the retaining wall near Wenjue Temple along the New South District road. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了新南区干路文觉寺旁的护坎。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市新南區幹路邵家院保坎", "重慶市新南區幹路邵家院保坎"],
-      "creator": "不詳",
+      "title": [
+        "Shaojiayuan Retaining Wall (1936)",
+        "新南区干路邵家院保坎（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%8D%97%E5%8D%80%E5%B9%B9%E8%B7%AF%E9%82%B5%E5%AE%B6%E9%99%A2%E4%BF%9D%E5%9D%8E.jpg",
@@ -1128,16 +1296,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%8D%97%E5%8D%80%E5%B9%B9%E8%B7%AF%E9%82%B5%E5%AE%B6%E9%99%A2%E4%BF%9D%E5%9D%8E.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市新南區幹路邵家院保坎 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市新南區幹路邵家院保坎」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the retaining wall at Shaojiayuan on the New South District road. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了新南区干路邵家院的护坎。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
       "title": [
-        "重慶市新市區中區幹路工程攝影之一",
-        "重慶市新市區中區幹路工程攝影之一"
+        "New City Central Road Construction (I) (1936)",
+        "新市区中区干路工程（一）（1936）"
       ],
-      "creator": "不詳",
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E4%B8%80.jpg",
@@ -1145,16 +1313,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E4%B8%80.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市新市區中區幹路工程攝影之一 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市新市區中區幹路工程攝影之一」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the first view of road construction on the central trunk road of the new city district. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了新市区中区干路工程的施工现场。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
       "title": [
-        "重慶市新市區中區幹路工程攝影之三",
-        "重慶市新市區中區幹路工程攝影之三"
+        "New City Central Road Construction (II) (1936)",
+        "新市区中区干路工程（二）（1936）"
       ],
-      "creator": "不詳",
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E4%B8%89.jpg",
@@ -1162,16 +1330,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E4%B8%89.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市新市區中區幹路工程攝影之三 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市新市區中區幹路工程攝影之三」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents a second view of the central trunk road works. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了新市区中区干路施工的另一视角。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
       "title": [
-        "重慶市新市區中區幹路工程攝影之二",
-        "重慶市新市區中區幹路工程攝影之二"
+        "New City Central Road Construction (III) (1936)",
+        "新市区中区干路工程（三）（1936）"
       ],
-      "creator": "不詳",
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E4%BA%8C.jpg",
@@ -1179,16 +1347,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E4%BA%8C.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市新市區中區幹路工程攝影之二 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市新市區中區幹路工程攝影之二」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents a third view of the new city road works and its retaining works. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了新市区中区干路工程施工的第三景。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
       "title": [
-        "重慶市新市區中區幹路工程攝影之四",
-        "重慶市新市區中區幹路工程攝影之四"
+        "New City Central Road Construction (IV) (1936)",
+        "新市区中区干路工程（四）（1936）"
       ],
-      "creator": "不詳",
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E5%9B%9B.jpg",
@@ -1196,13 +1364,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%80%E4%B8%AD%E5%8D%80%E5%B9%B9%E8%B7%AF%E5%B7%A5%E7%A8%8B%E6%94%9D%E5%BD%B1%E4%B9%8B%E5%9B%9B.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市新市區中區幹路工程攝影之四 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市新市區中區幹路工程攝影之四」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents a fourth view of the central trunk road construction. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了新市区中区干路工程的第四幅记录。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
-      "title": ["重慶市新市南區幹路佛來菴暗溝", "重慶市新市南區幹路佛來菴暗溝"],
-      "creator": "不詳",
+      "title": [
+        "Drainage Culvert at Fo Lai An (1936)",
+        "新市区南干路佛来庵暗沟（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1936",
       "image": "pd-chongqing-three-gorges-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%97%E5%8D%80%E5%B9%B9%E8%B7%AF%E4%BD%9B%E4%BE%86%E8%8F%B4%E6%9A%97%E6%BA%9D.jpg",
@@ -1210,16 +1381,16 @@
       "attribution": "不詳 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E6%85%B6%E5%B8%82%E6%96%B0%E5%B8%82%E5%8D%97%E5%8D%80%E5%B9%B9%E8%B7%AF%E4%BD%9B%E4%BE%86%E8%8F%B4%E6%9A%97%E6%BA%9D.jpg",
       "text": [
-        "Public-domain historical record depicting 重慶市新市南區幹路佛來菴暗溝 (1936, 不詳). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重慶市新市南區幹路佛來菴暗溝」（1936，不詳）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This 1936 photograph documents the covered drainage culvert at Fo Lai An along the New South District road. Look at the layout, building details and people or activity visible in the frame; it comes from a systematic photographic record of Chongqing's urban development.",
+        "这张1936年的照片记录了新市区南干路佛来庵的暗沟工程。留意画面中的布局、建筑细节与人物活动；它出自对中国近代城市建设的系统影像记录。"
       ]
     },
     {
       "title": [
-        "Religieuses setchoanaises de Chungking",
-        "重庆明信片旧影（1900）"
+        "Sichuan Sisters in Chongqing (1900)",
+        "重庆的四川修女（1900）"
       ],
-      "creator": "Paris Foreign Missions Society",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-chongqing-three-gorges-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Religieuses_setchoanaises_de_Chungking.jpg",
@@ -1227,16 +1398,16 @@
       "attribution": "Paris Foreign Missions Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Religieuses_setchoanaises_de_Chungking.jpg",
       "text": [
-        "Public-domain historical record depicting Religieuses setchoanaises de Chungking (1900, Paris Foreign Missions Society). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆明信片旧影（1900）」（1900，Paris Foreign Missions Society）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A group of Sichuan Catholic sisters poses in Chongqing in 1900. Look at their dark habits, white wimples and the plain wall behind them.",
+        "1900年一群四川修女在重庆的合影。留意深色会衣、白色头巾与身后的素墙。"
       ]
     },
     {
       "title": [
-        "Catholic priest in Chungking, Szechwan",
-        "重庆教堂旧影（1900）"
+        "Catholic Priest in Chongqing (1900)",
+        "重庆天主教神父（1900）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-chongqing-three-gorges-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Catholic_priest_in_Chungking%2C_Szechwan.png",
@@ -1244,16 +1415,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Catholic_priest_in_Chungking%2C_Szechwan.png",
       "text": [
-        "Public-domain historical record depicting Catholic priest in Chungking, Szechwan (1900, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆教堂旧影（1900）」（1900，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A Catholic priest stands in Chongqing in 1900, wearing a dark cassock and broad hat. Look at his clerical dress and the courtyard or street around him.",
+        "1900年重庆一位天主教神父的站像。留意深色长袍、宽边帽与周围的院落或街景。"
       ]
     },
     {
       "title": [
-        "Foreigners and locals in the Chungking Concession",
-        "重庆历史风光旧影（1911）"
+        "Foreigners and Local Residents in the Chongqing Concession (1911)",
+        "重庆租界的外国人与本地居民（1911）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-chongqing-three-gorges-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foreigners_and_locals_in_the_Chungking_Concession.jpg",
@@ -1261,13 +1432,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foreigners_and_locals_in_the_Chungking_Concession.jpg",
       "text": [
-        "Public-domain historical record depicting Foreigners and locals in the Chungking Concession (1911, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1911）」（1911，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1911 photograph shows foreigners and Chinese residents together in the Chongqing concession. Look at the mix of Western and Chinese dress and the buildings enclosing the street.",
+        "1911年重庆租界中外国人与本地居民同框。留意中西服装的并存与街道两旁建筑。"
       ]
     },
     {
-      "title": ["Ma Pao Tchang Church", "重庆教堂旧影（1949）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Ma Pao Tchang Church, Chongqing (1949)",
+        "重庆马跑场教堂（1949）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1949",
       "image": "pd-chongqing-three-gorges-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ma_Pao_Tchang_Church.jpg",
@@ -1275,16 +1449,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ma_Pao_Tchang_Church.jpg",
       "text": [
-        "Public-domain historical record depicting Ma Pao Tchang Church (1949, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆教堂旧影（1949）」（1949，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1949 photograph shows the Ma Pao Tchang church in Chongqing. Look at the church facade, the roof and the surrounding houses and walls.",
+        "1949年拍摄的重庆马跑场教堂。留意教堂立面、屋顶与周边民居院墙。"
       ]
     },
     {
       "title": [
-        "St. Joseph's Cathedral, Chungking (interior)",
-        "重庆教堂旧影（1920）"
+        "Interior of St Joseph's Cathedral, Chongqing (1920)",
+        "重庆圣若瑟堂内部（1920）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-chongqing-three-gorges-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Cathedral%2C_Chungking_%28interior%29.jpg",
@@ -1292,13 +1466,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Cathedral%2C_Chungking_%28interior%29.jpg",
       "text": [
-        "Public-domain historical record depicting St. Joseph's Cathedral, Chungking (interior) (1920, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆教堂旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The interior of St Joseph's Cathedral in Chongqing is shown in 1920, with its altar, columns and arched nave. Look at the decorations around the sanctuary and the rows of seating.",
+        "1920年重庆圣若瑟堂的内部。留意祭坛、立柱与拱形中殿，以及圣所装饰与座椅。"
       ]
     },
     {
-      "title": ["St. Joseph's Cathedral, Chungking", "重庆教堂旧影（1920）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "St Joseph's Cathedral, Chongqing (1920)",
+        "重庆圣若瑟堂（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-chongqing-three-gorges-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Cathedral%2C_Chungking.jpg",
@@ -1306,16 +1483,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_Cathedral%2C_Chungking.jpg",
       "text": [
-        "Public-domain historical record depicting St. Joseph's Cathedral, Chungking (1920, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆教堂旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The exterior of St Joseph's Cathedral in Chongqing is shown in 1920. Look at the church tower, the facade and the neighbouring buildings along the street.",
+        "1920年重庆圣若瑟堂的外观。留意教堂塔楼、立面与临街建筑。"
       ]
     },
     {
       "title": [
-        "Canadian Methodist Church at Chungking",
-        "重庆教堂旧影（1920）"
+        "Canadian Methodist Church, Chongqing (1920)",
+        "重庆加拿大卫理公会教堂（1920）"
       ],
-      "creator": "Canadian Methodist Mission",
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-chongqing-three-gorges-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canadian_Methodist_Church_at_Chungking.png",
@@ -1323,16 +1500,16 @@
       "attribution": "Canadian Methodist Mission · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canadian_Methodist_Church_at_Chungking.png",
       "text": [
-        "Public-domain historical record depicting Canadian Methodist Church at Chungking (1920, Canadian Methodist Mission). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆教堂旧影（1920）」（1920，Canadian Methodist Mission）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1920 photograph shows the Canadian Methodist Church in Chongqing. Look at the simple church building, its entrance and the walls or trees around it.",
+        "1920年的重庆加拿大卫理公会教堂。留意简朴的教堂建筑、入口及周边院墙树木。"
       ]
     },
     {
       "title": [
-        "FFMA Boys' Boarding School, Chungking",
-        "重庆学堂老建筑旧影（1905）"
+        "FFMA Boys' Boarding School, Chongqing (1905)",
+        "重庆FFMA男子寄宿学校（1905）"
       ],
-      "creator": "Robert J. Davidson Isaac Mason",
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-chongqing-three-gorges-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:FFMA_Boys%27_Boarding_School%2C_Chungking.png",
@@ -1340,16 +1517,16 @@
       "attribution": "Robert J. Davidson Isaac Mason · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:FFMA_Boys%27_Boarding_School%2C_Chungking.png",
       "text": [
-        "Public-domain historical record depicting FFMA Boys' Boarding School, Chungking (1905, Robert J. Davidson Isaac Mason). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆学堂老建筑旧影（1905）」（1905，Robert J. Davidson Isaac Mason）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The FFMA boys' boarding school in Chongqing is shown in 1905. Look at the school building, the courtyard and the group of students or staff gathered in front.",
+        "1905年重庆FFMA男子寄宿学校。留意校舍、院落与门前聚集的师生。"
       ]
     },
     {
       "title": [
-        "FFMA School for Missionaries' Children",
-        "重庆江河学堂旧影（1898）"
+        "FFMA School for Missionaries' Children (1898)",
+        "重庆FFMA传教士子女学校（1898）"
       ],
-      "creator": "Robert J. Davidson Isaac Mason",
+      "creator": "Unknown author / 佚名",
       "date": "1898",
       "image": "pd-chongqing-three-gorges-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:FFMA_School_for_Missionaries%27_Children.png",
@@ -1357,13 +1534,16 @@
       "attribution": "Robert J. Davidson Isaac Mason · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:FFMA_School_for_Missionaries%27_Children.png",
       "text": [
-        "Public-domain historical record depicting FFMA School for Missionaries' Children (1898, Robert J. Davidson Isaac Mason). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆江河学堂旧影（1898）」（1898，Robert J. Davidson Isaac Mason）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph from 1898 shows the FFMA school for missionaries' children in Chongqing. Look at the building, the entrance and the trees or wall around the compound.",
+        "1898年的重庆FFMA传教士子女学校。留意校舍、入口与院落周围的树木或围墙。"
       ]
     },
     {
-      "title": ["Hill School Children at Drill", "重庆江河学堂旧影（1905）"],
-      "creator": "Robert J. Davidson Isaac Mason",
+      "title": [
+        "Hill School Children at Drill (1905)",
+        "山学校儿童操练（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-chongqing-three-gorges-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hill_School_Children_at_Drill.png",
@@ -1371,13 +1551,16 @@
       "attribution": "Robert J. Davidson Isaac Mason · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hill_School_Children_at_Drill.png",
       "text": [
-        "Public-domain historical record depicting Hill School Children at Drill (1905, Robert J. Davidson Isaac Mason). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆江河学堂旧影（1905）」（1905，Robert J. Davidson Isaac Mason）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Children of the Hill School in Chongqing line up for drill in 1905. Look at their light uniforms, the rows they form and the open ground around them.",
+        "1905年重庆山学校的儿童列队操练。留意浅色制服、整齐队列与周围空地。"
       ]
     },
     {
-      "title": ["Joseph Beech & Nellie Miriam", "重庆历史风光旧影（1904）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Joseph Beech and Nellie Miriam (1904)",
+        "毕启与内莉·米里亚姆（1904）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1904",
       "image": "pd-chongqing-three-gorges-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Joseph_Beech_%26_Nellie_Miriam.jpg",
@@ -1385,16 +1568,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Joseph_Beech_%26_Nellie_Miriam.jpg",
       "text": [
-        "Public-domain historical record depicting Joseph Beech & Nellie Miriam (1904, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆历史风光旧影（1904）」（1904，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Joseph Beech and Nellie Miriam are photographed in Chongqing in 1904. Look at the two figures, their Western dress and the setting behind them.",
+        "1904年毕启与内莉·米里亚姆在重庆的影像。留意两人的西式装束与身后环境。"
       ]
     },
     {
       "title": [
-        "Joseph Beech as Principal of the Chungking Wesleyan Mission School",
-        "重庆学堂旧影（1902）"
+        "Joseph Beech, Principal of the Chungking Wesleyan Mission School (1902)",
+        "毕启任重庆卫斯理会学校校长（1902）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-chongqing-three-gorges-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Joseph_Beech_as_Principal_of_the_Chungking_Wesleyan_Mission_School.jpg",
@@ -1402,8 +1585,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Joseph_Beech_as_Principal_of_the_Chungking_Wesleyan_Mission_School.jpg",
       "text": [
-        "Public-domain historical record depicting Joseph Beech as Principal of the Chungking Wesleyan Mission School (1902, Unknown author Unknown author). Selected independently as visual heritage context for 重庆 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆学堂旧影（1902）」（1902，Unknown author Unknown author）。本展厅为独立策展的重庆历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Joseph Beech is photographed in 1902 as principal of the Chungking Wesleyan Mission School. Look at his formal dress, the building entrance and the group or objects around him.",
+        "1902年毕启任重庆卫斯理会学校校长时的照片。留意他的正式着装、建筑入口与周围人物或陈设。"
       ]
     }
   ],

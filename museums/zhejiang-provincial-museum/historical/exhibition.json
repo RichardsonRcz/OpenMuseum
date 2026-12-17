@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Liuhe Pagoda, Hangzhou", "杭州六和塔"],
+      "title": [
+        "Liuhe Pagoda, Hangzhou",
+        "杭州六和塔"
+      ],
       "creator": "Erwoxuan Photo Studio (杭州二我轩照相馆)",
       "date": "c. 1910",
       "image": "pd-zhejiang-provincial-museum.jpg",
@@ -19,8 +22,11 @@
       ]
     },
     {
-      "title": ["Ningbo Tianfei Temple, colorized", "浙江历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Ningbo Tianfei Temple (1920s)",
+        "宁波天后宫（20世纪20年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920s",
       "image": "pd-zhejiang-provincial-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianfei_Temple%2C_colorized.png",
@@ -28,13 +34,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ningbo_Tianfei_Temple%2C_colorized.png",
       "text": [
-        "This historical image, dated 1920s, shows Ningbo Tianfei Temple, colorized. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1920s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1920s shows the colourised view of Tianfei Temple in Ningbo with its courtyards and carved roofs. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1920s的照片记录了着色后的宁波天后宫，院落与雕饰屋顶。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Tcitp d060 city of ningpo from the river", "浙江历史影像"],
-      "creator": "Arnold Wright",
+      "title": [
+        "City of Ningbo from the River (1908)",
+        "自江上望宁波城（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d060_city_of_ningpo_from_the_river.jpg",
@@ -42,27 +51,33 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d060_city_of_ningpo_from_the_river.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d060 city of ningpo from the river. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1908 shows the town skyline of Ningbo seen across the river, with boats and low houses. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了隔江所见的宁波城，舟船与低矮屋舍。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["温州城墙", "温州城墙"],
-      "creator": "Chaloner Grenville Alabaster",
-      "date": "1878-12-31",
+      "title": [
+        "City Wall of Wenzhou (1878)",
+        "温州城墙（1878）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1878",
       "image": "pd-zhejiang-provincial-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%A9%E5%B7%9E%E5%9F%8E%E5%A2%99.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Chaloner Grenville Alabaster · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B8%A9%E5%B7%9E%E5%9F%8E%E5%A2%99.jpg",
       "text": [
-        "This historical image, dated 1878-12-31, shows 温州城墙. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了温州城墙（1878-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1878 shows the masonry city wall and gate of Wenzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1878的照片记录了温州的砖石城墙与城门。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Leifeng Pagode - Lei Fang Pagoda (1910)", "浙江历史影像"],
-      "creator": "Unlisted author.",
+      "title": [
+        "Leifeng Pagoda (1910)",
+        "雷峰塔（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-zhejiang-provincial-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagode_-_Lei_Fang_Pagoda_%281910%29.jpg",
@@ -70,13 +85,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagode_-_Lei_Fang_Pagoda_%281910%29.jpg",
       "text": [
-        "This historical image, dated 1910, shows Leifeng Pagode - Lei Fang Pagoda (1910). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows the old Leifeng Pagoda standing on its hill before its collapse. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了倒塌前矗立山上的旧雷峰塔。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Kashing in 1910 postcard (ChinaZeug.de)", "浙江历史影像"],
-      "creator": "Unlisted author.",
+      "title": [
+        "Kashing Postcard (1910)",
+        "嘉兴明信片（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-zhejiang-provincial-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kashing_in_1910_postcard_%28ChinaZeug.de%29.jpg",
@@ -84,16 +102,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kashing_in_1910_postcard_%28ChinaZeug.de%29.jpg",
       "text": [
-        "This historical image, dated 1910, shows Kashing in 1910 postcard (ChinaZeug.de). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows a postcard view of Kashing (Jiaxing) with canal or street scenery. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了嘉兴明信片中的运河或街景。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d059 estuary of the tahea or ningpo river",
-        "浙江历史影像"
+        "Estuary of the Tahea or Ningpo River (1908)",
+        "大浃江/甬江口（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d059_estuary_of_the_tahea_or_ningpo_river.jpg",
@@ -101,16 +119,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d059_estuary_of_the_tahea_or_ningpo_river.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d059 estuary of the tahea or ningpo river. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1908 shows the wide estuary of the Ningbo River with hills and boats. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了甬江口的开阔水面、山丘与舟船。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - Close view of power wheel, Kashing, China",
-        "浙江历史影像"
+        "Power Wheel at Kashing (1911)",
+        "嘉兴水车（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-zhejiang-provincial-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Close_view_of_power_wheel%2C_Kashing%2C_China.jpg",
@@ -118,13 +136,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Close_view_of_power_wheel%2C_Kashing%2C_China.jpg",
       "text": [
-        "This historical image, dated 1911, shows Farmers of forty centuries - Close view of power wheel, Kashing, China. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1911 shows a large wooden power wheel lifting water in Kashing. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了嘉兴田间巨大的木制提水车。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["China - Volume 2 - A Canal in Ningpo", "浙江历史影像"],
-      "creator": "Captain F. Brinkley",
+      "title": [
+        "Canal in Ningbo (1902)",
+        "宁波运河（1902）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-zhejiang-provincial-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China_-_Volume_2_-_A_Canal_in_Ningpo.jpg",
@@ -132,16 +153,16 @@
       "attribution": "Captain F. Brinkley · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China_-_Volume_2_-_A_Canal_in_Ningpo.jpg",
       "text": [
-        "This historical image, dated 1902, shows China - Volume 2 - A Canal in Ningpo. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1902 shows a narrow canal in Ningbo lined with houses and boats. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1902的照片记录了宁波两岸民居与舟船夹岸的运河。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Lingyin Temple taken by Erwoxuan Photo Studio",
-        "浙江历史影像"
+        "Lingyin Temple (c. 1910)",
+        "灵隐寺（约1910）"
       ],
-      "creator": "杭州二我轩照相馆",
+      "creator": "Erwoxuan Photo Studio / 二我轩照相馆",
       "date": "c. 1910",
       "image": "pd-zhejiang-provincial-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Lingyin_Temple_taken_by_Erwoxuan_Photo_Studio.jpg",
@@ -149,95 +170,101 @@
       "attribution": "杭州二我轩照相馆 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Lingyin_Temple_taken_by_Erwoxuan_Photo_Studio.jpg",
       "text": [
-        "This historical image, dated c. 1910, shows Lingyin Temple taken by Erwoxuan Photo Studio. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（c. 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1910 shows the halls and courtyards of Lingyin Temple against the hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于c. 1910的照片记录了依山而建的灵隐寺殿宇院落。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hangchow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth - commonwealth 377237511",
-        "浙江历史影像"
+        "Hangzhou (c. 1923–1924)",
+        "杭州旧影（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "between circa 1923 and circa 1924",
+      "date": "c. 1923–1924",
       "image": "pd-zhejiang-provincial-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hangchow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_377237511.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hangchow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_377237511.jpg",
       "text": [
-        "This historical image, dated between circa 1923 and circa 1924, shows Hangchow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth - commonwealth 377237511. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（between circa 1923 and circa 1924）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1923–1924 shows a general view of Hangzhou with city roofs, streets and hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于c. 1923–1924的照片记录了杭州城区的屋顶、街道与山峦。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "West Lake, Hangchow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth - commonwealth tx31t8857",
-        "浙江历史影像"
+        "West Lake, Hangzhou (I) (c. 1923–1924)",
+        "杭州西湖（一）（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "between circa 1923 and circa 1924",
+      "date": "c. 1923–1924",
       "image": "pd-zhejiang-provincial-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangchow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_tx31t8857.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangchow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_tx31t8857.jpg",
       "text": [
-        "This historical image, dated between circa 1923 and circa 1924, shows West Lake, Hangchow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth - commonwealth tx31t8857. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（between circa 1923 and circa 1924）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1923–1924 shows the calm surface of West Lake with boats and shoreline pavilions. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于c. 1923–1924的照片记录了西湖平静水面、舟船与岸边亭台。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "West Lake, Hangchow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth - commonwealth 2v23zk88w",
-        "浙江历史影像"
+        "West Lake, Hangzhou (II) (c. 1923–1924)",
+        "杭州西湖（二）（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "between circa 1923 and circa 1924",
+      "date": "c. 1923–1924",
       "image": "pd-zhejiang-provincial-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangchow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_2v23zk88w.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangchow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_2v23zk88w.jpg",
       "text": [
-        "This historical image, dated between circa 1923 and circa 1924, shows West Lake, Hangchow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth - commonwealth 2v23zk88w. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（between circa 1923 and circa 1924）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1923–1924 shows another view of West Lake with willows and distant hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于c. 1923–1924的照片记录了垂柳与远山映衬下的西湖。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Leper colony at Hanchow run by Baptist missionaries, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwea",
-        "浙江历史影像"
+        "Leper Colony in Hangzhou (c. 1923–1924)",
+        "杭州麻风院（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "between circa 1923 and circa 1924",
+      "date": "c. 1923–1924",
       "image": "pd-zhejiang-provincial-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Leper_colony_at_Hanchow_run_by_Baptist_missionaries%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_gb19j013b.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Leper_colony_at_Hanchow_run_by_Baptist_missionaries%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_gb19j013b.jpg",
       "text": [
-        "This historical image, dated between circa 1923 and circa 1924, shows Leper colony at Hanchow run by Baptist missionaries, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwea. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（between circa 1923 and circa 1924）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1923–1924 shows the Baptist missionary leper colony at Hangzhou with its buildings and residents. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于c. 1923–1924的照片记录了浸礼会传教士在杭州设立的麻风院建筑与居民。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["FUKIEN TEMPLE", "浙江历史影像"],
-      "creator": "John Thomson",
-      "date": "1870 or 1871",
+      "title": [
+        "Temple in Fujian (1870–1871)",
+        "福建寺庙（1870–1871）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1870–1871",
       "image": "pd-zhejiang-provincial-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:FUKIEN_TEMPLE.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:FUKIEN_TEMPLE.jpg",
       "text": [
-        "This historical image, dated 1870 or 1871, shows FUKIEN TEMPLE. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1870 or 1871）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870–1871 shows the courtyard and carved roof of a temple in Fujian. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1870–1871的照片记录了福建一座寺庙的院落与雕饰屋顶。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["West Lake, Hangchow (1910)", "浙江历史影像"],
-      "creator": "Unlisted author.",
+      "title": [
+        "West Lake, Hangzhou (1910)",
+        "杭州西湖（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-zhejiang-provincial-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangchow_%281910%29.jpg",
@@ -245,27 +272,33 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangchow_%281910%29.jpg",
       "text": [
-        "This historical image, dated 1910, shows West Lake, Hangchow (1910). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows West Lake with boats, causeway and hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了西湖的舟船、湖堤与远山。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Yutaichchaio Sihu, Hangchow", "浙江历史影像"],
-      "creator": "杭州二我社",
-      "date": "between 1912 and 1949",
+      "title": [
+        "Yudai Bridge and West Lake, Hangzhou (1912–1949)",
+        "杭州玉带桥与西湖（1912–1949）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1912–1949",
       "image": "pd-zhejiang-provincial-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yutaichchaio_Sihu%2C_Hangchow.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "杭州二我社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yutaichchaio_Sihu%2C_Hangchow.jpg",
       "text": [
-        "This historical image, dated between 1912 and 1949, shows Yutaichchaio Sihu, Hangchow. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（between 1912 and 1949）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1912–1949 shows Yudai Bridge spanning a causeway on West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1912–1949的照片记录了横跨西湖堤道的玉带桥。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Wulinmendestroyed", "浙江历史影像"],
-      "creator": "Benstox",
+      "title": [
+        "Wulin Gate Destroyed (1922)",
+        "武林门被毁（1922）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1922",
       "image": "pd-zhejiang-provincial-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Wulinmendestroyed.JPG",
@@ -273,12 +306,15 @@
       "attribution": "Benstox · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Wulinmendestroyed.JPG",
       "text": [
-        "This historical image, dated 1922, shows Wulinmendestroyed. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1922）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1922 shows the ruined gate and wall at Wulinmen in Hangzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1922的照片记录了杭州武林门被毁后的残垣断壁。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Chusan conference", "浙江历史影像"],
+      "title": [
+        "Chusan conference",
+        "浙江历史影像"
+      ],
       "creator": "Original drawing by Sir Harry Darell",
       "date": "c. 1842",
       "image": "pd-zhejiang-provincial-museum-19.webp",
@@ -289,11 +325,15 @@
       "text": [
         "This historical image, dated c. 1842, shows Chusan conference. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了浙江历史影像（c. 1842）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Leifeng Pagoda 1920s", "浙江历史影像"],
-      "creator": "Maryknoll Fathers",
+      "title": [
+        "Leifeng Pagoda (1920s)",
+        "雷峰塔（1920年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920s",
       "image": "pd-zhejiang-provincial-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_1920s.jpg",
@@ -301,16 +341,16 @@
       "attribution": "Maryknoll Fathers · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_1920s.jpg",
       "text": [
-        "This historical image, dated 1920s, shows Leifeng Pagoda 1920s. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1920s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1920s shows the crumbling Leifeng Pagoda on its wooded hill. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1920s的照片记录了雷峰塔残破的塔身与树木葱郁的山丘。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - Water buffalo and calf",
-        "浙江历史影像"
+        "Water Buffalo and Calf (1911)",
+        "水牛与小牛（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-zhejiang-provincial-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Water_buffalo_and_calf.jpg",
@@ -318,13 +358,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Water_buffalo_and_calf.jpg",
       "text": [
-        "This historical image, dated 1911, shows Farmers of forty centuries - Water buffalo and calf. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1911 shows a water buffalo and her calf standing in a Chinese field or yard. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了田野或场院中的母水牛与小牛。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Jiuqu Bridge, Santanyingyue, West Lake", "浙江历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Jiuqu Bridge and Three Pools Mirroring the Moon, West Lake (1910s)",
+        "西湖三潭印月九曲桥（1910年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910s",
       "image": "pd-zhejiang-provincial-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jiuqu_Bridge%2C_Santanyingyue%2C_West_Lake.jpg",
@@ -332,13 +375,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jiuqu_Bridge%2C_Santanyingyue%2C_West_Lake.jpg",
       "text": [
-        "This historical image, dated 1910s, shows Jiuqu Bridge, Santanyingyue, West Lake. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1910s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910s shows the zigzag Jiuqu Bridge at Santanyingyue on West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1910s的照片记录了西湖三潭印月上曲折的九曲桥。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Training in the Zhejiang Police Academy", "浙江历史影像"],
-      "creator": "杭州正中书局",
+      "title": [
+        "Training at the Zhejiang Police Academy (1934)",
+        "浙江警察学校训练（1934）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1934",
       "image": "pd-zhejiang-provincial-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Training_in_the_Zhejiang_Police_Academy.jpg",
@@ -346,16 +392,16 @@
       "attribution": "杭州正中书局 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Training_in_the_Zhejiang_Police_Academy.jpg",
       "text": [
-        "This historical image, dated 1934, shows Training in the Zhejiang Police Academy. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1934）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1934 shows police cadets drilling in uniform at the Zhejiang Police Academy. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1934的照片记录了浙江警察学校身着制服的学员操练。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - Pumping station on a farm, Kashing, China",
-        "浙江历史影像"
+        "Farm Pumping Station at Kashing (1911)",
+        "嘉兴农田抽水站（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-zhejiang-provincial-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Pumping_station_on_a_farm%2C_Kashing%2C_China.jpg",
@@ -363,13 +409,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Pumping_station_on_a_farm%2C_Kashing%2C_China.jpg",
       "text": [
-        "This historical image, dated 1911, shows Farmers of forty centuries - Pumping station on a farm, Kashing, China. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1911 shows a pumping station and water-lifting equipment on a farm in Kashing. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了嘉兴农田中的抽水设备与水泵。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Upper Tianzhu Temple in Hangzhou", "浙江历史影像"],
-      "creator": "杭州二我轩照相馆",
+      "title": [
+        "Upper Tianzhu Temple in Hangzhou (c. 1910)",
+        "杭州上天竺寺（约1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1910",
       "image": "pd-zhejiang-provincial-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Upper_Tianzhu_Temple_in_Hangzhou.jpg",
@@ -377,16 +426,16 @@
       "attribution": "杭州二我轩照相馆 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Upper_Tianzhu_Temple_in_Hangzhou.jpg",
       "text": [
-        "This historical image, dated c. 1910, shows Upper Tianzhu Temple in Hangzhou. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（c. 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1910 shows the temple halls of Upper Tianzhu nestled in the hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于c. 1910的照片记录了山间层叠的天竺寺殿宇。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A panoramic view of the West Lake Exposition and Bai Causeway",
-        "浙江历史影像"
+        "West Lake Exposition and Bai Causeway (1929)",
+        "西湖博览会与白堤全景（1929）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1929",
       "image": "pd-zhejiang-provincial-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_panoramic_view_of_the_West_Lake_Exposition_and_Bai_Causeway.jpg",
@@ -394,13 +443,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_panoramic_view_of_the_West_Lake_Exposition_and_Bai_Causeway.jpg",
       "text": [
-        "This historical image, dated 1929, shows A panoramic view of the West Lake Exposition and Bai Causeway. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1929）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1929 shows a panoramic view of the West Lake Exposition grounds and Bai Causeway. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1929的照片记录了西湖博览会会场与白堤的全景。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["West Lake, Hangzhou (Nine-turn bridge)", "浙江历史影像"],
-      "creator": "Sekino Tadashi",
+      "title": [
+        "Nine-Turn Bridge, West Lake (1918)",
+        "西湖九曲桥（1918）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1918-09",
       "image": "pd-zhejiang-provincial-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou_%28Nine-turn_bridge%29.jpg",
@@ -408,13 +460,16 @@
       "attribution": "Sekino Tadashi · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou_%28Nine-turn_bridge%29.jpg",
       "text": [
-        "This historical image, dated 1918-09, shows West Lake, Hangzhou (Nine-turn bridge). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了浙江历史影像（1918-09）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1918-09 shows the nine-turn bridge over the lake with pavilions and visitors. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1918-09的照片记录了湖上九曲桥、亭台与游人。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["DV239 Gutzlaff Island, China", "浙江历史风光旧影（1899）"],
-      "creator": "J. R. Harding",
+      "title": [
+        "Gutzlaff Island, China (1899)",
+        "浙江沿海岛屿（Gutzlaff Island，1899）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1899",
       "image": "pd-zhejiang-provincial-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:DV239_Gutzlaff_Island%2C_China.jpg",
@@ -422,16 +477,16 @@
       "attribution": "J. R. Harding · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:DV239_Gutzlaff_Island%2C_China.jpg",
       "text": [
-        "Public-domain historical record depicting DV239 Gutzlaff Island, China (1899, J. R. Harding). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「浙江历史风光旧影（1899）」（1899，J. R. Harding）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1899 shows a view of Gutzlaff Island off the Zhejiang coast with its rocky shore. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1899的照片记录了浙江沿海古兹拉夫岛的礁岸与海面。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "West Lake, Hangzhou, 1931, Shinzo Fukuhara 02",
-        "杭州湖泊旧影（1931）"
+        "West Lake, Hangzhou, 1931 by Shinzo Fukuhara (II)",
+        "福原信三镜头下的杭州西湖（二）（1931）"
       ],
-      "creator": "福原 信三 Fukuhara Shinzō（1883-1948）",
+      "creator": "Shinzo Fukuhara / 福原信三",
       "date": "1931",
       "image": "pd-zhejiang-provincial-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_02.jpg",
@@ -439,16 +494,16 @@
       "attribution": "福原 信三 Fukuhara Shinzō（1883-1948） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_02.jpg",
       "text": [
-        "Public-domain historical record depicting West Lake, Hangzhou, 1931, Shinzo Fukuhara 02 (1931, 福原 信三 Fukuhara Shinzō（1883-1948）). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州湖泊旧影（1931）」（1931，福原 信三 Fukuhara Shinzō（1883-1948））。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows a quiet stretch of West Lake with reflections and distant hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了西湖宁静的水面、倒影与远山。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "West Lake, Hangzhou, 1931, Shinzo Fukuhara 03",
-        "杭州湖泊旧影（1931）"
+        "West Lake, Hangzhou, 1931 by Shinzo Fukuhara (III)",
+        "福原信三镜头下的杭州西湖（三）（1931）"
       ],
-      "creator": "福原 信三 Fukuhara Shinzō（1883-1948）",
+      "creator": "Shinzo Fukuhara / 福原信三",
       "date": "1931",
       "image": "pd-zhejiang-provincial-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_03.jpg",
@@ -456,16 +511,16 @@
       "attribution": "福原 信三 Fukuhara Shinzō（1883-1948） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_03.jpg",
       "text": [
-        "Public-domain historical record depicting West Lake, Hangzhou, 1931, Shinzo Fukuhara 03 (1931, 福原 信三 Fukuhara Shinzō（1883-1948）). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州湖泊旧影（1931）」（1931，福原 信三 Fukuhara Shinzō（1883-1948））。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows boats and shoreline pavilions on West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了西湖上的舟船与岸边亭台。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "West Lake, Hangzhou, 1931, Shinzo Fukuhara 04",
-        "杭州湖泊旧影（1931）"
+        "West Lake, Hangzhou, 1931 by Shinzo Fukuhara (IV)",
+        "福原信三镜头下的杭州西湖（四）（1931）"
       ],
-      "creator": "福原 信三 Fukuhara Shinzō（1883-1948）",
+      "creator": "Shinzo Fukuhara / 福原信三",
       "date": "1931",
       "image": "pd-zhejiang-provincial-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_04.jpg",
@@ -473,8 +528,8 @@
       "attribution": "福原 信三 Fukuhara Shinzō（1883-1948） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_04.jpg",
       "text": [
-        "Public-domain historical record depicting West Lake, Hangzhou, 1931, Shinzo Fukuhara 04 (1931, 福原 信三 Fukuhara Shinzō（1883-1948）). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州湖泊旧影（1931）」（1931，福原 信三 Fukuhara Shinzō（1883-1948））。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows willows and a causeway along West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了西湖岸边的垂柳与长堤。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
@@ -492,25 +547,32 @@
       "text": [
         "Public-domain historical record depicting 孙中山在杭州与中华民国铁道协会浙江分会会员的合影 (1912, Unknown author Unknown author). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「孙中山在杭州与中华民国铁道协会浙江分会会员的合影」（1912，Unknown author Unknown author）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["浙江第一码头", "浙江第一码头"],
-      "creator": "新闻记者",
-      "date": "Early 20th century",
+      "title": [
+        "Zhejiang First Wharf (early 20th century)",
+        "浙江第一码头（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-zhejiang-provincial-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%AC%AC%E4%B8%80%E7%A0%81%E5%A4%B4.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "新闻记者 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%AC%AC%E4%B8%80%E7%A0%81%E5%A4%B4.jpg",
       "text": [
-        "Public-domain historical record depicting 浙江第一码头 (Early 20th century, 新闻记者). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「浙江第一码头」（Early 20th century，新闻记者）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a busy river wharf in Zhejiang with boats and steps. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了浙江江边码头、石阶与舟船。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["南潯之江浙交界分水嶺", "南潯之江浙交界分水嶺"],
-      "creator": "Chu Minyi (Ch'u Min-i) (1884 - 1946)",
+      "title": [
+        "Nanxun Water Divide at the Zhejiang–Jiangsu Border (1927)",
+        "南浔江浙交界分水岭（1927）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1927",
       "image": "pd-zhejiang-provincial-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BD%AF%E4%B9%8B%E6%B1%9F%E6%B5%99%E4%BA%A4%E7%95%8C%E5%88%86%E6%B0%B4%E5%B6%BA.png",
@@ -518,8 +580,8 @@
       "attribution": "Chu Minyi (Ch'u Min-i) (1884 - 1946) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BD%AF%E4%B9%8B%E6%B1%9F%E6%B5%99%E4%BA%A4%E7%95%8C%E5%88%86%E6%B0%B4%E5%B6%BA.png",
       "text": [
-        "Public-domain historical record depicting 南潯之江浙交界分水嶺 (1927, Chu Minyi (Ch'u Min-i) (1884 - 1946)). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南潯之江浙交界分水嶺」（1927，Chu Minyi (Ch'u Min-i) (1884 - 1946)）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1927 shows the waterway and boundary landscape at Nanxun. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1927的照片记录了南浔江浙交界处的水道与地景。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
@@ -537,11 +599,15 @@
       "text": [
         "Public-domain historical record depicting 南潯各界開會歡迎蔡孑民李石曾張靜江褚民誼張君謀諸先生攝影 (1927, Historical Archive). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南潯各界開會歡迎蔡孑民李石曾張靜江褚民誼張君謀諸先」（1927，Historical Archive）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["南潯適園", "南潯適園"],
-      "creator": "Chu Minyi (Ch'u Min-i) (1884 - 1946)",
+      "title": [
+        "Shiyuan Garden, Nanxun (1927)",
+        "南浔适园（1927）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1927",
       "image": "pd-zhejiang-provincial-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BD%AF%E9%81%A9%E5%9C%92.png",
@@ -549,13 +615,16 @@
       "attribution": "Chu Minyi (Ch'u Min-i) (1884 - 1946) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BD%AF%E9%81%A9%E5%9C%92.png",
       "text": [
-        "Public-domain historical record depicting 南潯適園 (1927, Chu Minyi (Ch'u Min-i) (1884 - 1946)). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南潯適園」（1927，Chu Minyi (Ch'u Min-i) (1884 - 1946)）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1927 shows the pavilions, ponds and rockeries of Shiyuan Garden at Nanxun. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1927的照片记录了南浔适园的亭榭、池水与假山。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["南潯龐園", "南潯龐園"],
-      "creator": "Chu Minyi (Ch'u Min-i) (1884 - 1946)",
+      "title": [
+        "Pangyuan Garden, Nanxun (1927)",
+        "南浔庞园（1927）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1927",
       "image": "pd-zhejiang-provincial-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BD%AF%E9%BE%90%E5%9C%92.png",
@@ -563,13 +632,16 @@
       "attribution": "Chu Minyi (Ch'u Min-i) (1884 - 1946) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BD%AF%E9%BE%90%E5%9C%92.png",
       "text": [
-        "Public-domain historical record depicting 南潯龐園 (1927, Chu Minyi (Ch'u Min-i) (1884 - 1946)). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南潯龐園」（1927，Chu Minyi (Ch'u Min-i) (1884 - 1946)）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1927 shows the garden buildings and planted grounds of Pangyuan in Nanxun. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1927的照片记录了南浔庞园的建筑与园林。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["The Drumtower at Wenzhou", "温州历史风光旧影（1921）"],
-      "creator": "Robert Powell",
+      "title": [
+        "Drum Tower at Wenzhou (1921)",
+        "温州鼓楼（1921）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1921",
       "image": "pd-zhejiang-provincial-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Drumtower_at_Wenzhou.jpg",
@@ -577,12 +649,15 @@
       "attribution": "Robert Powell · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Drumtower_at_Wenzhou.jpg",
       "text": [
-        "Public-domain historical record depicting The Drumtower at Wenzhou (1921, Robert Powell). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「温州历史风光旧影（1921）」（1921，Robert Powell）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows the old drum tower rising above the street in Wenzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了温州街头高耸的鼓楼。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["温州镇总兵刘祥胜", "温州镇总兵刘祥胜"],
+      "title": [
+        "温州镇总兵刘祥胜",
+        "温州镇总兵刘祥胜"
+      ],
       "creator": "urongyi",
       "date": "Early 20th century",
       "image": "pd-zhejiang-provincial-museum-039.webp",
@@ -593,25 +668,32 @@
       "text": [
         "Public-domain historical record depicting 温州镇总兵刘祥胜 (Early 20th century, urongyi). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「温州镇总兵刘祥胜」（Early 20th century，urongyi）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["0964.a", "西湖教堂湖泊旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church and Lake Scene in Hangzhou (0964.a)",
+        "杭州教堂湖泊旧影（编号0964.a）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-zhejiang-provincial-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2769.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2769.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西湖教堂湖泊旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows an archival view of a church near the lake in Hangzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了杭州湖边教堂的档案影像。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Tomb of Yue Fei, 1907", "岳飛墓"],
-      "creator": "Itō Chūta",
+      "title": [
+        "Tomb of Yue Fei (1907)",
+        "岳飞墓（1907）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1907",
       "image": "pd-zhejiang-provincial-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Yue_Fei%2C_1907.jpg",
@@ -619,16 +701,16 @@
       "attribution": "Itō Chūta · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tomb_of_Yue_Fei%2C_1907.jpg",
       "text": [
-        "Public-domain historical record depicting Tomb of Yue Fei, 1907 (1907, Itō Chūta). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「岳飛墓」（1907，Itō Chūta）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1907 shows the tomb and memorial buildings of Yue Fei beside West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1907的照片记录了西湖畔岳飞墓与纪念建筑。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Tomb of Yue Fei by Gamble, Sidney D. (Sidney David), 1908",
-        "岳鄂王墓"
+        "Tomb of King Yue (1908)",
+        "岳鄂王墓（1908）"
       ],
-      "creator": "Gamble, Sidney D. (Sidney David), 1890-1968",
+      "creator": "Sidney D. Gamble",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Yue_Fei_by_Gamble%2C_Sidney_D._%28Sidney_David%29%2C_1908.jpg",
@@ -636,13 +718,16 @@
       "attribution": "Gamble, Sidney D. (Sidney David), 1890-1968 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tomb_of_Yue_Fei_by_Gamble%2C_Sidney_D._%28Sidney_David%29%2C_1908.jpg",
       "text": [
-        "Public-domain historical record depicting Tomb of Yue Fei by Gamble, Sidney D. (Sidney David), 1908 (1908, Gamble, Sidney D. (Sidney David), 1890-1968). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「岳鄂王墓」（1908，Gamble, Sidney D. (Sidney David), 1890-1968）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows Gamble's view of the tomb of Yue Fei with its stone walls and gate. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了甘博镜头下岳飞墓的石墙与墓门。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Servant Va Ven (Poor)", "杭州历史风光旧影（1919）"],
-      "creator": "Sidney David Gamble (1890–1968)",
+      "title": [
+        "Va Ven, a Servant in Hangzhou (1919)",
+        "杭州仆人Va Ven（1919）"
+      ],
+      "creator": "Sidney D. Gamble",
       "date": "1919",
       "image": "pd-zhejiang-provincial-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Servant_Va_Ven_%28Poor%29.jpg",
@@ -650,30 +735,33 @@
       "attribution": "Sidney David Gamble (1890–1968) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Servant_Va_Ven_%28Poor%29.jpg",
       "text": [
-        "Public-domain historical record depicting Servant Va Ven (Poor) (1919, Sidney David Gamble (1890–1968)). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州历史风光旧影（1919）」（1919，Sidney David Gamble (1890–1968)）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1919 shows a portrait of Va Ven, a servant, standing outdoors in Hangzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1919的照片记录了杭州户外的仆人Va Ven站像。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 08 047 \"岳王墳墓 （杭州）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Tomb of King Yue (from Ajia Taikan)",
+        "岳王坟墓（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-zhejiang-provincial-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_047_%22%E5%B2%B3%E7%8E%8B%E5%A2%B3%E5%A2%93_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_047_%22%E5%B2%B3%E7%8E%8B%E5%A2%B3%E5%A2%93_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 08 047 \"岳王墳墓 （杭州）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the walled tomb mound of Yue Fei at Hangzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了杭州岳飞墓的围墙与墓冢。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A panoramic view of the Hangzhou West Lake Exposition venue",
-        "西湖博覽會會場全景之一"
+        "West Lake Exposition Grounds, Panorama (I) (1929)",
+        "西湖博览会会场全景（一）（1929）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1929",
       "image": "pd-zhejiang-provincial-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_panoramic_view_of_the_Hangzhou_West_Lake_Exposition_venue.jpg",
@@ -681,16 +769,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_panoramic_view_of_the_Hangzhou_West_Lake_Exposition_venue.jpg",
       "text": [
-        "Public-domain historical record depicting A panoramic view of the Hangzhou West Lake Exposition venue (1929, Unknown author Unknown author). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西湖博覽會會場全景之一」（1929，Unknown author Unknown author）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1929 shows one panoramic view of the buildings and halls of the West Lake Exposition. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1929的照片记录了西湖博览会会场建筑与展馆的全景。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A panoramic view of the West Lake Exposition and Baochu Pagoda",
-        "西湖博覽會特種陳列所遠望"
+        "West Lake Exposition and Baochu Pagoda (1929)",
+        "西湖博览会特种陈列所远望（1929）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1929",
       "image": "pd-zhejiang-provincial-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_panoramic_view_of_the_West_Lake_Exposition_and_Baochu_Pagoda.jpg",
@@ -698,13 +786,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_panoramic_view_of_the_West_Lake_Exposition_and_Baochu_Pagoda.jpg",
       "text": [
-        "Public-domain historical record depicting A panoramic view of the West Lake Exposition and Baochu Pagoda (1929, Unknown author Unknown author). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西湖博覽會特種陳列所遠望」（1929，Unknown author Unknown author）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1929 shows the West Lake Exposition pavilion with Baochu Pagoda on the hill behind. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1929的照片记录了西湖博览会陈列所与远处宝石山上的保俶塔。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Chen Chengpo 1938", "杭州历史风光旧影（1938）"],
-      "creator": "​陳澄波，（1895的-1947）",
+      "title": [
+        "Chen Chengpo (1938)",
+        "陈澄波（1938）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1938",
       "image": "pd-zhejiang-provincial-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chen_Chengpo_1938.jpg",
@@ -712,13 +803,16 @@
       "attribution": "​陳澄波，（1895的-1947） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chen_Chengpo_1938.jpg",
       "text": [
-        "Public-domain historical record depicting Chen Chengpo 1938 (1938, ​陳澄波，（1895的-1947）). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州历史风光旧影（1938）」（1938，​陳澄波，（1895的-1947））。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1938 shows a portrait or scene connected with Chen Chengpo in 1938 Hangzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1938的照片记录了1938年与陈澄波相关的杭州影像。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["City Gate (清波门)", "清波门"],
-      "creator": "Sidney D. Gamble",
+      "title": [
+        "Qingbo Gate (1919)",
+        "清波门（1919）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1919",
       "image": "pd-zhejiang-provincial-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:City_Gate_%28%E6%B8%85%E6%B3%A2%E9%97%A8%29.jpg",
@@ -726,16 +820,16 @@
       "attribution": "Sidney D. Gamble · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:City_Gate_%28%E6%B8%85%E6%B3%A2%E9%97%A8%29.jpg",
       "text": [
-        "Public-domain historical record depicting City Gate (清波门) (1919, Sidney D. Gamble). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「清波门」（1919，Sidney D. Gamble）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1919 shows the old Qingbo Gate and city wall in Hangzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1919的照片记录了杭州清波门与旧城墙。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "General Yoh Fei's Tomb, in the Vicinity of the West Lake, Hangchow",
-        "駱任廷撮影"
+        "Tomb of General Yue Fei (1900s)",
+        "岳飞墓（1900年代）"
       ],
-      "creator": "James Stewart Lockhart",
+      "creator": "骆任廷",
       "date": "1900s",
       "image": "pd-zhejiang-provincial-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:General_Yoh_Fei%27s_Tomb%2C_in_the_Vicinity_of_the_West_Lake%2C_Hangchow.jpg",
@@ -743,13 +837,16 @@
       "attribution": "James Stewart Lockhart · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:General_Yoh_Fei%27s_Tomb%2C_in_the_Vicinity_of_the_West_Lake%2C_Hangchow.jpg",
       "text": [
-        "Public-domain historical record depicting General Yoh Fei's Tomb, in the Vicinity of the West Lake, Hangchow (1900s, James Stewart Lockhart). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「駱任廷撮影」（1900s，James Stewart Lockhart）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900s shows a view of Yue Fei's tomb near West Lake with its stone balustrades. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1900s的照片记录了西湖附近岳飞墓与石栏。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Hangzhou Yudai Bridge 1918", "杭州桥梁旧影（1918）"],
-      "creator": "Sidney D. Gamble",
+      "title": [
+        "Yudai Bridge, Hangzhou (1918)",
+        "杭州玉带桥（1918）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1918",
       "image": "pd-zhejiang-provincial-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hangzhou_Yudai_Bridge_1918.jpg",
@@ -757,13 +854,16 @@
       "attribution": "Sidney D. Gamble · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hangzhou_Yudai_Bridge_1918.jpg",
       "text": [
-        "Public-domain historical record depicting Hangzhou Yudai Bridge 1918 (1918, Sidney D. Gamble). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州桥梁旧影（1918）」（1918，Sidney D. Gamble）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1918 shows the stone Yudai Bridge arching over the water. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1918的照片记录了横跨水面的玉带石桥。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Imperial Island Bridge", "墓前石骆驼"],
-      "creator": "Gamble, Sidney D. (Sidney David), 1890-1968",
+      "title": [
+        "Stone Camel before a Tomb (1919)",
+        "墓前石骆驼（1919）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1919",
       "image": "pd-zhejiang-provincial-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Imperial_Island_Bridge.jpg",
@@ -771,13 +871,16 @@
       "attribution": "Gamble, Sidney D. (Sidney David), 1890-1968 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Imperial_Island_Bridge.jpg",
       "text": [
-        "Public-domain historical record depicting Imperial Island Bridge (1919, Gamble, Sidney D. (Sidney David), 1890-1968). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「墓前石骆驼」（1919，Gamble, Sidney D. (Sidney David), 1890-1968）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1919 shows a carved stone camel standing on a tomb avenue. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1919的照片记录了神道旁一座石雕骆驼。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Liu Ho Pagoda, Hangchow", "駱任廷撮影"],
-      "creator": "James Stewart Lockhart",
+      "title": [
+        "Liuhe Pagoda, Hangzhou (1900s)",
+        "杭州六和塔（1900年代）"
+      ],
+      "creator": "骆任廷",
       "date": "1900s",
       "image": "pd-zhejiang-provincial-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Liu_Ho_Pagoda%2C_Hangchow.jpg",
@@ -785,16 +888,16 @@
       "attribution": "James Stewart Lockhart · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Liu_Ho_Pagoda%2C_Hangchow.jpg",
       "text": [
-        "Public-domain historical record depicting Liu Ho Pagoda, Hangchow (1900s, James Stewart Lockhart). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「駱任廷撮影」（1900s，James Stewart Lockhart）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900s shows the tall brick Liuhe Pagoda on the bank of the Qiantang River. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1900s的照片记录了钱塘江畔高耸的六和塔。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Pai fang by Gamble, Sidney D. (Sidney David), 1908",
-        "日月光华牌坊"
+        "Riguang Yuehua Archway (1908)",
+        "日月光华牌坊（1908）"
       ],
-      "creator": "Gamble, Sidney D. (Sidney David), 1890-1968",
+      "creator": "Sidney D. Gamble",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Pai_fang_by_Gamble%2C_Sidney_D._%28Sidney_David%29%2C_1908.jpg",
@@ -802,12 +905,15 @@
       "attribution": "Gamble, Sidney D. (Sidney David), 1890-1968 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pai_fang_by_Gamble%2C_Sidney_D._%28Sidney_David%29%2C_1908.jpg",
       "text": [
-        "Public-domain historical record depicting Pai fang by Gamble, Sidney D. (Sidney David), 1908 (1908, Gamble, Sidney D. (Sidney David), 1890-1968). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「日月光华牌坊」（1908，Gamble, Sidney D. (Sidney David), 1890-1968）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows an ornate memorial archway (paifang) with carved stone decoration. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了雕刻精美的纪念牌坊。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Qiantang Gate", "杭州钱塘门"],
+      "title": [
+        "Qiantang Gate, Hangzhou (1908)",
+        "杭州钱塘门（1908）"
+      ],
       "creator": "Sidney D. Gamble",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-054.webp",
@@ -816,13 +922,16 @@
       "attribution": "Sidney D. Gamble · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Qiantang_Gate.jpg",
       "text": [
-        "Public-domain historical record depicting Qiantang Gate (1908, Sidney D. Gamble). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州钱塘门」（1908，Sidney D. Gamble）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the old Qiantang Gate with its tower and adjoining wall. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了钱塘门城楼与相连城墙。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Site of the Hangzhou Mint", "中华民国财政部杭州造币厂老照片"],
-      "creator": "NA",
+      "title": [
+        "Site of the Hangzhou Mint (1949)",
+        "中华民国财政部杭州造币厂旧址（1949）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1949",
       "image": "pd-zhejiang-provincial-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Site_of_the_Hangzhou_Mint.jpg",
@@ -830,16 +939,16 @@
       "attribution": "NA · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Site_of_the_Hangzhou_Mint.jpg",
       "text": [
-        "Public-domain historical record depicting Site of the Hangzhou Mint (1949, NA). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「中华民国财政部杭州造币厂老照片」（1949，NA）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1949 shows the factory buildings and entrance of the former Hangzhou Mint. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1949的照片记录了杭州造币厂的厂房与入口。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "The Qianlong Emperor's Southern Inspection Tour, Scroll Eight - Staying in Hangzhou (Partial)",
-        "杭州历史风光旧影（1770）"
+        "The Qianlong Emperor's Southern Inspection Tour, Scroll Eight (1770)",
+        "《乾隆南巡图》第八卷·驻跸杭州（局部，1770）"
       ],
-      "creator": "徐扬",
+      "creator": "徐扬等宫廷画师",
       "date": "1770",
       "image": "pd-zhejiang-provincial-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Qianlong_Emperor%27s_Southern_Inspection_Tour%2C_Scroll_Eight_-_Staying_in_Hangzhou_%28Partial%29.jpg",
@@ -847,13 +956,17 @@
       "attribution": "徐扬 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Qianlong_Emperor%27s_Southern_Inspection_Tour%2C_Scroll_Eight_-_Staying_in_Hangzhou_%28Partial%29.jpg",
       "text": [
-        "Public-domain historical record depicting The Qianlong Emperor's Southern Inspection Tour, Scroll Eight - Staying in Hangzhou (Partial) (1770, 徐扬). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州历史风光旧影（1770）」（1770，徐扬）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+        "A partial view of the Qianlong Emperor's Southern Inspection Tour scroll, showing the imperial procession staying in Hangzhou. Look at the crowded street, the officials and banners and the detailed city architecture.",
+        "《乾隆南巡图》第八卷描绘乾隆帝南巡驻跸杭州的局部。留意拥挤的街市、官员仪仗与细致的城市建筑。"
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Three-arch Bridge Konztu Chiao", "京杭大运河上的拱宸桥"],
-      "creator": "Gamble, Sidney D. (Sidney David), 1890-1968",
+      "title": [
+        "Three-Arch Bridge at Gongchen (1919)",
+        "京杭大运河拱宸桥（1919）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1919",
       "image": "pd-zhejiang-provincial-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Three-arch_Bridge_Konztu_Chiao.jpg",
@@ -861,13 +974,16 @@
       "attribution": "Gamble, Sidney D. (Sidney David), 1890-1968 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Three-arch_Bridge_Konztu_Chiao.jpg",
       "text": [
-        "Public-domain historical record depicting Three-arch Bridge Konztu Chiao (1919, Gamble, Sidney D. (Sidney David), 1890-1968). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「京杭大运河上的拱宸桥」（1919，Gamble, Sidney D. (Sidney David), 1890-1968）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1919 shows the three-arch Gongchen Bridge over the Grand Canal. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1919的照片记录了京杭大运河上三孔拱宸桥。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Tien Tsoh Liang Teng", "圣因寺的御碑亭"],
-      "creator": "Gamble, Sidney D. (Sidney David), 1890-1968",
+      "title": [
+        "Pavilion of the Imperial Stele at Shengyin Temple (1919)",
+        "圣因寺御碑亭（1919）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1919",
       "image": "pd-zhejiang-provincial-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tien_Tsoh_Liang_Teng.jpg",
@@ -875,16 +991,16 @@
       "attribution": "Gamble, Sidney D. (Sidney David), 1890-1968 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tien_Tsoh_Liang_Teng.jpg",
       "text": [
-        "Public-domain historical record depicting Tien Tsoh Liang Teng (1919, Gamble, Sidney D. (Sidney David), 1890-1968). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「圣因寺的御碑亭」（1919，Gamble, Sidney D. (Sidney David), 1890-1968）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1919 shows the stele pavilion of Shengyin Temple near West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1919的照片记录了西湖畔圣因寺的御碑亭。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Untitled lantern slide by Gamble, Sidney D. (Sidney David), 1919",
+        "Lantern Slide of West Lake (1919)",
         "西湖城门湖泊旧影（1919）"
       ],
-      "creator": "Sidney David Gamble (1890-1968)",
+      "creator": "Sidney D. Gamble",
       "date": "1919",
       "image": "pd-zhejiang-provincial-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Untitled_lantern_slide_by_Gamble%2C_Sidney_D._%28Sidney_David%29%2C_1919.jpg",
@@ -892,13 +1008,16 @@
       "attribution": "Sidney David Gamble (1890-1968) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Untitled_lantern_slide_by_Gamble%2C_Sidney_D._%28Sidney_David%29%2C_1919.jpg",
       "text": [
-        "Public-domain historical record depicting Untitled lantern slide by Gamble, Sidney D. (Sidney David), 1919 (1919, Sidney David Gamble (1890-1968)). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西湖城门湖泊旧影（1919）」（1919，Sidney David Gamble (1890-1968)）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1919 shows a lantern-slide view of a gate and lake landscape at West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1919的照片记录了西湖城门与湖景的幻灯片影像。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Ya Ven Gateway", "岳王庙前的"],
-      "creator": "Gamble, Sidney D. (Sidney David), 1890-1968",
+      "title": [
+        "Gateway before Yuewang Temple (1908)",
+        "岳王庙前的牌坊（1908）"
+      ],
+      "creator": "Sidney D. Gamble",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ya_Ven_Gateway.jpg",
@@ -906,12 +1025,15 @@
       "attribution": "Gamble, Sidney D. (Sidney David), 1890-1968 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ya_Ven_Gateway.jpg",
       "text": [
-        "Public-domain historical record depicting Ya Ven Gateway (1908, Gamble, Sidney D. (Sidney David), 1890-1968). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「岳王庙前的」（1908，Gamble, Sidney D. (Sidney David), 1890-1968）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the gateway in front of the Yuewang Temple. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了岳王庙前的牌坊门楼。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["公園凱旋碑", "公園凱旋碑"],
+      "title": [
+        "公園凱旋碑",
+        "公園凱旋碑"
+      ],
       "creator": "二我軒照相館/Erwoxuan Photo Studio",
       "date": "1923",
       "image": "pd-zhejiang-provincial-museum-061.webp",
@@ -922,11 +1044,15 @@
       "text": [
         "Public-domain historical record depicting 公園凱旋碑 (1923, 二我軒照相館/Erwoxuan Photo Studio). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「公園凱旋碑」（1923，二我軒照相館/Erwoxuan Photo Studio）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["公園西景", "公園西景"],
-      "creator": "二我軒照相館/Erwoxuan Photo Studio",
+      "title": [
+        "West View of the Park (1923)",
+        "公园西景（1923）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1923",
       "image": "pd-zhejiang-provincial-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AC%E5%9C%92%E8%A5%BF%E6%99%AF.jpg",
@@ -934,13 +1060,16 @@
       "attribution": "二我軒照相館/Erwoxuan Photo Studio · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%85%AC%E5%9C%92%E8%A5%BF%E6%99%AF.jpg",
       "text": [
-        "Public-domain historical record depicting 公園西景 (1923, 二我軒照相館/Erwoxuan Photo Studio). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「公園西景」（1923，二我軒照相館/Erwoxuan Photo Studio）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1923 shows the western part of a public park with trees, paths and pavilions. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1923的照片记录了公园西部的树木、园路与亭榭。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["前清文瀾閣", "前清文瀾閣"],
-      "creator": "二我軒照相館/Erwoxuan Photo Studio",
+      "title": [
+        "Wenlange Library (1923)",
+        "文澜阁（1923）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1923",
       "image": "pd-zhejiang-provincial-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%89%8D%E6%B8%85%E6%96%87%E7%80%BE%E9%96%A3.jpg",
@@ -948,12 +1077,15 @@
       "attribution": "二我軒照相館/Erwoxuan Photo Studio · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%89%8D%E6%B8%85%E6%96%87%E7%80%BE%E9%96%A3.jpg",
       "text": [
-        "Public-domain historical record depicting 前清文瀾閣 (1923, 二我軒照相館/Erwoxuan Photo Studio). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「前清文瀾閣」（1923，二我軒照相館/Erwoxuan Photo Studio）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1923 shows the Wenlange building and courtyard, home of the Siku Quanshu copy. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1923的照片记录了收藏《四库全书》的文澜阁建筑与庭院。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["大革命寫真畫 第10集", "大革命寫真畫"],
+      "title": [
+        "大革命寫真畫 第10集",
+        "大革命寫真畫"
+      ],
       "creator": "商务印书馆编译所",
       "date": "Early 20th century",
       "image": "pd-zhejiang-provincial-museum-064.webp",
@@ -964,10 +1096,14 @@
       "text": [
         "Public-domain historical record depicting 大革命寫真畫 第10集 (Early 20th century, 商务印书馆编译所). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大革命寫真畫」（Early 20th century，商务印书馆编译所）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["前清浙江巡抚衙门被炸之状", "前清浙江巡抚衙门被炸之状"],
+      "title": [
+        "前清浙江巡抚衙门被炸之状",
+        "前清浙江巡抚衙门被炸之状"
+      ],
       "creator": "NA",
       "date": "1912",
       "image": "pd-zhejiang-provincial-museum-065.webp",
@@ -978,11 +1114,15 @@
       "text": [
         "Public-domain historical record depicting 前清浙江巡抚衙门被炸之状 (1912, NA). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「前清浙江巡抚衙门被炸之状」（1912，NA）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["前清行宮側面", "前清行宮側面"],
-      "creator": "二我軒照相館/Erwoxuan Photo Studio",
+      "title": [
+        "Side of the Former Imperial Palace (1923)",
+        "前清行宫侧面（1923）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1923",
       "image": "pd-zhejiang-provincial-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%89%8D%E6%B8%85%E8%A1%8C%E5%AE%AE%E5%81%B4%E9%9D%A2.jpg",
@@ -990,13 +1130,16 @@
       "attribution": "二我軒照相館/Erwoxuan Photo Studio · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%89%8D%E6%B8%85%E8%A1%8C%E5%AE%AE%E5%81%B4%E9%9D%A2.jpg",
       "text": [
-        "Public-domain historical record depicting 前清行宮側面 (1923, 二我軒照相館/Erwoxuan Photo Studio). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「前清行宮側面」（1923，二我軒照相館/Erwoxuan Photo Studio）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1923 shows the side buildings and walls of the former Qing imperial palace in Hangzhou. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1923的照片记录了杭州前清行宫的侧殿与院墙。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["前清行宮御碑亭", "前清行宮御碑亭"],
-      "creator": "二我軒照相館/Erwoxuan Photo Studio",
+      "title": [
+        "Imperial Stele Pavilion of the Former Palace (1923)",
+        "前清行宫御碑亭（1923）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1923",
       "image": "pd-zhejiang-provincial-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%89%8D%E6%B8%85%E8%A1%8C%E5%AE%AE%E5%BE%A1%E7%A2%91%E4%BA%AD.jpg",
@@ -1004,12 +1147,15 @@
       "attribution": "二我軒照相館/Erwoxuan Photo Studio · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%89%8D%E6%B8%85%E8%A1%8C%E5%AE%AE%E5%BE%A1%E7%A2%91%E4%BA%AD.jpg",
       "text": [
-        "Public-domain historical record depicting 前清行宮御碑亭 (1923, 二我軒照相館/Erwoxuan Photo Studio). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「前清行宮御碑亭」（1923，二我軒照相館/Erwoxuan Photo Studio）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1923 shows the stele pavilion in the former imperial palace grounds. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1923的照片记录了前清行宫内御碑亭。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["大革命寫真畫 第10集", "大革命寫真畫"],
+      "title": [
+        "大革命寫真畫 第10集",
+        "大革命寫真畫"
+      ],
       "creator": "商务印书馆编译所",
       "date": "Early 20th century",
       "image": "pd-zhejiang-provincial-museum-068.webp",
@@ -1020,7 +1166,8 @@
       "text": [
         "Public-domain historical record depicting 大革命寫真畫 第10集 (Early 20th century, 商务印书馆编译所). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大革命寫真畫」（Early 20th century，商务印书馆编译所）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1037,14 +1184,15 @@
       "text": [
         "Public-domain historical record depicting One of a collection of seven wash drawings of the Capture of Ningpo. 6. Capture of Ningpo - Breaches in... (1862, J. M. (artist)). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「宁波城墙旧影（1862）」（1862，J. M. (artist)）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tcitp d071 cotton plantation at ningpo",
-        "宁波历史风光旧影（1908）"
+        "Cotton Plantation at Ningbo (1908)",
+        "宁波棉田（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d071_cotton_plantation_at_ningpo.jpg",
@@ -1052,12 +1200,15 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d071_cotton_plantation_at_ningpo.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d071 cotton plantation at ningpo (1908, Arnold Wright). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁波历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a cotton field outside Ningbo with workers or plants. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了宁波城外种有棉花的田地。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["British Encampment on Irgao-Shan", "浙江历史风光旧影（1843）"],
+      "title": [
+        "British Encampment on Irgao-Shan",
+        "浙江历史风光旧影（1843）"
+      ],
       "creator": "Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E",
       "date": "1843",
       "image": "pd-zhejiang-provincial-museum-071.webp",
@@ -1068,10 +1219,14 @@
       "text": [
         "Public-domain historical record depicting British Encampment on Irgao-Shan (1843, Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「浙江历史风光旧影（1843）」（1843，Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Capture of Ting-hai", "浙江历史风光旧影（1843）"],
+      "title": [
+        "Capture of Ting-hai",
+        "浙江历史风光旧影（1843）"
+      ],
       "creator": "Thomas Allom, from a sketch by Lt. White, Royal Marines. Engraved by E",
       "date": "1843",
       "image": "pd-zhejiang-provincial-museum-072.webp",
@@ -1082,10 +1237,14 @@
       "text": [
         "Public-domain historical record depicting Capture of Ting-hai (1843, Thomas Allom, from a sketch by Lt. White, Royal Marines. Engraved by E). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「浙江历史风光旧影（1843）」（1843，Thomas Allom, from a sketch by Lt. White, Royal Marines. Engraved by E）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Chusan fort", "浙江历史风光旧影（1844）"],
+      "title": [
+        "Chusan fort",
+        "浙江历史风光旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-zhejiang-provincial-museum-073.webp",
@@ -1096,10 +1255,14 @@
       "text": [
         "Public-domain historical record depicting Chusan fort (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「浙江历史风光旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Entrance to Chusan bay", "浙江历史风光旧影（1844）"],
+      "title": [
+        "Entrance to Chusan bay",
+        "浙江历史风光旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan.\"",
       "date": "1844",
       "image": "pd-zhejiang-provincial-museum-074.webp",
@@ -1110,11 +1273,15 @@
       "text": [
         "Public-domain historical record depicting Entrance to Chusan bay (1844, \"Drawn on wood by E. T. Wigan.\"). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「浙江历史风光旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan.\"）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Joss house hill", "浙江海港旧影（1844）"],
-      "creator": "\"Drawn on wood by E. T. Wigan.\"",
+      "title": [
+        "Joss House Hill (1844)",
+        "庙山（1844）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1844",
       "image": "pd-zhejiang-provincial-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Joss_house_hill.png",
@@ -1122,13 +1289,16 @@
       "attribution": "\"Drawn on wood by E. T. Wigan.\" · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Joss_house_hill.png",
       "text": [
-        "Public-domain historical record depicting Joss house hill (1844, \"Drawn on wood by E. T. Wigan.\"). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「浙江海港旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan.\"）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1844 shows the hill with a Chinese temple overlooking the water. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1844的照片记录了临水山丘上的中式庙宇。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["Scene in the Suburbs of Ting-hae", "浙江历史风光旧影（1843）"],
-      "creator": "Drawn by Thomas Allom, engraved by S. Fisher",
+      "title": [
+        "Scene in the Suburbs of Tinghae (1843)",
+        "定海郊外景（1843）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1843",
       "image": "pd-zhejiang-provincial-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Scene_in_the_Suburbs_of_Ting-hae.jpg",
@@ -1136,8 +1306,8 @@
       "attribution": "Drawn by Thomas Allom, engraved by S. Fisher · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Scene_in_the_Suburbs_of_Ting-hae.jpg",
       "text": [
-        "Public-domain historical record depicting Scene in the Suburbs of Ting-hae (1843, Drawn by Thomas Allom, engraved by S. Fisher). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「浙江历史风光旧影（1843）」（1843，Drawn by Thomas Allom, engraved by S. Fisher）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1843 shows a rural scene in the suburbs of Tinghai (Dinghai) on Zhoushan. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1843的照片记录了舟山定海郊外的乡野景象。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
@@ -1155,7 +1325,8 @@
       "text": [
         "Public-domain historical record depicting Tcitp d057 capture of ting-hai chusan (1908, Arnold Wright). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「浙江历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1172,14 +1343,15 @@
       "text": [
         "Public-domain historical record depicting Tcitp d058 british encampment on chusan (1908, Arnold Wright). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「浙江历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tcitp d084 vale of tinghai in chusan",
-        "浙江历史风光旧影（1908）"
+        "Vale of Tinghai in Chusan (1908)",
+        "舟山定海湾（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-zhejiang-provincial-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d084_vale_of_tinghai_in_chusan.jpg",
@@ -1187,13 +1359,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d084_vale_of_tinghai_in_chusan.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d084 vale of tinghai in chusan (1908, Arnold Wright). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「浙江历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the valley and bay landscape around Tinghai (Dinghai) on Zhoushan. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了舟山定海一带的山谷与海湾。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 146 \"舟山列島 （舟山）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Zhoushan Archipelago (from Ajia Taikan, 1930)",
+        "舟山列岛（《亚洲大观》，1930）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1930",
       "image": "pd-zhejiang-provincial-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_146_%22%E8%88%9F%E5%B1%B1%E5%88%97%E5%B3%B6_%EF%BC%88%E8%88%9F%E5%B1%B1%EF%BC%89%22.jpg",
@@ -1201,13 +1376,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_146_%22%E8%88%9F%E5%B1%B1%E5%88%97%E5%B3%B6_%EF%BC%88%E8%88%9F%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 146 \"舟山列島 （舟山）\" (1930, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1930，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1930 shows the islands and coastal waters of the Zhoushan Archipelago. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1930的照片记录了舟山列岛的山海景观。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 147 \"霧の描く風景 （舟山）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Misty Landscape of Zhoushan (1930)",
+        "雾锁舟山（1930）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1930",
       "image": "pd-zhejiang-provincial-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_147_%22%E9%9C%A7%E3%81%AE%E6%8F%8F%E3%81%8F%E9%A2%A8%E6%99%AF_%EF%BC%88%E8%88%9F%E5%B1%B1%EF%BC%89%22.jpg",
@@ -1215,13 +1393,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_147_%22%E9%9C%A7%E3%81%AE%E6%8F%8F%E3%81%8F%E9%A2%A8%E6%99%AF_%EF%BC%88%E8%88%9F%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 147 \"霧の描く風景 （舟山）\" (1930, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1930，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1930 shows mist drifting over the islands and sea around Zhoushan. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1930的照片记录了雾气笼罩的舟山山海。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 148 \"港の殷盛 （舟山）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Harbour Life at Zhoushan (1930)",
+        "舟山港口繁华（1930）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1930",
       "image": "pd-zhejiang-provincial-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_148_%22%E6%B8%AF%E3%81%AE%E6%AE%B7%E7%9B%9B_%EF%BC%88%E8%88%9F%E5%B1%B1%EF%BC%89%22.jpg",
@@ -1229,13 +1410,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_148_%22%E6%B8%AF%E3%81%AE%E6%AE%B7%E7%9B%9B_%EF%BC%88%E8%88%9F%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 148 \"港の殷盛 （舟山）\" (1930, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1930，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1930 shows a busy harbour scene with boats and waterfront activity at Zhoushan. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1930的照片记录了舟山港内舟船云集、岸边繁忙。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 149 \"船着場の宿屋 （定海）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Inn at the Ferry, Dinghai (1930)",
+        "定海船埠旅店（1930）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1930",
       "image": "pd-zhejiang-provincial-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_149_%22%E8%88%B9%E7%9D%80%E5%A0%B4%E3%81%AE%E5%AE%BF%E5%B1%8B_%EF%BC%88%E5%AE%9A%E6%B5%B7%EF%BC%89%22.jpg",
@@ -1243,13 +1427,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_149_%22%E8%88%B9%E7%9D%80%E5%A0%B4%E3%81%AE%E5%AE%BF%E5%B1%8B_%EF%BC%88%E5%AE%9A%E6%B5%B7%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 149 \"船着場の宿屋 （定海）\" (1930, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1930，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1930 shows an inn beside the landing place at Dinghai. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1930的照片记录了定海码头旁的旅店建筑。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 150 \"氷の藏の組立 （定海）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Assembling an Ice Store, Dinghai (1930)",
+        "定海冰库搭建（1930）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1930",
       "image": "pd-zhejiang-provincial-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_150_%22%E6%B0%B7%E3%81%AE%E8%97%8F%E3%81%AE%E7%B5%84%E7%AB%8B_%EF%BC%88%E5%AE%9A%E6%B5%B7%EF%BC%89%22.jpg",
@@ -1257,13 +1444,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_150_%22%E6%B0%B7%E3%81%AE%E8%97%8F%E3%81%AE%E7%B5%84%E7%AB%8B_%EF%BC%88%E5%AE%9A%E6%B5%B7%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 150 \"氷の藏の組立 （定海）\" (1930, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1930，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1930 shows workers assembling an ice store house at Dinghai. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1930的照片记录了定海工人搭建冰库的场景。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["THE ISLAND OF PUTO", "浙江历史风光旧影（1898）"],
-      "creator": "John Thomson",
+      "title": [
+        "The Island of Putuo (1898)",
+        "普陀山（1898）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1898",
       "image": "pd-zhejiang-provincial-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:THE_ISLAND_OF_PUTO.jpg",
@@ -1271,16 +1461,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:THE_ISLAND_OF_PUTO.jpg",
       "text": [
-        "Public-domain historical record depicting THE ISLAND OF PUTO (1898, John Thomson). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「浙江历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1898 shows the island of Putuo with its hills and monasteries above the sea. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1898的照片记录了海上山峰与寺院掩映的普陀山。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - Nursery bed of rice",
-        "嘉兴历史风光旧影（1911）"
+        "Nursery Bed of Rice, Jiaxing (1911)",
+        "嘉兴水稻秧田（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-zhejiang-provincial-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Nursery_bed_of_rice.jpg",
@@ -1288,16 +1478,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Nursery_bed_of_rice.jpg",
       "text": [
-        "Public-domain historical record depicting Farmers of forty centuries - Nursery bed of rice (1911, Unknown photographer Unknown photographer). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「嘉兴历史风光旧影（1911）」（1911，Unknown photographer Unknown photographer）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1911 shows a flooded rice nursery bed in Jiaxing with young seedlings. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了嘉兴蓄水的稻秧田与新绿秧苗。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
       "title": [
-        "West Lake, Hangzhou, 1931, Shinzo Fukuhara 01",
-        "杭州湖泊旧影（1931）"
+        "West Lake, Hangzhou, 1931 by Shinzo Fukuhara (I)",
+        "福原信三镜头下的杭州西湖（一）（1931）"
       ],
-      "creator": "福原 信三 Fukuhara Shinzō（1883-1948）",
+      "creator": "Shinzo Fukuhara / 福原信三",
       "date": "1931",
       "image": "pd-zhejiang-provincial-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_01.jpg",
@@ -1305,13 +1495,16 @@
       "attribution": "福原 信三 Fukuhara Shinzō（1883-1948） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:West_Lake%2C_Hangzhou%2C_1931%2C_Shinzo_Fukuhara_01.jpg",
       "text": [
-        "Public-domain historical record depicting West Lake, Hangzhou, 1931, Shinzo Fukuhara 01 (1931, 福原 信三 Fukuhara Shinzō（1883-1948）). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州湖泊旧影（1931）」（1931，福原 信三 Fukuhara Shinzō（1883-1948））。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows a pioneer art photograph of West Lake with water, trees and distant hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了福原信三的西湖艺术摄影：湖水、树木与远山。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 08 059 \"斷橋を中心に （杭州）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Broken Bridge, Hangzhou (1931)",
+        "断桥一带（《亚洲大观》，1931）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1931",
       "image": "pd-zhejiang-provincial-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_059_%22%E6%96%B7%E6%A9%8B%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
@@ -1319,13 +1512,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_059_%22%E6%96%B7%E6%A9%8B%E3%82%92%E4%B8%AD%E5%BF%83%E3%81%AB_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 08 059 \"斷橋を中心に （杭州）\" (1931, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1931，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows the Broken Bridge area on West Lake with causeway and visitors. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了西湖断桥一带的堤岸与游人。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 08 061 \"弧山公園 （杭州）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Gushan Park, Hangzhou (1931)",
+        "孤山公园（杭州，1931）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1931",
       "image": "pd-zhejiang-provincial-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_061_%22%E5%BC%A7%E5%B1%B1%E5%85%AC%E5%9C%92_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
@@ -1333,13 +1529,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_061_%22%E5%BC%A7%E5%B1%B1%E5%85%AC%E5%9C%92_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 08 061 \"弧山公園 （杭州）\" (1931, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1931，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows Gushan Park with its lawns, trees and lakeside paths. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了孤山公园的草坪、树木与湖畔小路。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 08 063 \"放鶴の跡 （杭州）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Site of Fanghe Pavilion, Hangzhou (1931)",
+        "放鹤亭遗迹（杭州，1931）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1931",
       "image": "pd-zhejiang-provincial-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_063_%22%E6%94%BE%E9%B6%B4%E3%81%AE%E8%B7%A1_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
@@ -1347,36 +1546,42 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_063_%22%E6%94%BE%E9%B6%B4%E3%81%AE%E8%B7%A1_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 08 063 \"放鶴の跡 （杭州）\" (1931, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1931，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows the site associated with the Fanghe Pavilion on Gushan. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了孤山放鹤亭相关的遗址与湖山。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 14 019 \"西湖 （杭州）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "West Lake, Hangzhou (early 20th century)",
+        "西湖（杭州，20世纪初）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-zhejiang-provincial-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_14_019_%22%E8%A5%BF%E6%B9%96_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_14_019_%22%E8%A5%BF%E6%B9%96_%EF%BC%88%E6%9D%AD%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 14 019 \"西湖 （杭州）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a wide view of West Lake with causeways, boats and distant hills. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了西湖的湖堤、舟船与远山。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     },
     {
-      "title": ["木心全家 杭州三潭印月 1932左右", "杭州三潭印月"],
-      "creator": "Historical Archive",
-      "date": "1932",
+      "title": [
+        "Family of Mu Xin at Three Pools Mirroring the Moon (c. 1932)",
+        "木心全家在三潭印月（约1932）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1932",
       "image": "pd-zhejiang-provincial-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E5%BF%83%E5%85%A8%E5%AE%B6_%E6%9D%AD%E5%B7%9E%E4%B8%89%E6%BD%AD%E5%8D%B0%E6%9C%88_1932%E5%B7%A6%E5%8F%B3.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%9C%A8%E5%BF%83%E5%85%A8%E5%AE%B6_%E6%9D%AD%E5%B7%9E%E4%B8%89%E6%BD%AD%E5%8D%B0%E6%9C%88_1932%E5%B7%A6%E5%8F%B3.jpg",
       "text": [
-        "Public-domain historical record depicting 木心全家 杭州三潭印月 1932左右 (1932, Historical Archive). Selected independently as visual heritage context for 浙江 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「杭州三潭印月」（1932，Historical Archive）。本展厅为独立策展的浙江历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from c. 1932 shows the family of artist Mu Xin posed at Santanyingyue on West Lake. Look closely at the setting and the details of architecture, landscape and daily life recorded in the frame.",
+        "这张拍摄于c. 1932的照片记录了艺术家木心全家在西湖三潭印月的合影。仔细观察画面中的环境以及建筑、山水与日常生活细节。"
       ]
     }
   ],

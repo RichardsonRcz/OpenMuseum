@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Golden Hill Temple and Pagoda", "金山寺与慈寿塔"],
+      "title": [
+        "Golden Hill Temple and Pagoda",
+        "金山寺与慈寿塔"
+      ],
       "creator": "Unlisted author",
       "date": "1910",
       "image": "pd-nanjing-museum.jpg",
@@ -20,10 +23,10 @@
     },
     {
       "title": [
-        "Farmers of forty centuries - Kiangsu country woman in winter dress",
-        "江苏历史风光旧影（1911）"
+        "Kiangsu Country Woman in Winter Dress (1911)",
+        "江苏农村妇女冬装（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-nanjing-museum-002.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Kiangsu_country_woman_in_winter_dress.jpg",
@@ -31,8 +34,8 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Kiangsu_country_woman_in_winter_dress.jpg",
       "text": [
-        "Public-domain historical record depicting Farmers of forty centuries - Kiangsu country woman in winter dress (1911, Unknown photographer Unknown photographer). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江苏历史风光旧影（1911）」（1911，Unknown photographer Unknown photographer）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1911 shows a Jiangsu country woman in thick winter dress standing outdoors. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1911的影像或版画记录了身着厚实冬装的江苏农村妇女。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -50,112 +53,134 @@
       "text": [
         "Public-domain historical record depicting PLAHuaihai (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「淮海战役中中国人民解放军华东坦克大队坦克配合步兵发」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜東印画輯 01 118 \"寒山寺（蘇州）\"", "寒山寺（蘇州"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Hanshan Temple, Suzhou (from Toa Eiga)",
+        "苏州寒山寺（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-nanjing-museum-004.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_118_%22%E5%AF%92%E5%B1%B1%E5%AF%BA%EF%BC%88%E8%98%87%E5%B7%9E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_118_%22%E5%AF%92%E5%B1%B1%E5%AF%BA%EF%BC%88%E8%98%87%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 118 \"寒山寺（蘇州）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「寒山寺（蘇州」（Early 20th century，亜東印画協会）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows the halls, courtyard and gateway of Hanshan Temple in Suzhou. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了苏州寒山寺的殿宇、院落与山门。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 119 \"寒山寺の詩碑（蘇州）\"", "詩碑（蘇州"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Poem Stele at Hanshan Temple, Suzhou",
+        "苏州寒山寺诗碑"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-nanjing-museum-005.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_119_%22%E5%AF%92%E5%B1%B1%E5%AF%BA%E3%81%AE%E8%A9%A9%E7%A2%91%EF%BC%88%E8%98%87%E5%B7%9E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_119_%22%E5%AF%92%E5%B1%B1%E5%AF%BA%E3%81%AE%E8%A9%A9%E7%A2%91%EF%BC%88%E8%98%87%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 119 \"寒山寺の詩碑（蘇州）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「詩碑（蘇州」（Early 20th century，亜東印画協会）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows the inscribed poem stele at Hanshan Temple in Suzhou. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了苏州寒山寺内的诗碑。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 122 \"明の孝陵（南京）\"", "孝陵（南京"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Ming Xiaoling Mausoleum, Nanjing (from Toa Eiga)",
+        "南京明孝陵（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-nanjing-museum-006.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_122_%22%E6%98%8E%E3%81%AE%E5%AD%9D%E9%99%B5%EF%BC%88%E5%8D%97%E4%BA%AC%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_122_%22%E6%98%8E%E3%81%AE%E5%AD%9D%E9%99%B5%EF%BC%88%E5%8D%97%E4%BA%AC%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 122 \"明の孝陵（南京）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「孝陵（南京」（Early 20th century，亜東印画協会）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows the stone avenue and gateways of the Ming Xiaoling Mausoleum in Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了南京明孝陵的神道石刻与门阙。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 123 \"明孝陵\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Ming Xiaoling Mausoleum (another view)",
+        "明孝陵（另一景）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-nanjing-museum-007.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_123_%22%E6%98%8E%E5%AD%9D%E9%99%B5%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_123_%22%E6%98%8E%E5%AD%9D%E9%99%B5%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 123 \"明孝陵\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows another view of the halls, walls and wooded grounds of Ming Xiaoling. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了明孝陵殿宇、墙垣与林木葱郁的陵区。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 131 \"鵜飼船（蘇州郊外）\"", "鵜飼船（蘇州郊外"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Cormorant Fishing Boats near Suzhou (from Toa Eiga)",
+        "苏州郊外鸬鹚捕鱼船（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-nanjing-museum-008.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_131_%22%E9%B5%9C%E9%A3%BC%E8%88%B9%EF%BC%88%E8%98%87%E5%B7%9E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_131_%22%E9%B5%9C%E9%A3%BC%E8%88%B9%EF%BC%88%E8%98%87%E5%B7%9E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 131 \"鵜飼船（蘇州郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「鵜飼船（蘇州郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows fishermen working with cormorants from narrow boats near Suzhou. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了苏州郊外渔民架鸬鹚捕鱼的小船。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 132 \"橋（蘇州附近）\"", "橋（蘇州附近"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Bridge near Suzhou (from Toa Eiga)",
+        "苏州附近的桥（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-nanjing-museum-009.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_132_%22%E6%A9%8B%EF%BC%88%E8%98%87%E5%B7%9E%E9%99%84%E8%BF%91%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_132_%22%E6%A9%8B%EF%BC%88%E8%98%87%E5%B7%9E%E9%99%84%E8%BF%91%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 132 \"橋（蘇州附近）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「橋（蘇州附近」（Early 20th century，亜東印画協会）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows an arched stone bridge over a canal near Suzhou with boats passing beneath. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了苏州附近横跨运河、舟船穿行的石拱桥。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 133 \"水田の灌漑（南京）\"", "灌漑（南京"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Irrigated Rice Fields near Nanjing (from Toa Eiga)",
+        "南京附近稻田灌溉（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-nanjing-museum-010.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_133_%22%E6%B0%B4%E7%94%B0%E3%81%AE%E7%81%8C%E6%BC%91%EF%BC%88%E5%8D%97%E4%BA%AC%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_133_%22%E6%B0%B4%E7%94%B0%E3%81%AE%E7%81%8C%E6%BC%91%EF%BC%88%E5%8D%97%E4%BA%AC%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 133 \"水田の灌漑（南京）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「灌漑（南京」（Early 20th century，亜東印画協会）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows flooded rice fields and irrigation channels near Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了南京附近蓄水的稻田与灌溉沟渠。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Confucian \"Pencil\"; Pagodas, Soochow (1910)",
-        "苏州古塔明信片旧影（1910）"
+        "Ancient Pagoda, Suzhou (1910 postcard)",
+        "苏州古塔明信片（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-nanjing-museum-011.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Confucian_%22Pencil%22%3B_Pagodas%2C_Soochow_%281910%29.jpg",
@@ -163,16 +188,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Confucian_%22Pencil%22%3B_Pagodas%2C_Soochow_%281910%29.jpg",
       "text": [
-        "Public-domain historical record depicting Confucian \"Pencil\"; Pagodas, Soochow (1910) (1910, Unlisted author.). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苏州古塔明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows a tall ancient pagoda rising above Suzhou roofs beside a canal. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1910的影像或版画记录了苏州屋顶与运河旁高耸的古塔。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Country View with Pagoda in China - Jiangsu postcard (1910)",
-        "江苏古塔明信片旧影（1910）"
+        "Country View with Pagoda, Jiangsu (1910 postcard)",
+        "江苏古塔田园明信片（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-nanjing-museum-012.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Country_View_with_Pagoda_in_China_-_Jiangsu_postcard_%281910%29.jpg",
@@ -180,16 +205,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Country_View_with_Pagoda_in_China_-_Jiangsu_postcard_%281910%29.jpg",
       "text": [
-        "Public-domain historical record depicting Country View with Pagoda in China - Jiangsu postcard (1910) (1910, Unlisted author.). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江苏古塔明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows a pagoda standing among fields and low houses in the Jiangsu countryside. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1910的影像或版画记录了江苏田野与低矮屋舍间耸立的古塔。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Part of the Nanking Citywall near the Han shi Gate (Hans shi men) 01",
-        "南京城门城墙旧影（1910）"
+        "Nanjing City Wall near Hanshi Gate (I) (1910)",
+        "南京汉西门附近城墙（一）（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-nanjing-museum-013.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Part_of_the_Nanking_Citywall_near_the_Han_shi_Gate_%28Hans_shi_men%29_01.jpg",
@@ -197,16 +222,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Part_of_the_Nanking_Citywall_near_the_Han_shi_Gate_%28Hans_shi_men%29_01.jpg",
       "text": [
-        "Public-domain historical record depicting Part of the Nanking Citywall near the Han shi Gate (Hans shi men) 01 (1910, Unlisted author.). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京城门城墙旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows a section of the Nanjing city wall near Hanshi Gate with its battlements. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1910的影像或版画记录了南京汉西门附近带垛口的城墙。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Part of the Nanking Citywall near the Han shi Gate (Hans shi men) 02",
-        "南京城门城墙旧影（1910）"
+        "Nanjing City Wall near Hanshi Gate (II) (1910)",
+        "南京汉西门附近城墙（二）（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-nanjing-museum-014.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Part_of_the_Nanking_Citywall_near_the_Han_shi_Gate_%28Hans_shi_men%29_02.jpg",
@@ -214,16 +239,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Part_of_the_Nanking_Citywall_near_the_Han_shi_Gate_%28Hans_shi_men%29_02.jpg",
       "text": [
-        "Public-domain historical record depicting Part of the Nanking Citywall near the Han shi Gate (Hans shi men) 02 (1910, Unlisted author.). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京城门城墙旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows another view of the city wall and gate area near Hanshi Gate. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1910的影像或版画记录了汉西门附近城墙与城门的另一视角。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Ruins of the forbidden city of the Mings, Nanking (1910)",
-        "南京明信片旧影（1910）"
+        "Ruins of the Ming Forbidden City, Nanjing (1910)",
+        "南京明故宫遗址（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-nanjing-museum-015.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_forbidden_city_of_the_Mings%2C_Nanking_%281910%29.jpg",
@@ -231,16 +256,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_forbidden_city_of_the_Mings%2C_Nanking_%281910%29.jpg",
       "text": [
-        "Public-domain historical record depicting Ruins of the forbidden city of the Mings, Nanking (1910) (1910, Unlisted author.). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows the ruined walls and stone bases of the Ming palace in Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1910的影像或版画记录了南京明故宫残存的墙基与石构件。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "View of Mt. Shangfang near Castle Suchong",
-        "蘇州城外上方山遠望"
+        "View of Mount Shangfang near Suzhou (1910 postcard)",
+        "苏州城外上方山远望（1910年明信片）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-nanjing-museum-016.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Mt._Shangfang_near_Castle_Suchong.jpg",
@@ -248,13 +273,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_of_Mt._Shangfang_near_Castle_Suchong.jpg",
       "text": [
-        "Public-domain historical record depicting View of Mt. Shangfang near Castle Suchong (1910, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「蘇州城外上方山遠望」（1910，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows Mount Shangfang rising outside Suzhou above fields and villages. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1910的影像或版画记录了苏州城外田野村庄上方的上方山。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Widows Tombs, Chinkiang (1912)", "镇江明信片旧影（1912）"],
-      "creator": "Unlisted author.",
+      "title": [
+        "Widows' Tombs, Zhenjiang (1912 postcard)",
+        "镇江寡妇墓（1912年明信片）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-nanjing-museum-017.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Widows_Tombs%2C_Chinkiang_%281912%29.jpg",
@@ -262,16 +290,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Widows_Tombs%2C_Chinkiang_%281912%29.jpg",
       "text": [
-        "Public-domain historical record depicting Widows Tombs, Chinkiang (1912) (1912, Unlisted author.). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「镇江明信片旧影（1912）」（1912，Unlisted author.）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1912 shows the monuments and tombs for widows near Zhenjiang. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1912的影像或版画记录了镇江附近的寡妇墓与纪念石构。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Jiangsu woman (from a book Published in 1931) P",
-        "女性（1931年出版"
+        "Jiangsu Woman (1931)",
+        "江苏女子（1931）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-nanjing-museum-018.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jiangsu_woman_%28from_a_book_Published_in_1931%29_P.105.png",
@@ -279,8 +307,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jiangsu_woman_%28from_a_book_Published_in_1931%29_P.105.png",
       "text": [
-        "Public-domain historical record depicting Jiangsu woman (from a book Published in 1931) P (1931, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「女性（1931年出版」（1931，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1931 shows a portrait of a Jiangsu woman in dark traditional dress from a 1931 publication. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1931的影像或版画记录了1931年出版物中身着深色传统衣裙的江苏女子。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -298,11 +326,15 @@
       "text": [
         "Public-domain historical record depicting 1912年3月29日南京临时政府各部总次长、卫戍总督、各军师旅司令官在南京愚园为孙中山举行饯别会后合影 (1912, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「年3月29日南京临时政府各部总次长、卫戍总督、各军」（1912，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Bílý ďábel v Pekingu 14", "南京鼓楼"],
-      "creator": "Enrique Stanko Vráz",
+      "title": [
+        "Nanjing Drum Tower (1932)",
+        "南京鼓楼（1932）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-nanjing-museum-020.webp",
       "source": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_14.jpg",
@@ -310,13 +342,16 @@
       "attribution": "Enrique Stanko Vráz · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_14.jpg",
       "text": [
-        "Public-domain historical record depicting Bílý ďábel v Pekingu 14 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京鼓楼」（1932，Enrique Stanko Vráz）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1932 shows the Drum Tower of Nanjing with its broad base and upper pavilion. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1932的影像或版画记录了南京鼓楼的宽大台基与上部楼阁。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Bílý ďábel v Pekingu 17", "北京历史风光旧影（1932）"],
-      "creator": "Enrique Stanko Vráz",
+      "title": [
+        "Beijing Scene (1932, I)",
+        "北京旧影（一）（1932）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-nanjing-museum-021.webp",
       "source": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_17.jpg",
@@ -324,13 +359,16 @@
       "attribution": "Enrique Stanko Vráz · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_17.jpg",
       "text": [
-        "Public-domain historical record depicting Bílý ďábel v Pekingu 17 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1932）」（1932，Enrique Stanko Vráz）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1932 shows a 1932 photograph from the Czech book Bílý ďábel v Pekingu showing a street or wall in Beijing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1932的影像或版画记录了1932年捷克出版物《北京的白魔》中所见的北京街景或城墙。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Bílý ďábel v Pekingu 72", "北京历史风光旧影（1932）"],
-      "creator": "Enrique Stanko Vráz",
+      "title": [
+        "Beijing Scene (1932, II)",
+        "北京旧影（二）（1932）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-nanjing-museum-022.webp",
       "source": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_72.jpg",
@@ -338,13 +376,16 @@
       "attribution": "Enrique Stanko Vráz · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_72.jpg",
       "text": [
-        "Public-domain historical record depicting Bílý ďábel v Pekingu 72 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1932）」（1932，Enrique Stanko Vráz）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1932 shows a companion 1932 view of Beijing from the same Czech publication. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1932的影像或版画记录了同一捷克出版物中北京的另一幅旧影。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Gaillard.1898.Nanjing.nanmen", "南京港口旧影（1898）"],
-      "creator": "Père Louis Gaillard",
+      "title": [
+        "South Gate of Nanjing (1898)",
+        "南京南门（1898）"
+      ],
+      "creator": "Gaillard",
       "date": "1898",
       "image": "pd-nanjing-museum-023.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gaillard.1898.Nanjing.nanmen.jpeg",
@@ -352,13 +393,16 @@
       "attribution": "Père Louis Gaillard · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gaillard.1898.Nanjing.nanmen.jpeg",
       "text": [
-        "Public-domain historical record depicting Gaillard.1898.Nanjing.nanmen (1898, Père Louis Gaillard). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京港口旧影（1898）」（1898，Père Louis Gaillard）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1898 shows the South Gate of Nanjing with its gate tower and long wall. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1898的影像或版画记录了南京南门的城楼与城墙。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Gaillard.1898.Nanjing.Sud-Est", "南京历史风光旧影（1898）"],
-      "creator": "Père Louis Gaillard",
+      "title": [
+        "Southeast Nanjing (1898)",
+        "南京东南部远景（1898）"
+      ],
+      "creator": "Gaillard",
       "date": "1898",
       "image": "pd-nanjing-museum-024.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gaillard.1898.Nanjing.Sud-Est.jpeg",
@@ -366,8 +410,8 @@
       "attribution": "Père Louis Gaillard · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gaillard.1898.Nanjing.Sud-Est.jpeg",
       "text": [
-        "Public-domain historical record depicting Gaillard.1898.Nanjing.Sud-Est (1898, Père Louis Gaillard). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1898）」（1898，Père Louis Gaillard）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1898 shows a view over the southeastern part of Nanjing with walls, roofs and hills. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1898的影像或版画记录了南京东南部城墙、屋顶与山丘的远景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -385,28 +429,32 @@
       "text": [
         "Public-domain historical record depicting Jawaharlal Nehru’s visit to the Temple of Ling-Kou at Nanking, October 1954 (1954, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南京寺庙旧影（1954）」（1954，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Nanjing Gongxueyuan Nanmen (Nanjing, 1950s)",
-        "南京城门旧影（1950）"
+        "South Gate of Nanjing Engineering College (1950s)",
+        "南京工学院南门（1950年代）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1950",
+      "creator": "Unknown author / 佚名",
+      "date": "1950s",
       "image": "pd-nanjing-museum-026.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanjing_Gongxueyuan_Nanmen_%28Nanjing%2C_1950s%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanjing_Gongxueyuan_Nanmen_%28Nanjing%2C_1950s%29.jpg",
       "text": [
-        "Public-domain historical record depicting Nanjing Gongxueyuan Nanmen (Nanjing, 1950s) (1950, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京城门旧影（1950）」（1950，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1950s shows the south gate of Nanjing Engineering College with its pillars and campus buildings behind. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1950s的影像或版画记录了南京工学院南门立柱与后方校舍。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Nanjing scene 01", "南京之風景"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Nanjing Scene (1920, I)",
+        "南京风景（一）（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-nanjing-museum-027.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_01.jpg",
@@ -414,13 +462,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_01.jpg",
       "text": [
-        "Public-domain historical record depicting Nanjing scene 01 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京之風景」（1920，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows a 1920 view of Nanjing's streets, walls or hills. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1920的影像或版画记录了1920年南京的街道、城墙或山景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Nanjing scene 02", "南京之風景"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Nanjing Scene (1920, II)",
+        "南京风景（二）（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-nanjing-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_02.jpg",
@@ -428,13 +479,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_02.jpg",
       "text": [
-        "Public-domain historical record depicting Nanjing scene 02 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京之風景」（1920，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows a second 1920 view of Nanjing's urban or scenic landscape. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1920的影像或版画记录了南京城市或山水的另一幅1920年影像。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Nanjing scene 04", "南京之風景"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Nanjing Scene (1920, III)",
+        "南京风景（三）（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-nanjing-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_04.jpg",
@@ -442,13 +496,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_04.jpg",
       "text": [
-        "Public-domain historical record depicting Nanjing scene 04 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京之風景」（1920，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows a third 1920 photograph of Nanjing's streets and architecture. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1920的影像或版画记录了1920年南京街巷与建筑的另一幅照片。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Nanjing scene 05", "南京孝陵石獸"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Stone Animals of Nanjing Xiaoling (1920)",
+        "南京孝陵石兽（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-nanjing-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_05.jpg",
@@ -456,13 +513,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_05.jpg",
       "text": [
-        "Public-domain historical record depicting Nanjing scene 05 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京孝陵石獸」（1920，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows stone animals lining the spirit way of the Ming Xiaoling Mausoleum. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1920的影像或版画记录了明孝陵神道两侧排列的石兽。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Nanjing scene 06", "南京之風景"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Nanjing Scene (1920, IV)",
+        "南京风景（四）（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-nanjing-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_06.jpg",
@@ -470,12 +530,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanjing_scene_06.jpg",
       "text": [
-        "Public-domain historical record depicting Nanjing scene 06 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京之風景」（1920，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows a fourth 1920 view of Nanjing's townscape or countryside. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1920的影像或版画记录了1920年南京城镇或郊野的又一景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Nanjing scene 07", "南京國民政府"],
+      "title": [
+        "Nanjing scene 07",
+        "南京國民政府"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1920",
       "image": "pd-nanjing-museum-032.webp",
@@ -486,11 +549,15 @@
       "text": [
         "Public-domain historical record depicting Nanjing scene 07 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南京國民政府」（1920，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Nanjing Yuhua Gate", "此为1950年代拆除之前的原城门"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Nanjing Yuhua Gate (1950)",
+        "南京雨花门（1950）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1950",
       "image": "pd-nanjing-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanjing_Yuhua_Gate.jpg",
@@ -498,16 +565,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanjing_Yuhua_Gate.jpg",
       "text": [
-        "Public-domain historical record depicting Nanjing Yuhua Gate (1950, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「此为1950年代拆除之前的原城门」（1950，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1950 shows the old Yuhua Gate of Nanjing before its demolition in the 1950s. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1950的影像或版画记录了1950年代拆除前的南京雨花门旧貌。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "National Central University Nanking 1948",
-        "中國社會學社第九屆年會二十周年紀念大會"
+        "National Central University Nanking: Sociology Society Conference (1948)",
+        "国立中央大学中国社会学社第九届年会二十周年纪念大会（1948）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1948",
       "image": "pd-nanjing-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:National_Central_University_Nanking_1948.jpg",
@@ -515,14 +582,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:National_Central_University_Nanking_1948.jpg",
       "text": [
-        "Public-domain historical record depicting National Central University Nanking 1948 (1948, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「中國社會學社第九屆年會二十周年紀念大會」（1948，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1948 shows a group photograph of the Ninth Annual Meeting and twentieth anniversary of the Chinese Sociological Society at National Central University. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1948的影像或版画记录了国立中央大学中国社会学社第九届年会暨二十周年纪念大会合影。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Segalen-27-Xiao-Xiu-Winged-lion-right",
-        "南京历史风光旧影（1917）"
+        "Winged Lion at Xiao Xiu's Tomb (I) (1917)",
+        "梁代萧秀墓石刻翼狮（右，一）（1917）"
       ],
       "creator": "Victor Segalen",
       "date": "1917",
@@ -532,14 +599,14 @@
       "attribution": "Victor Segalen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-27-Xiao-Xiu-Winged-lion-right.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-27-Xiao-Xiu-Winged-lion-right (1917, Victor Segalen). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1917）」（1917，Victor Segalen）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows a carved winged lion at the tomb of Xiao Xiu, photographed by Victor Segalen. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了谢阁兰拍摄的萧秀墓石刻翼狮（右侧）。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Segalen-28-Xiao-Xiu-Winged-lion-right",
-        "南京历史风光旧影（1917）"
+        "Winged Lion at Xiao Xiu's Tomb (II) (1917)",
+        "梁代萧秀墓石刻翼狮（右，二）（1917）"
       ],
       "creator": "Victor Segalen",
       "date": "1917",
@@ -549,14 +616,14 @@
       "attribution": "Victor Segalen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-28-Xiao-Xiu-Winged-lion-right.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-28-Xiao-Xiu-Winged-lion-right (1917, Victor Segalen). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1917）」（1917，Victor Segalen）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows another angle on the right winged lion at Xiao Xiu's tomb. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了萧秀墓右侧翼狮的另一角度。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Segalen-29-Xiao-Xiu-Winged-lion-right",
-        "南京历史风光旧影（1917）"
+        "Winged Lion at Xiao Xiu's Tomb (III) (1917)",
+        "梁代萧秀墓石刻翼狮（右，三）（1917）"
       ],
       "creator": "Victor Segalen",
       "date": "1917",
@@ -566,14 +633,14 @@
       "attribution": "Victor Segalen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-29-Xiao-Xiu-Winged-lion-right.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-29-Xiao-Xiu-Winged-lion-right (1917, Victor Segalen). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1917）」（1917，Victor Segalen）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows a closer view of the stone winged lion at Xiao Xiu's tomb. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了萧秀墓石翼狮的近景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Segalen-30-Xiao-Xiu-Winged-lion-right",
-        "南京历史风光旧影（1917）"
+        "Winged Lion at Xiao Xiu's Tomb (IV) (1917)",
+        "梁代萧秀墓石刻翼狮（右，四）（1917）"
       ],
       "creator": "Victor Segalen",
       "date": "1917",
@@ -583,14 +650,14 @@
       "attribution": "Victor Segalen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-30-Xiao-Xiu-Winged-lion-right.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-30-Xiao-Xiu-Winged-lion-right (1917, Victor Segalen). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1917）」（1917，Victor Segalen）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows a further view of the carved winged lion at Xiao Xiu's tomb. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了萧秀墓翼狮石刻的又一视角。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Segalen-31-Xiao-Xiu-Winged-lion-right",
-        "南京历史风光旧影（1917）"
+        "Winged Lion at Xiao Xiu's Tomb (V) (1917)",
+        "梁代萧秀墓石刻翼狮（右，五）（1917）"
       ],
       "creator": "Victor Segalen",
       "date": "1917",
@@ -600,16 +667,16 @@
       "attribution": "Victor Segalen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-31-Xiao-Xiu-Winged-lion-right.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-31-Xiao-Xiu-Winged-lion-right (1917, Victor Segalen). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1917）」（1917，Victor Segalen）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows the last of Segalen's views of the winged lion at Xiao Xiu's tomb. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了谢阁兰拍摄的萧秀墓翼狮系列末幅。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Segalen-39-Xiao-Xiu-Tortoise-and-column",
-        "江苏港口旧影（1917）"
+        "Xiao Xiu Tomb: Tortoise and Column (1917)",
+        "萧秀墓石刻：赑屃与石柱（1917）"
       ],
-      "creator": "Original sculpture, by unknown 6th-century sculptor. Photo by Victor S",
+      "creator": "Victor Segalen",
       "date": "1917",
       "image": "pd-nanjing-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Segalen-39-Xiao-Xiu-Tortoise-and-column.jpg",
@@ -617,13 +684,16 @@
       "attribution": "Original sculpture, by unknown 6th-century sculptor. Photo by Victor S · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-39-Xiao-Xiu-Tortoise-and-column.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-39-Xiao-Xiu-Tortoise-and-column (1917, Original sculpture, by unknown 6th-century sculptor. Photo by Victor S). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江苏港口旧影（1917）」（1917，Original sculpture, by unknown 6th-century sculptor. Photo by Victor S）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows the stone tortoise and column at the tomb of Xiao Xiu. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了萧秀墓前的石赑屃与石柱。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Segalen-43-Xiao-Xiu-Ensemble", "江苏港口旧影（1917）"],
-      "creator": "Original sculpture, by unknown 6th-century sculptor. Photo by Victor S",
+      "title": [
+        "Xiao Xiu Tomb Ensemble (1917)",
+        "萧秀墓石刻全景（1917）"
+      ],
+      "creator": "Victor Segalen",
       "date": "1917",
       "image": "pd-nanjing-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Segalen-43-Xiao-Xiu-Ensemble.jpg",
@@ -631,13 +701,16 @@
       "attribution": "Original sculpture, by unknown 6th-century sculptor. Photo by Victor S · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-43-Xiao-Xiu-Ensemble.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-43-Xiao-Xiu-Ensemble (1917, Original sculpture, by unknown 6th-century sculptor. Photo by Victor S). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江苏港口旧影（1917）」（1917，Original sculpture, by unknown 6th-century sculptor. Photo by Victor S）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows the ensemble of stone sculptures and open fields at Xiao Xiu's tomb. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了萧秀墓石刻群与周边田野的全景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Thor in Nanking", "南京历史风光旧影（1902）"],
-      "creator": "Alfons von Mumm",
+      "title": [
+        "Thor in Nanking (1902)",
+        "南京的Thor（1902）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-nanjing-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Thor_in_Nanking.jpg",
@@ -645,12 +718,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Thor_in_Nanking.jpg",
       "text": [
-        "Public-domain historical record depicting Thor in Nanking (1902, Alfons von Mumm). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1902 shows a 1902 photograph connected with Thor in Nanjing, showing the figure or scene in its setting. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1902的影像或版画记录了1902年南京的Thor人物或场景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Wang Jingwei 1", "江苏历史风光旧影（1943）"],
+      "title": [
+        "Wang Jingwei 1",
+        "江苏历史风光旧影（1943）"
+      ],
       "creator": "Katsumi Ikeda",
       "date": "1943",
       "image": "pd-nanjing-museum-043.webp",
@@ -661,10 +737,14 @@
       "text": [
         "Public-domain historical record depicting Wang Jingwei 1 (1943, Katsumi Ikeda). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏历史风光旧影（1943）」（1943，Katsumi Ikeda）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["首都反省院（1）", "首都反省院（1"],
+      "title": [
+        "首都反省院（1）",
+        "首都反省院（1"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1936",
       "image": "pd-nanjing-museum-044.webp",
@@ -675,10 +755,14 @@
       "text": [
         "Public-domain historical record depicting 首都反省院（1） (1936, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「首都反省院（1」（1936，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Segalen-25-Qi-Wudi-Chimera-left", "安阳历史风光旧影（1917）"],
+      "title": [
+        "Qi Wudi Tomb Chimera (Left) (1917)",
+        "齐武帝景安陵石刻辟邪（左）（1917）"
+      ],
       "creator": "Victor Segalen",
       "date": "1917",
       "image": "pd-nanjing-museum-045.webp",
@@ -687,13 +771,16 @@
       "attribution": "Victor Segalen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Segalen-25-Qi-Wudi-Chimera-left.jpg",
       "text": [
-        "Public-domain historical record depicting Segalen-25-Qi-Wudi-Chimera-left (1917, Victor Segalen). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「安阳历史风光旧影（1917）」（1917，Victor Segalen）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows a carved stone chimera at the tomb of Emperor Qi Wudi, on the left side. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1917的影像或版画记录了齐武帝陵前左侧的石刻辟邪。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 116 \"秋深くして （鎭江）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
+      "title": [
+        "Deep Autumn at Zhenjiang (from Ajia Taikan, 1928)",
+        "镇江深秋（《亚洲大观》，1928）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1928",
       "image": "pd-nanjing-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_116_%22%E7%A7%8B%E6%B7%B1%E3%81%8F%E3%81%97%E3%81%A6_%EF%BC%88%E9%8E%AD%E6%B1%9F%EF%BC%89%22.jpg",
@@ -701,13 +788,16 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_116_%22%E7%A7%8B%E6%B7%B1%E3%81%8F%E3%81%97%E3%81%A6_%EF%BC%88%E9%8E%AD%E6%B1%9F%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 116 \"秋深くして （鎭江）\" (1928, Black Dragon Society). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（1928，Black Dragon Society）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1928 shows a deep autumn landscape around Zhenjiang with trees, water and hills. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1928的影像或版画记录了镇江秋深时节的树木、水面与山丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["1952-09 骆马湖泄水闸 1952年", "骆马湖泄水闸"],
-      "creator": "《人民画报》",
+      "title": [
+        "Luoma Lake Sluice Gate (1952)",
+        "骆马湖泄水闸（1952）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1952",
       "image": "pd-nanjing-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png",
@@ -715,13 +805,16 @@
       "attribution": "《人民画报》 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1952-09_%E9%AA%86%E9%A9%AC%E6%B9%96%E6%B3%84%E6%B0%B4%E9%97%B8_1952%E5%B9%B4.png",
       "text": [
-        "Public-domain historical record depicting 1952-09 骆马湖泄水闸 1952年 (1952, 《人民画报》). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「骆马湖泄水闸」（1952，《人民画报》）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1952 shows the Luoma Lake sluice gate with its concrete piers and water channels. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1952的影像或版画记录了骆马湖泄水闸的闸墩与水道。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["CHIMMO(1860) p065 WALLS OF NANKIN", "江苏城墙旧影（1860）"],
-      "creator": "Historical Archive",
+      "title": [
+        "Walls of Nanking (1860)",
+        "南京城墙（1860）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1860",
       "image": "pd-nanjing-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:CHIMMO%281860%29_p065_WALLS_OF_NANKIN.jpg",
@@ -729,13 +822,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:CHIMMO%281860%29_p065_WALLS_OF_NANKIN.jpg",
       "text": [
-        "Public-domain historical record depicting CHIMMO(1860) p065 WALLS OF NANKIN (1860, Historical Archive). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江苏城墙旧影（1860）」（1860，Historical Archive）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1860 shows an engraving of the long walls and gates of Nanjing in 1860. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1860的影像或版画记录了1860年南京城墙与城门的版画。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["City of Nanking", "此画描写的正是鸦片战争前萧条的南京"],
-      "creator": "Drawn by Thomas Allom, engraved by J. Redaway",
+      "title": [
+        "City of Nanking (1843)",
+        "南京城（1843）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1843",
       "image": "pd-nanjing-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:City_of_Nanking.jpg",
@@ -743,12 +839,15 @@
       "attribution": "Drawn by Thomas Allom, engraved by J. Redaway · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:City_of_Nanking.jpg",
       "text": [
-        "Public-domain historical record depicting City of Nanking (1843, Drawn by Thomas Allom, engraved by J. Redaway). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「此画描写的正是鸦片战争前萧条的南京」（1843，Drawn by Thomas Allom, engraved by J. Redaway）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1843 shows an 1843 engraving of Nanjing before the Opium War, showing its walls and quiet streets. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1843的影像或版画记录了1843年鸦片战争前的南京城版画，城墙与街市安静。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Die Gartenlaube", "江苏历史风光旧影（1853）"],
+      "title": [
+        "Die Gartenlaube",
+        "江苏历史风光旧影（1853）"
+      ],
       "creator": "various",
       "date": "1853",
       "image": "pd-nanjing-museum-050.webp",
@@ -759,10 +858,14 @@
       "text": [
         "Public-domain historical record depicting Die Gartenlaube (1853, various). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏历史风光旧影（1853）」（1853，various）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Die Gartenlaube", "江苏历史风光旧影（1853）"],
+      "title": [
+        "Die Gartenlaube",
+        "江苏历史风光旧影（1853）"
+      ],
       "creator": "various",
       "date": "1853",
       "image": "pd-nanjing-museum-051.webp",
@@ -773,7 +876,8 @@
       "text": [
         "Public-domain historical record depicting Die Gartenlaube (1853, various). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏历史风光旧影（1853）」（1853，various）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -790,11 +894,15 @@
       "text": [
         "Public-domain historical record depicting Heads of robbers posted on a billboard at Nanking, China ATLIB 305965 (1903, Photograph of Claude Meacham, reproduced by Godber, Albert Percy, 1875). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南京历史风光旧影（1903）」（1903，Photograph of Claude Meacham, reproduced by Godber, Albert Percy, 1875）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Meyers Universum Band 04 12", "南京历史风光旧影（1837）"],
-      "creator": "Johann Poppel",
+      "title": [
+        "Nanjing from Meyers Universum (1837, I)",
+        "《迈耶世界图典》中的南京（一）（1837）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1837",
       "image": "pd-nanjing-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Meyers_Universum_Band_04_12.jpg",
@@ -802,16 +910,16 @@
       "attribution": "Johann Poppel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Meyers_Universum_Band_04_12.jpg",
       "text": [
-        "Public-domain historical record depicting Meyers Universum Band 04 12 (1837, Johann Poppel). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1837）」（1837，Johann Poppel）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1837 shows an engraving of Nanjing from Meyer's Universum with walls, roofs and hills. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1837的影像或版画记录了《迈耶世界图典》中的南京城墙、屋顶与山丘版画。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Meyer’s Universum Bd. 4. 1837 (45019527)",
-        "江苏历史风光旧影（1837）"
+        "Nanjing from Meyers Universum (1837, II)",
+        "《迈耶世界图典》中的南京（二）（1837）"
       ],
-      "creator": "Joseph Meyer",
+      "creator": "Unknown author / 佚名",
       "date": "1837",
       "image": "pd-nanjing-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Meyer%E2%80%99s_Universum_Bd._4._1837_%2845019527%29.jpg",
@@ -819,13 +927,16 @@
       "attribution": "Joseph Meyer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Meyer%E2%80%99s_Universum_Bd._4._1837_%2845019527%29.jpg",
       "text": [
-        "Public-domain historical record depicting Meyer’s Universum Bd. 4. 1837 (45019527) (1837, Joseph Meyer). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江苏历史风光旧影（1837）」（1837，Joseph Meyer）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1837 shows a companion engraving of Nanjing from Meyer's Universum. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1837的影像或版画记录了《迈耶世界图典》中南京的又一版画。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Monument near Nanking", "南京历史风光旧影（1844）"],
-      "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
+      "title": [
+        "Monument near Nanking (1844)",
+        "南京附近石构纪念物（1844）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1844",
       "image": "pd-nanjing-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Monument_near_Nanking.jpg",
@@ -833,16 +944,16 @@
       "attribution": "\"Drawn on wood by E. T. Wigan\", p. xviii · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Monument_near_Nanking.jpg",
       "text": [
-        "Public-domain historical record depicting Monument near Nanking (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1844 shows an engraving of a stone monument or tomb figure near Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1844的影像或版画记录了南京附近石质纪念物或陵墓石兽版画。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Nanking. Mallet, Allain Manesson, 1719",
-        "南京历史风光旧影（1719）"
+        "Nanjing from Mallet (1719)",
+        "马莱《世界志》南京图（1719）"
       ],
-      "creator": "Alain Manesson Mallet",
+      "creator": "Allain Manesson Mallet",
       "date": "1719",
       "image": "pd-nanjing-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanking._Mallet%2C_Allain_Manesson%2C_1719.jpg",
@@ -850,16 +961,16 @@
       "attribution": "Alain Manesson Mallet · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanking._Mallet%2C_Allain_Manesson%2C_1719.jpg",
       "text": [
-        "Public-domain historical record depicting Nanking. Mallet, Allain Manesson, 1719 (1719, Alain Manesson Mallet). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1719）」（1719，Alain Manesson Mallet）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1719 shows an early eighteenth-century engraved view or plan of Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1719的影像或版画记录了18世纪初马莱地图志中的南京图。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Nieuhof-Ambassade-vers-la-Chine-1665 0787",
-        "南京街道市井旧影（1665）"
+        "Street Scene in Nanjing from Nieuhof (1665)",
+        "尼霍夫《荷使初访中国记》南京街景（1665）"
       ],
-      "creator": "Jacob van Meurs",
+      "creator": "Unknown author / 佚名",
       "date": "1665",
       "image": "pd-nanjing-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0787.tif",
@@ -867,16 +978,16 @@
       "attribution": "Jacob van Meurs · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0787.tif",
       "text": [
-        "Public-domain historical record depicting Nieuhof-Ambassade-vers-la-Chine-1665 0787 (1665, Jacob van Meurs). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京街道市井旧影（1665）」（1665，Jacob van Meurs）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1665 shows a 1665 engraved street scene in Nanjing with figures and Chinese buildings. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1665的影像或版画记录了1665年尼霍夫版画中的南京街道、人物与中国建筑。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Nieuhof-Ambassade-vers-la-Chine-1665 0788",
-        "南京古塔桥梁旧影（1665）"
+        "Pagoda and Bridge in Nanjing from Nieuhof (1665)",
+        "尼霍夫《荷使初访中国记》南京古塔与桥梁（1665）"
       ],
-      "creator": "Jacob van Meurs",
+      "creator": "Unknown author / 佚名",
       "date": "1665",
       "image": "pd-nanjing-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0788.tif",
@@ -884,13 +995,16 @@
       "attribution": "Jacob van Meurs · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0788.tif",
       "text": [
-        "Public-domain historical record depicting Nieuhof-Ambassade-vers-la-Chine-1665 0788 (1665, Jacob van Meurs). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京古塔桥梁旧影（1665）」（1665，Jacob van Meurs）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1665 shows an engraving of a pagoda and bridge at Nanjing from Nieuhof's embassy account. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1665的影像或版画记录了尼霍夫使团游记版画中的南京古塔与桥梁。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Ottův slovník naučný - 33 Čína7", "江苏历史风光旧影（1893）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "China Illustration from Otto's Encyclopedia (1893)",
+        "奥托百科辞典中的中国插图（1893）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1893",
       "image": "pd-nanjing-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ott%C5%AFv_slovn%C3%ADk_nau%C4%8Dn%C3%BD_-_33_%C4%8C%C3%ADna7.jpg",
@@ -898,12 +1012,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ott%C5%AFv_slovn%C3%ADk_nau%C4%8Dn%C3%BD_-_33_%C4%8C%C3%ADna7.jpg",
       "text": [
-        "Public-domain historical record depicting Ottův slovník naučný - 33 Čína7 (1893, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江苏历史风光旧影（1893）」（1893，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1893 shows a Czech encyclopedia illustration of a Chinese scene with figures and architecture. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1893的影像或版画记录了捷克奥托百科辞典中的中国人物与建筑插图。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Reis van Macartneij naar China 4", "江苏历史风光旧影（1798）"],
+      "title": [
+        "Reis van Macartneij naar China 4",
+        "江苏历史风光旧影（1798）"
+      ],
       "creator": "George Leonard Staunton 1737-1801. Johannes (Amsterdam) Allart (Drukke",
       "date": "1798",
       "image": "pd-nanjing-museum-060.webp",
@@ -914,14 +1031,15 @@
       "text": [
         "Public-domain historical record depicting Reis van Macartneij naar China 4 (1798, George Leonard Staunton 1737-1801. Johannes (Amsterdam) Allart (Drukke). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏历史风光旧影（1798）」（1798，George Leonard Staunton 1737-1801. Johannes (Amsterdam) Allart (Drukke）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Porcellan Thurm zu Nanking aus dem Neuhof",
-        "南京历史风光旧影（1749）"
+        "Porcelain Tower of Nanjing from Neuhof (1749)",
+        "纽霍夫《中国图志》南京琉璃塔（1749）"
       ],
-      "creator": "F. de Bakker",
+      "creator": "Unknown author / 佚名",
       "date": "1749",
       "image": "pd-nanjing-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Torre_de_Porcelana_de_Nanquim%2C_Leipzig%2C_1749%2C_vol._V%2C_n.%C2%BA_37.jpg",
@@ -929,16 +1047,16 @@
       "attribution": "F. de Bakker · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Torre_de_Porcelana_de_Nanquim%2C_Leipzig%2C_1749%2C_vol._V%2C_n.%C2%BA_37.jpg",
       "text": [
-        "Public-domain historical record depicting Porcellan Thurm zu Nanking aus dem Neuhof (1749, F. de Bakker). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1749）」（1749，F. de Bakker）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1749 shows the Porcelain Tower of Nanjing shown with its many-storey polygonal form. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1749的影像或版画记录了纽霍夫《中国图志》中多角层叠的南京大报恩寺琉璃塔。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Aussicht von einer Strasse in Nanking",
-        "南京街道市井旧影（1749）"
+        "View of a Street in Nanjing (1749)",
+        "南京街道图（1749）"
       ],
-      "creator": "Unknown engraver Unknown engraver",
+      "creator": "Unknown author / 佚名",
       "date": "1749",
       "image": "pd-nanjing-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Uma_rua_de_Nanquim%2C_Leipzig%2C_1749%2C_vol._V%2C_n.%C2%BA_35.jpg",
@@ -946,13 +1064,16 @@
       "attribution": "Unknown engraver Unknown engraver · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Uma_rua_de_Nanquim%2C_Leipzig%2C_1749%2C_vol._V%2C_n.%C2%BA_35.jpg",
       "text": [
-        "Public-domain historical record depicting Aussicht von einer Strasse in Nanking (1749, Unknown engraver Unknown engraver). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京街道市井旧影（1749）」（1749，Unknown engraver Unknown engraver）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1749 shows an engraved view of a busy street in Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1749的影像或版画记录了1749年版画中南京热闹的街道。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Aussicht von Nanking aus dem Neuhof", "南京城墙旧影（1749）"],
-      "creator": "F. de Bakker",
+      "title": [
+        "View of Nanjing from Neuhof (1749)",
+        "《中国图志》南京城墙远景（1749）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1749",
       "image": "pd-nanjing-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Vista_de_Nanquim%2C_Leipzig%2C_1749%2C_vol._V%2C_n.%C2%BA_38.jpg",
@@ -960,13 +1081,16 @@
       "attribution": "F. de Bakker · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Vista_de_Nanquim%2C_Leipzig%2C_1749%2C_vol._V%2C_n.%C2%BA_38.jpg",
       "text": [
-        "Public-domain historical record depicting Aussicht von Nanking aus dem Neuhof (1749, F. de Bakker). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京城墙旧影（1749）」（1749，F. de Bakker）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1749 shows a distant view of the walls and roofs of Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1749的影像或版画记录了南京城墙与屋顶的远景版画。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Znanjing", "南京城墙旧影（1749）"],
-      "creator": "F. de Bakker (engraving)",
+      "title": [
+        "Nanjing (1749)",
+        "南京城图（1749）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1749",
       "image": "pd-nanjing-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Znanjing.jpg",
@@ -974,13 +1098,16 @@
       "attribution": "F. de Bakker (engraving) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Znanjing.jpg",
       "text": [
-        "Public-domain historical record depicting Znanjing (1749, F. de Bakker (engraving)). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京城墙旧影（1749）」（1749，F. de Bakker (engraving)）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1749 shows a 1749 Dutch engraved view of Nanjing's city walls and gates. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1749的影像或版画记录了1749年荷兰版画中的南京城墙与城门。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Znanjing2", "南京街景旧影（1749）"],
-      "creator": "F. de Bakker (engraving)",
+      "title": [
+        "Nanjing Street Scene (1749)",
+        "南京街景（1749）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1749",
       "image": "pd-nanjing-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Znanjing2.jpg",
@@ -988,26 +1115,32 @@
       "attribution": "F. de Bakker (engraving) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Znanjing2.jpg",
       "text": [
-        "Public-domain historical record depicting Znanjing2 (1749, F. de Bakker (engraving)). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京街景旧影（1749）」（1749，F. de Bakker (engraving)）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1749 shows a street scene in Nanjing with pedestrians and traditional buildings. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1749的影像或版画记录了南京行人往来的传统街景版画。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Znankingstreet", "南京街道市井旧影（1746）"],
-      "creator": "Jacobus van der Schley (engraving)",
-      "date": "1746-1759",
+      "title": [
+        "Nanjing Street Scene (1746–1759)",
+        "南京街道图（1746–1759）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1746–1759",
       "image": "pd-nanjing-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Znankingstreet.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Jacobus van der Schley (engraving) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Znankingstreet.jpg",
       "text": [
-        "Public-domain historical record depicting Znankingstreet (1746-1759, Jacobus van der Schley (engraving)). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京街道市井旧影（1746）」（1746-1759，Jacobus van der Schley (engraving)）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1746–1759 shows a mid-eighteenth-century engraved view of a street in Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1746–1759的影像或版画记录了18世纪中叶版画中的南京街道。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["考試院公讌聖裔奉祀官撮影", "考試院公讌聖裔奉祀官撮影"],
+      "title": [
+        "考試院公讌聖裔奉祀官撮影",
+        "考試院公讌聖裔奉祀官撮影"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1935",
       "image": "pd-nanjing-museum-067.webp",
@@ -1018,91 +1151,92 @@
       "text": [
         "Public-domain historical record depicting 考試院公讌聖裔奉祀官撮影 (1935, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「考試院公讌聖裔奉祀官撮影」（1935，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Monastery in Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth",
-        "苏州寺院旧影（1923）"
+        "Monastery in Suzhou (I) (c. 1923–1924)",
+        "苏州寺院（一）（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "1923",
+      "date": "c. 1923–1924",
       "image": "pd-nanjing-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Monastery_in_Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_k356cw215.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Monastery_in_Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_k356cw215.jpg",
       "text": [
-        "Public-domain historical record depicting Monastery in Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth (1923, Harold Stephen Bucklin). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苏州寺院旧影（1923）」（1923，Harold Stephen Bucklin）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from c. 1923–1924 shows the halls, roofs and courtyard of a Buddhist monastery in Suzhou. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自c. 1923–1924的影像或版画记录了苏州佛寺的殿宇、屋顶与院落。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Monastery in Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth",
-        "苏州寺院旧影（1923）"
+        "Monastery in Suzhou (II) (c. 1923–1924)",
+        "苏州寺院（二）（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "1923",
+      "date": "c. 1923–1924",
       "image": "pd-nanjing-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Monastery_in_Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_mw22xw971.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Monastery_in_Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_mw22xw971.jpg",
       "text": [
-        "Public-domain historical record depicting Monastery in Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth (1923, Harold Stephen Bucklin). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苏州寺院旧影（1923）」（1923，Harold Stephen Bucklin）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from c. 1923–1924 shows a second view of the monastery in Suzhou. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自c. 1923–1924的影像或版画记录了苏州寺院的另一视角。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth",
-        "苏州历史风光旧影（1923）"
+        "Soochow (c. 1923–1924)",
+        "苏州旧影（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "1923",
+      "date": "c. 1923–1924",
       "image": "pd-nanjing-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_5d86rs295.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_5d86rs295.jpg",
       "text": [
-        "Public-domain historical record depicting Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth (1923, Harold Stephen Bucklin). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苏州历史风光旧影（1923）」（1923，Harold Stephen Bucklin）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from c. 1923–1924 shows a general view of Soochow (Suzhou) with canals, roofs and hills. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自c. 1923–1924的影像或版画记录了苏州河道、屋顶与远山的景象。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth",
-        "苏州街道市井旧影（1923）"
+        "Street Scene in Soochow (I) (c. 1923–1924)",
+        "苏州街景（一）（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "1923",
+      "date": "c. 1923–1924",
       "image": "pd-nanjing-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_wd378m58h.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_wd378m58h.jpg",
       "text": [
-        "Public-domain historical record depicting Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth (1923, Harold Stephen Bucklin). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苏州街道市井旧影（1923）」（1923，Harold Stephen Bucklin）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from c. 1923–1924 shows a street in Suzhou lined with traditional shops and houses. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自c. 1923–1924的影像或版画记录了苏州传统店铺与民居夹峙的街道。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Two people, Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth",
-        "苏州街道市井旧影（1923）"
+        "Two People in Soochow (c. 1923–1924)",
+        "苏州街头的两个人（约1923–1924）"
       ],
       "creator": "Harold Stephen Bucklin",
-      "date": "1923",
+      "date": "c. 1923–1924",
       "image": "pd-nanjing-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Two_people%2C_Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_q811pc02s.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Harold Stephen Bucklin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Two_people%2C_Soochow%2C_by_Harold_Stephen_Bucklin%2C_c._1923-1924%2C_from_the_Digital_Commonwealth_-_commonwealth_q811pc02s.jpg",
       "text": [
-        "Public-domain historical record depicting Two people, Soochow, by Harold Stephen Bucklin, c. 1923-1924, from the Digital Commonwealth (1923, Harold Stephen Bucklin). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苏州街道市井旧影（1923）」（1923，Harold Stephen Bucklin）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from c. 1923–1924 shows two people walking through a street or setting in Suzhou. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自c. 1923–1924的影像或版画记录了在苏州街头或水巷中行走的两人。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -1120,10 +1254,14 @@
       "text": [
         "Public-domain historical record depicting British troops capture Chin-Keang-Foo (1858, Thomas Allom). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏军旅旧影（1858）」（1858，Thomas Allom）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Chin-keang-foo & Golden Island", "江苏历史风光旧影（1844）"],
+      "title": [
+        "Chin-keang-foo & Golden Island",
+        "江苏历史风光旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-nanjing-museum-074.webp",
@@ -1134,10 +1272,14 @@
       "text": [
         "Public-domain historical record depicting Chin-keang-foo & Golden Island (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏历史风光旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Fleet passing Golden Island", "江苏历史风光旧影（1844）"],
+      "title": [
+        "Fleet passing Golden Island",
+        "江苏历史风光旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-nanjing-museum-075.webp",
@@ -1148,10 +1290,14 @@
       "text": [
         "Public-domain historical record depicting Fleet passing Golden Island (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏历史风光旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Guard-house in Chin-keang-foo", "江苏城墙旧影（1844）"],
+      "title": [
+        "Guard-house in Chin-keang-foo",
+        "江苏城墙旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-nanjing-museum-076.webp",
@@ -1162,7 +1308,8 @@
       "text": [
         "Public-domain historical record depicting Guard-house in Chin-keang-foo (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏城墙旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1179,10 +1326,14 @@
       "text": [
         "Public-domain historical record depicting HMS Hermes shelling the heights in front of Chin-Kiang-Foo, 3 May 1853 (1853, Unknown author Unknown author engraved after sketch by Mr. Williams, m). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏江河旧影（1853）」（1853，Unknown author Unknown author engraved after sketch by Mr. Williams, m）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Monuments near Chin-keang-foo", "江苏历史风光旧影（1844）"],
+      "title": [
+        "Monuments near Chin-keang-foo",
+        "江苏历史风光旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-nanjing-museum-078.webp",
@@ -1193,14 +1344,15 @@
       "text": [
         "Public-domain historical record depicting Monuments near Chin-keang-foo (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「江苏历史风光旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "1935年，晓平周岁，与张允和在苏州乌鹊桥弄",
-        "与张允和在苏州乌鹊桥弄"
+        "Xiaoping's First Birthday with Zhang Yunhe in Suzhou (1935)",
+        "晓平周岁与张允和在苏州乌鹊桥弄（1935）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Unknown author / 佚名",
       "date": "1935",
       "image": "pd-nanjing-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1935%E5%B9%B4%EF%BC%8C%E6%99%93%E5%B9%B3%E5%91%A8%E5%B2%81%EF%BC%8C%E4%B8%8E%E5%BC%A0%E5%85%81%E5%92%8C%E5%9C%A8%E8%8B%8F%E5%B7%9E%E4%B9%8C%E9%B9%8A%E6%A1%A5%E5%BC%84.jpg",
@@ -1208,8 +1360,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1935%E5%B9%B4%EF%BC%8C%E6%99%93%E5%B9%B3%E5%91%A8%E5%B2%81%EF%BC%8C%E4%B8%8E%E5%BC%A0%E5%85%81%E5%92%8C%E5%9C%A8%E8%8B%8F%E5%B7%9E%E4%B9%8C%E9%B9%8A%E6%A1%A5%E5%BC%84.jpg",
       "text": [
-        "Public-domain historical record depicting 1935年，晓平周岁，与张允和在苏州乌鹊桥弄 (1935, Historical Archive). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「与张允和在苏州乌鹊桥弄」（1935，Historical Archive）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1935 shows a family photograph of Zhang Yunhe with the one-year-old child Xiaoping at Wuque Bridge Lane in Suzhou. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1935的影像或版画记录了张允和与周岁幼儿晓平在苏州乌鹊桥弄的留影。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -1227,7 +1379,8 @@
       "text": [
         "Public-domain historical record depicting Sun Yat-sen's Mausolem under construction (1928-10-9) (1928, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「中山陵甬道掘土工程」（1928，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1244,14 +1397,15 @@
       "text": [
         "Public-domain historical record depicting 傅式说、卜愈、王志刚和谭书奎在中山陵谒陵合影 (1941, Historical Archive). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「傅式说、卜愈、王志刚和谭书奎在中山陵谒陵合影」（1941，Historical Archive）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Ruins of the Porcelain Tower, Nanking",
-        "南京历史风光旧影（1898）"
+        "Ruins of the Porcelain Tower, Nanjing (1898)",
+        "南京大报恩寺琉璃塔遗址（1898）"
       ],
-      "creator": "John Thomson",
+      "creator": "Unknown author / 佚名",
       "date": "1898",
       "image": "pd-nanjing-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Buddhist_with_a_giant_bowl.jpg",
@@ -1259,8 +1413,8 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Buddhist_with_a_giant_bowl.jpg",
       "text": [
-        "Public-domain historical record depicting Ruins of the Porcelain Tower, Nanking (1898, John Thomson). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1898 shows the ruined base and scattered remains of the Porcelain Tower of Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1898的影像或版画记录了南京大报恩寺琉璃塔遗址与残存基座。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -1278,7 +1432,8 @@
       "text": [
         "Public-domain historical record depicting Interior of Workshop, Nanking Arsenal. (1898, John Thomson). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南京历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1295,7 +1450,8 @@
       "text": [
         "Public-domain historical record depicting Scene in Nanking Arsenal title QS:P1476,en:\"Scene in Nanking Arsenal\" label QS:Len,\"Scene in Nanking Arsenal\" (1874, John Thomson (Scottish, 1837 - 1921) (1837 - 1921) – photographer (Bri). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南京历史风光旧影（1874）」（1874，John Thomson (Scottish, 1837 - 1921) (1837 - 1921) – photographer (Bri）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1312,11 +1468,15 @@
       "text": [
         "Public-domain historical record depicting Nanjing Jinling Arsenal 1865 built by Li Hongzhang (1872, John Thomson. [ 1 ]). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南京历史风光旧影（1865）」（1872，John Thomson. [ 1 ]）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Nanking", "南京历史风光旧影（1898）"],
-      "creator": "John Thomson",
+      "title": [
+        "Nanking (1898)",
+        "南京旧影（1898）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1898",
       "image": "pd-nanjing-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanking.jpg",
@@ -1324,13 +1484,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanking.jpg",
       "text": [
-        "Public-domain historical record depicting Nanking (1898, John Thomson). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1898 shows a general view of Nanjing in 1898 with walls, roofs and trees. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1898的影像或版画记录了1898年南京城墙、屋顶与树木的景象。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["The Ming Tombs, Nanking", "南京城墙港口旧影（1898）"],
-      "creator": "John Thomson",
+      "title": [
+        "The Ming Tombs, Nanjing (1898)",
+        "南京明孝陵（1898）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1898",
       "image": "pd-nanjing-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:THE_MING_TOMBS%2C_NANKING.jpg",
@@ -1338,13 +1501,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:THE_MING_TOMBS%2C_NANKING.jpg",
       "text": [
-        "Public-domain historical record depicting The Ming Tombs, Nanking (1898, John Thomson). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京城墙港口旧影（1898）」（1898，John Thomson）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1898 shows the grass-covered mound and stone avenue of Ming Xiaoling at Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1898的影像或版画记录了南京明孝陵草坡与神道石刻。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["六朝古松（南京风光1956）", "六朝古松（南京风光1956"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Ancient Pines of the Six Dynasties, Nanjing (1955)",
+        "南京六朝古松（1955）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1955",
       "image": "pd-nanjing-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%9D%E5%8F%A4%E6%9D%BE%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
@@ -1352,13 +1518,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%85%AD%E6%9C%9D%E5%8F%A4%E6%9D%BE%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
       "text": [
-        "Public-domain historical record depicting 六朝古松（南京风光1956） (1955, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「六朝古松（南京风光1956」（1955，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1955 shows gnarled ancient pine trees in Nanjing, said to date from the Six Dynasties. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1955的影像或版画记录了南京传为六朝古松的虬曲老树。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["南京城（南京风光）", "南京城（南京风光"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Nanjing City (1955)",
+        "南京城（1955）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1955",
       "image": "pd-nanjing-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E5%9F%8E%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%89%EF%BC%89.png",
@@ -1366,13 +1535,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E4%BA%AC%E5%9F%8E%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%89%EF%BC%89.png",
       "text": [
-        "Public-domain historical record depicting 南京城（南京风光） (1955, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京城（南京风光」（1955，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1955 shows a view over the city of Nanjing in 1955. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1955的影像或版画记录了1955年南京城市全景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["夫子庙（南京风光1956）", "夫子庙（南京风光1956"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Confucius Temple, Nanjing (1955)",
+        "南京夫子庙（1955）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1955",
       "image": "pd-nanjing-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%AB%E5%AD%90%E5%BA%99%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
@@ -1380,13 +1552,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%AB%E5%AD%90%E5%BA%99%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
       "text": [
-        "Public-domain historical record depicting 夫子庙（南京风光1956） (1955, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「夫子庙（南京风光1956」（1955，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1955 shows the buildings and riverfront of the Confucius Temple area in Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1955的影像或版画记录了南京夫子庙一带的庙宇建筑与河岸。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["扫叶楼（南京风光1956）", "扫叶楼（南京风光1956"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Saoye Building, Nanjing (1955)",
+        "南京扫叶楼（1955）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1955",
       "image": "pd-nanjing-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%89%AB%E5%8F%B6%E6%A5%BC%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
@@ -1394,13 +1569,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%89%AB%E5%8F%B6%E6%A5%BC%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
       "text": [
-        "Public-domain historical record depicting 扫叶楼（南京风光1956） (1955, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「扫叶楼（南京风光1956」（1955，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1955 shows the historic Saoye Building set among trees in Nanjing. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1955的影像或版画记录了南京林木间的扫叶楼。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["挹江门（南京风光1956）", "挹江门（南京风光1956"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Yijiang Gate, Nanjing (1955)",
+        "南京挹江门（1955）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1955",
       "image": "pd-nanjing-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%8C%B9%E6%B1%9F%E9%97%A8%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
@@ -1408,8 +1586,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%8C%B9%E6%B1%9F%E9%97%A8%EF%BC%88%E5%8D%97%E4%BA%AC%E9%A3%8E%E5%85%891956%EF%BC%89.png",
       "text": [
-        "Public-domain historical record depicting 挹江门（南京风光1956） (1955, Unknown author Unknown author). Selected independently as visual heritage context for 江苏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「挹江门（南京风光1956」（1955，Unknown author Unknown author）。本展厅为独立策展的江苏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1955 shows the Yijiang Gate of Nanjing with its wall and gate tower. Look closely at the architecture, landscape and figures recorded in the frame.",
+        "这张出自1955的影像或版画记录了南京挹江门城台与门楼。仔细观察画面中的建筑、景物与人物细节。"
       ]
     }
   ],

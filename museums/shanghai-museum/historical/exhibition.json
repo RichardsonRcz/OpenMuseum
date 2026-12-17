@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Huxinting Teahouse", "湖心亭"],
+      "title": [
+        "Huxinting Teahouse",
+        "湖心亭"
+      ],
       "creator": "Unknown photographer",
       "date": "1905 (from an 1895 photograph)",
       "image": "pd-shanghai-museum.jpg",
@@ -20,27 +23,27 @@
     },
     {
       "title": [
-        "A man working as a combination letter-writer and fortune-teller and a man working as a barber in the same street, Shangh",
-        "上海历史影像"
+        "Letter-Writer, Fortune-Teller and Barber in a Shanghai Street (c. 1900–1919)",
+        "上海街头的代写书信者、算命先生与理发匠（约1900–1919）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1900/1919 (date created)",
+      "creator": "Unknown author / 佚名",
+      "date": "1900–1919",
       "image": "pd-shanghai-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_man_working_as_a_combination_letter-writer_and_fortune-teller_and_a_man_working_as_a_barber_in_the_same_street%2C_Shanghai%2C_Shanghai_Shi%2C_China%2C_ca.1900-1919_%28IMP-YDS-RG008-358-0008-0056%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_man_working_as_a_combination_letter-writer_and_fortune-teller_and_a_man_working_as_a_barber_in_the_same_street%2C_Shanghai%2C_Shanghai_Shi%2C_China%2C_ca.1900-1919_%28IMP-YDS-RG008-358-0008-0056%29.jpg",
       "text": [
-        "This historical image, dated 1900/1919 (date created), shows A man working as a combination letter-writer and fortune-teller and a man working as a barber in the same street, Shangh. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1900/1919 (date created)）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1900–1919 shows an itinerant letter-writer and fortune-teller beside a street barber, with clients around them. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1900–1919的照片记录了代写书信与算命摊旁，街头理发匠正为顾客理发。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Portraits of a Chinese man selling vegetables, a woman and child beggar, a woman from Macau, and a bureaucrat (Mandarin)",
-        "上海历史影像"
+        "Portraits of Shanghai Residents (1870)",
+        "上海居民肖像组照（1870）"
       ],
-      "creator": "Thomson, J. (John), 1837-1921, photographer",
+      "creator": "Unknown author / 佚名",
       "date": "1870",
       "image": "pd-shanghai-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Portraits_of_a_Chinese_man_selling_vegetables%2C_a_woman_and_child_beggar%2C_a_woman_from_Macau%2C_and_a_bureaucrat_%28Mandarin%29_LCCN2011660101.jpg",
@@ -48,58 +51,67 @@
       "attribution": "Thomson, J. (John), 1837-1921, photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Portraits_of_a_Chinese_man_selling_vegetables%2C_a_woman_and_child_beggar%2C_a_woman_from_Macau%2C_and_a_bureaucrat_%28Mandarin%29_LCCN2011660101.jpg",
       "text": [
-        "This historical image, dated 1870, shows Portraits of a Chinese man selling vegetables, a woman and child beggar, a woman from Macau, and a bureaucrat (Mandarin). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1870）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870 shows a composite portrait of a vegetable seller, a woman and child beggar, a Macao woman and a mandarin official. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870的照片记录了菜贩、母子乞丐、澳门女子与官员的肖像组照。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Old man in spectacles LCCN2011660123", "上海历史影像"],
-      "creator": "Thomson, J. (John), 1837-1921, photographer.",
-      "date": "between 1870 and 1872",
+      "title": [
+        "Old Man in Spectacles (1870–1872)",
+        "戴眼镜的老人（1870–1872）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1870–1872",
       "image": "pd-shanghai-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Old_man_in_spectacles_LCCN2011660123.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Thomson, J. (John), 1837-1921, photographer. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Old_man_in_spectacles_LCCN2011660123.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1872, shows Old man in spectacles LCCN2011660123. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（between 1870 and 1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870–1872 shows a close portrait of an elderly Chinese man wearing round spectacles and a cap. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870–1872的照片记录了戴圆眼镜与帽子的中国老人特写肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Foochau woman LCCN2011660117", "上海历史影像"],
-      "creator": "Thomson, J. (John), 1837-1921, photographer.",
-      "date": "between 1870 and 1872",
+      "title": [
+        "Woman from Fuzhou (I) (1870–1872)",
+        "福州女子（一）（1870–1872）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1870–1872",
       "image": "pd-shanghai-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochau_woman_LCCN2011660117.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Thomson, J. (John), 1837-1921, photographer. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochau_woman_LCCN2011660117.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1872, shows Foochau woman LCCN2011660117. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（between 1870 and 1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870–1872 shows a studio portrait of a woman from Fuzhou in traditional dress with elaborate hair. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870–1872的照片记录了福州女子传统发式与衣饰的影楼肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Foochau woman LCCN2011660115", "上海历史影像"],
-      "creator": "Thomson, J. (John), 1837-1921, photographer.",
-      "date": "between 1870 and 1872",
+      "title": [
+        "Woman from Fuzhou (II) (1870–1872)",
+        "福州女子（二）（1870–1872）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1870–1872",
       "image": "pd-shanghai-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochau_woman_LCCN2011660115.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Thomson, J. (John), 1837-1921, photographer. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochau_woman_LCCN2011660115.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1872, shows Foochau woman LCCN2011660115. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（between 1870 and 1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870–1872 shows a second portrait of a Fuzhou woman with a different pose and hairstyle. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870–1872的照片记录了另一姿态的福州女子肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Metropole Hotel under construction, Shanghai, 15 September 1930",
-        "上海历史影像"
+        "Metropole Hotel under Construction (1930)",
+        "建设中的大都会饭店（1930）"
       ],
-      "creator": "Unknown photographer",
+      "creator": "Unknown author / 佚名",
       "date": "15 September 1930",
       "image": "pd-shanghai-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Metropole_Hotel_under_construction%2C_Shanghai%2C_15_September_1930.jpg",
@@ -107,16 +119,16 @@
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Metropole_Hotel_under_construction%2C_Shanghai%2C_15_September_1930.jpg",
       "text": [
-        "This historical image, dated 15 September 1930, shows Metropole Hotel under construction, Shanghai, 15 September 1930. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（15 September 1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 15 September 1930 shows the steel frame of the Metropole Hotel rising in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于15 September 1930的照片记录了上海大都会饭店正在搭建的钢架结构。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Busy street with market stalls, Shanghai, 1890s",
-        "上海历史影像"
+        "Busy Street with Market Stalls, Shanghai (1890s)",
+        "上海繁忙街市（1890年代）"
       ],
-      "creator": "unattributed",
+      "creator": "Unknown author / 佚名",
       "date": "1890s",
       "image": "pd-shanghai-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Busy_street_with_market_stalls%2C_Shanghai%2C_1890s.jpg",
@@ -124,13 +136,16 @@
       "attribution": "unattributed · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Busy_street_with_market_stalls%2C_Shanghai%2C_1890s.jpg",
       "text": [
-        "This historical image, dated 1890s, shows Busy street with market stalls, Shanghai, 1890s. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1890s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1890s shows a Shanghai street crowded with market stalls, awnings and shoppers. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1890s的照片记录了摆满摊棚、顾客拥挤的上海街市。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["1940 in Shanghai - street", "上海历史影像"],
-      "creator": "Ruchi Ratanakanok (รูจี รัตนกนก)",
+      "title": [
+        "Street Scene in Shanghai (c. 1940)",
+        "上海街景（约1940）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1940",
       "image": "pd-shanghai-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1940_in_Shanghai_-_street.jpg",
@@ -138,13 +153,16 @@
       "attribution": "Ruchi Ratanakanok (รูจี รัตนกนก) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1940_in_Shanghai_-_street.jpg",
       "text": [
-        "This historical image, dated c. 1940, shows 1940 in Shanghai - street. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（c. 1940）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1940 shows a busy Shanghai street with pedestrians, rickshaws and shopfronts. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1940的照片记录了行人、黄包车与店铺林立的上海街道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Shanghai Old City Small Eastern Gate", "上海历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Small Eastern Gate of Shanghai Old City (c. 1880)",
+        "上海老城小东门（约1880）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1880",
       "image": "pd-shanghai-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Old_City_Small_Eastern_Gate.jpg",
@@ -152,13 +170,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai_Old_City_Small_Eastern_Gate.jpg",
       "text": [
-        "This historical image, dated c. 1880, shows Shanghai Old City Small Eastern Gate. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（c. 1880）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1880 shows the Small Eastern Gate of Shanghai's walled old city with its tower and wall. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1880的照片记录了上海老城厢小东门城楼与城墙。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Outside moat of the Old City of Shanghai", "上海历史影像"],
-      "creator": "Own work",
+      "title": [
+        "Moat outside Shanghai Old City (1880s)",
+        "上海老城外护城河（1880年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1880s",
       "image": "pd-shanghai-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Outside_moat_of_the_Old_City_of_Shanghai.jpg",
@@ -166,13 +187,16 @@
       "attribution": "Own work · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Outside_moat_of_the_Old_City_of_Shanghai.jpg",
       "text": [
-        "This historical image, dated 1880s, shows Outside moat of the Old City of Shanghai. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1880s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1880s shows the moat and bridge outside the walls of Shanghai's old city. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1880s的照片记录了上海老城墙外的护城河与桥梁。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Officials of the Old City of Shanghai", "上海历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Officials of Shanghai Old City (c. 1880)",
+        "上海老城官员（约1880）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1880",
       "image": "pd-shanghai-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Officials_of_the_Old_City_of_Shanghai.jpg",
@@ -180,13 +204,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Officials_of_the_Old_City_of_Shanghai.jpg",
       "text": [
-        "This historical image, dated c. 1880, shows Officials of the Old City of Shanghai. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（c. 1880）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1880 shows a group of Qing officials and attendants posed in official dress. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1880的照片记录了清代官员与随从身着官服的合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Shanghai Old City Shuimen", "上海历史影像"],
-      "creator": "Own work",
+      "title": [
+        "Shuimen of Shanghai Old City (1880s)",
+        "上海老城水门（1880年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1880s",
       "image": "pd-shanghai-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Old_City_Shuimen.jpg",
@@ -194,13 +221,16 @@
       "attribution": "Own work · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai_Old_City_Shuimen.jpg",
       "text": [
-        "This historical image, dated 1880s, shows Shanghai Old City Shuimen. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1880s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1880s shows a water gate in the wall of Shanghai's old city with boats passing through. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1880s的照片记录了上海老城墙上的水门与穿行舟船。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Dismantlement of the Shanghai Old City walls", "上海历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Dismantling of Shanghai Old City Walls (1912)",
+        "拆除上海老城墙（1912）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-shanghai-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Dismantlement_of_the_Shanghai_Old_City_walls.jpg",
@@ -208,16 +238,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dismantlement_of_the_Shanghai_Old_City_walls.jpg",
       "text": [
-        "This historical image, dated 1912, shows Dismantlement of the Shanghai Old City walls. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1912）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1912 shows workers dismantling the brick walls of Shanghai's old city. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1912的照片记录了工人们拆除上海老城砖墙。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Portraits of a Chinese beggar, a man being punished with his head in a canque, a woman washing her feet and a toy seller",
-        "上海历史影像"
+        "Portraits of Shanghai Characters (1870)",
+        "上海人物组照（1870）"
       ],
-      "creator": "Thomson, J. (John), 1837-1921, photographer",
+      "creator": "Unknown author / 佚名",
       "date": "1870",
       "image": "pd-shanghai-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Portraits_of_a_Chinese_beggar%2C_a_man_being_punished_with_his_head_in_a_canque%2C_a_woman_washing_her_feet_and_a_toy_seller_LCCN2011660107.jpg",
@@ -225,16 +255,16 @@
       "attribution": "Thomson, J. (John), 1837-1921, photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Portraits_of_a_Chinese_beggar%2C_a_man_being_punished_with_his_head_in_a_canque%2C_a_woman_washing_her_feet_and_a_toy_seller_LCCN2011660107.jpg",
       "text": [
-        "This historical image, dated 1870, shows Portraits of a Chinese beggar, a man being punished with his head in a canque, a woman washing her feet and a toy seller. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1870）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870 shows a composite of a beggar, a man in a wooden cangue, a woman washing her feet and a toy seller. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870的照片记录了乞丐、戴枷男子、洗足妇人与卖玩具小贩的组照。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Portraits of a Chinese woman holding a boy, an elderly man wearing glasses, two women, and a two needlewomen with basket",
-        "上海历史影像"
+        "Portraits of Shanghai Women and Men (1870)",
+        "上海男女肖像组照（1870）"
       ],
-      "creator": "Thomson, J. (John), 1837-1921, photographer",
+      "creator": "Unknown author / 佚名",
       "date": "1870",
       "image": "pd-shanghai-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Portraits_of_a_Chinese_woman_holding_a_boy%2C_an_elderly_man_wearing_glasses%2C_two_women%2C_and_a_two_needlewomen_with_baskets_LCCN2011660108.jpg",
@@ -242,16 +272,16 @@
       "attribution": "Thomson, J. (John), 1837-1921, photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Portraits_of_a_Chinese_woman_holding_a_boy%2C_an_elderly_man_wearing_glasses%2C_two_women%2C_and_a_two_needlewomen_with_baskets_LCCN2011660108.jpg",
       "text": [
-        "This historical image, dated 1870, shows Portraits of a Chinese woman holding a boy, an elderly man wearing glasses, two women, and a two needlewomen with basket. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1870）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870 shows a composite portrait of a woman and boy, an old man with glasses, two women and needlewomen with baskets. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870的照片记录了携子妇人、戴镜老人、两位女子与提篮女工的肖像组照。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Old city, Shanghai (NYPL Hades-2359399-4043755)",
-        "上海历史影像"
+        "Old City of Shanghai (1907)",
+        "上海老城厢（1907）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1907",
       "image": "pd-shanghai-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Old_city%2C_Shanghai_%28NYPL_Hades-2359399-4043755%29.jpg",
@@ -259,16 +289,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Old_city%2C_Shanghai_%28NYPL_Hades-2359399-4043755%29.jpg",
       "text": [
-        "This historical image, dated 1907, shows Old city, Shanghai (NYPL Hades-2359399-4043755). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1907）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1907 shows a view over the roofs and walls of Shanghai's old city. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1907的照片记录了上海老城厢屋顶与城墙的景象。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Street scene in Chinese City (NYPL Hades-2359409-4043765)",
-        "上海历史影像"
+        "Street Scene in the Chinese City, Shanghai (1907)",
+        "上海老城街景（1907）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1907",
       "image": "pd-shanghai-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Street_scene_in_Chinese_City_%28NYPL_Hades-2359409-4043765%29.jpg",
@@ -276,13 +306,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Street_scene_in_Chinese_City_%28NYPL_Hades-2359409-4043765%29.jpg",
       "text": [
-        "This historical image, dated 1907, shows Street scene in Chinese City (NYPL Hades-2359409-4043765). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1907）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1907 shows a street in Shanghai's Chinese city with shops and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1907的照片记录了上海老城街道的店铺与行人。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["China Youth Asia Walking Team 1930", "上海历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "China Youth Asia Walking Team (1930)",
+        "中国青年亚洲徒步队（1930）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930-06",
       "image": "pd-shanghai-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China_Youth_Asia_Walking_Team_1930.jpg",
@@ -290,12 +323,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China_Youth_Asia_Walking_Team_1930.jpg",
       "text": [
-        "This historical image, dated 1930-06, shows China Youth Asia Walking Team 1930. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1930-06）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1930-06 shows a group of young Chinese walkers posed together in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1930-06的照片记录了一群中国青年徒步队员在沪合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["孙中山、黄兴与日本人士合影", "孙中山、黄兴与日本人士合影"],
+      "title": [
+        "孙中山、黄兴与日本人士合影",
+        "孙中山、黄兴与日本人士合影"
+      ],
       "creator": "井上照相馆",
       "date": "1913",
       "image": "pd-shanghai-museum-20.webp",
@@ -306,56 +342,66 @@
       "text": [
         "This historical image, dated 1913, shows 孙中山、黄兴与日本人士合影. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了孙中山、黄兴与日本人士合影（1913）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Boy with tray LCCN2011660133", "上海历史影像"],
-      "creator": "Thomson, J. (John), 1837-1921, photographer.",
-      "date": "between 1870 and 1872",
+      "title": [
+        "Boy with Tray (1870–1872)",
+        "端托盘的男孩（1870–1872）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1870–1872",
       "image": "pd-shanghai-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Boy_with_tray_LCCN2011660133.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Thomson, J. (John), 1837-1921, photographer. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Boy_with_tray_LCCN2011660133.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1872, shows Boy with tray LCCN2011660133. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（between 1870 and 1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870–1872 shows a portrait of a Chinese boy holding a tray. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870–1872的照片记录了手持托盘的少年肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Native of Hong Kong LCCN2011660125", "上海历史影像"],
-      "creator": "Thomson, J. (John), 1837-1921, photographer.",
-      "date": "between 1870 and 1872",
+      "title": [
+        "Native of Hong Kong (1870–1872)",
+        "香港居民（1870–1872）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1870–1872",
       "image": "pd-shanghai-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Native_of_Hong_Kong_LCCN2011660125.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Thomson, J. (John), 1837-1921, photographer. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Native_of_Hong_Kong_LCCN2011660125.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1872, shows Native of Hong Kong LCCN2011660125. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（between 1870 and 1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870–1872 shows a studio portrait of a Chinese resident of Hong Kong. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870–1872的照片记录了香港华人居民的影楼肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Punishment of the canque, 1870 LCCN2011660126",
-        "上海历史影像"
+        "Punishment of the Cangue (1870–1872)",
+        "戴枷示众（1870–1872）"
       ],
-      "creator": "Thomson, J. (John), 1837-1921, photographer.",
-      "date": "between 1870 and 1872",
+      "creator": "Unknown author / 佚名",
+      "date": "1870–1872",
       "image": "pd-shanghai-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Punishment_of_the_canque%2C_1870_LCCN2011660126.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Thomson, J. (John), 1837-1921, photographer. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Punishment_of_the_canque%2C_1870_LCCN2011660126.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1872, shows Punishment of the canque, 1870 LCCN2011660126. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（between 1870 and 1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1870–1872 shows a Chinese prisoner with his head locked in a heavy wooden cangue. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1870–1872的照片记录了戴着沉重木枷的囚犯。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Guards of Shanghai Old City", "上海历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Guards of Shanghai Old City (before 1912)",
+        "上海老城守卫（1912年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1912",
       "image": "pd-shanghai-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guards_of_Shanghai_Old_City.jpg",
@@ -363,13 +409,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guards_of_Shanghai_Old_City.jpg",
       "text": [
-        "This historical image, dated before 1912, shows Guards of Shanghai Old City. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（before 1912）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1912 shows a group of guards in uniform posed at the city wall. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于before 1912的照片记录了身着号衣的城门守卫在城墙前合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Shanghai walls of the Old City", "上海历史影像"],
-      "creator": "Own work",
+      "title": [
+        "Walls of Shanghai Old City (1880s)",
+        "上海老城城墙（1880年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1880s",
       "image": "pd-shanghai-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_walls_of_the_Old_City.jpg",
@@ -377,16 +426,16 @@
       "attribution": "Own work · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai_walls_of_the_Old_City.jpg",
       "text": [
-        "This historical image, dated 1880s, shows Shanghai walls of the Old City. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1880s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1880s shows the long brick walls and gate towers of Shanghai's old city. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1880s的照片记录了上海老城长长的砖墙与城楼。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Bund in 1930 - Shanghai Urban Planning Exhibition Center",
-        "上海历史影像"
+        "The Bund, Shanghai (1930)",
+        "上海外滩（1930）"
       ],
-      "creator": "Jordiferrer",
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-shanghai-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bund_in_1930_-_Shanghai_Urban_Planning_Exhibition_Center.JPG",
@@ -394,16 +443,16 @@
       "attribution": "Jordiferrer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bund_in_1930_-_Shanghai_Urban_Planning_Exhibition_Center.JPG",
       "text": [
-        "This historical image, dated 1930, shows Bund in 1930 - Shanghai Urban Planning Exhibition Center. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1930 shows the curve of the Bund and its European buildings along the river. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1930的照片记录了外滩弧形江岸与沿江欧式建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Dongbaoxing Road Gurdwara, Shanghai, China, ca.1908",
-        "上海历史影像"
+        "Dongbaoxing Road Gurdwara, Shanghai (c. 1908)",
+        "上海东宝兴路锡克教庙（约1908）"
       ],
-      "creator": "Unknown photographer",
+      "creator": "Unknown author / 佚名",
       "date": "c. 1908",
       "image": "pd-shanghai-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Dongbaoxing_Road_Gurdwara%2C_Shanghai%2C_China%2C_ca.1908.jpg",
@@ -411,13 +460,16 @@
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dongbaoxing_Road_Gurdwara%2C_Shanghai%2C_China%2C_ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows Dongbaoxing Road Gurdwara, Shanghai, China, ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了上海历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows the Sikh gurdwara on Dongbaoxing Road with its entrance and courtyard. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了东宝兴路锡克教庙的入口与院落。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["0964.a", "上海教堂旧影（1907）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Church Building in Shanghai (I) (1907)",
+        "上海教堂旧影（一）（1907）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1907",
       "image": "pd-shanghai-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0693.tif",
@@ -425,40 +477,49 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0693.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1907, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海教堂旧影（1907）」（1907，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1907 shows a church building in Shanghai with its facade and roofline. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1907的照片记录了上海一座教堂的立面与屋顶轮廓。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["0964.a", "上海教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church Building in Shanghai (II) (early 20th century)",
+        "上海教堂旧影（二）（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-shanghai-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2333.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2333.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a companion view of a church compound in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了上海教堂院落的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["0964.a", "上海教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church Building in Shanghai (III) (early 20th century)",
+        "上海教堂旧影（三）（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-shanghai-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2589.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2589.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows another archival view of a Shanghai church and its surroundings. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了上海教堂及周边环境的又一档案影像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Bílý ďábel v Pekingu 09", "北京历史风光旧影（1932）"],
+      "title": [
+        "Bílý ďábel v Pekingu 09",
+        "北京历史风光旧影（1932）"
+      ],
       "creator": "Enrique Stanko Vráz",
       "date": "1932",
       "image": "pd-shanghai-museum-031.webp",
@@ -469,10 +530,14 @@
       "text": [
         "Public-domain historical record depicting Bílý ďábel v Pekingu 09 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「北京历史风光旧影（1932）」（1932，Enrique Stanko Vráz）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Bílý ďábel v Pekingu 39", "北京历史风光旧影（1932）"],
+      "title": [
+        "Bílý ďábel v Pekingu 39",
+        "北京历史风光旧影（1932）"
+      ],
       "creator": "Enrique Stanko Vráz",
       "date": "1932",
       "image": "pd-shanghai-museum-032.webp",
@@ -483,14 +548,15 @@
       "text": [
         "Public-domain historical record depicting Bílý ďábel v Pekingu 39 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「北京历史风光旧影（1932）」（1932，Enrique Stanko Vráz）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "China - Volume 2 - Street Scene in Shanghai",
-        "上海街道市井旧影（1902）"
+        "Street Scene in Shanghai (1902)",
+        "上海街道（1902）"
       ],
-      "creator": "Captain F. Brinkley",
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-shanghai-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China_-_Volume_2_-_Street_Scene_in_Shanghai.jpg",
@@ -498,16 +564,16 @@
       "attribution": "Captain F. Brinkley · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China_-_Volume_2_-_Street_Scene_in_Shanghai.jpg",
       "text": [
-        "Public-domain historical record depicting China - Volume 2 - Street Scene in Shanghai (1902, Captain F. Brinkley). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海街道市井旧影（1902）」（1902，Captain F. Brinkley）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1902 shows a street in Shanghai with traditional shopfronts, signs and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1902的照片记录了上海传统店铺、招牌与行人构成的街景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - A common means of transport on the streets of Shanghai",
-        "上海街道市井港口旧影（1911）"
+        "Common Means of Transport on Shanghai Streets (1911)",
+        "上海街头常见交通工具（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-shanghai-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_A_common_means_of_transport_on_the_streets_of_Shanghai.jpg",
@@ -515,16 +581,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_A_common_means_of_transport_on_the_streets_of_Shanghai.jpg",
       "text": [
-        "Public-domain historical record depicting Farmers of forty centuries - A common means of transport on the streets of Shanghai (1911, Unknown photographer Unknown photographer). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海街道市井港口旧影（1911）」（1911，Unknown photographer Unknown photographer）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1911 shows a crowded Shanghai street with wheelbarrows, carts and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了独轮车、板车与行人穿行的上海街头。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - Boat loads of fuel",
-        "苏州舟楫旧影（1911）"
+        "Boat Loads of Fuel near Suzhou (1911)",
+        "苏州河道运载柴薪的船只（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-shanghai-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Boat_loads_of_fuel.jpg",
@@ -532,16 +598,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Boat_loads_of_fuel.jpg",
       "text": [
-        "Public-domain historical record depicting Farmers of forty centuries - Boat loads of fuel (1911, Unknown photographer Unknown photographer). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苏州舟楫旧影（1911）」（1911，Unknown photographer Unknown photographer）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1911 shows boats loaded with bundles of fuel on a canal near Suzhou. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了苏州附近河道上满载柴薪的舟船。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - sewing circle",
-        "上海历史风光旧影（1911）"
+        "Sewing Circle in Shanghai (1911)",
+        "上海缝纫小组（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-shanghai-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_sewing_circle.jpg",
@@ -549,13 +615,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_sewing_circle.jpg",
       "text": [
-        "Public-domain historical record depicting Farmers of forty centuries - sewing circle (1911, Unknown photographer Unknown photographer). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1911）」（1911，Unknown photographer Unknown photographer）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1911 shows a group of Chinese women sewing together indoors. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了中国妇女围坐一起缝纫的室内场景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["First train of Huning Railway", "上海铁路列车旧影（1909）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "First Train of the Huning Railway (1909)",
+        "沪宁铁路首列火车（1909）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1909",
       "image": "pd-shanghai-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:First_train_of_Huning_Railway.jpg",
@@ -563,8 +632,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:First_train_of_Huning_Railway.jpg",
       "text": [
-        "Public-domain historical record depicting First train of Huning Railway (1909, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海铁路列车旧影（1909）」（1909，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1909 shows the first train on the Shanghai–Nanjing railway with its locomotive and carriages. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1909的照片记录了沪宁铁路首列火车与蒸汽机车。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -582,11 +651,15 @@
       "text": [
         "Public-domain historical record depicting Iap Ing-tsing and others 06 (1946, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「至大陸拜訪（1946年8月29日至1946年10月」（1946，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["L'eglise de T'ANG-MOU-K'IAO", "上海教堂旧影（1949）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Church in Shanghai (1949)",
+        "上海教堂旧影（1949）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1949",
       "image": "pd-shanghai-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:L%27eglise_de_T%27ANG-MOU-K%27IAO.jpg",
@@ -594,13 +667,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:L%27eglise_de_T%27ANG-MOU-K%27IAO.jpg",
       "text": [
-        "Public-domain historical record depicting L'eglise de T'ANG-MOU-K'IAO (1949, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海教堂旧影（1949）」（1949，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1949 shows a church building in Shanghai with its facade and entrance. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1949的照片记录了上海教堂的立面与入口。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["L'Observatoire de Zi-Ka-Wei", "上海历史风光旧影（1925）"],
-      "creator": "Observatoire de Zi-Ka-Wei (Chine).",
+      "title": [
+        "Zi-Ka-Wei Observatory (1925)",
+        "徐家汇观象台（1925）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1925",
       "image": "pd-shanghai-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:L%27Observatoire_de_Zi-Ka-Wei.jpg",
@@ -608,13 +684,16 @@
       "attribution": "Observatoire de Zi-Ka-Wei (Chine). · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:L%27Observatoire_de_Zi-Ka-Wei.jpg",
       "text": [
-        "Public-domain historical record depicting L'Observatoire de Zi-Ka-Wei (1925, Observatoire de Zi-Ka-Wei (Chine).). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1925）」（1925，Observatoire de Zi-Ka-Wei (Chine).）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1925 shows the Zi-Ka-Wei (Xujiahui) observatory buildings and instruments. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1925的照片记录了徐家汇观象台的建筑与设施。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["The Bund, Shanghai", "上海历史风光旧影（1875）"],
-      "creator": "Lai Afong",
+      "title": [
+        "The Bund, Shanghai (1875)",
+        "上海外滩（1875）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1875",
       "image": "pd-shanghai-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Lai_Afong%2C_The_Bund%2C_Shanghai%2C_c1870.jpg",
@@ -622,13 +701,16 @@
       "attribution": "Lai Afong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Lai_Afong%2C_The_Bund%2C_Shanghai%2C_c1870.jpg",
       "text": [
-        "Public-domain historical record depicting The Bund, Shanghai (1875, Lai Afong). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1875）」（1875，Lai Afong）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1875 shows the early Bund with its waterfront buildings, masts and consular flags. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1875的照片记录了早期外滩的江岸建筑、桅杆与旗帜。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["New Northern Gate", "上海城门旧影（1912）"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "New Northern Gate (1912)",
+        "上海新北门（1912）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-shanghai-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:New_Northern_Gate.jpg",
@@ -636,8 +718,8 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:New_Northern_Gate.jpg",
       "text": [
-        "Public-domain historical record depicting New Northern Gate (1912, Anonymous Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海城门旧影（1912）」（1912，Anonymous Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1912 shows the New Northern Gate of Shanghai's old city with its tower. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1912的照片记录了上海老城新北门与城楼。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -655,11 +737,15 @@
       "text": [
         "Public-domain historical record depicting Opium-Smokers. Shanghai, China, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Qingningsi station 1935", "上海火车站旧影（1935）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Qingningsi Station (1935)",
+        "清宁寺火车站（1935）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1935",
       "image": "pd-shanghai-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Qingningsi_station_1935.jpg",
@@ -667,8 +753,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Qingningsi_station_1935.jpg",
       "text": [
-        "Public-domain historical record depicting Qingningsi station 1935 (1935, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海火车站旧影（1935）」（1935，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1935 shows the station building and platform of Qingningsi station. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1935的照片记录了清宁寺火车站的站舍与月台。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -686,11 +772,15 @@
       "text": [
         "Public-domain historical record depicting Revolutionary soldiers on the Shanghai Daodai's yamen2 (1911, Francis Stafford). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「年辛亥革命军占领上海道台衙门」（1911，Francis Stafford）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Shanghai Pagoda", "上海古塔旧影（1860）"],
-      "creator": "Attributed to Felice A. Beato (Italy, 1825-1908)",
+      "title": [
+        "Shanghai Pagoda (1860)",
+        "上海古塔（1860）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1860",
       "image": "pd-shanghai-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai_Pagoda_LACMA_M.83.302.55.jpg",
@@ -698,27 +788,33 @@
       "attribution": "Attributed to Felice A. Beato (Italy, 1825-1908) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai_Pagoda_LACMA_M.83.302.55.jpg",
       "text": [
-        "Public-domain historical record depicting Shanghai Pagoda (1860, Attributed to Felice A. Beato (Italy, 1825-1908)). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海古塔旧影（1860）」（1860，Attributed to Felice A. Beato (Italy, 1825-1908)）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1860 shows an old Chinese pagoda rising above trees and low houses. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1860的照片记录了树丛与低矮房屋间耸立的古塔。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Shanghai-c1860s", "上海历史风光旧影（1860）"],
-      "creator": "unattributed",
-      "date": "1860",
+      "title": [
+        "Shanghai (c. 1860s)",
+        "上海旧影（约1860年代）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1860s",
       "image": "pd-shanghai-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai-c1860s.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "unattributed · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai-c1860s.png",
       "text": [
-        "Public-domain historical record depicting Shanghai-c1860s (1860, unattributed). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1860）」（1860，unattributed）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from c. 1860s shows an early view of Shanghai's waterfront and buildings. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1860s的照片记录了上海早期江岸与建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Street Shanghai 02", "上海街道市井旧影（1945）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Street in Shanghai (1945)",
+        "上海街道（1945）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-shanghai-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Street_Shanghai_02.jpg",
@@ -726,8 +822,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Street_Shanghai_02.jpg",
       "text": [
-        "Public-domain historical record depicting Street Shanghai 02 (1945, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海街道市井旧影（1945）」（1945，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows a street in Shanghai with shops and people after the war. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1945的照片记录了战后上海店铺与行人的街道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -745,7 +841,8 @@
       "text": [
         "Public-domain historical record depicting Tcitp d429 shanghai volunteer corps (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -762,14 +859,15 @@
       "text": [
         "Public-domain historical record depicting Tcitp d430 officers of the shanghai volunteer corps (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tcitp d450 foreign banking executives at shanghai",
-        "安庆历史风光旧影（1908）"
+        "Foreign Banking Executives in Shanghai (1908)",
+        "上海外国银行高管（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-shanghai-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d450_foreign_banking_executives_at_shanghai.jpg",
@@ -777,16 +875,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d450_foreign_banking_executives_at_shanghai.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d450 foreign banking executives at shanghai (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「安庆历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a group of foreign banking executives standing or seated in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了外国银行高管在沪的合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d461 shanghai dock & engineering co",
-        "上海历史风光旧影（1908）"
+        "Shanghai Dock & Engineering Co. (I) (1908)",
+        "上海船坞工程公司（一）（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-shanghai-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d461_shanghai_dock_%26_engineering_co.jpg",
@@ -794,16 +892,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d461_shanghai_dock_%26_engineering_co.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d461 shanghai dock & engineering co (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the shipyard and engineering works of Shanghai Dock & Engineering Co.. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了上海船坞工程公司的船厂与车间。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d465 shanghai dock & engineering co",
-        "上海历史风光旧影（1908）"
+        "Shanghai Dock & Engineering Co. (II) (1908)",
+        "上海船坞工程公司（二）（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-shanghai-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d465_shanghai_dock_%26_engineering_co.jpg",
@@ -811,13 +909,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d465_shanghai_dock_%26_engineering_co.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d465 shanghai dock & engineering co (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows another view of the shipyard workshops and waterfront. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了船厂车间与江岸的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tcitp d484 nippon yusen kaisha", "上海历史风光旧影（1908）"],
-      "creator": "Arnold Wright",
+      "title": [
+        "Nippon Yusen Kaisha (1908)",
+        "日本邮船会社上海支店（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-shanghai-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d484_nippon_yusen_kaisha.jpg",
@@ -825,12 +926,15 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d484_nippon_yusen_kaisha.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d484 nippon yusen kaisha (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the Nippon Yusen Kaisha building and harbour offices in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了日本邮船会社的办公楼与码头。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tcitp d486 shanghai officials", "上海历史风光旧影（1908）"],
+      "title": [
+        "Tcitp d486 shanghai officials",
+        "上海历史风光旧影（1908）"
+      ],
       "creator": "Arnold Wright",
       "date": "1908",
       "image": "pd-shanghai-museum-055.webp",
@@ -841,14 +945,15 @@
       "text": [
         "Public-domain historical record depicting Tcitp d486 shanghai officials (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tcitp d487 tugs & launches of the kochien transportation co",
-        "上海港口旧影（1908）"
+        "Tugs and Launches of the Kochien Transportation Co. (1908)",
+        "Kochien运输公司拖船与汽艇（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-shanghai-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d487_tugs_%26_launches_of_the_kochien_transportation_co.jpg",
@@ -856,13 +961,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d487_tugs_%26_launches_of_the_kochien_transportation_co.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d487 tugs & launches of the kochien transportation co (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海港口旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a row of tugboats and launches moored together. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了并排停泊的拖船与汽艇。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tcitp d491 nissen kisen kaisha", "上海历史风光旧影（1908）"],
-      "creator": "Arnold Wright",
+      "title": [
+        "Nissen Kisen Kaisha (1908)",
+        "日本汽船会社（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-shanghai-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d491_nissen_kisen_kaisha.jpg",
@@ -870,13 +978,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d491_nissen_kisen_kaisha.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d491 nissen kisen kaisha (1908, Arnold Wright). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the office or wharf of Nissen Kisen Kaisha in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了日本汽船会社的办公楼或码头。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["THE SHANGHAI WHEEL- BARROW", "上海历史风光旧影（1898）"],
-      "creator": "John Thomson",
+      "title": [
+        "The Shanghai Wheelbarrow (1898)",
+        "上海独轮车（1898）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1898",
       "image": "pd-shanghai-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:THE_SHANGHAI_WHEEL-_BARROW.jpg",
@@ -884,12 +995,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:THE_SHANGHAI_WHEEL-_BARROW.jpg",
       "text": [
-        "Public-domain historical record depicting THE SHANGHAI WHEEL- BARROW (1898, John Thomson). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1898 shows a Chinese wheelbarrow with passengers or goods on a Shanghai road. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1898的照片记录了上海路上载人运货的独轮车。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["上海神社", "上海神社"],
+      "title": [
+        "上海神社",
+        "上海神社"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1920",
       "image": "pd-shanghai-museum-059.webp",
@@ -900,10 +1014,14 @@
       "text": [
         "Public-domain historical record depicting 上海神社 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「上海神社」（1920，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜東印画輯 01 115 \"印度巡査（上海）\"", "印度巡査（上海"],
+      "title": [
+        "亜東印画輯 01 115 \"印度巡査（上海）\"",
+        "印度巡査（上海"
+      ],
       "creator": "亜東印画協会",
       "date": "Early 20th century",
       "image": "pd-shanghai-museum-060.webp",
@@ -914,24 +1032,31 @@
       "text": [
         "Public-domain historical record depicting 亜東印画輯 01 115 \"印度巡査（上海）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「印度巡査（上海」（Early 20th century，亜東印画協会）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜東印画輯 01 116 \"黄浦灘路＝バンド（上海）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Nanjing Road (from Ajia Taikan)",
+        "南京路（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-shanghai-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_116_%22%E9%BB%84%E6%B5%A6%E7%81%98%E8%B7%AF%EF%BC%9D%E3%83%90%E3%83%B3%E3%83%89%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_116_%22%E9%BB%84%E6%B5%A6%E7%81%98%E8%B7%AF%EF%BC%9D%E3%83%90%E3%83%B3%E3%83%89%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 116 \"黄浦灘路＝バンド（上海）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a busy Nanjing Road with shops, signs and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了南京路商铺、招牌与往来行人。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 117 \"罷市中の南京路（上海）\"", "南京路（上海"],
+      "title": [
+        "亜東印画輯 01 117 \"罷市中の南京路（上海）\"",
+        "南京路（上海"
+      ],
       "creator": "亜東印画協会",
       "date": "Early 20th century",
       "image": "pd-shanghai-museum-062.webp",
@@ -942,39 +1067,49 @@
       "text": [
         "Public-domain historical record depicting 亜東印画輯 01 117 \"罷市中の南京路（上海）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南京路（上海」（Early 20th century，亜東印画協会）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜東印画輯 01 120 \"女夫船頭（上海）\"", "女夫船頭（上海"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Boatman and Wife (from Ajia Taikan)",
+        "船夫与妻子（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-shanghai-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_120_%22%E5%A5%B3%E5%A4%AB%E8%88%B9%E9%A0%AD%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_120_%22%E5%A5%B3%E5%A4%AB%E8%88%B9%E9%A0%AD%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 120 \"女夫船頭（上海）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「女夫船頭（上海」（Early 20th century，亜東印画協会）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a boatman and his wife aboard a small boat on a Shanghai waterway. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了上海水道小船上的一对船夫夫妻。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 121 \"小渡船（上海）\"", "小渡船（上海"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Small Ferryboat (from Ajia Taikan)",
+        "小渡船（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-shanghai-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_121_%22%E5%B0%8F%E6%B8%A1%E8%88%B9%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_121_%22%E5%B0%8F%E6%B8%A1%E8%88%B9%EF%BC%88%E4%B8%8A%E6%B5%B7%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 121 \"小渡船（上海）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「小渡船（上海」（Early 20th century，亜東印画協会）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a small ferry carrying passengers across a Shanghai creek. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了载客横渡上海河浜的小渡船。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["哈同花园建筑", "哈同花园建筑"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Hardoon Garden (1949)",
+        "哈同花园建筑（1949）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1949",
       "image": "pd-shanghai-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%90%8C%E8%8A%B1%E5%9B%AD%E5%BB%BA%E7%AD%91.jpg",
@@ -982,14 +1117,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%90%8C%E8%8A%B1%E5%9B%AD%E5%BB%BA%E7%AD%91.jpg",
       "text": [
-        "Public-domain historical record depicting 哈同花园建筑 (1949, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「哈同花园建筑」（1949，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1949 shows the pavilions and courtyards of Hardoon Garden in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1949的照片记录了上海哈同花园的楼阁与院落。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Drie Chinezen in Shanghai gebruiken kruiwagen als vervoermiddel, RP-F-F01197-H",
-        "南京街景旧影（1860）"
+        "Three Chinese Men with a Wheelbarrow in Shanghai (1860)",
+        "上海推独轮车的三名男子（1860）"
       ],
       "creator": "Rijksmuseum",
       "date": "1860",
@@ -999,14 +1134,14 @@
       "attribution": "Rijksmuseum · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Drie_Chinezen_in_Shanghai_gebruiken_kruiwagen_als_vervoermiddel%2C_RP-F-F01197-H.jpg",
       "text": [
-        "Public-domain historical record depicting Drie Chinezen in Shanghai gebruiken kruiwagen als vervoermiddel, RP-F-F01197-H (1860, Rijksmuseum). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南京街景旧影（1860）」（1860，Rijksmuseum）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1860 shows three Chinese men using a wheelbarrow as transport on a Shanghai street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1860的照片记录了上海街头三名男子推着独轮车。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Openbare tuinen in Shanghai, RP-F-F01197-E",
-        "上海历史风光旧影（1860）"
+        "Public Gardens in Shanghai (1860)",
+        "上海公共花园（1860）"
       ],
       "creator": "Rijksmuseum",
       "date": "1860",
@@ -1016,13 +1151,16 @@
       "attribution": "Rijksmuseum · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Openbare_tuinen_in_Shanghai%2C_RP-F-F01197-E.jpg",
       "text": [
-        "Public-domain historical record depicting Openbare tuinen in Shanghai, RP-F-F01197-E (1860, Rijksmuseum). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1860）」（1860，Rijksmuseum）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1860 shows the landscaped paths and trees of the Public Gardens in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1860的照片记录了上海公共花园的园路与树木。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["A Greyhound Race Course, Shanghai", "佛國逸園競犬場"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Greyhound Race Course, Shanghai (1920)",
+        "上海逸园竞犬场（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-shanghai-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Greyhound_Race_Course%2C_Shanghai.jpg",
@@ -1030,12 +1168,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Greyhound_Race_Course%2C_Shanghai.jpg",
       "text": [
-        "Public-domain historical record depicting A Greyhound Race Course, Shanghai (1920, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「佛國逸園競犬場」（1920，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1920 shows a greyhound racing track in Shanghai with spectators along the rail. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1920的照片记录了上海竞犬场赛道与围栏边观众。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Back of postcard", "長澤寫眞館發行"],
+      "title": [
+        "Back of a Postcard (1928)",
+        "明信片背面（1928）"
+      ],
       "creator": "長澤寫眞館",
       "date": "1928",
       "image": "pd-shanghai-museum-069.webp",
@@ -1044,33 +1185,33 @@
       "attribution": "長澤寫眞館 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Back_of_postcard.png",
       "text": [
-        "Public-domain historical record depicting Back of postcard (1928, 長澤寫眞館). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「長澤寫眞館發行」（1928，長澤寫眞館）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1928 shows the reverse of a 1928 postcard with handwriting, address and publisher's imprint. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1928的照片记录了1928年明信片背面的手写字迹、地址与发行印记。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Berühmtes Theehaus - Chinesenstadt Shanghai (before 1900)",
-        "上海明信片旧影（1900）"
+        "Famous Teahouse in Shanghai Chinese City (c. 1900)",
+        "上海老城著名茶馆（约1900）"
       ],
-      "creator": "Unlisted author.",
-      "date": "1900",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1900",
       "image": "pd-shanghai-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ber%C3%BChmtes_Theehaus_-_Chinesenstadt_Shanghai_%28before_1900%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ber%C3%BChmtes_Theehaus_-_Chinesenstadt_Shanghai_%28before_1900%29.jpg",
       "text": [
-        "Public-domain historical record depicting Berühmtes Theehaus - Chinesenstadt Shanghai (before 1900) (1900, Unlisted author.). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海明信片旧影（1900）」（1900，Unlisted author.）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from c. 1900 shows a multi-storey teahouse in Shanghai's Chinese city with balconies and visitors. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1900的照片记录了上海老城多层茶馆的楼阁与茶客。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Chinese Tea House in Native City Shanghai (1912) 02",
-        "上海明信片旧影（1912）"
+        "Chinese Teahouse in Native City Shanghai (II) (1912)",
+        "上海老城茶馆（二）（1912）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-shanghai-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chinese_Tea_House_in_Native_City_Shanghai_%281912%29_02.jpg",
@@ -1078,8 +1219,8 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chinese_Tea_House_in_Native_City_Shanghai_%281912%29_02.jpg",
       "text": [
-        "Public-domain historical record depicting Chinese Tea House in Native City Shanghai (1912) 02 (1912, Unlisted author.). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海明信片旧影（1912）」（1912，Unlisted author.）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1912 shows a teahouse interior or exterior with people drinking tea. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1912的照片记录了茶馆内外的茶客与陈设。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -1097,11 +1238,15 @@
       "text": [
         "Public-domain historical record depicting Dajochin Monument and Tochica,Shanghai (1928, 長澤寫眞館). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「展现了上海的风景（推测为日本昭和年间创作或拍摄」（1928，長澤寫眞館）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Foochow Road, Shanghai", "福州路"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Foochow Road, Shanghai (1930)",
+        "福州路（1930）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-shanghai-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochow_Road%2C_Shanghai.jpg",
@@ -1109,8 +1254,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochow_Road%2C_Shanghai.jpg",
       "text": [
-        "Public-domain historical record depicting Foochow Road, Shanghai (1930, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州路」（1930，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1930 shows Foochow Road lined with bookshops, signs and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1930的照片记录了书店、招牌与行人林立的福州路。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -1128,24 +1273,31 @@
       "text": [
         "Public-domain historical record depicting Foreign Battleships in Whang Poo River, Shanghai (1901, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「黄浦江上的列强战舰」（1901，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["France Town in Shanghai 1905", "上海街道市井旧影（1905）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1900",
+      "title": [
+        "French Town in Shanghai (1905)",
+        "上海法租界街景（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1905",
       "image": "pd-shanghai-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:France_Town_in_Shanghai_1905.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:France_Town_in_Shanghai_1905.jpg",
       "text": [
-        "Public-domain historical record depicting France Town in Shanghai 1905 (1900, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海街道市井旧影（1905）」（1900，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1905 shows a street in the French concession of Shanghai with European facades and trees. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1905的照片记录了上海法租界带欧式立面与行道树的街道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Iltis-Denkmal, Shanghai (1905) 02", "上海明信片旧影（1905）"],
+      "title": [
+        "Iltis-Denkmal, Shanghai (1905) 02",
+        "上海明信片旧影（1905）"
+      ],
       "creator": "Unlisted author.",
       "date": "1905",
       "image": "pd-shanghai-museum-076.webp",
@@ -1156,11 +1308,15 @@
       "text": [
         "Public-domain historical record depicting Iltis-Denkmal, Shanghai (1905) 02 (1905, Unlisted author.). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「上海明信片旧影（1905）」（1905，Unlisted author.）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Japanese building Shanghai 04", "上海老建筑旧影（1945）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Japanese Building in Shanghai (I) (1945)",
+        "上海日式建筑（一）（1945）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-shanghai-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Japanese_building_Shanghai_04.jpg",
@@ -1168,13 +1324,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Japanese_building_Shanghai_04.jpg",
       "text": [
-        "Public-domain historical record depicting Japanese building Shanghai 04 (1945, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海老建筑旧影（1945）」（1945，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows a Japanese-built structure in Shanghai with its facade and gate. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1945的照片记录了上海一处日式建筑的立面与院门。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Japanese building Shanghai 06", "上海老建筑旧影（1945）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Japanese Building in Shanghai (II) (1945)",
+        "上海日式建筑（二）（1945）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-shanghai-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Japanese_building_Shanghai_06.jpg",
@@ -1182,16 +1341,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Japanese_building_Shanghai_06.jpg",
       "text": [
-        "Public-domain historical record depicting Japanese building Shanghai 06 (1945, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海老建筑旧影（1945）」（1945，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows a second Japanese building in Shanghai with tiled roof and walls. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1945的照片记录了另一处日式建筑的瓦顶与墙体。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Kading (near Shanghai) The Lake with Temple (1910)",
-        "上海寺庙湖泊旧影（1910）"
+        "Kading Lake with Temple near Shanghai (1910)",
+        "上海附近嘉定湖与寺庙（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-shanghai-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kading_%28near_Shanghai%29_The_Lake_with_Temple_%281910%29.jpg",
@@ -1199,16 +1358,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kading_%28near_Shanghai%29_The_Lake_with_Temple_%281910%29.jpg",
       "text": [
-        "Public-domain historical record depicting Kading (near Shanghai) The Lake with Temple (1910) (1910, Unlisted author.). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海寺庙湖泊旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows a lake near Kading (Jiading) with a temple beside the water. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了嘉定湖面与临水寺庙。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Kading (near Shanghei) A famous Temple (1910)",
-        "上海寺庙明信片旧影（1910）"
+        "Kading Famous Temple near Shanghai (1910)",
+        "上海附近嘉定名寺（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-shanghai-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kading_%28near_Shanghei%29_A_famous_Temple_%281910%29.jpg",
@@ -1216,13 +1375,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kading_%28near_Shanghei%29_A_famous_Temple_%281910%29.jpg",
       "text": [
-        "Public-domain historical record depicting Kading (near Shanghei) A famous Temple (1910) (1910, Unlisted author.). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海寺庙明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows a temple building at Kading with curved roofs and courtyard. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了嘉定一座寺庙的飞檐与院落。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Nanking Band in Shanghai", "晚清时期的上海南京路外滩"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Nanking Road and the Bund in Late Qing Shanghai (1911)",
+        "晚清上海南京路与外滩（1911）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-shanghai-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanking_Band_in_Shanghai.jpg",
@@ -1230,33 +1392,33 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanking_Band_in_Shanghai.jpg",
       "text": [
-        "Public-domain historical record depicting Nanking Band in Shanghai (1911, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「晚清时期的上海南京路外滩」（1911，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1911 shows a street band and crowd at Nanking Road and the Bund in late Qing Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1911的照片记录了晚清南京路与外滩的乐队与人群。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Nanking Road, Shanghai, circa 1930s",
-        "约1930年代的上海南京路"
+        "Nanking Road, Shanghai (c. 1930s)",
+        "上海南京路（约1930年代）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1930",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1930s",
       "image": "pd-shanghai-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Nanking_Road%2C_Shanghai%2C_circa_1930s.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nanking_Road%2C_Shanghai%2C_circa_1930s.jpg",
       "text": [
-        "Public-domain historical record depicting Nanking Road, Shanghai, circa 1930s (1930, Unknown author Unknown author). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「约1930年代的上海南京路」（1930，Unknown author Unknown author）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from c. 1930s shows Nanking Road crowded with pedestrians, shops and department stores. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1930s的照片记录了南京路熙攘的人群、商铺与百货公司。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. Native method of manufacturing cotton cloth (NYPL Hades-2359224-4043580)",
-        "上海历史风光旧影（1908）"
+        "Cotton Cloth Manufacturing, Shanghai (I) (1908)",
+        "上海土布织造（一）（1908）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1908",
       "image": "pd-shanghai-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._Native_method_of_manufacturing_cotton_cloth_%28NYPL_Hades-2359224-4043580%29.jpg",
@@ -1264,16 +1426,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._Native_method_of_manufacturing_cotton_cloth_%28NYPL_Hades-2359224-4043580%29.jpg",
       "text": [
-        "Public-domain historical record depicting Shanghai. Native method of manufacturing cotton cloth (NYPL Hades-2359224-4043580) (1908, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows workers weaving cotton cloth by traditional methods in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了上海工匠用传统方法织造棉布。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. Native method of manufacturing cotton cloth (NYPL Hades-2359224-4043580)",
-        "上海历史风光旧影（1908）"
+        "Cotton Cloth Manufacturing, Shanghai (II) (1908)",
+        "上海土布织造（二）（1908）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1908",
       "image": "pd-shanghai-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._Native_method_of_manufacturing_cotton_cloth_%28NYPL_Hades-2359224-4043580%29.tiff",
@@ -1281,16 +1443,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._Native_method_of_manufacturing_cotton_cloth_%28NYPL_Hades-2359224-4043580%29.tiff",
       "text": [
-        "Public-domain historical record depicting Shanghai. Native method of manufacturing cotton cloth (NYPL Hades-2359224-4043580) (1908, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海历史风光旧影（1908）」（1908，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a companion view of workers weaving cotton cloth in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了上海工匠织造土布的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. View and harbour life (NYPL Hades-2359243-4043599)",
-        "上海海港宫殿旧影（1920）"
+        "View and Harbour Life, Shanghai (I) (1920)",
+        "上海江景与港口生活（一）（1920）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1920",
       "image": "pd-shanghai-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._View_and_harbour_life_%28NYPL_Hades-2359243-4043599%29.jpg",
@@ -1298,16 +1460,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._View_and_harbour_life_%28NYPL_Hades-2359243-4043599%29.jpg",
       "text": [
-        "Public-domain historical record depicting Shanghai. View and harbour life (NYPL Hades-2359243-4043599) (1920, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海海港宫殿旧影（1920）」（1920，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1920 shows boats, junks and harbour activity on the Shanghai waterfront. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1920的照片记录了上海江面的舟船与港口生活。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. View and harbour life (NYPL Hades-2359243-4043599)",
-        "上海海港宫殿旧影（1920）"
+        "View and Harbour Life, Shanghai (II) (1920)",
+        "上海江景与港口生活（二）（1920）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1920",
       "image": "pd-shanghai-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._View_and_harbour_life_%28NYPL_Hades-2359243-4043599%29.tiff",
@@ -1315,16 +1477,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._View_and_harbour_life_%28NYPL_Hades-2359243-4043599%29.tiff",
       "text": [
-        "Public-domain historical record depicting Shanghai. View and harbour life (NYPL Hades-2359243-4043599) (1920, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海海港宫殿旧影（1920）」（1920，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1920 shows a second harbour scene with boats along the Shanghai waterfront. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1920的照片记录了上海江岸舟船往来的另一景象。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. Hongkew Market (NYPL Hades-2359244-4043600)",
-        "上海集市宫殿旧影（1910）"
+        "Hongkew Market, Shanghai (I) (1910)",
+        "上海虹口市场（一）（1910）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1910",
       "image": "pd-shanghai-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._Hongkew_Market_%28NYPL_Hades-2359244-4043600%29.jpg",
@@ -1332,16 +1494,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._Hongkew_Market_%28NYPL_Hades-2359244-4043600%29.jpg",
       "text": [
-        "Public-domain historical record depicting Shanghai. Hongkew Market (NYPL Hades-2359244-4043600) (1910, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海集市宫殿旧影（1910）」（1910，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows a crowded market in Hongkew with stalls, baskets and shoppers. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了虹口市场密集的摊位、竹筐与顾客。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. Hongkew Market (NYPL Hades-2359244-4043600)",
-        "上海集市宫殿旧影（1910）"
+        "Hongkew Market, Shanghai (II) (1910)",
+        "上海虹口市场（二）（1910）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1910",
       "image": "pd-shanghai-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._Hongkew_Market_%28NYPL_Hades-2359244-4043600%29.tiff",
@@ -1349,16 +1511,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._Hongkew_Market_%28NYPL_Hades-2359244-4043600%29.tiff",
       "text": [
-        "Public-domain historical record depicting Shanghai. Hongkew Market (NYPL Hades-2359244-4043600) (1910, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海集市宫殿旧影（1910）」（1910，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows another view of the busy Hongkew Market in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了上海虹口市场的另一繁忙视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. A Chinese funeral (NYPL Hades-2359270-4043626)",
-        "上海港口旧影（1908）"
+        "Chinese Funeral in Shanghai (I) (1908)",
+        "上海传统葬礼（一）（1908）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1908",
       "image": "pd-shanghai-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Chinese_funeral_%28NYPL_Hades-2359270-4043626%29.jpg",
@@ -1366,16 +1528,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Chinese_funeral_%28NYPL_Hades-2359270-4043626%29.jpg",
       "text": [
-        "Public-domain historical record depicting Shanghai. A Chinese funeral (NYPL Hades-2359270-4043626) (1908, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海港口旧影（1908）」（1908，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a Chinese funeral procession in Shanghai with banners, mourners and sedan chairs. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了上海传统出殡队伍、幡旗与送葬者。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. A Chinese funeral (NYPL Hades-2359270-4043626)",
-        "上海港口旧影（1908）"
+        "Chinese Funeral in Shanghai (II) (1908)",
+        "上海传统葬礼（二）（1908）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1908",
       "image": "pd-shanghai-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Chinese_funeral_%28NYPL_Hades-2359270-4043626%29.tiff",
@@ -1383,16 +1545,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Chinese_funeral_%28NYPL_Hades-2359270-4043626%29.tiff",
       "text": [
-        "Public-domain historical record depicting Shanghai. A Chinese funeral (NYPL Hades-2359270-4043626) (1908, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海港口旧影（1908）」（1908，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a second view of a Chinese funeral procession in Shanghai. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了上海传统出殡仪式的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. A Buddhist temple in the old city (NYPL Hades-2359281-4043637)",
-        "上海寺庙街道市井旧影（1908）"
+        "Buddhist Temple in the Old City of Shanghai (I) (1908)",
+        "上海老城佛寺（一）（1908）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1908",
       "image": "pd-shanghai-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Buddhist_temple_in_the_old_city_%28NYPL_Hades-2359281-4043637%29.jpg",
@@ -1400,16 +1562,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Buddhist_temple_in_the_old_city_%28NYPL_Hades-2359281-4043637%29.jpg",
       "text": [
-        "Public-domain historical record depicting Shanghai. A Buddhist temple in the old city (NYPL Hades-2359281-4043637) (1908, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海寺庙街道市井旧影（1908）」（1908，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a Buddhist temple in Shanghai's old city with courtyard and tiled halls. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了上海老城佛寺的院落与殿宇。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Shanghai. A Buddhist temple in the old city (NYPL Hades-2359281-4043637)",
-        "上海寺庙街道市井旧影（1908）"
+        "Buddhist Temple in the Old City of Shanghai (II) (1908)",
+        "上海老城佛寺（二）（1908）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1908",
       "image": "pd-shanghai-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Buddhist_temple_in_the_old_city_%28NYPL_Hades-2359281-4043637%29.tiff",
@@ -1417,8 +1579,8 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shanghai._A_Buddhist_temple_in_the_old_city_%28NYPL_Hades-2359281-4043637%29.tiff",
       "text": [
-        "Public-domain historical record depicting Shanghai. A Buddhist temple in the old city (NYPL Hades-2359281-4043637) (1908, Scan by NYPL). Selected independently as visual heritage context for 上海 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海寺庙街道市井旧影（1908）」（1908，Scan by NYPL）。本展厅为独立策展的上海历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows another view of the Buddhist temple in Shanghai's old city. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了上海老城佛寺的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     }
   ],

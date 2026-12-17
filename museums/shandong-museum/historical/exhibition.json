@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Zhongshan Road and Hubei Road", "中山路与湖北路路口"],
+      "title": [
+        "Zhongshan Road and Hubei Road",
+        "中山路与湖北路路口"
+      ],
       "creator": "Unknown author",
       "date": "1920s",
       "image": "pd-shandong-museum.jpg",
@@ -33,11 +36,15 @@
       "text": [
         "This historical image, dated 9 September 1928, shows USS Hart (DM-8) in the harbour of Chefoo, China, on 9 September 1928 (NH 64571). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了山东历史影像（9 September 1928）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["1899 manuscript view of Qingdao", "山东历史影像"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Manuscript View of Qingdao (1899)",
+        "青岛手绘景观图（1899）"
+      ],
+      "creator": "Unknown draughtsman / 佚名绘者",
       "date": "1899",
       "image": "pd-shandong-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1899_manuscript_view_of_Qingdao.jpg",
@@ -45,26 +52,32 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1899_manuscript_view_of_Qingdao.jpg",
       "text": [
-        "This historical image, dated 1899, shows 1899 manuscript view of Qingdao. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1899）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A manuscript drawing from 1899 shows the bay and settlement of Qingdao. Look at the hand-drawn shoreline, hills and cluster of houses along the water.",
+        "1899年的一幅手绘图描绘青岛海湾与聚落。留意手绘海岸线、山丘与沿水聚集的房屋。"
       ]
     },
     {
-      "title": ["Tsingtau Postkarten ca 1900 Holz", "山东历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "Date unknown",
+      "title": [
+        "Tsingtau Postcard (c. 1900)",
+        "青岛明信片（约1900）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
+      "date": "c. 1900",
       "image": "pd-shandong-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Holz.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Holz.jpg",
       "text": [
-        "This historical image, dated Date unknown, shows Tsingtau Postkarten ca 1900 Holz. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the young German settlement of Tsingtau around 1900. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了约1900年的青岛新城区。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Postkarten ca 1900 Bismarckkasernen", "山东历史影像"],
+      "title": [
+        "Tsingtau Postkarten ca 1900 Bismarckkasernen",
+        "山东历史影像"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "Date unknown",
       "image": "pd-shandong-museum-05.webp",
@@ -75,55 +88,65 @@
       "text": [
         "This historical image, dated Date unknown, shows Tsingtau Postkarten ca 1900 Bismarckkasernen. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了山东历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Tsingtau Postkarten ca 1900 Kiautschou", "山东历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "Date unknown",
+      "title": [
+        "Tsingtau Kiautschou Postcard (c. 1900)",
+        "青岛胶澳明信片（约1900）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
+      "date": "c. 1900",
       "image": "pd-shandong-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Kiautschou.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Kiautschou.jpg",
       "text": [
-        "This historical image, dated Date unknown, shows Tsingtau Postkarten ca 1900 Kiautschou. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the bay and settlement of Kiautschou around 1900. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了约1900年的胶澳海湾与聚落。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
       "title": [
-        "Tsingtau Postkarten ca 1900 Gouverneurswohnhaus",
-        "山东历史影像"
+        "Governor's Residence, Tsingtau (c. 1900)",
+        "青岛总督官邸（约1900年明信片）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Date unknown",
+      "creator": "Unknown publisher / 佚名发行",
+      "date": "c. 1900",
       "image": "pd-shandong-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Gouverneurswohnhaus.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Gouverneurswohnhaus.jpg",
       "text": [
-        "This historical image, dated Date unknown, shows Tsingtau Postkarten ca 1900 Gouverneurswohnhaus. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the governor's residence on a hill above Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了青岛山丘上的总督官邸。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Postkarten ca 1900 Gouverneurshaus", "山东历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "Date unknown",
+      "title": [
+        "Governor's House, Tsingtau (c. 1900)",
+        "青岛总督府（约1900年明信片）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
+      "date": "c. 1900",
       "image": "pd-shandong-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Gouverneurshaus.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Gouverneurshaus.jpg",
       "text": [
-        "This historical image, dated Date unknown, shows Tsingtau Postkarten ca 1900 Gouverneurshaus. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the governor's official house in Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了青岛总督府办公楼。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsintau Kiautshou Die Chinesen Kompanie 1902", "山东历史影像"],
+      "title": [
+        "Tsintau Kiautshou Die Chinesen Kompanie 1902",
+        "山东历史影像"
+      ],
       "creator": "uploaded by-- Immanuel Giel 10:40, 5 June 2007 (UTC)",
       "date": "1902",
       "image": "pd-shandong-museum-09.webp",
@@ -134,24 +157,31 @@
       "text": [
         "This historical image, dated 1902, shows Tsintau Kiautshou Die Chinesen Kompanie 1902. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了山东历史影像（1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Partie aus der Tsingtauer Schweiz 1906", "山东历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "A Scene in the Tsingtauer Schweiz (1906)",
+        "青岛瑞士山景（1906）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1906",
       "image": "pd-shandong-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Partie_aus_der_Tsingtauer_Schweiz_1906.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Partie_aus_der_Tsingtauer_Schweiz_1906.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Partie aus der Tsingtauer Schweiz 1906. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the granite hills of the so-called Tsingtauer Schweiz. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了被称为“青岛瑞士”的花岗岩山景。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Signalstation auf dem Signalberg 1901", "山东历史影像"],
+      "title": [
+        "Signalstation auf dem Signalberg 1901",
+        "山东历史影像"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "c. 1900",
       "image": "pd-shandong-museum-11.webp",
@@ -162,14 +192,15 @@
       "text": [
         "This historical image, dated c. 1900, shows Signalstation auf dem Signalberg 1901. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tsingtau Kiautschou Princess Irenen Strasse 1903",
-        "山东历史影像"
+        "Prinzessin-Irenen-Strasse, Tsingtau (1903)",
+        "青岛伊伦妮公主街（1903）"
       ],
-      "creator": "uploaded by-- Immanuel Giel 10:38, 5 June 2007 (UTC)",
+      "creator": "Unknown publisher / 佚名发行",
       "date": "1903",
       "image": "pd-shandong-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Kiautschou_Princess_Irenen_Strasse_1903.jpg",
@@ -177,16 +208,16 @@
       "attribution": "uploaded by-- Immanuel Giel 10:38, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Kiautschou_Princess_Irenen_Strasse_1903.jpg",
       "text": [
-        "This historical image, dated 1903, shows Tsingtau Kiautschou Princess Irenen Strasse 1903. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1903）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows a quiet residential street in German-era Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了德占时期青岛安静的街道。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
       "title": [
-        "Z. Province Shantung showing markets, towns and district for strawbraid and silk produce, places where the poppy is grew",
-        "山东历史影像"
+        "Map of Shandong Markets, Strawbraid, Silk and Poppy (1890)",
+        "山东物产与集市分布图（1890）"
       ],
-      "creator": "Unknown",
+      "creator": "Unknown cartographer / 佚名",
       "date": "1890",
       "image": "pd-shandong-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Z._Province_Shantung_showing_markets%2C_towns_and_district_for_strawbraid_and_silk_produce%2C_places_where_the_poppy_is_grewn_and_opium_produced%2C_coal_mines_that_have_seen_and_are_new_worked%2C_the_gold_mines_at_Minghai..._-_btv1b53058772z.jpg",
@@ -194,12 +225,15 @@
       "attribution": "Unknown · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Z._Province_Shantung_showing_markets%2C_towns_and_district_for_strawbraid_and_silk_produce%2C_places_where_the_poppy_is_grewn_and_opium_produced%2C_coal_mines_that_have_seen_and_are_new_worked%2C_the_gold_mines_at_Minghai..._-_btv1b53058772z.jpg",
       "text": [
-        "This historical image, dated 1890, shows Z. Province Shantung showing markets, towns and district for strawbraid and silk produce, places where the poppy is grew. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1890）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows an 1890 English map of Shandong showing markets, strawbraid, silk and poppy-growing districts. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了1890年标出集市、草辫、丝绸与罂粟产区的英文山东地图。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["SMS Torpedoboot 1903", "山东历史影像"],
+      "title": [
+        "SMS Torpedoboot 1903",
+        "山东历史影像"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "c. 1900",
       "image": "pd-shandong-museum-14.webp",
@@ -210,25 +244,32 @@
       "text": [
         "This historical image, dated c. 1900, shows SMS Torpedoboot 1903. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Gouvernements Lazarett 1909", "山东历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "Government Hospital, Tsingtau (1909)",
+        "青岛总督府医院（1909）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
+      "date": "1909",
       "image": "pd-shandong-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gouvernements_Lazarett_1909.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gouvernements_Lazarett_1909.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Gouvernements Lazarett 1909. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the government hospital building in Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了青岛的总督府医院建筑。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["A Street in Chefoo, China (1910) 02", "山东历史影像"],
-      "creator": "Unlisted author.",
+      "title": [
+        "A Street in Chefoo (II) (1910)",
+        "烟台街道（二）（1910）"
+      ],
+      "creator": "Unlisted author / 佚名",
       "date": "1910",
       "image": "pd-shandong-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Street_in_Chefoo%2C_China_%281910%29_02.jpg",
@@ -236,13 +277,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Street_in_Chefoo%2C_China_%281910%29_02.jpg",
       "text": [
-        "This historical image, dated 1910, shows A Street in Chefoo, China (1910) 02. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows a commercial street in Chefoo (Yantai) lined with stone and brick buildings. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了烟台由砖石建筑构成的商业街道。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Gouvernements-Lazarett (1910)", "山东历史影像"],
-      "creator": "Unlisted author.",
+      "title": [
+        "Government Hospital, Tsingtau (1910)",
+        "青岛总督府医院（1910）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "1910",
       "image": "pd-shandong-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Gouvernements-Lazarett_%281910%29.jpg",
@@ -250,13 +294,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Gouvernements-Lazarett_%281910%29.jpg",
       "text": [
-        "This historical image, dated 1910, shows Tsingtau Gouvernements-Lazarett (1910). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the government hospital at Tsingtau seen from another angle. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了另一角度的青岛总督府医院。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Badestrand ca 1900", "山东历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 10:35, 5 June 2007 (UTC)",
+      "title": [
+        "Bathing Beach, Tsingtau (c. 1900)",
+        "青岛海滨浴场（约1900）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "c. 1900",
       "image": "pd-shandong-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Badestrand_ca_1900.jpg",
@@ -264,13 +311,16 @@
       "attribution": "uploaded by-- Immanuel Giel 10:35, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Badestrand_ca_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Tsingtau Badestrand ca 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the seaside bathing beach and pavilion at Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了青岛海滨浴场与浴场亭。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Mecklenburghaus ca 1900", "山东历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 10:42, 5 June 2007 (UTC)",
+      "title": [
+        "Mecklenburghaus, Tsingtau (c. 1900)",
+        "青岛麦克伦堡府（约1900）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "c. 1900",
       "image": "pd-shandong-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Mecklenburghaus_ca_1900.jpg",
@@ -278,13 +328,16 @@
       "attribution": "uploaded by-- Immanuel Giel 10:42, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Mecklenburghaus_ca_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Mecklenburghaus ca 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the Mecklenburghaus building and garden in Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了青岛麦克伦堡府建筑与庭园。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Prinz Heinrich Strasse 1910", "山东历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 10:39, 5 June 2007 (UTC)",
+      "title": [
+        "Prinz-Heinrich-Strasse, Tsingtau (1910)",
+        "青岛海因里希王子街（1910）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "1910",
       "image": "pd-shandong-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Prinz_Heinrich_Strasse_1910.jpg",
@@ -292,13 +345,16 @@
       "attribution": "uploaded by-- Immanuel Giel 10:39, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Prinz_Heinrich_Strasse_1910.jpg",
       "text": [
-        "This historical image, dated 1910, shows Tsingtau Prinz Heinrich Strasse 1910. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows a commercial street in Tsingtau with European facades. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了青岛带有欧式立面的商业街。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau von Süden gesehen ca 1900", "山东历史影像"],
-      "creator": "uploaded by Immanuel Giel",
+      "title": [
+        "Tsingtau Seen from the South (c. 1900)",
+        "自南望青岛（约1900）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "c. 1900",
       "image": "pd-shandong-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_von_S%C3%BCden_gesehen_ca_1900.jpg",
@@ -306,13 +362,16 @@
       "attribution": "uploaded by Immanuel Giel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_von_S%C3%BCden_gesehen_ca_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Tsingtau von Süden gesehen ca 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows an overview of Tsingtau and its bay from the south. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了从南面俯瞰青岛城区与海湾。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Gouverneur Wohnhaus ca 1900", "山东历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 10:36, 5 June 2007 (UTC)",
+      "title": [
+        "Governor's Residence, Tsingtau (c. 1900) II",
+        "青岛总督官邸（约1900，另一景）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "c. 1900",
       "image": "pd-shandong-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Gouverneur_Wohnhaus_ca_1900.jpg",
@@ -320,13 +379,16 @@
       "attribution": "uploaded by-- Immanuel Giel 10:36, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Gouverneur_Wohnhaus_ca_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Tsingtau Gouverneur Wohnhaus ca 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows another view of the governor's hillside residence in Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了青岛山坡上总督官邸的另一景。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Kiautshou Mecklenburghaus 1906", "山东历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 10:41, 5 June 2007 (UTC)",
+      "title": [
+        "Mecklenburghaus, Tsingtau (1906)",
+        "青岛麦克伦堡府（1906）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "1906",
       "image": "pd-shandong-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Kiautshou_Mecklenburghaus_1906.jpg",
@@ -334,13 +396,16 @@
       "attribution": "uploaded by-- Immanuel Giel 10:41, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Kiautshou_Mecklenburghaus_1906.jpg",
       "text": [
-        "This historical image, dated 1906, shows Tsingtau Kiautshou Mecklenburghaus 1906. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1906）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the Mecklenburghaus and its landscaped grounds in 1906. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了1906年麦克伦堡府及园林。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Prinz Heinrich Strasse ca 1900", "山东历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 10:40, 5 June 2007 (UTC)",
+      "title": [
+        "Prinz-Heinrich-Strasse, Tsingtau (c. 1900)",
+        "青岛海因里希王子街（约1900）"
+      ],
+      "creator": "Unknown publisher / 佚名发行",
       "date": "c. 1900",
       "image": "pd-shandong-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Prinz_Heinrich_Strasse_ca_1900.jpg",
@@ -348,26 +413,32 @@
       "attribution": "uploaded by-- Immanuel Giel 10:40, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Prinz_Heinrich_Strasse_ca_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Tsingtau Prinz Heinrich Strasse ca 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows an earlier view of Prinz-Heinrich-Strasse in Tsingtau. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了较早时期的青岛海因里希王子街。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Kiatschou in den Bergen 1900", "山东历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "Kiautschou in the Mountains (1900)",
+        "胶州湾山地（1900）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1900",
       "image": "pd-shandong-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kiatschou_in_den_Bergen_1900.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kiatschou_in_den_Bergen_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Kiatschou in den Bergen 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the mountainous countryside around Kiautschou (Jiaozhou Bay). Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了胶州湾一带的山地乡野。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Tsingtau Iltiskasernen 1911", "山东历史影像"],
+      "title": [
+        "Tsingtau Iltiskasernen 1911",
+        "山东历史影像"
+      ],
       "creator": "uploaded by-- Immanuel Giel 10:37, 5 June 2007 (UTC)",
       "date": "c. 1911",
       "image": "pd-shandong-museum-26.webp",
@@ -378,11 +449,15 @@
       "text": [
         "This historical image, dated c. 1911, shows Tsingtau Iltiskasernen 1911. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了山东历史影像（c. 1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Farmers of forty centuries - Shantung plow", "山东历史影像"],
-      "creator": "Unknown photographer Unknown photographer",
+      "title": [
+        "Shandong Farmer with Plow (1911)",
+        "山东农人犁地（1911）"
+      ],
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-shandong-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Shantung_plow.jpg",
@@ -390,13 +465,16 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Shantung_plow.jpg",
       "text": [
-        "This historical image, dated 1911, shows Farmers of forty centuries - Shantung plow. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了山东历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows a farmer guiding a wooden plow across a Shandong field. Look at the architecture, street layout and daily activity or landscape visible in the frame.",
+        "这张照片记录了山东农人扶木犁耕田。留意画面中的建筑、街巷布局与日常活动或自然景观。"
       ]
     },
     {
-      "title": ["Aerial View of Jinan 3", "上部为津浦铁路济南站"],
-      "creator": "Japanese Army",
+      "title": [
+        "Aerial View of Jinan: Jinpu Railway Station (1928)",
+        "济南鸟瞰：津浦铁路济南站（1928）"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1928",
       "image": "pd-shandong-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Jinan_3.jpg",
@@ -404,13 +482,16 @@
       "attribution": "Japanese Army · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Jinan_3.jpg",
       "text": [
-        "Public-domain historical record depicting Aerial View of Jinan 3 (1928, Japanese Army). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上部为津浦铁路济南站」（1928，Japanese Army）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "An aerial view of Jinan in 1928 includes the Jinpu Railway station in the upper part of the image. Look at the station buildings, railway tracks and surrounding streets.",
+        "1928年济南鸟瞰影像，上部可见津浦铁路济南站。留意站舍、铁路线与周围街巷。"
       ]
     },
     {
-      "title": ["Old Jinan Station 04", "济南火车站旧影（1912）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Old Jinan Station (1912)",
+        "济南老火车站（1912）"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1912",
       "image": "pd-shandong-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Old_Jinan_Station_04.jpg",
@@ -418,13 +499,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Old_Jinan_Station_04.jpg",
       "text": [
-        "Public-domain historical record depicting Old Jinan Station 04 (1912, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「济南火车站旧影（1912）」（1912，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The old Jinan railway station is photographed in 1912. Look at the station building, the forecourt and the people or carriages gathered outside.",
+        "1912年济南老火车站的影像。留意站舍建筑、站前广场与门外的人物车辆。"
       ]
     },
     {
-      "title": ["Old Jinan Station 05", "济南铁路火车站旧影（1904）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Old Jinan Station (1904)",
+        "济南老火车站（1904）"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1904",
       "image": "pd-shandong-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Old_Jinan_Station_05.jpg",
@@ -432,471 +516,543 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Old_Jinan_Station_05.jpg",
       "text": [
-        "Public-domain historical record depicting Old Jinan Station 05 (1904, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「济南铁路火车站旧影（1904）」（1904，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "An early 1904 view of Jinan railway station, a German-designed building with a steep roof. Look at the tower, the tiled roof and the open ground in front.",
+        "1904年济南火车站的早期影像，可见德式陡坡屋顶建筑。留意塔楼、瓦顶与站前开阔地面。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 096 \"泰山の山頂から（山東省）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "From the Summit of Mount Tai",
+        "泰山之巅"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_096_%22%E6%B3%B0%E5%B1%B1%E3%81%AE%E5%B1%B1%E9%A0%82%E3%81%8B%E3%82%89%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_096_%22%E6%B3%B0%E5%B1%B1%E3%81%AE%E5%B1%B1%E9%A0%82%E3%81%8B%E3%82%89%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 096 \"泰山の山頂から（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the view from the summit of Mount Tai over the surrounding ranges. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了泰山极顶远眺群山。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 01 097 \"泰山碧霞元君廟（山東省）\"",
-        "泰山碧霞元君廟（山東省"
+        "Bixia Yuanjun Temple, Mount Tai",
+        "泰山碧霞元君庙"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_097_%22%E6%B3%B0%E5%B1%B1%E7%A2%A7%E9%9C%9E%E5%85%83%E5%90%9B%E5%BB%9F%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_097_%22%E6%B3%B0%E5%B1%B1%E7%A2%A7%E9%9C%9E%E5%85%83%E5%90%9B%E5%BB%9F%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 097 \"泰山碧霞元君廟（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「泰山碧霞元君廟（山東省」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the Bixia Yuanjun temple buildings on Mount Tai. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了泰山上的碧霞元君庙建筑。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 098 \"經石峪（泰山）\"", "經石峪（泰山"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Sutra Stone Valley, Mount Tai",
+        "泰山经石峪"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_098_%22%E7%B6%93%E7%9F%B3%E5%B3%AA%EF%BC%88%E6%B3%B0%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_098_%22%E7%B6%93%E7%9F%B3%E5%B3%AA%EF%BC%88%E6%B3%B0%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 098 \"經石峪（泰山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「經石峪（泰山」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the valley of inscribed stone slabs at jingshiyu on Mount Tai. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了泰山经石峪布满刻经的巨大石坪。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 099 \"石摺り（泰山）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Stone Rubbing at Mount Tai",
+        "泰山石摺"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_099_%22%E7%9F%B3%E6%91%BA%E3%82%8A%EF%BC%88%E6%B3%B0%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_099_%22%E7%9F%B3%E6%91%BA%E3%82%8A%EF%BC%88%E6%B3%B0%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 099 \"石摺り（泰山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a craftsman taking an ink rubbing from a stone inscription on Mount Tai. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了匠人在泰山石刻上拓印墨本。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 01 100 \"帆かけ一輪車（山東省）\"",
-        "一輪車（山東省"
+        "Wind-Sail Wheelbarrow",
+        "帆式独轮车"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_100_%22%E5%B8%86%E3%81%8B%E3%81%91%E4%B8%80%E8%BC%AA%E8%BB%8A%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_100_%22%E5%B8%86%E3%81%8B%E3%81%91%E4%B8%80%E8%BC%AA%E8%BB%8A%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 100 \"帆かけ一輪車（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「一輪車（山東省」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a Chinese wheelbarrow rigged with a small sail to catch the wind. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了加装风帆借风行进的独轮车。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 101 \"一輪車（山東省）\"", "一輪車（山東省"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Wheelbarrow in Shandong",
+        "山东独轮车"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_101_%22%E4%B8%80%E8%BC%AA%E8%BB%8A%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_101_%22%E4%B8%80%E8%BC%AA%E8%BB%8A%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 101 \"一輪車（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「一輪車（山東省」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a loaded wheelbarrow and its pusher on a country road. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了乡间道路上载货前行的独轮车。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 01 112 \"孔子廟奎文閣（曲阜）\"",
-        "孔子廟奎文閣（曲阜"
+        "Kuiwen Pavilion, Confucius Temple, Qufu",
+        "曲阜孔庙奎文阁"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_112_%22%E5%AD%94%E5%AD%90%E5%BB%9F%E5%A5%8E%E6%96%87%E9%96%A3%EF%BC%88%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_112_%22%E5%AD%94%E5%AD%90%E5%BB%9F%E5%A5%8E%E6%96%87%E9%96%A3%EF%BC%88%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 112 \"孔子廟奎文閣（曲阜）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「孔子廟奎文閣（曲阜」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the Kuiwen Pavilion within the Confucius Temple at Qufu. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了曲阜孔庙内的奎文阁。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 113 \"洙水橋（曲阜）\"", "洙水橋（曲阜"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Zhushui Bridge, Qufu",
+        "曲阜洙水桥"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_113_%22%E6%B4%99%E6%B0%B4%E6%A9%8B%EF%BC%88%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_113_%22%E6%B4%99%E6%B0%B4%E6%A9%8B%EF%BC%88%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 113 \"洙水橋（曲阜）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「洙水橋（曲阜」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the stone bridge over the Zhushui stream at Qufu. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了曲阜跨越洙水河的桥梁。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 01 136 \"至聖孔子の墳塋（山東曲阜）\"",
-        "墳塋（山東曲阜"
+        "Tomb of Confucius, Qufu",
+        "曲阜孔子墓"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_136_%22%E8%87%B3%E8%81%96%E5%AD%94%E5%AD%90%E3%81%AE%E5%A2%B3%E5%A1%8B%EF%BC%88%E5%B1%B1%E6%9D%B1%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_136_%22%E8%87%B3%E8%81%96%E5%AD%94%E5%AD%90%E3%81%AE%E5%A2%B3%E5%A1%8B%EF%BC%88%E5%B1%B1%E6%9D%B1%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 136 \"至聖孔子の墳塋（山東曲阜）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「墳塋（山東曲阜」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the tomb mound of Confucius within the forested cemetery at Qufu. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了曲阜孔林中的孔子墓冢。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 137 \"石門（山東曲阜）\"", "石門（山東曲阜"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Stone Gate, Qufu",
+        "曲阜石门"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_137_%22%E7%9F%B3%E9%96%80%EF%BC%88%E5%B1%B1%E6%9D%B1%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_137_%22%E7%9F%B3%E9%96%80%EF%BC%88%E5%B1%B1%E6%9D%B1%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 137 \"石門（山東曲阜）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「石門（山東曲阜」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the stone gate of the Confucius cemetery at Qufu. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了曲阜孔林的石门。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 004 \"嶗山（山東）\"", "嶗山（山東"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Mount Laoshan",
+        "崂山"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_004_%22%E5%B6%97%E5%B1%B1%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_004_%22%E5%B6%97%E5%B1%B1%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 004 \"嶗山（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「嶗山（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the granite peaks and ridges of Mount Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了青岛崂山的花岗岩峰峦。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 005 \"𧮾谷（山東）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Valley in the Laoshan Mountains",
+        "崂山山谷"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_005_%22%F0%A7%AE%BE%E8%B0%B7%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_005_%22%F0%A7%AE%BE%E8%B0%B7%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 005 \"𧮾谷（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a deep valley among the rocky hills of Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山群岩间的幽深山谷。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 006 \"白雲洞附近（山東）\"", "白雲洞附近（山東"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Near Baiyun Cave, Laoshan",
+        "崂山白云洞附近"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_006_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%E9%99%84%E8%BF%91%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_006_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%E9%99%84%E8%BF%91%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 006 \"白雲洞附近（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「白雲洞附近（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the rocky heights near Baiyun (White Cloud) Cave on Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山白云洞附近的岩崖。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 007 \"招牌-カンバン-の起原（山東）\"",
-        "起原（山東"
+        "Origin of Shop Signs, Shandong",
+        "山东招牌之源"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_007_%22%E6%8B%9B%E7%89%8C-%E3%82%AB%E3%83%B3%E3%83%90%E3%83%B3-%E3%81%AE%E8%B5%B7%E5%8E%9F%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_007_%22%E6%8B%9B%E7%89%8C-%E3%82%AB%E3%83%B3%E3%83%90%E3%83%B3-%E3%81%AE%E8%B5%B7%E5%8E%9F%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 007 \"招牌-カンバン-の起原（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「起原（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a street shop sign and the people around the storefront. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了街市店铺的招牌与门前人物。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 008 \"九水の部落（山東）\"", "部落（山東"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Jiushui Village",
+        "九水村"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_008_%22%E4%B9%9D%E6%B0%B4%E3%81%AE%E9%83%A8%E8%90%BD%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_008_%22%E4%B9%9D%E6%B0%B4%E3%81%AE%E9%83%A8%E8%90%BD%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 008 \"九水の部落（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「部落（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the small village of Jiushui among the mountain streams of Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山溪流间的九水村落。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 009 \"嶗山の山勢（山東）\"", "山勢（山東"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Mountain Scenery of Laoshan",
+        "崂山山势"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_009_%22%E5%B6%97%E5%B1%B1%E3%81%AE%E5%B1%B1%E5%8B%A2%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_009_%22%E5%B6%97%E5%B1%B1%E3%81%AE%E5%B1%B1%E5%8B%A2%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 009 \"嶗山の山勢（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山勢（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the steep mountain forms and bare granite slopes of Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山陡峭山势与裸露岩坡。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 010 \"胡藤の花薰る（山東）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Wisteria Blossoms, Shandong",
+        "藤花飘香"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_010_%22%E8%83%A1%E8%97%A4%E3%81%AE%E8%8A%B1%E8%96%B0%E3%82%8B%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_010_%22%E8%83%A1%E8%97%A4%E3%81%AE%E8%8A%B1%E8%96%B0%E3%82%8B%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 010 \"胡藤の花薰る（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows wisteria flowers blooming in a Shandong garden. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了山东庭院中盛开的藤花。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 011 \"白雲洞（山東）\"", "白雲洞（山東"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Baiyun Cave, Laoshan",
+        "崂山白云洞"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_011_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_011_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 011 \"白雲洞（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「白雲洞（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the cave and temple setting of Baiyun Cave on Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山白云洞的石窟与道观。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 012 \"膠州灣（山東）\"", "膠州灣（山東"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Jiaozhou Bay",
+        "胶州湾"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_012_%22%E8%86%A0%E5%B7%9E%E7%81%A3%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_012_%22%E8%86%A0%E5%B7%9E%E7%81%A3%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 012 \"膠州灣（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「膠州灣（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the broad waters and shoreline of Jiaozhou Bay. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了胶州湾开阔的海湾与岸线。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 013 \"筏の漁船（山東）\"", "漁船（山東"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Raft Fishing Boats",
+        "筏式渔船"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_013_%22%E7%AD%8F%E3%81%AE%E6%BC%81%E8%88%B9%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_013_%22%E7%AD%8F%E3%81%AE%E6%BC%81%E8%88%B9%EF%BC%88%E5%B1%B1%E6%9D%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 013 \"筏の漁船（山東）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「漁船（山東」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows fishermen working from rafts and small fishing boats. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了渔民乘筏与渔船捕鱼的景象。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 014 \"濟南の趵突泉（山東省）\"",
-        "趵突泉（山東省"
+        "Baotu Spring, Jinan",
+        "济南趵突泉"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_014_%22%E6%BF%9F%E5%8D%97%E3%81%AE%E8%B6%B5%E7%AA%81%E6%B3%89%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_014_%22%E6%BF%9F%E5%8D%97%E3%81%AE%E8%B6%B5%E7%AA%81%E6%B3%89%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 014 \"濟南の趵突泉（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「趵突泉（山東省」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the gushing springs and pavilions of Baotu Spring in Jinan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了济南趵突泉喷涌的泉水与亭榭。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 015 \"泰山の轎（山東省）\"", "轎（山東省"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Sedan Chair on Mount Tai",
+        "泰山山轿"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_015_%22%E6%B3%B0%E5%B1%B1%E3%81%AE%E8%BD%8E%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_015_%22%E6%B3%B0%E5%B1%B1%E3%81%AE%E8%BD%8E%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 015 \"泰山の轎（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「轎（山東省」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a sedan chair and bearers on the steep path up Mount Tai. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了登泰山的山轿与抬夫。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 016 \"泰山（山東省）\"", "泰山（山東省"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Mount Tai",
+        "泰山"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_016_%22%E6%B3%B0%E5%B1%B1%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_016_%22%E6%B3%B0%E5%B1%B1%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 016 \"泰山（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「泰山（山東省」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the sacred mountain massif of Mount Tai under open sky. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了晴空下的泰山山体。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 017 \"泰安府泰廟（山東省）\"",
-        "泰安府泰廟（山東省"
+        "Dai Temple, Tai'an",
+        "泰安府岱庙"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_017_%22%E6%B3%B0%E5%AE%89%E5%BA%9C%E6%B3%B0%E5%BB%9F%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_017_%22%E6%B3%B0%E5%AE%89%E5%BA%9C%E6%B3%B0%E5%BB%9F%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 017 \"泰安府泰廟（山東省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「泰安府泰廟（山東省」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the halls and courtyards of the Dai Temple at Tai'an. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了泰安岱庙的殿宇院落。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 018 \"大成殿（山東曲阜）\"", "大成殿（山東曲阜"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Hall of Great Perfection, Qufu",
+        "曲阜大成殿"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_018_%22%E5%A4%A7%E6%88%90%E6%AE%BF%EF%BC%88%E5%B1%B1%E6%9D%B1%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_018_%22%E5%A4%A7%E6%88%90%E6%AE%BF%EF%BC%88%E5%B1%B1%E6%9D%B1%E6%9B%B2%E9%98%9C%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 018 \"大成殿（山東曲阜）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大成殿（山東曲阜」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the great Hall of Great Perfection at the Confucius Temple in Qufu. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了曲阜孔庙的大成殿。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 019 \"大明湖（山東省濟南）\"",
-        "大明湖（山東省濟南"
+        "Daming Lake, Jinan",
+        "济南大明湖"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_019_%22%E5%A4%A7%E6%98%8E%E6%B9%96%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%E6%BF%9F%E5%8D%97%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_019_%22%E5%A4%A7%E6%98%8E%E6%B9%96%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%E6%BF%9F%E5%8D%97%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 019 \"大明湖（山東省濟南）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大明湖（山東省濟南」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the waters, willows and pavilions of Daming Lake in Jinan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了济南大明湖的水面、垂柳与亭台。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 020 \"洗濯（山東にて）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Washing by the River, Shandong",
+        "山东河畔浣衣"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_020_%22%E6%B4%97%E6%BF%AF%EF%BC%88%E5%B1%B1%E6%9D%B1%E3%81%AB%E3%81%A6%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_020_%22%E6%B4%97%E6%BF%AF%EF%BC%88%E5%B1%B1%E6%9D%B1%E3%81%AB%E3%81%A6%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 020 \"洗濯（山東にて）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows villagers washing clothes beside a stream in Shandong. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了山东乡间在溪边浣洗衣物的居民。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 021 \"歸り道（山東にて）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "On the Way Home, Shandong",
+        "山东归途"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_021_%22%E6%AD%B8%E3%82%8A%E9%81%93%EF%BC%88%E5%B1%B1%E6%9D%B1%E3%81%AB%E3%81%A6%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_021_%22%E6%AD%B8%E3%82%8A%E9%81%93%EF%BC%88%E5%B1%B1%E6%9D%B1%E3%81%AB%E3%81%A6%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 021 \"歸り道（山東にて）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows travellers walking home along a country path in Shandong. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了山东乡间沿小路归家的行旅。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 022 \"水煙管（濟南にて）\"", "水煙管（濟南"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Water Pipe, Jinan",
+        "济南水烟管"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_022_%22%E6%B0%B4%E7%85%99%E7%AE%A1%EF%BC%88%E6%BF%9F%E5%8D%97%E3%81%AB%E3%81%A6%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_022_%22%E6%B0%B4%E7%85%99%E7%AE%A1%EF%BC%88%E6%BF%9F%E5%8D%97%E3%81%AB%E3%81%A6%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 022 \"水煙管（濟南にて）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「水煙管（濟南」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a man smoking a long water pipe in Jinan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了济南街头男子手执长水烟管。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜細亜大観 06 061 \"環詠亭の秦碑 （泰安）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Qin Stele at Huanyong Pavilion, Tai'an",
+        "泰安环咏亭秦碑"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_06_061_%22%E7%92%B0%E8%A9%A0%E4%BA%AD%E3%81%AE%E7%A7%A6%E7%A2%91_%EF%BC%88%E6%B3%B0%E5%AE%89%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_06_061_%22%E7%92%B0%E8%A9%A0%E4%BA%AD%E3%81%AE%E7%A7%A6%E7%A2%91_%EF%BC%88%E6%B3%B0%E5%AE%89%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 06 061 \"環詠亭の秦碑 （泰安）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the Qin-dynasty inscribed stele preserved at Huanyong Pavilion in Tai'an. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了保存于泰安环咏亭的秦代刻石。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜細亜大観 13 144 \"濟南市街 （済南市街）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Jinan Street (from Ajia Taikan)",
+        "济南市街（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_13_144_%22%E6%BF%9F%E5%8D%97%E5%B8%82%E8%A1%97_%EF%BC%88%E6%B8%88%E5%8D%97%E5%B8%82%E8%A1%97%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_13_144_%22%E6%BF%9F%E5%8D%97%E5%B8%82%E8%A1%97_%EF%BC%88%E6%B8%88%E5%8D%97%E5%B8%82%E8%A1%97%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 13 144 \"濟南市街 （済南市街）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the busy street of Jinan with shops and pedestrians. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了济南商铺与行人往来的街市。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["津浦铁路济南站", "津浦铁路济南站"],
-      "creator": "玉井洋行发行",
+      "title": [
+        "Jinan Station, Jinpu Railway (1910)",
+        "津浦铁路济南站（1910）"
+      ],
+      "creator": "玉井洋行发行 / Tamaibei & Co.",
       "date": "1910",
       "image": "pd-shandong-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B4%A5%E6%B5%A6%E9%93%81%E8%B7%AF%E6%B5%8E%E5%8D%97%E7%AB%99.jpg",
@@ -904,14 +1060,14 @@
       "attribution": "玉井洋行发行 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B4%A5%E6%B5%A6%E9%93%81%E8%B7%AF%E6%B5%8E%E5%8D%97%E7%AB%99.jpg",
       "text": [
-        "Public-domain historical record depicting 津浦铁路济南站 (1910, 玉井洋行发行). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「津浦铁路济南站」（1910，玉井洋行发行）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1910 postcard shows Jinan station on the Jinpu Railway. Look at the distinctive station building, the forecourt and the people gathered near the entrance.",
+        "1910年的明信片呈现津浦铁路济南站。留意特色站舍、站前广场与入口附近的人群。"
       ]
     },
     {
       "title": [
-        "William Alexander - City of Lin Tsin, Shantung, with a View of the Grand Canal - B1975.4.1450 - Yale...",
-        "山东运河旧影（1795）"
+        "City of Linqing and the Grand Canal (William Alexander, 1795)",
+        "临清州与大运河（威廉·亚历山大绘，1795）"
       ],
       "creator": "William Alexander",
       "date": "1795",
@@ -921,16 +1077,16 @@
       "attribution": "William Alexander · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:William_Alexander_-_City_of_Lin_Tsin%2C_Shantung%2C_with_a_View_of_the_Grand_Canal_-_B1975.4.1450_-_Yale_Center_for_British_Art.jpg",
       "text": [
-        "Public-domain historical record depicting William Alexander - City of Lin Tsin, Shantung, with a View of the Grand Canal - B1975.4.1450 - Yale... (1795, William Alexander). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山东运河旧影（1795）」（1795，William Alexander）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "William Alexander's watercolour depicts the city of Linqing in Shandong with the Grand Canal in the foreground. Look at the canal boats, the city walls and the crowded waterfront.",
+        "威廉·亚历山大1795年的水彩画描绘山东临清州与大运河。留意运河舟船、城墙与繁忙的水岸。"
       ]
     },
     {
       "title": [
-        "A Street in Chefoo, China (1910) 01",
-        "烟台街道市井明信片旧影（1910）"
+        "A Street in Chefoo (I) (1910)",
+        "烟台街道（一）（1910年明信片）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author / 佚名",
       "date": "1910",
       "image": "pd-shandong-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Street_in_Chefoo%2C_China_%281910%29_01.jpg",
@@ -938,13 +1094,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Street_in_Chefoo%2C_China_%281910%29_01.jpg",
       "text": [
-        "Public-domain historical record depicting A Street in Chefoo, China (1910) 01 (1910, Unlisted author.). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「烟台街道市井明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1910 postcard shows a street in Chefoo (Yantai) with shops and pedestrians. Look at the awnings, the signs and the low buildings on both sides.",
+        "1910年明信片中的烟台街道，店铺与行人往来。留意遮棚、招牌与两侧低矮建筑。"
       ]
     },
     {
-      "title": ["Tsimo Grosses Kaufhaus (1901) 01", "山东明信片旧影（1901）"],
-      "creator": "Unlisted author.",
+      "title": [
+        "Grand Department Store at Tsimo (1901), I",
+        "即墨大商厦（1901年明信片一）"
+      ],
+      "creator": "Unlisted author / 佚名",
       "date": "1901",
       "image": "pd-shandong-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsimo_Grosses_Kaufhaus_%281901%29_01.jpg",
@@ -952,13 +1111,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsimo_Grosses_Kaufhaus_%281901%29_01.jpg",
       "text": [
-        "Public-domain historical record depicting Tsimo Grosses Kaufhaus (1901) 01 (1901, Unlisted author.). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山东明信片旧影（1901）」（1901，Unlisted author.）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1901 postcard shows the large department store at Tsimo in Shandong. Look at the two-storey facade, the veranda and the people standing before the entrance.",
+        "1901年明信片呈现山东即墨的大商厦。留意两层立面、外廊与门前驻足的人。"
       ]
     },
     {
-      "title": ["Tsimo Grosses Kaufhaus (1901) 02", "山东明信片旧影（1901）"],
-      "creator": "Unlisted author.",
+      "title": [
+        "Grand Department Store at Tsimo (1901), II",
+        "即墨大商厦（1901年明信片二）"
+      ],
+      "creator": "Unlisted author / 佚名",
       "date": "1901",
       "image": "pd-shandong-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsimo_Grosses_Kaufhaus_%281901%29_02.jpg",
@@ -966,26 +1128,32 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsimo_Grosses_Kaufhaus_%281901%29_02.jpg",
       "text": [
-        "Public-domain historical record depicting Tsimo Grosses Kaufhaus (1901) 02 (1901, Unlisted author.). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山东明信片旧影（1901）」（1901，Unlisted author.）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion 1901 postcard of the Tsimo department store from another angle. Look at the shopfront, the upper balcony and the street beside it.",
+        "1901年即墨大商厦明信片的另一视角。留意店面、上层阳台与旁侧街道。"
       ]
     },
     {
-      "title": ["Tsinaufu 1905", "山东明信片旧影（1905）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1900",
+      "title": [
+        "Tsinaufu Postcard (1905)",
+        "Tsinaufu 明信片（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1905",
       "image": "pd-shandong-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsinaufu_1905.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsinaufu_1905.jpg",
       "text": [
-        "Public-domain historical record depicting Tsinaufu 1905 (1900, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山东明信片旧影（1905）」（1900，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1905 postcard titled Tsinaufu shows a town scene in Shandong. Look at the street, the traditional buildings and the people moving through the view.",
+        "1905年题为Tsinaufu的明信片呈现山东城镇街景。留意街道、传统建筑与往来行人。"
       ]
     },
     {
-      "title": ["青岛台西镇炮台建设中", "青岛台西镇炮台建设中"],
+      "title": [
+        "青岛台西镇炮台建设中",
+        "青岛台西镇炮台建设中"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1902",
       "image": "pd-shandong-museum-068.webp",
@@ -996,10 +1164,14 @@
       "text": [
         "Public-domain historical record depicting 青岛台西镇炮台建设中 (1902, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「青岛台西镇炮台建设中」（1902，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["青岛台西镇炮台战后旧影", "青岛台西镇炮台战后旧影"],
+      "title": [
+        "青岛台西镇炮台战后旧影",
+        "青岛台西镇炮台战后旧影"
+      ],
       "creator": "青島鉄道管理部",
       "date": "1910",
       "image": "pd-shandong-museum-069.webp",
@@ -1010,7 +1182,8 @@
       "text": [
         "Public-domain historical record depicting 青岛台西镇炮台战后旧影 (1910, 青島鉄道管理部). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「青岛台西镇炮台战后旧影」（1910，青島鉄道管理部）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1027,10 +1200,14 @@
       "text": [
         "Public-domain historical record depicting 青岛团岛灯塔及团岛炮台遗址航拍 (1932, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「青岛团岛灯塔及团岛炮台遗址航拍」（1932，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["青岛衙门炮台旧影 01", "青岛衙门炮台旧影"],
+      "title": [
+        "青岛衙门炮台旧影 01",
+        "青岛衙门炮台旧影"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1902",
       "image": "pd-shandong-museum-071.webp",
@@ -1041,10 +1218,14 @@
       "text": [
         "Public-domain historical record depicting 青岛衙门炮台旧影 01 (1902, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「青岛衙门炮台旧影」（1902，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["青岛衙门炮台旧影", "青岛衙门炮台旧影"],
+      "title": [
+        "青岛衙门炮台旧影",
+        "青岛衙门炮台旧影"
+      ],
       "creator": "日本参谋本部",
       "date": "1916",
       "image": "pd-shandong-museum-072.webp",
@@ -1055,7 +1236,8 @@
       "text": [
         "Public-domain historical record depicting 青岛衙门炮台旧影 (1916, 日本参谋本部). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「青岛衙门炮台旧影」（1916，日本参谋本部）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1072,7 +1254,8 @@
       "text": [
         "Public-domain historical record depicting 1911年11月，上海北伐學生隊在煙台登陸 (cropped) (1911, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「上海北伐學生隊在煙台登陸」（1911，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1089,14 +1272,15 @@
       "text": [
         "Public-domain historical record depicting 1911年11月，上海北伐學生隊在煙台登陸 (1911, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「上海北伐學生隊在煙台登陸」（1911，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "山东历史风光旧影（1928）"
+        "Photograph from a China Postcard Album (1928)",
+        "中国历史相册影像（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Historical Archive / 佚名",
       "date": "1928",
       "image": "pd-shandong-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28167_of_220%29.jpg",
@@ -1104,16 +1288,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28167_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山东历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph from a 1928 album of Chinese postcards shows a street or landscape scene in Shandong. Look at the architecture, figures and distant surroundings within the frame.",
+        "一册1928年中国明信片相册中的照片，记录山东街景或风物。留意画面中的建筑、人物与远处环境。"
       ]
     },
     {
       "title": [
-        "China Inland Mission Chefoo School Girls Rowing in the Year 1911",
-        "烟台港口学堂旧影（1911）"
+        "Chefoo School Girls Rowing (1911)",
+        "烟台内地会学校女生划船（1911）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-shandong-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China_Inland_Mission_Chefoo_School_Girls_Rowing_in_the_Year_1911.jpg",
@@ -1121,8 +1305,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China_Inland_Mission_Chefoo_School_Girls_Rowing_in_the_Year_1911.jpg",
       "text": [
-        "Public-domain historical record depicting China Inland Mission Chefoo School Girls Rowing in the Year 1911 (1911, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「烟台港口学堂旧影（1911）」（1911，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Girls from the China Inland Mission school at Chefoo (Yantai) row boats in 1911. Look at the long boat, the rowers in light dress and the waterfront behind them.",
+        "1911年烟台内地会学校的女生们在划船。留意长舟、身着浅色衣服的划手与后方水岸。"
       ]
     },
     {
@@ -1140,11 +1324,15 @@
       "text": [
         "Public-domain historical record depicting USS Pecos (AO-6) off Chefoo, China, on 14 September 1928 (NH 65021) (1928, Unknown author Unknown author). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「烟台海港旧影（1928）」（1928，Unknown author Unknown author）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["1922年山东博山煤矿", "年山东博山煤矿"],
-      "creator": "《时报图画周刊》邱凌雲",
+      "title": [
+        "Boshan Coal Mine (1922)",
+        "博山煤矿（1922）"
+      ],
+      "creator": "邱凌云（《时报图画周刊》）",
       "date": "1922",
       "image": "pd-shandong-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1922%E5%B9%B4%E5%B1%B1%E4%B8%9C%E5%8D%9A%E5%B1%B1%E7%85%A4%E7%9F%BF.jpg",
@@ -1152,12 +1340,15 @@
       "attribution": "《时报图画周刊》邱凌雲 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1922%E5%B9%B4%E5%B1%B1%E4%B8%9C%E5%8D%9A%E5%B1%B1%E7%85%A4%E7%9F%BF.jpg",
       "text": [
-        "Public-domain historical record depicting 1922年山东博山煤矿 (1922, 《时报图画周刊》邱凌雲). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「年山东博山煤矿」（1922，《时报图画周刊》邱凌雲）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1922 photograph from a pictorial weekly shows the Boshan coal mine in Shandong. Look at the mine buildings, the workers and the tracks or carts at the pithead.",
+        "1922年《时报图画周刊》中的山东博山煤矿。留意矿井建筑、工人与井口的轨道矿车。"
       ]
     },
     {
-      "title": ["淄博矿区军民庆祝抗战胜利", "淄博矿区军民庆祝抗战胜利"],
+      "title": [
+        "淄博矿区军民庆祝抗战胜利",
+        "淄博矿区军民庆祝抗战胜利"
+      ],
       "creator": "不详",
       "date": "1945",
       "image": "pd-shandong-museum-079.webp",
@@ -1168,200 +1359,228 @@
       "text": [
         "Public-domain historical record depicting 淄博矿区军民庆祝抗战胜利 (1945, 不详). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「淄博矿区军民庆祝抗战胜利」（1945，不详）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tsingtau Postkarten ca 1900 Tsingtauer Schweiz",
-        "青岛历史风光旧影（1900）"
+        "Tsingtauer Schweiz (c. 1900)",
+        "青岛瑞士山景（约1900年明信片）"
       ],
-      "creator": "Historical Archive",
-      "date": "1900",
+      "creator": "Historical Archive / 佚名",
+      "date": "c. 1900",
       "image": "pd-shandong-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Tsingtauer_Schweiz.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsingtau_Postkarten_ca_1900_Tsingtauer_Schweiz.jpg",
       "text": [
-        "Public-domain historical record depicting Tsingtau Postkarten ca 1900 Tsingtauer Schweiz (1900, Historical Archive). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「青岛历史风光旧影（1900）」（1900，Historical Archive）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A postcard view of the Tsingtauer Schweiz around 1900 shows the rocky hills and coastline near Qingdao. Look at the granite outcrops, the paths and the sea in the distance.",
+        "约1900年题为“Tsingtauer Schweiz”的青岛明信片。留意花岗岩山岩、山径与远处海面。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大022 011 \"嶗山\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Mount Laoshan",
+        "崂山"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7022_011_%22%E5%B6%97%E5%B1%B1%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7022_011_%22%E5%B6%97%E5%B1%B1%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大022 011 \"嶗山\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the rugged peaks and sea-facing slopes of Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山临海一侧的峻峭峰峦。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大023 046 \"新山々容（嶗山）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Mountain Views of Laoshan",
+        "崂山山景"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_046_%22%E6%96%B0%E5%B1%B1%E3%80%85%E5%AE%B9%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_046_%22%E6%96%B0%E5%B1%B1%E3%80%85%E5%AE%B9%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 046 \"新山々容（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows layered granite peaks and pine-covered slopes in Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山层叠的花岗岩峰与松林坡地。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大023 047 \"嶗山（嶗山）\"", "嶗山（嶗山"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Laoshan Landscape",
+        "崂山风光"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_047_%22%E5%B6%97%E5%B1%B1%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_047_%22%E5%B6%97%E5%B1%B1%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 047 \"嶗山（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「嶗山（嶗山」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a wide view of the Laoshan mountain landscape. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山开阔的山地景观。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大023 048 \"白雲洞近く（嶗山）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Near Baiyun Cave, Laoshan",
+        "崂山白云洞近景"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_048_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%E8%BF%91%E3%81%8F%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_048_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%E8%BF%91%E3%81%8F%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 048 \"白雲洞近く（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the rocky terrain close to Baiyun Cave on Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山白云洞附近的岩崖地形。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 京大023 049 \"九水附近（嶗山）\"",
-        "九水附近（嶗山"
+        "Near Jiushui, Laoshan",
+        "崂山九水附近"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_049_%22%E4%B9%9D%E6%B0%B4%E9%99%84%E8%BF%91%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_049_%22%E4%B9%9D%E6%B0%B4%E9%99%84%E8%BF%91%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 049 \"九水附近（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「九水附近（嶗山」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the streamside landscape near Jiushui on Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山九水溪流旁的景色。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 京大023 050 \"膠州灣を望む（嶗山）\"",
-        "亜東印画輯"
+        "View toward Jiaozhou Bay from Laoshan",
+        "崂山望胶州湾"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_050_%22%E8%86%A0%E5%B7%9E%E7%81%A3%E3%82%92%E6%9C%9B%E3%82%80%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_050_%22%E8%86%A0%E5%B7%9E%E7%81%A3%E3%82%92%E6%9C%9B%E3%82%80%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 050 \"膠州灣を望む（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the view from Laoshan toward Jiaozhou Bay and the sea. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了自崂山远眺胶州湾与海面。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大023 051 \"溪流（嶗山）\"", "溪流（嶗山"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Mountain Stream, Laoshan",
+        "崂山溪流"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_051_%22%E6%BA%AA%E6%B5%81%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_051_%22%E6%BA%AA%E6%B5%81%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 051 \"溪流（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「溪流（嶗山」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a clear stream running between rocks in the Laoshan mountains. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山山石间流淌的清溪。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大023 052 \"山徑（嶗山）\"", "山徑（嶗山"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Mountain Path, Laoshan",
+        "崂山山径"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_052_%22%E5%B1%B1%E5%BE%91%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_052_%22%E5%B1%B1%E5%BE%91%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 052 \"山徑（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山徑（嶗山」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a footpath climbing through the rocky hills of Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山岩岭间蜿蜒的山路。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大023 053 \"山中の廟（嶗山）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Temple in the Mountains, Laoshan",
+        "崂山山中庙宇"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_053_%22%E5%B1%B1%E4%B8%AD%E3%81%AE%E5%BB%9F%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_053_%22%E5%B1%B1%E4%B8%AD%E3%81%AE%E5%BB%9F%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 053 \"山中の廟（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows a temple compound hidden among the slopes of Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了隐于崂山坡间的庙宇建筑。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜東印画輯 京大023 054 \"筏船（嶗山）\"", "筏船（嶗山"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Raft Boats, Laoshan",
+        "崂山筏船"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_054_%22%E7%AD%8F%E8%88%B9%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_054_%22%E7%AD%8F%E8%88%B9%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 054 \"筏船（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「筏船（嶗山」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows raft boats and small craft on the water near Laoshan. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了崂山近海的木筏与小船。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 京大023 055 \"白雲洞朝暉（嶗山）\"",
-        "白雲洞朝暉（嶗山"
+        "Morning Sun at Baiyun Cave, Laoshan",
+        "崂山白云洞朝晖"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_055_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%E6%9C%9D%E6%9A%89%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_%E4%BA%AC%E5%A4%A7023_055_%22%E7%99%BD%E9%9B%B2%E6%B4%9E%E6%9C%9D%E6%9A%89%EF%BC%88%E5%B6%97%E5%B1%B1%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 京大023 055 \"白雲洞朝暉（嶗山）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「白雲洞朝暉（嶗山」（Early 20th century，亜東印画協会）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the morning light falling on Baiyun Cave and its rocky heights. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了晨光映照崂山白云洞与岩崖。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     },
     {
-      "title": ["亜細亜大観 15 080 \"嶗山の山頂 （山東省）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Summit of Laoshan (from Ajia Taikan)",
+        "崂山山顶（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-shandong-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_15_080_%22%E5%B6%97%E5%B1%B1%E3%81%AE%E5%B1%B1%E9%A0%82_%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_15_080_%22%E5%B6%97%E5%B1%B1%E3%81%AE%E5%B1%B1%E9%A0%82_%EF%BC%88%E5%B1%B1%E6%9D%B1%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 15 080 \"嶗山の山頂 （山東省）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 山东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的山东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This early twentieth-century photograph shows the summit ridge of Laoshan seen from below. Look at the landscape, buildings and people recorded in the frame; it comes from a Japanese photographic series documenting Shandong.",
+        "这张20世纪初的照片记录了自下仰望崂山之巅。留意画面中的山水、建筑与人物；影像出自日本摄制的山东系列图集。"
       ]
     }
   ],

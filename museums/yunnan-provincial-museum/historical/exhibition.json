@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["The Golden Temple, Kunming", "昆明金殿"],
+      "title": [
+        "The Golden Temple, Kunming",
+        "昆明金殿"
+      ],
       "creator": "William Edgar Geil",
       "date": "1911",
       "image": "pd-yunnan-provincial-museum.jpg",
@@ -20,10 +23,10 @@
     },
     {
       "title": [
-        "HSA 0010-02-031-AL. Sicha River gorge at the Renzi Bridge construction site, km. 111.850. ca.1908",
-        "云南历史影像"
+        "Sicha River Gorge at Renzi Bridge Construction Site (c. 1908)",
+        "四岔河峡谷与仁子桥工地（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-031-AL._Sicha_River_gorge_at_the_Renzi_Bridge_construction_site%2C_km._111.850._ca.1908.jpg",
@@ -31,16 +34,16 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-031-AL._Sicha_River_gorge_at_the_Renzi_Bridge_construction_site%2C_km._111.850._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-02-031-AL. Sicha River gorge at the Renzi Bridge construction site, km. 111.850. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows the gorge of the Sicha River at kilometre 111.850 where the Renzi Bridge of the Yunnan railway was being built. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了滇越铁路仁子桥111.850公里处的四岔河峡谷与施工工地。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Yingzhou Pavilion at Nanhu Lake during late Qing dynasty (French PC)",
-        "云南历史影像"
+        "Yingzhou Pavilion at Nanhu Lake (before 1912)",
+        "南湖瀛洲亭（1912年前）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "before 1912",
       "image": "pd-yunnan-provincial-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yingzhou_Pavilion_at_Nanhu_Lake_during_late_Qing_dynasty_%28French_PC%29.jpg",
@@ -48,16 +51,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yingzhou_Pavilion_at_Nanhu_Lake_during_late_Qing_dynasty_%28French_PC%29.jpg",
       "text": [
-        "This historical image, dated before 1912, shows Yingzhou Pavilion at Nanhu Lake during late Qing dynasty (French PC). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（before 1912）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1912 shows the Yingzhou Pavilion standing on its island in Nanhu Lake, Mengzi. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于before 1912的照片记录了蒙自南湖中洲岛上的瀛洲亭。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "View of Du-Tian Pavilion in Mong-Tse of Yunnan - (MeisterDrucke-946725)",
-        "云南历史影像"
+        "Dutian Pavilion in Mengzi (before 1912)",
+        "蒙自都天阁（1912年前）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "before 1912",
       "image": "pd-yunnan-provincial-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Du-Tian_Pavilion_in_Mong-Tse_of_Yunnan_-_%28MeisterDrucke-946725%29.jpg",
@@ -65,61 +68,67 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_of_Du-Tian_Pavilion_in_Mong-Tse_of_Yunnan_-_%28MeisterDrucke-946725%29.jpg",
       "text": [
-        "This historical image, dated before 1912, shows View of Du-Tian Pavilion in Mong-Tse of Yunnan - (MeisterDrucke-946725). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（before 1912）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1912 shows the Dutian Pavilion in the town of Mengzi with its multi-storey roof. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于before 1912的照片记录了蒙自城内的都天阁及其层叠屋顶。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "YUNNAN - Mong-Tzeu - Rue principale de Sin-Gnan-Soo côté sud (1910s PC)",
-        "云南历史影像"
+        "Main Street of Xin'gan'ao, Mengzi (1910s)",
+        "蒙自新安所正街南段（1910年代）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1910年代前",
+      "creator": "Unknown author / 佚名",
+      "date": "1910s",
       "image": "pd-yunnan-provincial-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:YUNNAN_-_Mong-Tzeu_-_Rue_principale_de_Sin-Gnan-Soo_c%C3%B4t%C3%A9_sud_%281910s_PC%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:YUNNAN_-_Mong-Tzeu_-_Rue_principale_de_Sin-Gnan-Soo_c%C3%B4t%C3%A9_sud_%281910s_PC%29.jpg",
       "text": [
-        "This historical image, dated 1910年代前, shows YUNNAN - Mong-Tzeu - Rue principale de Sin-Gnan-Soo côté sud (1910s PC). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（1910年代前）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910s shows the main street on the south side of Xin'gan'ao in Mengzi, lined with shops and houses. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910s的照片记录了蒙自新安所正街南段两侧的店铺与民居。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["The Taihegong temple in Kunming", "云南历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "between 1920 and 1922",
+      "title": [
+        "Taihe Palace Temple in Kunming (1920–1922)",
+        "昆明太和宫（1920–1922）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1920–1922",
       "image": "pd-yunnan-provincial-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Taihegong_temple_in_Kunming.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Taihegong_temple_in_Kunming.jpg",
       "text": [
-        "This historical image, dated between 1920 and 1922, shows The Taihegong temple in Kunming. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（between 1920 and 1922）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1920–1922 shows the halls and courtyards of Taihe Palace (Golden Temple) in Kunming. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1920–1922的照片记录了昆明太和宫（金殿）的殿宇与院落。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "VILLAGE de MAN-HAO sur le fleuve Rouge (Le chemin de fer du Yunnan, Tome 1, p. 103, figure 1)",
-        "云南历史影像"
+        "Village of Manhao on the Red River (1910)",
+        "红河畔曼耗村（1910）"
       ],
-      "creator": "Unknown photographer",
-      "date": "on April 1910",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
+      "date": "1910",
       "image": "pd-yunnan-provincial-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:VILLAGE_de_MAN-HAO_sur_le_fleuve_Rouge_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._103%2C_figure_1%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:VILLAGE_de_MAN-HAO_sur_le_fleuve_Rouge_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._103%2C_figure_1%29.jpg",
       "text": [
-        "This historical image, dated on April 1910, shows VILLAGE de MAN-HAO sur le fleuve Rouge (Le chemin de fer du Yunnan, Tome 1, p. 103, figure 1). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（on April 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows the village of Manhao beside the Red River in Yunnan, with houses along the bank. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了红河岸边的曼耗村与沿岸民居。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["The Pagoda of the Hongsheng Temple in 1930s", "云南历史影像"],
-      "creator": "不详",
+      "title": [
+        "Pagoda of Hongsheng Temple (1930s)",
+        "弘圣寺塔（1930年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930s",
       "image": "pd-yunnan-provincial-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Pagoda_of_the_Hongsheng_Temple_in_1930s.jpg",
@@ -127,13 +136,16 @@
       "attribution": "不详 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Pagoda_of_the_Hongsheng_Temple_in_1930s.jpg",
       "text": [
-        "This historical image, dated 1930s, shows The Pagoda of the Hongsheng Temple in 1930s. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（1930s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1930s shows the tall pagoda of Hongsheng Temple rising above the surrounding roofs. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1930s的照片记录了弘圣寺塔高出周围屋顶的塔身。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["NO.20 — YUNNAN — UNE RUE DE MONGTZÉ", "云南历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "A Street in Mengzi (before 1912)",
+        "蒙自街道（1912年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1912",
       "image": "pd-yunnan-provincial-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:NO.20_%E2%80%94_YUNNAN_%E2%80%94_UNE_RUE_DE_MONGTZ%C3%89.jpg",
@@ -141,16 +153,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:NO.20_%E2%80%94_YUNNAN_%E2%80%94_UNE_RUE_DE_MONGTZ%C3%89.jpg",
       "text": [
-        "This historical image, dated before 1912, shows NO.20 — YUNNAN — UNE RUE DE MONGTZÉ. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（before 1912）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1912 shows a street in Mengzi with low houses, shop signs and pedestrians. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于before 1912的照片记录了蒙自低矮民居、店铺招牌与行人往来的街道。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "大德寺双塔 1929 (Fel 042795-RE)",
-        "大德寺双塔 1929 (Fel 042795-RE)"
+        "Twin Pagodas of Dade Temple (1929)",
+        "大德寺双塔（1929）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "before 1 July 1929",
       "image": "pd-yunnan-provincial-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%BE%B7%E5%AF%BA%E5%8F%8C%E5%A1%94_1929_%28Fel_042795-RE%29.jpg",
@@ -158,33 +170,33 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E5%BE%B7%E5%AF%BA%E5%8F%8C%E5%A1%94_1929_%28Fel_042795-RE%29.jpg",
       "text": [
-        "This historical image, dated before 1 July 1929, shows 大德寺双塔 1929 (Fel 042795-RE). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了大德寺双塔 1929 (Fel 042795-RE)（before 1 July 1929）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1 July 1929 shows the twin pagodas of Dade Temple standing side by side. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于before 1 July 1929的照片记录了大德寺两座并立的古塔。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Two picture postcards of Mongtze with CIP 1c and Chinese cds",
-        "云南历史影像"
+        "Postcards of Mengzi with Stamps (before 1906)",
+        "盖有邮戳的蒙自明信片（1906年前）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "No later than 1906",
+      "creator": "Unknown author / 佚名",
+      "date": "before 1906",
       "image": "pd-yunnan-provincial-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Two_picture_postcards_of_Mongtze_with_CIP_1c_and_Chinese_cds.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Two_picture_postcards_of_Mongtze_with_CIP_1c_and_Chinese_cds.jpg",
       "text": [
-        "This historical image, dated No later than 1906, shows Two picture postcards of Mongtze with CIP 1c and Chinese cds. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（No later than 1906）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1906 shows two picture postcards of Mengzi bearing stamps and Chinese postmarks. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于before 1906的照片记录了贴有邮票并盖有中文邮戳的两张蒙自明信片。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "HSA 0010-02-040-AL. Vue du fond, de la boucle km. 111. ca.1908",
-        "云南历史影像"
+        "Yunnan Railway Construction: Loop at km 111 (c. 1908)",
+        "滇越铁路111公里回转弯道（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-040-AL._Vue_du_fond%2C_de_la_boucle_km._111._ca.1908.jpg",
@@ -192,16 +204,16 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-040-AL._Vue_du_fond%2C_de_la_boucle_km._111._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-02-040-AL. Vue du fond, de la boucle km. 111. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows the view of the railway loop at kilometre 111 on the Yunnan line. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了滇越铁路111公里处的回转弯道。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "HSA 0010-05-042. In the tunnel, view of the bridge at km 112. ca.1908",
-        "云南历史影像"
+        "Inside a Tunnel Looking toward the Bridge at km 112 (c. 1908)",
+        "隧道内望向112公里桥（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-05-042._In_the_tunnel%2C_view_of_the_bridge_at_km_112._ca.1908.jpg",
@@ -209,115 +221,118 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-05-042._In_the_tunnel%2C_view_of_the_bridge_at_km_112._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-05-042. In the tunnel, view of the bridge at km 112. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows the view from inside a railway tunnel toward the bridge at kilometre 112. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了从隧道内向滇越铁路112公里处桥梁望去的景象。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Rapide de Man-Hao (Le chemin de fer du Yunnan, Tome 1, p. 103, figure 2)",
-        "云南历史影像"
+        "Rapids at Manhao on the Red River (1910)",
+        "红河曼耗险滩（1910）"
       ],
-      "creator": "Unknown photographer",
-      "date": "on April 1910",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
+      "date": "1910",
       "image": "pd-yunnan-provincial-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Rapide_de_Man-Hao_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._103%2C_figure_2%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Rapide_de_Man-Hao_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._103%2C_figure_2%29.jpg",
       "text": [
-        "This historical image, dated on April 1910, shows Rapide de Man-Hao (Le chemin de fer du Yunnan, Tome 1, p. 103, figure 2). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（on April 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows the rapids on the Red River at Manhao, with rocks and rushing water. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了红河曼耗段礁石与急流。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Pont-canal, pour le rétablissement d'une irrigation, au dessus de la ligne au Km. 408.72 (Le chemin de fer du Yunnan, To",
-        "云南历史影像"
+        "Irrigation Aqueduct above the Line at km 408.72 (1910)",
+        "滇越铁路408.72公里处灌溉渡槽（1910）"
       ],
-      "creator": "Unknown photographer",
-      "date": "on April 1910",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
+      "date": "1910",
       "image": "pd-yunnan-provincial-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Pont-canal%2C_pour_le_r%C3%A9tablissement_d%27une_irrigation%2C_au_dessus_de_la_ligne_au_Km._408.72_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._242%2C_figure_5%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pont-canal%2C_pour_le_r%C3%A9tablissement_d%27une_irrigation%2C_au_dessus_de_la_ligne_au_Km._408.72_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._242%2C_figure_5%29.jpg",
       "text": [
-        "This historical image, dated on April 1910, shows Pont-canal, pour le rétablissement d'une irrigation, au dessus de la ligne au Km. 408.72 (Le chemin de fer du Yunnan, To. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（on April 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows a canal aqueduct built above the railway at kilometre 408.72 to restore irrigation. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了滇越铁路408.72公里处跨越铁路、恢复灌溉的渡槽。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Le village de Lo-Chouï-Tang au Km. 144.4 (Le chemin de fer du Yunnan, Tome 1, p. 85, figure 1)",
-        "云南历史影像"
+        "Village of Lao Shui Tang at km 144.4 (1910)",
+        "老水塘村（144.4公里，1910）"
       ],
-      "creator": "Unknown photographer",
-      "date": "on April 1910",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
+      "date": "1910",
       "image": "pd-yunnan-provincial-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Le_village_de_Lo-Chou%C3%AF-Tang_au_Km._144.4_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._85%2C_figure_1%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Le_village_de_Lo-Chou%C3%AF-Tang_au_Km._144.4_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._85%2C_figure_1%29.jpg",
       "text": [
-        "This historical image, dated on April 1910, shows Le village de Lo-Chouï-Tang au Km. 144.4 (Le chemin de fer du Yunnan, Tome 1, p. 85, figure 1). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（on April 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows the village of Lao Shui Tang beside the Yunnan railway at kilometre 144.4. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了滇越铁路144.4公里旁的老水塘村。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Le Village d'Apeu, au Km. 88, altitude (1.200) (La ligne passe dans la vallée, 600 m. plus bas) (Le chemin de fer du Yun",
-        "云南历史影像"
+        "Village of Apeu at km 88 (1910)",
+        "Apeu村（88公里，1910）"
       ],
-      "creator": "Unknown photographer",
-      "date": "on April 1910",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
+      "date": "1910",
       "image": "pd-yunnan-provincial-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Le_Village_d%27Apeu%2C_au_Km._88%2C_altitude_%281.200%29_%28La_ligne_passe_dans_la_vall%C3%A9e%2C_600_m._plus_bas%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._49%2C_figure_1%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Le_Village_d%27Apeu%2C_au_Km._88%2C_altitude_%281.200%29_%28La_ligne_passe_dans_la_vall%C3%A9e%2C_600_m._plus_bas%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._49%2C_figure_1%29.jpg",
       "text": [
-        "This historical image, dated on April 1910, shows Le Village d'Apeu, au Km. 88, altitude (1.200) (La ligne passe dans la vallée, 600 m. plus bas) (Le chemin de fer du Yun. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（on April 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows the mountain village of Apeu above the line at kilometre 88. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了滇越铁路88公里上方山谷中的Apeu村。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Village de Lou-Fong-Tsouen, au Km. 347.5 (siège de la 7me section) (Le chemin de fer du Yunnan, Tome 1, p. 224, figure 3",
-        "云南历史影像"
+        "Village of Lou-Fong-Tsouen at km 347.5 (1910)",
+        "陆丰村（347.5公里，1910）"
       ],
-      "creator": "Unknown photographer",
-      "date": "on April 1910",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
+      "date": "1910",
       "image": "pd-yunnan-provincial-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Village_de_Lou-Fong-Tsouen%2C_au_Km._347.5_%28si%C3%A8ge_de_la_7me_section%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._224%2C_figure_3%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Village_de_Lou-Fong-Tsouen%2C_au_Km._347.5_%28si%C3%A8ge_de_la_7me_section%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._224%2C_figure_3%29.jpg",
       "text": [
-        "This historical image, dated on April 1910, shows Village de Lou-Fong-Tsouen, au Km. 347.5 (siège de la 7me section) (Le chemin de fer du Yunnan, Tome 1, p. 224, figure 3. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（on April 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows the village of Lou-Fong-Tsouen at kilometre 347.5, seat of the seventh construction section. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了滇越铁路347.5公里处的陆丰村与第七工区驻地。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "La navigation sur le fleuve rouge (Jonques chinoises faisant le transport, de Laokay à Man-Hao) (Le chemin de fer du Yun",
-        "云南历史影像"
+        "Chinese Junks on the Red River (1910)",
+        "红河上的中国帆船（1910）"
       ],
-      "creator": "Unknown photographer",
-      "date": "on April 1910",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
+      "date": "1910",
       "image": "pd-yunnan-provincial-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:La_navigation_sur_le_fleuve_rouge_%28Jonques_chinoises_faisant_le_transport%2C_de_Laokay_%C3%A0_Man-Hao%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._256%2C_figure_2%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:La_navigation_sur_le_fleuve_rouge_%28Jonques_chinoises_faisant_le_transport%2C_de_Laokay_%C3%A0_Man-Hao%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._256%2C_figure_2%29.jpg",
       "text": [
-        "This historical image, dated on April 1910, shows La navigation sur le fleuve rouge (Jonques chinoises faisant le transport, de Laokay à Man-Hao) (Le chemin de fer du Yun. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（on April 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1910 shows Chinese junks carrying goods between Lao Cai and Manhao on the Red River. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了红河上往返老街与曼耗运送货物的中国帆船。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["Parrot's Beak Mountain, 1911", "云南历史影像"],
-      "creator": "William Edgar Geil",
+      "title": [
+        "Parrot's Beak Mountain (1911)",
+        "鹦鹉嘴山（1911）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-yunnan-provincial-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Parrot%27s_Beak_Mountain%2C_1911.jpg",
@@ -325,16 +340,16 @@
       "attribution": "William Edgar Geil · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Parrot%27s_Beak_Mountain%2C_1911.jpg",
       "text": [
-        "This historical image, dated 1911, shows Parrot's Beak Mountain, 1911. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1911 shows a sharp mountain peak known as Parrot's Beak in Yunnan. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1911的照片记录了云南形如鹦鹉嘴的尖峰山岭。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Hiahsen-tung is in the northwestern part of the City of Yunnanfu. Built in 1779 by gentry and a priest called U-Hong",
-        "云南历史影像"
+        "Historic Grotto in Northwestern Yunnanfu (1911)",
+        "云南府西北古迹（1911）"
       ],
-      "creator": "William Edgar Geil",
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-yunnan-provincial-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hiahsen-tung_is_in_the_northwestern_part_of_the_City_of_Yunnanfu._Built_in_1779_by_gentry_and_a_priest_called_U-Hong.jpg",
@@ -342,16 +357,16 @@
       "attribution": "William Edgar Geil · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hiahsen-tung_is_in_the_northwestern_part_of_the_City_of_Yunnanfu._Built_in_1779_by_gentry_and_a_priest_called_U-Hong.jpg",
       "text": [
-        "This historical image, dated 1911, shows Hiahsen-tung is in the northwestern part of the City of Yunnanfu. Built in 1779 by gentry and a priest called U-Hong. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1911 shows a historic cave or shrine site in the northwestern part of Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1911的照片记录了云南府城西北部的一处古洞遗迹。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "The Three Pagodas of the Chongsheng Temple in 1930s",
-        "云南历史影像"
+        "Three Pagodas of Chongsheng Temple (1930s)",
+        "崇圣寺三塔（1930年代）"
       ],
-      "creator": "不详",
+      "creator": "Unknown author / 佚名",
       "date": "1930s",
       "image": "pd-yunnan-provincial-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Three_Pagodas_of_the_Chongsheng_Temple_in_1930s.jpg",
@@ -359,16 +374,16 @@
       "attribution": "不详 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Three_Pagodas_of_the_Chongsheng_Temple_in_1930s.jpg",
       "text": [
-        "This historical image, dated 1930s, shows The Three Pagodas of the Chongsheng Temple in 1930s. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（1930s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1930s shows the Three Pagodas of Chongsheng Temple near Dali standing against the mountains. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1930s的照片记录了大理崇圣寺三塔与背景苍山。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "HSA 0010-05-035. Environs de Yun-Nan-Sen, Pagoda de Si-li Ngan. ca.1908",
-        "云南历史影像"
+        "Pagoda of Si-li Ngan near Yunnan-sen (c. 1908)",
+        "云南省城附近四里庵塔（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-05-035._Environs_de_Yun-Nan-Sen%2C_Pagoda_de_Si-li_Ngan._ca.1908.jpg",
@@ -376,16 +391,16 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-05-035._Environs_de_Yun-Nan-Sen%2C_Pagoda_de_Si-li_Ngan._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-05-035. Environs de Yun-Nan-Sen, Pagoda de Si-li Ngan. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows a pagoda at Si-li Ngan in the surroundings of Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了云南府附近四里庵一带的古塔。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "HSA 0010-02-026-AL. Bridge at kilometer 93.5. ca.1908",
-        "云南历史影像"
+        "Bridge at km 93.5 on the Yunnan Railway (c. 1908)",
+        "滇越铁路93.5公里桥梁（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-026-AL._Bridge_at_kilometer_93.5._ca.1908.jpg",
@@ -393,16 +408,16 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-026-AL._Bridge_at_kilometer_93.5._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-02-026-AL. Bridge at kilometer 93.5. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows a bridge under construction at kilometre 93.5 on the Yunnan railway. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了滇越铁路93.5公里处施工中的桥梁。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "HSA 0010-02-058-AL. Mur évidé (hollow wall) de 3 voûtes de 5m, kilometer 119.83. ca.1908",
-        "云南历史影像"
+        "Hollow Retaining Wall at km 119.83 (c. 1908)",
+        "滇越铁路119.83公里三孔空心挡墙（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-058-AL._Mur_%C3%A9vid%C3%A9_%28hollow_wall%29_de_3_vo%C3%BBtes_de_5m%2C_kilometer_119.83._ca.1908.jpg",
@@ -410,16 +425,16 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-058-AL._Mur_%C3%A9vid%C3%A9_%28hollow_wall%29_de_3_vo%C3%BBtes_de_5m%2C_kilometer_119.83._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-02-058-AL. Mur évidé (hollow wall) de 3 voûtes de 5m, kilometer 119.83. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows a three-vault hollow retaining wall at kilometre 119.83 on the line. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了滇越铁路119.83公里处的三孔空心挡墙。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "HSA 0010-02-035-AL. Arbalétrier pont km. 112 côté Laokay, Renzi bridge. ca.1908",
-        "云南历史影像"
+        "Renzi Bridge Truss at km 112 (c. 1908)",
+        "仁子桥112公里处桁架（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-035-AL._Arbal%C3%A9trier_pont_km._112_c%C3%B4t%C3%A9_Laokay%2C_Renzi_bridge._ca.1908.jpg",
@@ -427,16 +442,16 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-035-AL._Arbal%C3%A9trier_pont_km._112_c%C3%B4t%C3%A9_Laokay%2C_Renzi_bridge._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-02-035-AL. Arbalétrier pont km. 112 côté Laokay, Renzi bridge. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows the steel truss work of the Renzi Bridge at kilometre 112, seen from the Lao Cai side. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了自老街一侧所见的仁子桥112公里处钢桁架。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "HSA 0010-02-023-AL. Bridge at kilometer 102.35. ca.1908",
-        "云南历史影像"
+        "Bridge at km 102.35 on the Yunnan Railway (c. 1908)",
+        "滇越铁路102.35公里桥梁（约1908）"
       ],
-      "creator": "Raphael Moreau",
+      "creator": "Compagnie du Chemin de fer du Yunnan / 滇越铁路公司",
       "date": "c. 1908",
       "image": "pd-yunnan-provincial-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-023-AL._Bridge_at_kilometer_102.35._ca.1908.jpg",
@@ -444,30 +459,33 @@
       "attribution": "Raphael Moreau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HSA_0010-02-023-AL._Bridge_at_kilometer_102.35._ca.1908.jpg",
       "text": [
-        "This historical image, dated c. 1908, shows HSA 0010-02-023-AL. Bridge at kilometer 102.35. ca.1908. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了云南历史影像（c. 1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1908 shows a railway bridge at kilometre 102.35 in the Yunnan mountains. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1908的照片记录了滇越铁路102.35公里处的山间桥梁。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["Tengyue 1868", "云南历史风光旧影（1868）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1876",
+      "title": [
+        "Tengyue (1868)",
+        "腾越（1868）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1868",
       "image": "pd-yunnan-provincial-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tengyue_1868.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tengyue_1868.png",
       "text": [
-        "Public-domain historical record depicting Tengyue 1868 (1876, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南历史风光旧影（1868）」（1876，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1868 shows an early view of Tengyue (Tengchong) with its town walls and surrounding mountains. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1868的照片记录了腾越（腾冲）城墙与周边山峦的早期影像。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "195 cartes postales d'Inde, Birmanie, Indochine vers 1906, don Collin de Plancy en 1928",
-        "云南历史风光旧影（1906）"
+        "Collin de Plancy Album: Asia Postcards (1906)",
+        "科兰·德·普朗西亚洲明信片相册影像（1906）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1906",
       "image": "pd-yunnan-provincial-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:195_cartes_postales_d%27Inde%2C_Birmanie%2C_Indochine_vers_1906%2C_don_Collin_de_Plancy_en_1928_-_btv1b53216123p_%28369_of_382%29.jpg",
@@ -475,13 +493,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:195_cartes_postales_d%27Inde%2C_Birmanie%2C_Indochine_vers_1906%2C_don_Collin_de_Plancy_en_1928_-_btv1b53216123p_%28369_of_382%29.jpg",
       "text": [
-        "Public-domain historical record depicting 195 cartes postales d'Inde, Birmanie, Indochine vers 1906, don Collin de Plancy en 1928 (1906, Historical Archive). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南历史风光旧影（1906）」（1906，Historical Archive）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1906 shows a photograph from a 1906 album of postcards of India, Burma and Indochina. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1906的照片记录了1906年印度、缅甸与印度支那明信片相册中的一帧影像。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["Tour de la Victoire, Dali (1900)", "大理明信片旧影（1900）"],
-      "creator": "Unlisted author.",
+      "title": [
+        "Tour de la Victoire, Dali (1912)",
+        "大理胜利塔（1912）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-yunnan-provincial-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tour_de_la_Victoire%2C_Dali_%281900%29.jpg",
@@ -489,16 +510,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tour_de_la_Victoire%2C_Dali_%281900%29.jpg",
       "text": [
-        "Public-domain historical record depicting Tour de la Victoire, Dali (1900) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1912 shows the Tour de la Victoire (Victory Tower) in Dali, Yunnan. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1912的照片记录了云南大理的胜利塔建筑。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Yunnam - Femme de la Région de Kai-Wa (1908)",
-        "云南明信片旧影（1908）"
+        "Woman of the Kai-Wa Region, Yunnan (1912)",
+        "云南Kai-Wa地区妇女明信片（1912）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-yunnan-provincial-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_de_la_R%C3%A9gion_de_Kai-Wa_%281908%29.jpg",
@@ -506,16 +527,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_de_la_R%C3%A9gion_de_Kai-Wa_%281908%29.jpg",
       "text": [
-        "Public-domain historical record depicting Yunnam - Femme de la Région de Kai-Wa (1908) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南明信片旧影（1908）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1912 shows a portrait postcard of a woman from the Kai-Wa region of Yunnan in local dress. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1912的照片记录了云南Kai-Wa地区女子身着当地服饰的肖像明信片。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Yunnam - Femme Pou-La en Costume de Fête (1908)",
-        "云南明信片旧影（1908）"
+        "Pou-La Woman in Festive Dress, Yunnan (1912)",
+        "云南濮拉妇女节日盛装明信片（1912）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-yunnan-provincial-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_Pou-La_en_Costume_de_F%C3%AAte_%281908%29.jpg",
@@ -523,16 +544,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femme_Pou-La_en_Costume_de_F%C3%AAte_%281908%29.jpg",
       "text": [
-        "Public-domain historical record depicting Yunnam - Femme Pou-La en Costume de Fête (1908) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南明信片旧影（1908）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1912 shows a postcard portrait of a Pou-La woman wearing festive costume and headdress. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1912的照片记录了身着节日盛装与头饰的濮拉妇女明信片。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Yunnam - Femmes Lo-Lo de la Région de Lou-Lan (1908)",
-        "云南明信片旧影（1908）"
+        "Lolo Women of the Lou-Lan Region, Yunnan (1912)",
+        "云南彝族妇女明信片（1912）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1912",
       "image": "pd-yunnan-provincial-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femmes_Lo-Lo_de_la_R%C3%A9gion_de_Lou-Lan_%281908%29.jpg",
@@ -540,13 +561,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yunnam_-_Femmes_Lo-Lo_de_la_R%C3%A9gion_de_Lou-Lan_%281908%29.jpg",
       "text": [
-        "Public-domain historical record depicting Yunnam - Femmes Lo-Lo de la Région de Lou-Lan (1908) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南明信片旧影（1908）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1912 shows a postcard showing Lolo (Yi) women from the Lou-Lan region in traditional dress. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1912的照片记录了云南Lou-Lan地区彝族妇女传统装束明信片。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["YUNNAN-Notable de Posi", "不明身份的云南男子"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Notable of Posi, Yunnan (1949)",
+        "云南Posi头人（1949）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1949",
       "image": "pd-yunnan-provincial-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:YUNNAN-Notable_de_Posi.jpg",
@@ -554,13 +578,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:YUNNAN-Notable_de_Posi.jpg",
       "text": [
-        "Public-domain historical record depicting YUNNAN-Notable de Posi (1949, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「不明身份的云南男子」（1949，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1949 shows a portrait of a local notable from Posi in Yunnan. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1949的照片记录了云南Posi地方头人的肖像。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["Yao girl in Hekou, Yunnan (1935)", "云南历史风光旧影（1935）"],
-      "creator": "史语所，摄于1935年左右",
+      "title": [
+        "Yao Girl in Hekou, Yunnan (1935)",
+        "云南河口瑶族少女（1935）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1935",
       "image": "pd-yunnan-provincial-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yao_girl_in_Hekou%2C_Yunnan_%281935%29.jpg",
@@ -568,13 +595,16 @@
       "attribution": "史语所，摄于1935年左右 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yao_girl_in_Hekou%2C_Yunnan_%281935%29.jpg",
       "text": [
-        "Public-domain historical record depicting Yao girl in Hekou, Yunnan (1935) (1935, 史语所，摄于1935年左右). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南历史风光旧影（1935）」（1935，史语所，摄于1935年左右）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1935 shows a Yao girl photographed in Hekou, Yunnan, in traditional dress and headwear. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1935的照片记录了云南河口身着传统服饰的瑶族少女。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["1947 经正书院旧址", "经正书院旧址"],
-      "creator": "《五华》",
+      "title": [
+        "Former Site of Jingzheng Academy (1947)",
+        "经正书院旧址（1947）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1947",
       "image": "pd-yunnan-provincial-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1947_%E7%BB%8F%E6%AD%A3%E4%B9%A6%E9%99%A2%E6%97%A7%E5%9D%80.png",
@@ -582,13 +612,16 @@
       "attribution": "《五华》 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1947_%E7%BB%8F%E6%AD%A3%E4%B9%A6%E9%99%A2%E6%97%A7%E5%9D%80.png",
       "text": [
-        "Public-domain historical record depicting 1947 经正书院旧址 (1947, 《五华》). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「经正书院旧址」（1947，《五华》）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1947 shows the old buildings and gate of the former Jingzheng Academy in 1947. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1947的照片记录了1947年的经正书院旧址建筑与院门。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["A Wayfarer in China fp 22b", "云南城墙旧影（1913）"],
-      "creator": "Elizabeth Kimball Kendall",
+      "title": [
+        "City Wall of Yunnan (1913)",
+        "云南城墙（1913）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1913",
       "image": "pd-yunnan-provincial-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_22b.jpg",
@@ -596,13 +629,16 @@
       "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_22b.jpg",
       "text": [
-        "Public-domain historical record depicting A Wayfarer in China fp 22b (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南城墙旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1913 shows the old city wall of Yunnanfu with its gate and towers. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1913的照片记录了云南府城墙与城门楼。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["A Wayfarer in China fp 32b", "云南历史风光旧影（1913）"],
-      "creator": "Elizabeth Kimball Kendall",
+      "title": [
+        "Yunnan Scene (1913)",
+        "云南风光（1913）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1913",
       "image": "pd-yunnan-provincial-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_32b.jpg",
@@ -610,8 +646,8 @@
       "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_32b.jpg",
       "text": [
-        "Public-domain historical record depicting A Wayfarer in China fp 32b (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南历史风光旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1913 shows a landscape or town view in Yunnan in 1913. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1913的照片记录了1913年云南的城镇或山水景象。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
@@ -629,7 +665,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 02 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明城墙旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -646,7 +683,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 03 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -663,7 +701,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 11 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -680,7 +719,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 13 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -697,7 +737,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 14 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明舟楫旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -714,7 +755,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 16 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -731,7 +773,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 17 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南湖泊旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -748,7 +791,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 18 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -765,7 +809,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 19 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南舟楫湖泊旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -782,7 +827,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 20 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明城门旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -799,7 +845,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 23 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -816,7 +863,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 24 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明湖泊旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -833,7 +881,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 25 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -850,7 +899,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 26 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -867,7 +917,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 27 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -884,7 +935,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 28 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -901,7 +953,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 29 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -918,7 +971,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 31 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -935,7 +989,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 32 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -952,7 +1007,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 33 (1944-1945, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明城墙旧影（1944）」（1944-1945，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -969,7 +1025,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 34 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南街景旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -986,7 +1043,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 35 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1003,7 +1061,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 37 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1020,7 +1079,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 40 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1037,7 +1097,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 41 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1054,7 +1115,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 42 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明港口驻防旧影旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1071,7 +1133,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 43 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明街道市井旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1088,7 +1151,8 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 44 (1944, William L. Dibble). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明街景旧影（1944）」（1944，William L. Dibble）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1105,10 +1169,14 @@
       "text": [
         "Public-domain historical record depicting China from the Eyes of the Flying Tigers 1944-1945 45 (1944, Allen Larsen). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1944）」（1944，Allen Larsen）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Flying Tiger P-40 Kunming", "昆明历史风光旧影（1941）"],
+      "title": [
+        "Flying Tiger P-40 Kunming",
+        "昆明历史风光旧影（1941）"
+      ],
       "creator": "USAF",
       "date": "1941",
       "image": "pd-yunnan-provincial-museum-068.webp",
@@ -1119,11 +1187,15 @@
       "text": [
         "Public-domain historical record depicting Flying Tiger P-40 Kunming (1941, USAF). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「昆明历史风光旧影（1941）」（1941，USAF）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Gu Fangzhou in 1959", "昆明历史风光旧影（1959）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Gu Fangzhou (1959)",
+        "顾方舟（1959）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1959",
       "image": "pd-yunnan-provincial-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gu_Fangzhou_in_1959.jpg",
@@ -1131,16 +1203,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gu_Fangzhou_in_1959.jpg",
       "text": [
-        "Public-domain historical record depicting Gu Fangzhou in 1959 (1959, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「昆明历史风光旧影（1959）」（1959，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1959 shows a portrait of Gu Fangzhou in 1959, later known for his work on polio vaccine research in China. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1959的照片记录了1959年的顾方舟，他后来因脊髓灰质炎疫苗研究而闻名。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Inauguration de la ligne du Yunnan. Vues de la gare de Yunnanfou",
-        "云南历史风光旧影（1910）"
+        "Inauguration of the Yunnan Railway: Yunnanfu Station (1910)",
+        "滇越铁路通车典礼：云南府车站（1910）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-yunnan-provincial-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Inauguration_de_la_ligne_du_Yunnan._Vues_de_la_gare_de_Yunnanfou_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._362%29.jpg",
@@ -1148,13 +1220,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Inauguration_de_la_ligne_du_Yunnan._Vues_de_la_gare_de_Yunnanfou_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._362%29.jpg",
       "text": [
-        "Public-domain historical record depicting Inauguration de la ligne du Yunnan. Vues de la gare de Yunnanfou (1910, Historical Archive). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南历史风光旧影（1910）」（1910，Historical Archive）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows the inauguration of the Yunnan railway with crowds gathered at Yunnanfu station. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了滇越铁路通车典礼上人群聚集于云南府车站。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["Merlin-Indochine-1924", "云南历史风光旧影（1924）"],
-      "creator": "unknown (no credits)",
+      "title": [
+        "Yunnan through a French Lens (1924)",
+        "法国人镜头中的云南（1924）"
+      ],
+      "creator": "Merlin-Indochine",
       "date": "1924",
       "image": "pd-yunnan-provincial-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Merlin-Indochine-1924.JPG",
@@ -1162,25 +1237,25 @@
       "attribution": "unknown (no credits) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Merlin-Indochine-1924.JPG",
       "text": [
-        "Public-domain historical record depicting Merlin-Indochine-1924 (1924, unknown (no credits)). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南历史风光旧影（1924）」（1924，unknown (no credits)）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1924 shows a 1924 view of Yunnan recorded by a French visitor or photographer. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1924的照片记录了1924年一位法国来访者或摄影师记录的云南景象。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Tsinghua wireless electrical research institute, Kunming, c. 1938",
-        "昆明历史风光旧影（1938）"
+        "Tsinghua Wireless Electrical Research Institute, Kunming (c. 1938)",
+        "清华大学无线电研究所（昆明，约1938）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1938",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1938",
       "image": "pd-yunnan-provincial-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsinghua_wireless_electrical_research_institute%2C_Kunming%2C_c._1938.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsinghua_wireless_electrical_research_institute%2C_Kunming%2C_c._1938.jpg",
       "text": [
-        "Public-domain historical record depicting Tsinghua wireless electrical research institute, Kunming, c. 1938 (1938, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「昆明历史风光旧影（1938）」（1938，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from c. 1938 shows the buildings and equipment of the Tsinghua wireless electrical research institute during its wartime stay in Kunming. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于c. 1938的照片记录了抗战期间迁至昆明的清华大学无线电研究所建筑与设备。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
@@ -1198,14 +1273,15 @@
       "text": [
         "Public-domain historical record depicting U.S. soldier admires one of the two guardian Gods of the temple in the Western Hills, Hua Thing Sze. (Early 20th century, Unknown author Unknown author or not provided). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「云南寺庙驻防旧影旧影」（Early 20th century，Unknown author Unknown author or not provided）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Vues de Yunnanfou (Tour de la Victoire) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 2)",
-        "东西寺塔"
+        "Yunnanfu: East and West Pagodas (1900)",
+        "云南府东西寺塔（1900）"
       ],
-      "creator": "M. le Docteur LAGUESSE",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-yunnan-provincial-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Tour_de_la_Victoire%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_2%29.jpg",
@@ -1213,16 +1289,16 @@
       "attribution": "M. le Docteur LAGUESSE · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Tour_de_la_Victoire%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_2%29.jpg",
       "text": [
-        "Public-domain historical record depicting Vues de Yunnanfou (Tour de la Victoire) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 2) (1900, M. le Docteur LAGUESSE). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「东西寺塔」（1900，M. le Docteur LAGUESSE）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900 shows the East and West Pagodas (Tour de la Victoire) standing in Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1900的照片记录了云南府城中的东西寺塔（胜利塔）。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "Vues de Yunnanfou (Une des rues principales) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 3)",
-        "云南府街道"
+        "Yunnanfu: One of the Main Streets (1900)",
+        "云南府主要街道（1900）"
       ],
-      "creator": "M. le Comte G. VITALI",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-yunnan-provincial-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Une_des_rues_principales%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_3%29.jpg",
@@ -1230,27 +1306,33 @@
       "attribution": "M. le Comte G. VITALI · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Vues_de_Yunnanfou_%28Une_des_rues_principales%29_%28Le_chemin_de_fer_du_Yunnan%2C_Tome_1%2C_p._33%2C_figure_3%29.jpg",
       "text": [
-        "Public-domain historical record depicting Vues de Yunnanfou (Une des rues principales) (Le chemin de fer du Yunnan, Tome 1, p. 33, figure 3) (1900, M. le Comte G. VITALI). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南府街道」（1900，M. le Comte G. VITALI）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900 shows one of the main streets of Yunnanfu lined with shops and pedestrians. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1900的照片记录了云南府城店铺林立、行人往来的主要街道。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["Yunnanfou - Une Porte (1900)", "云南港口明信片旧影（1900）"],
-      "creator": "Unlisted author.",
-      "date": "1912",
+      "title": [
+        "Yunnanfu: A City Gate (1900)",
+        "云南府城门（1900年前后）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1900",
       "image": "pd-yunnan-provincial-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yunnanfou_-_Une_Porte_%281900%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yunnanfou_-_Une_Porte_%281900%29.jpg",
       "text": [
-        "Public-domain historical record depicting Yunnanfou - Une Porte (1900) (1912, Unlisted author.). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南港口明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900 shows a gate of the city wall of Yunnanfu with its tower and wall. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1900的照片记录了云南府城墙的一座城门与城楼。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["云南府城墙和集市", "云南府城墙和集市"],
-      "creator": "M.le Docteur LAGUESSE; M. CRÉPIN",
+      "title": [
+        "City Wall and Market of Yunnanfu (1910)",
+        "云南府城墙与集市（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-yunnan-provincial-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E5%9F%8E%E5%A2%99%E5%92%8C%E9%9B%86%E5%B8%82.jpg",
@@ -1258,13 +1340,16 @@
       "attribution": "M.le Docteur LAGUESSE; M. CRÉPIN · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E5%9F%8E%E5%A2%99%E5%92%8C%E9%9B%86%E5%B8%82.jpg",
       "text": [
-        "Public-domain historical record depicting 云南府城墙和集市 (1910, M.le Docteur LAGUESSE; M. CRÉPIN). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南府城墙和集市」（1910，M.le Docteur LAGUESSE; M. CRÉPIN）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows the city wall and open market of Yunnanfu in 1910. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1910的照片记录了1910年云南府城墙与露天集市。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["云南府景象", "云南府景象"],
-      "creator": "M. le Comte G. VITALI",
+      "title": [
+        "View of Yunnanfu (1900)",
+        "云南府景象（1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-yunnan-provincial-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E6%99%AF%E8%B1%A1.jpg",
@@ -1272,166 +1357,178 @@
       "attribution": "M. le Comte G. VITALI · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E5%BA%9C%E6%99%AF%E8%B1%A1.jpg",
       "text": [
-        "Public-domain historical record depicting 云南府景象 (1900, M. le Comte G. VITALI). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南府景象」（1900，M. le Comte G. VITALI）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900 shows a general view of Yunnanfu with its walls, roofs and surrounding hills. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1900的照片记录了云南府城墙、屋顶与周边山丘的全景。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 118 \"■（竹に豕）塘水道（雲南省城郊外）\"",
-        "豕）塘水道（雲南省城郊外"
+        "Toitang Waterway outside Yunnanfu (Toa Eiga)",
+        "云南府郊外竹塘水道（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_118_%22%E2%96%A0%EF%BC%88%E7%AB%B9%E3%81%AB%E8%B1%95%EF%BC%89%E5%A1%98%E6%B0%B4%E9%81%93%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_118_%22%E2%96%A0%EF%BC%88%E7%AB%B9%E3%81%AB%E8%B1%95%EF%BC%89%E5%A1%98%E6%B0%B4%E9%81%93%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 118 \"■（竹に豕）塘水道（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「豕）塘水道（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a waterway running past bamboo groves and fields outside Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南府郊外绕过竹丛与田地的水道。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 119 \"雲南省城（雲南省）\"", "雲南省城（雲南省"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Yunnanfu City (Toa Eiga)",
+        "云南省城（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_119_%22%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_119_%22%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 119 \"雲南省城（雲南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「雲南省城（雲南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a view of the walled city of Yunnanfu with its roofs and streets. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南省城层叠屋顶与街巷的景象。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 120 \"西山（雲南省城郊外）\"",
-        "西山（雲南省城郊外"
+        "Western Hills outside Yunnanfu (Toa Eiga)",
+        "云南府郊外西山（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_120_%22%E8%A5%BF%E5%B1%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_120_%22%E8%A5%BF%E5%B1%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 120 \"西山（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西山（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the Western Hills rising beside the lake outside Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南府郊外临湖耸立的西山。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 121 \"古幢（雲南省城）\"", "古幢（雲南省城"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Ancient Pillar in Yunnanfu (Toa Eiga)",
+        "云南省城古幢（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_121_%22%E5%8F%A4%E5%B9%A2%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_121_%22%E5%8F%A4%E5%B9%A2%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 121 \"古幢（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「古幢（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows an ancient carved stone pillar (jingchuang) in Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南省城内的古代雕刻石幢。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 122 \"露天市場（雲南省城）\"",
-        "露天市場（雲南省城"
+        "Open-Air Market in Yunnanfu (Toa Eiga)",
+        "云南省城露天市场（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_122_%22%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%A0%B4%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_122_%22%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%A0%B4%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 122 \"露天市場（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「露天市場（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows an open-air market in Yunnanfu with stalls, baskets and shoppers. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南省城露天市场的摊位、竹筐与顾客。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 123 \"昆明湖（雲南省城郊外）\"",
-        "昆明湖（雲南省城郊外"
+        "Kunming Lake outside Yunnanfu (Toa Eiga)",
+        "云南府郊外昆明湖（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_123_%22%E6%98%86%E6%98%8E%E6%B9%96%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_123_%22%E6%98%86%E6%98%8E%E6%B9%96%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 123 \"昆明湖（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「昆明湖（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows Kunming Lake (Dianchi) outside Yunnanfu with boats and hills. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南府郊外昆明湖（滇池）的舟船与山峦。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 124 \"白芥子の花（雲南省城）\"", "花（雲南省城"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "White Mustard Flowers in Yunnanfu (Toa Eiga)",
+        "云南省城白芥子花（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_124_%22%E7%99%BD%E8%8A%A5%E5%AD%90%E3%81%AE%E8%8A%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_124_%22%E7%99%BD%E8%8A%A5%E5%AD%90%E3%81%AE%E8%8A%B1%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 124 \"白芥子の花（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「花（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows white mustard flowers blooming in fields near Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南省城附近田野中盛开的白芥子花。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 125 \"雲南商埠地（雲南省城）\"",
-        "雲南商埠地（雲南省城"
+        "Commercial Port Area of Yunnan (Toa Eiga)",
+        "云南省城商埠地（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_125_%22%E9%9B%B2%E5%8D%97%E5%95%86%E5%9F%A0%E5%9C%B0%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_125_%22%E9%9B%B2%E5%8D%97%E5%95%86%E5%9F%A0%E5%9C%B0%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 125 \"雲南商埠地（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「雲南商埠地（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the commercial port quarter of Yunnanfu with new buildings and streets. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南省城商埠地的新式建筑与街巷。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 126 \"洗面屋（雲南省城）\"", "洗面屋（雲南省城"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Washing House in Yunnanfu (Toa Eiga)",
+        "云南省城洗面屋（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_126_%22%E6%B4%97%E9%9D%A2%E5%B1%8B%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_126_%22%E6%B4%97%E9%9D%A2%E5%B1%8B%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 126 \"洗面屋（雲南省城）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「洗面屋（雲南省城」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows people washing in a public washing house or at a communal water place in Yunnanfu. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了云南省城公共洗面屋中洗涤的居民。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 127 \"俯瞰したる昆明（雲南省城郊外）\"",
-        "昆明（雲南省城郊外"
+        "Kunming from Above (Toa Eiga)",
+        "俯瞰昆明（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-yunnan-provincial-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_127_%22%E4%BF%AF%E7%9E%B0%E3%81%97%E3%81%9F%E3%82%8B%E6%98%86%E6%98%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_127_%22%E4%BF%AF%E7%9E%B0%E3%81%97%E3%81%9F%E3%82%8B%E6%98%86%E6%98%8E%EF%BC%88%E9%9B%B2%E5%8D%97%E7%9C%81%E5%9F%8E%E9%83%8A%E5%A4%96%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 127 \"俯瞰したる昆明（雲南省城郊外）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「昆明（雲南省城郊外」（Early 20th century，亜東印画協会）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a high view over the roofs, walls and lake of Kunming. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了俯瞰昆明屋顶、城墙与湖面。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
@@ -1449,14 +1546,15 @@
       "text": [
         "Public-domain historical record depicting 史迪威公路-车队首次驶至昆明之热烈情况 (1947, Unknown author Unknown author). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「车队首次驶至昆明之热烈情况」（1947，Unknown author Unknown author）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "A wandering student in the Far East vol.1 - A main road in Yun-nan",
-        "云南街景旧影（1908）"
+        "Main Road in Yunnan (1908)",
+        "云南主要道路（1908）"
       ],
-      "creator": "Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961)",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-yunnan-provincial-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_wandering_student_in_the_Far_East_vol.1_-_A_main_road_in_Yun-nan.jpg",
@@ -1464,13 +1562,16 @@
       "attribution": "Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_wandering_student_in_the_Far_East_vol.1_-_A_main_road_in_Yun-nan.jpg",
       "text": [
-        "Public-domain historical record depicting A wandering student in the Far East vol.1 - A main road in Yun-nan (1908, Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961)). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南街景旧影（1908）」（1908，Lawrence Dundas, 2nd Marquess of Zetland (1876 – 1961)）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows a broad main road through Yunnan with travellers and pack animals. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1908的照片记录了云南境内行旅与驮畜往来的主要道路。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["A Wayfarer in China fp 44a", "云南街景旧影（1913）"],
-      "creator": "Elizabeth Kimball Kendall",
+      "title": [
+        "Yunnan Street Scene (I) (1913)",
+        "云南街景（一）（1913）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1913",
       "image": "pd-yunnan-provincial-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44a.jpg",
@@ -1478,13 +1579,16 @@
       "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44a.jpg",
       "text": [
-        "Public-domain historical record depicting A Wayfarer in China fp 44a (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南街景旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1913 shows a street scene in Yunnan in 1913 with shopfronts and passers-by. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1913的照片记录了1913年云南街巷中的店铺门面与过往行人。仔细观察画面中的建筑、山水与人物细节。"
       ]
     },
     {
-      "title": ["A Wayfarer in China fp 44b", "云南街景旧影（1913）"],
-      "creator": "Elizabeth Kimball Kendall",
+      "title": [
+        "Yunnan Street Scene (II) (1913)",
+        "云南街景（二）（1913）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1913",
       "image": "pd-yunnan-provincial-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44b.jpg",
@@ -1492,8 +1596,8 @@
       "attribution": "Elizabeth Kimball Kendall · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Wayfarer_in_China_fp_44b.jpg",
       "text": [
-        "Public-domain historical record depicting A Wayfarer in China fp 44b (1913, Elizabeth Kimball Kendall). Selected independently as visual heritage context for 云南 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「云南街景旧影（1913）」（1913，Elizabeth Kimball Kendall）。本展厅为独立策展的云南历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1913 shows a second 1913 view of a street in Yunnan with traditional buildings. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张拍摄于1913的照片记录了1913年云南另一条传统建筑林立的街道。仔细观察画面中的建筑、山水与人物细节。"
       ]
     }
   ],

@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Peiho River and Austrian Bridge", "海河与奥匈桥"],
+      "title": [
+        "Peiho River and Austrian Bridge",
+        "海河与奥匈桥"
+      ],
       "creator": "Anonymous photographer",
       "date": "c. 1910",
       "image": "pd-tianjin-museum.jpg",
@@ -20,10 +23,10 @@
     },
     {
       "title": [
-        "Aerial view of Jingang Bridge (Chin Kang Bridge), canal and rivers, Tianjin",
-        "天津历史影像"
+        "Aerial View of Jingang Bridge, Canal and Rivers (1930s)",
+        "金刚桥、运河与河流鸟瞰（1930年代）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1930s",
       "image": "pd-tianjin-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Jingang_Bridge_%28Chin_Kang_Bridge%29%2C_canal_and_rivers%2C_Tianjin.jpg",
@@ -31,13 +34,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Jingang_Bridge_%28Chin_Kang_Bridge%29%2C_canal_and_rivers%2C_Tianjin.jpg",
       "text": [
-        "This historical image, dated 1930s, shows Aerial view of Jingang Bridge (Chin Kang Bridge), canal and rivers, Tianjin. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1930s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1930s shows an aerial view of Jingang Bridge in Tianjin with canals and river channels converging below. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1930s的影像或版画记录了天津金刚桥及下方交汇的运河与河道鸟瞰。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["VIEW OF A CASTLE, Near the City of Tien-sin", "天津历史影像"],
-      "creator": "William Alexander",
+      "title": [
+        "View of a Castle near Tianjin (c. 1800)",
+        "天津附近城垒景观（约1800）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1800",
       "image": "pd-tianjin-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:VIEW_OF_A_CASTLE%2C_Near_the_City_of_Tien-sin.jpg",
@@ -45,26 +51,32 @@
       "attribution": "William Alexander · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:VIEW_OF_A_CASTLE%2C_Near_the_City_of_Tien-sin.jpg",
       "text": [
-        "This historical image, dated c. 1800, shows VIEW OF A CASTLE, Near the City of Tien-sin. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1800）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from c. 1800 shows an early engraving of a fortified castle or walled compound near Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自c. 1800的影像或版画记录了天津附近一处城垒或围墙建筑的早期版画。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tianjin Jinjiayao Mosque Late Qing Dynasty", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "Late Qing Dynasty 1910s",
+      "title": [
+        "Tianjin Jinjiayao Mosque (1910s)",
+        "天津金家窑清真寺（1910年代）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1910s",
       "image": "pd-tianjin-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tianjin_Jinjiayao_Mosque_Late_Qing_Dynasty.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tianjin_Jinjiayao_Mosque_Late_Qing_Dynasty.jpg",
       "text": [
-        "This historical image, dated Late Qing Dynasty 1910s, shows Tianjin Jinjiayao Mosque Late Qing Dynasty. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（Late Qing Dynasty 1910s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1910s shows the Jinjiayao Mosque in Tianjin with its courtyard and traditional roof. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1910s的影像或版画记录了天津金家窑清真寺的院落与传统屋顶。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin American concession 1900", "天津历史影像"],
+      "title": [
+        "Tientsin American concession 1900",
+        "天津历史影像"
+      ],
       "creator": "\"C. H.\"",
       "date": "1900",
       "image": "pd-tianjin-museum-05.webp",
@@ -75,11 +87,15 @@
       "text": [
         "This historical image, dated 1900, shows Tientsin American concession 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了天津历史影像（1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Tcitp d104 pontoon bridge in tientsin", "天津历史影像"],
-      "creator": "Arnold Wright",
+      "title": [
+        "Pontoon Bridge in Tianjin (1908)",
+        "天津浮桥（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-tianjin-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d104_pontoon_bridge_in_tientsin.jpg",
@@ -87,13 +103,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d104_pontoon_bridge_in_tientsin.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d104 pontoon bridge in tientsin. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1908 shows a pontoon bridge crossing the river in Tianjin with people and carts passing over. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1908的影像或版画记录了天津河面上供人车通行的浮桥。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin ca 1900", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Tianjin (c. 1900)",
+        "天津旧影（约1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1900",
       "image": "pd-tianjin-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tientsin_ca_1900.jpg",
@@ -101,13 +120,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tientsin_ca_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Tientsin ca 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from c. 1900 shows a view of Tianjin around 1900 showing streets, buildings and the river. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自c. 1900的影像或版画记录了约1900年天津的街市、建筑与河流。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tcitp d081 a view near tientsin", "天津历史影像"],
-      "creator": "Arnold Wright",
+      "title": [
+        "View near Tianjin (1908)",
+        "天津附近风景（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-tianjin-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d081_a_view_near_tientsin.jpg",
@@ -115,13 +137,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d081_a_view_near_tientsin.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d081 a view near tientsin. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1908 shows a scene on the outskirts of Tianjin with roads, fields and low buildings. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1908的影像或版画记录了天津城郊的道路、田野与低矮建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tcitp d085 street scene in tientsin", "天津历史影像"],
-      "creator": "Arnold Wright",
+      "title": [
+        "Street Scene in Tianjin (1908)",
+        "天津街景（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-tianjin-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d085_street_scene_in_tientsin.jpg",
@@ -129,16 +154,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d085_street_scene_in_tientsin.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d085 street scene in tientsin. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1908 shows a street in Tianjin with shopfronts, signs and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1908的影像或版画记录了天津有店铺招牌与行人的街道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Ladies of Volunteer Nurses Association assisting at surgical operations ca 1900",
-        "天津历史影像"
+        "Ladies of the Volunteer Nurses Association Assisting at Surgery (c. 1900)",
+        "志愿护士协会女士协助手术（约1900）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "c. 1900",
       "image": "pd-tianjin-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ladies_of_Volunteer_Nurses_Association_assisting_at_surgical_operations_ca_1900.jpg",
@@ -146,12 +171,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ladies_of_Volunteer_Nurses_Association_assisting_at_surgical_operations_ca_1900.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Ladies of Volunteer Nurses Association assisting at surgical operations ca 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from c. 1900 shows members of the Volunteer Nurses Association assisting during a surgical operation in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自c. 1900的影像或版画记录了志愿护士协会成员在天津协助外科手术的场景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Boxer tianjing", "天津历史影像"],
+      "title": [
+        "Boxer tianjing",
+        "天津历史影像"
+      ],
       "creator": "Museum of Photographic Arts Collections",
       "date": "1901",
       "image": "pd-tianjin-museum-11.webp",
@@ -162,11 +190,15 @@
       "text": [
         "This historical image, dated 1901, shows Boxer tianjing. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了天津历史影像（1901）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["TEMPORARY BUILDING AT TIEN-SIN", "天津历史影像"],
-      "creator": "William Alexander",
+      "title": [
+        "Temporary Building at Tianjin (c. 1800)",
+        "天津临时建筑（约1800）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1800",
       "image": "pd-tianjin-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:TEMPORARY_BUILDING_AT_TIEN-SIN.jpg",
@@ -174,12 +206,15 @@
       "attribution": "William Alexander · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:TEMPORARY_BUILDING_AT_TIEN-SIN.jpg",
       "text": [
-        "This historical image, dated c. 1800, shows TEMPORARY BUILDING AT TIEN-SIN. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1800）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from c. 1800 shows an early engraving of a temporary structure or compound at Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自c. 1800的影像或版画记录了天津一处临时建筑或院落的早期版画。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin Yamen 1900 (ChinaZeug.de)", "天津历史影像"],
+      "title": [
+        "Tientsin Yamen 1900 (ChinaZeug.de)",
+        "天津历史影像"
+      ],
       "creator": "Unlisted author.",
       "date": "1900",
       "image": "pd-tianjin-museum-13.webp",
@@ -190,14 +225,15 @@
       "text": [
         "This historical image, dated 1900, shows Tientsin Yamen 1900 (ChinaZeug.de). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了天津历史影像（1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tientsin Club and Astor House Hotel Tientsin 1902",
-        "天津历史影像"
+        "Tientsin Club and Astor House Hotel (1902)",
+        "天津俱乐部与利顺德饭店（1902）"
       ],
-      "creator": "uploaded by-- Immanuel Giel 14:53, 5 June 2007 (UTC)",
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-tianjin-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tientsin_Club_and_Astor_House_Hotel_Tientsin_1902.jpg",
@@ -205,12 +241,15 @@
       "attribution": "uploaded by-- Immanuel Giel 14:53, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tientsin_Club_and_Astor_House_Hotel_Tientsin_1902.jpg",
       "text": [
-        "This historical image, dated 1902, shows Tientsin Club and Astor House Hotel Tientsin 1902. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1902 shows the Tientsin Club and Astor House Hotel with their Western facades along the street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1902的影像或版画记录了天津俱乐部与利顺德饭店的沿街西式立面。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Beheadingchina2", "天津历史影像"],
+      "title": [
+        "Beheadingchina2",
+        "天津历史影像"
+      ],
       "creator": "Underwood &amp; Underwood",
       "date": "c. 1901",
       "image": "pd-tianjin-museum-15.webp",
@@ -221,11 +260,15 @@
       "text": [
         "This historical image, dated c. 1901, shows Beheadingchina2. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了天津历史影像（c. 1901）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Russischer Bahnhof und Strasse Tientsin", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Russian Station and Street, Tianjin (c. 1900)",
+        "天津俄国车站与街道（约1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1900",
       "image": "pd-tianjin-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Russischer_Bahnhof_und_Strasse_Tientsin.jpg",
@@ -233,83 +276,101 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Russischer_Bahnhof_und_Strasse_Tientsin.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Russischer Bahnhof und Strasse Tientsin. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from c. 1900 shows the Russian station and adjoining street in Tianjin around 1900. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自c. 1900的影像或版画记录了约1900年天津俄国车站及相邻街道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Oeffentlicher Garten in Tientsin 1901", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "Public Garden in Tianjin (1901)",
+        "天津公共花园（1901）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1901",
       "image": "pd-tianjin-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Oeffentlicher_Garten_in_Tientsin_1901.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Oeffentlicher_Garten_in_Tientsin_1901.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Oeffentlicher Garten in Tientsin 1901. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1901 shows the public garden in Tianjin with paths, lawns and trees. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1901的影像或版画记录了天津公共花园的小径、草坪与树木。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Gordon Hall Tientsin 1907", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "Gordon Hall, Tianjin (1907)",
+        "天津戈登堂（1907）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1907",
       "image": "pd-tianjin-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gordon_Hall_Tientsin_1907.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gordon_Hall_Tientsin_1907.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Gordon Hall Tientsin 1907. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1907 shows Gordon Hall in Tianjin, a municipal building with a tower and arcaded facade. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1907的影像或版画记录了天津戈登堂的塔楼与拱廊立面。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Chinesische Jugend Tientsin 1905", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "Chinese Youth in Tianjin (1905)",
+        "天津中国青年（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1905",
       "image": "pd-tianjin-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chinesische_Jugend_Tientsin_1905.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chinesische_Jugend_Tientsin_1905.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Chinesische Jugend Tientsin 1905. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1905 shows a group of young Chinese men or students posed in Tianjin in 1905. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1905的影像或版画记录了1905年天津一群中国青年或学生的合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Saengerinnen Tientsin 1905", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "Singers in Tianjin (1905)",
+        "天津女歌手（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1905",
       "image": "pd-tianjin-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Saengerinnen_Tientsin_1905.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Saengerinnen_Tientsin_1905.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Saengerinnen Tientsin 1905. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1905 shows a group of female singers posed together in Tianjin in 1905. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1905的影像或版画记录了1905年天津几位女歌手的合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Ein chinesischer Schauspieler Tientsin 1905", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "A Chinese Actor in Tianjin (1905)",
+        "天津一位中国戏曲演员（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1905",
       "image": "pd-tianjin-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ein_chinesischer_Schauspieler_Tientsin_1905.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ein_chinesischer_Schauspieler_Tientsin_1905.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Ein chinesischer Schauspieler Tientsin 1905. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1905 shows a Chinese opera actor in full stage costume and headdress in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1905的影像或版画记录了天津一位身着全套戏服头面的中国戏曲演员。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin 1905", "天津历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 14:49, 5 June 2007 (UTC)",
+      "title": [
+        "Tianjin (1905)",
+        "天津旧影（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-tianjin-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tientsin_1905.jpg",
@@ -317,13 +378,16 @@
       "attribution": "uploaded by-- Immanuel Giel 14:49, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tientsin_1905.jpg",
       "text": [
-        "This historical image, dated 1905, shows Tientsin 1905. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1905）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1905 shows a town view in Tianjin in 1905 with buildings and streets. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1905的影像或版画记录了1905年天津的建筑与街巷景象。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin Victoria Road 1920s", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Victoria Road, Tianjin (1920s)",
+        "天津维多利亚道（1920年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920s",
       "image": "pd-tianjin-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tientsin_Victoria_Road_1920s.jpg",
@@ -331,27 +395,33 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tientsin_Victoria_Road_1920s.jpg",
       "text": [
-        "This historical image, dated 1920s, shows Tientsin Victoria Road 1920s. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1920s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1920s shows Victoria Road in Tianjin lined with Western-style buildings and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920s的影像或版画记录了天津维多利亚道两侧的西式建筑与行人。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Theatherszenen Tientsin 1905", "天津历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 1900",
+      "title": [
+        "Theatre Scene in Tianjin (1905, I)",
+        "天津戏台演出（一）（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1905",
       "image": "pd-tianjin-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Theatherszenen_Tientsin_1905.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Theatherszenen_Tientsin_1905.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Theatherszenen Tientsin 1905. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1905 shows a theatre performance in Tianjin with actors on stage and an audience. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1905的影像或版画记录了天津戏台上的戏曲演出与台下观众。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Theaterszenen Tientsin 1905", "天津历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 14:48, 5 June 2007 (UTC)",
+      "title": [
+        "Theatre Scene in Tianjin (1905, II)",
+        "天津戏台演出（二）（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-tianjin-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Theaterszenen_Tientsin_1905.jpg",
@@ -359,13 +429,16 @@
       "attribution": "uploaded by-- Immanuel Giel 14:48, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Theaterszenen_Tientsin_1905.jpg",
       "text": [
-        "This historical image, dated 1905, shows Theaterszenen Tientsin 1905. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1905）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1905 shows a second scene from a theatre performance in Tianjin in 1905. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1905的影像或版画记录了1905年天津戏台演出的另一场景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin 1901", "天津历史影像"],
-      "creator": "uploaded by-- Immanuel Giel 14:50, 5 June 2007 (UTC)",
+      "title": [
+        "Tianjin (1901)",
+        "天津旧影（1901）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1901",
       "image": "pd-tianjin-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tientsin_1901.jpg",
@@ -373,12 +446,15 @@
       "attribution": "uploaded by-- Immanuel Giel 14:50, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tientsin_1901.jpg",
       "text": [
-        "This historical image, dated 1901, shows Tientsin 1901. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了天津历史影像（1901）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or engraving from 1901 shows a view of Tianjin in 1901 with buildings, streets and people. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1901的影像或版画记录了1901年天津的建筑、街道与人物。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin Russische Soldaten 1905", "天津历史影像"],
+      "title": [
+        "Tientsin Russische Soldaten 1905",
+        "天津历史影像"
+      ],
       "creator": "uploaded by-- Immanuel Giel 14:55, 5 June 2007 (UTC)",
       "date": "1905",
       "image": "pd-tianjin-museum-27.webp",
@@ -389,7 +465,8 @@
       "text": [
         "This historical image, dated 1905, shows Tientsin Russische Soldaten 1905. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了天津历史影像（1905）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -406,7 +483,8 @@
       "text": [
         "Public-domain historical record depicting Austro-Hungarian Naval Forces Commander in Tianjan circa 1903-1904 (1903, Géza Szuk). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津历史风光旧影（1903）」（1903，Géza Szuk）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -423,10 +501,14 @@
       "text": [
         "Public-domain historical record depicting Austro-Hungarian troops in China circa 1903-04 (1903, Géza Szuk). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津军旅旧影（1903）」（1903，Géza Szuk）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Beheadingchina", "天津历史风光旧影（1901）"],
+      "title": [
+        "Beheadingchina",
+        "天津历史风光旧影（1901）"
+      ],
       "creator": "copyrighted in 1901 by Underwood &amp; Underwood",
       "date": "1901",
       "image": "pd-tianjin-museum-030.webp",
@@ -437,10 +519,14 @@
       "text": [
         "Public-domain historical record depicting Beheadingchina (1901, copyrighted in 1901 by Underwood &amp; Underwood). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津历史风光旧影（1901）」（1901，copyrighted in 1901 by Underwood &amp; Underwood）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Beheadingchina1", "天津历史风光旧影（1901）"],
+      "title": [
+        "Beheadingchina1",
+        "天津历史风光旧影（1901）"
+      ],
       "creator": "copyrighted in 1901 by Underwood &amp; Underwood",
       "date": "1901",
       "image": "pd-tianjin-museum-031.webp",
@@ -451,10 +537,14 @@
       "text": [
         "Public-domain historical record depicting Beheadingchina1 (1901, copyrighted in 1901 by Underwood &amp; Underwood). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津历史风光旧影（1901）」（1901，copyrighted in 1901 by Underwood &amp; Underwood）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Boxer-tianjing-left", "天津街道市井旧影（1901）"],
+      "title": [
+        "Boxer-tianjing-left",
+        "天津街道市井旧影（1901）"
+      ],
       "creator": "Stereo copyrighted 1901 by Whiting View Company",
       "date": "1901",
       "image": "pd-tianjin-museum-032.webp",
@@ -465,10 +555,14 @@
       "text": [
         "Public-domain historical record depicting Boxer-tianjing-left (1901, Stereo copyrighted 1901 by Whiting View Company). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津街道市井旧影（1901）」（1901，Stereo copyrighted 1901 by Whiting View Company）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Enthauptung in China 1901", "天津历史风光旧影（1901）"],
+      "title": [
+        "Enthauptung in China 1901",
+        "天津历史风光旧影（1901）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1901",
       "image": "pd-tianjin-museum-033.webp",
@@ -479,14 +573,15 @@
       "text": [
         "Public-domain historical record depicting Enthauptung in China 1901 (1901, Unknown author Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津历史风光旧影（1901）」（1901，Unknown author Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Eric Liddell & Florence Mackenzie wedding",
-        "天津历史风光旧影（1934）"
+        "Eric Liddell and Florence Mackenzie Wedding (1934)",
+        "埃里克·利迪尔与弗洛伦丝·麦肯齐婚礼（1934）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1934",
       "image": "pd-tianjin-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Eric_Liddell_%26_Florence_Mackenzie_wedding.jpg",
@@ -494,16 +589,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Eric_Liddell_%26_Florence_Mackenzie_wedding.jpg",
       "text": [
-        "Public-domain historical record depicting Eric Liddell & Florence Mackenzie wedding (1934, Unknown author Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1934）」（1934，Unknown author Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1934 shows the wedding of Eric Liddell and Florence Mackenzie in Tianjin, with family and friends around the couple. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1934的影像或版画记录了埃里克·利迪尔与弗洛伦丝·麦肯齐在天津举行婚礼时的亲友合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - Gathering wheat, harvested by being pulled and tied in bundles",
-        "天津历史风光旧影（1911）"
+        "Gathering Wheat in Tianjin (1911)",
+        "天津收割小麦（1911）"
       ],
-      "creator": "Unknown photographer Unknown photographer",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-tianjin-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Gathering_wheat%2C_harvested_by_being_pulled_and_tied_in_bundles.jpg",
@@ -511,12 +606,15 @@
       "attribution": "Unknown photographer Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Gathering_wheat%2C_harvested_by_being_pulled_and_tied_in_bundles.jpg",
       "text": [
-        "Public-domain historical record depicting Farmers of forty centuries - Gathering wheat, harvested by being pulled and tied in bundles (1911, Unknown photographer Unknown photographer). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1911）」（1911，Unknown photographer Unknown photographer）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1911 shows farmers pulling and bundling wheat in a field near Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1911的影像或版画记录了天津附近农田中农民收割、捆扎小麦。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["First Opium War Smuggling", "天津历史风光旧影（1922）"],
+      "title": [
+        "First Opium War Smuggling",
+        "天津历史风光旧影（1922）"
+      ],
       "creator": "Historical Archive",
       "date": "1922",
       "image": "pd-tianjin-museum-036.webp",
@@ -527,14 +625,15 @@
       "text": [
         "Public-domain historical record depicting First Opium War Smuggling (1922, Historical Archive). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津历史风光旧影（1922）」（1922，Historical Archive）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "French Cathedral & Mission, Tientsin (LOC)",
-        "天津教堂旧影（1910）"
+        "French Cathedral and Mission, Tianjin (1910)",
+        "天津法国天主堂与教会（1910）"
       ],
-      "creator": "The Library of Congress",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-tianjin-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:French_Cathedral_%26_Mission%2C_Tientsin_%28LOC%29.jpg",
@@ -542,8 +641,8 @@
       "attribution": "The Library of Congress · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:French_Cathedral_%26_Mission%2C_Tientsin_%28LOC%29.jpg",
       "text": [
-        "Public-domain historical record depicting French Cathedral & Mission, Tientsin (LOC) (1910, The Library of Congress). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津教堂旧影（1910）」（1910，The Library of Congress）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows the French cathedral and mission buildings in Tianjin with their towers and courtyards. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1910的影像或版画记录了天津法国天主堂与教会建筑的高塔及院落。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -561,11 +660,15 @@
       "text": [
         "Public-domain historical record depicting Japanese armor surrendered to the Americans at Tianjin (1945, US Marines). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津历史风光旧影（1945）」（1945，US Marines）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Japanese Post Office in Tianjin, China", "天津郵便局"],
-      "creator": "天津居留民団",
+      "title": [
+        "Japanese Post Office in Tianjin (1917)",
+        "天津日本邮便局（1917）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1917",
       "image": "pd-tianjin-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Japanese_Post_Office_in_Tianjin%2C_China.jpg",
@@ -573,8 +676,8 @@
       "attribution": "天津居留民団 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Japanese_Post_Office_in_Tianjin%2C_China.jpg",
       "text": [
-        "Public-domain historical record depicting Japanese Post Office in Tianjin, China (1917, 天津居留民団). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津郵便局」（1917，天津居留民団）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1917 shows the Japanese post office building in Tianjin with its facade and street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1917的影像或版画记录了天津日本邮便局的建筑立面与门前街道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -592,23 +695,24 @@
       "text": [
         "Public-domain historical record depicting Niulangshan. Von chinesischem Militair belegter Tempel (1902, Alfons von Mumm). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Skating rink in Tientsin, and sleds on ice, ca. 1902",
-        "天津历史风光旧影（1902）"
+        "Skating Rink and Sleds on Ice, Tianjin (c. 1902)",
+        "天津滑冰场与冰橇（约1902）"
       ],
-      "creator": "Robert Henry Chandless",
-      "date": "1902",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1902",
       "image": "pd-tianjin-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Skating_rink_in_Tientsin%2C_and_sleds_on_ice%2C_ca_1902_%28CHANDLESS_187%29.jpeg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Robert Henry Chandless · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Skating_rink_in_Tientsin%2C_and_sleds_on_ice%2C_ca_1902_%28CHANDLESS_187%29.jpeg",
       "text": [
-        "Public-domain historical record depicting Skating rink in Tientsin, and sleds on ice, ca. 1902 (1902, Robert Henry Chandless). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1902）」（1902，Robert Henry Chandless）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from c. 1902 shows skaters and sleds on a frozen rink in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自c. 1902的影像或版画记录了天津冰场上的滑冰者与冰橇。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -626,11 +730,15 @@
       "text": [
         "Public-domain historical record depicting Slachtoffers van de slag bij Tianjin tijdens de Bokseropstand Chinese who paid War's penalty - South Gate... (1900, Rijksmuseum). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津城门旧影（1900）」（1900，Rijksmuseum）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Staats Saenfte in Tientjsin", "天津历史风光旧影（1892）"],
-      "creator": "Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July",
+      "title": [
+        "State Sedan Chair in Tianjin (1892)",
+        "天津官轿（1892）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1892",
       "image": "pd-tianjin-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Staats_Saenfte_in_Tientjsin.jpg",
@@ -638,13 +746,16 @@
       "attribution": "Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Staats_Saenfte_in_Tientjsin.jpg",
       "text": [
-        "Public-domain historical record depicting Staats Saenfte in Tientjsin (1892, Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1892）」（1892，Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1892 shows an official sedan chair and bearers in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1892的影像或版画记录了天津一顶官轿及抬轿夫。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tianjin west station in Early Years of ROC", "天津西站老站房"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Tianjin West Station in the Early Republic (1920)",
+        "民国初年的天津西站（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tianjin_west_station_in_Early_Years_of_ROC.jpg",
@@ -652,16 +763,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tianjin_west_station_in_Early_Years_of_ROC.jpg",
       "text": [
-        "Public-domain historical record depicting Tianjin west station in Early Years of ROC (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津西站老站房」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the old station building of Tianjin West Station in the early Republic. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了民国初年天津西站的老站房。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Tianjin, with Western Ships in Hai River and Grand, Colonnaded Western Building on the River Bank. China, 1874",
-        "西安集市港口旧影（1874）"
+        "Tianjin with Western Ships on the Hai River (1874)",
+        "海河上的西式船只与天津（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Unknown author / 佚名",
       "date": "1874",
       "image": "pd-tianjin-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tianjin%2C_with_Western_Ships_in_Hai_River_and_Grand%2C_Colonnaded_Western_Building_on_the_River_Bank._China%2C_1874_WDL2109.png",
@@ -669,16 +780,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tianjin%2C_with_Western_Ships_in_Hai_River_and_Grand%2C_Colonnaded_Western_Building_on_the_River_Bank._China%2C_1874_WDL2109.png",
       "text": [
-        "Public-domain historical record depicting Tianjin, with Western Ships in Hai River and Grand, Colonnaded Western Building on the River Bank. China, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1874 shows Western ships on the Hai River before the Tianjin waterfront and a colonnaded building. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1874的影像或版画记录了海河上的西式船舰、天津岸线与柱廊建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Tientsin - the Bund (China) (LOC)",
-        "上海外滩历史风光旧影（1910）"
+        "The Bund, Tianjin (1910)",
+        "天津海河沿岸建筑（1910）"
       ],
-      "creator": "The Library of Congress",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-tianjin-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tientsin_-_the_Bund_%28China%29_%28LOC%29.jpg",
@@ -686,12 +797,15 @@
       "attribution": "The Library of Congress · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tientsin_-_the_Bund_%28China%29_%28LOC%29.jpg",
       "text": [
-        "Public-domain historical record depicting Tientsin - the Bund (China) (LOC) (1910, The Library of Congress). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「上海外滩历史风光旧影（1910）」（1910，The Library of Congress）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows the Tianjin bund lined with Western buildings along the river. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1910的影像或版画记录了天津海河沿岸排列的西式建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tientsin Military Academy", "天津武备学堂（北洋武备学堂"],
+      "title": [
+        "Tientsin Military Academy",
+        "天津武备学堂（北洋武备学堂"
+      ],
       "creator": "Anonymous Unknown author",
       "date": "1900",
       "image": "pd-tianjin-museum-047.webp",
@@ -702,7 +816,8 @@
       "text": [
         "Public-domain historical record depicting Tientsin Military Academy (1900, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津武备学堂（北洋武备学堂」（1900，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -719,10 +834,14 @@
       "text": [
         "Public-domain historical record depicting Tientsin. US 15th Infantry on parade 1931 (1931, Associated Press photo, 1931). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津军旅旧影（1931）」（1931，Associated Press photo, 1931）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["USS Monocacy (1864)", "天津江河旧影（1864）"],
+      "title": [
+        "USS Monocacy (1864)",
+        "天津江河旧影（1864）"
+      ],
       "creator": "copyrighted in 1902 by C.H. Graves, Philadelphia, Pa.",
       "date": "1864",
       "image": "pd-tianjin-museum-049.webp",
@@ -733,27 +852,31 @@
       "text": [
         "Public-domain historical record depicting USS Monocacy (1864) (1864, copyrighted in 1902 by C.H. Graves, Philadelphia, Pa.). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津江河旧影（1864）」（1864，copyrighted in 1902 by C.H. Graves, Philadelphia, Pa.）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "中华民国廿七年四月耀华社全体社员合影",
-        "中华民国廿七年四月耀华社全体社员合影"
+        "Yaohua Society Group Photo (1938)",
+        "耀华社全体社员合影（1938）"
       ],
-      "creator": "Anonymous Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown author / 佚名",
+      "date": "1938",
       "image": "pd-tianjin-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E6%B0%91%E5%9B%BD%E5%BB%BF%E4%B8%83%E5%B9%B4%E5%9B%9B%E6%9C%88%E8%80%80%E5%8D%8E%E7%A4%BE%E5%85%A8%E4%BD%93%E7%A4%BE%E5%91%98%E5%90%88%E5%BD%B1.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8D%8E%E6%B0%91%E5%9B%BD%E5%BB%BF%E4%B8%83%E5%B9%B4%E5%9B%9B%E6%9C%88%E8%80%80%E5%8D%8E%E7%A4%BE%E5%85%A8%E4%BD%93%E7%A4%BE%E5%91%98%E5%90%88%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 中华民国廿七年四月耀华社全体社员合影 (Early 20th century, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「中华民国廿七年四月耀华社全体社员合影」（Early 20th century，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1938 shows members of the Yaohua Society posed together in a group photograph. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1938的影像或版画记录了耀华社全体社员的集体合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Festung Tyen Tsing Wey", "天津江河旧影（1750）"],
+      "title": [
+        "Festung Tyen Tsing Wey",
+        "天津江河旧影（1750）"
+      ],
       "creator": "F. de Bakker",
       "date": "1750",
       "image": "pd-tianjin-museum-051.webp",
@@ -764,11 +887,15 @@
       "text": [
         "Public-domain historical record depicting Festung Tyen Tsing Wey (1750, F. de Bakker). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津江河旧影（1750）」（1750，F. de Bakker）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Hu-Pei-Ta-Hoh-tung, Tientsin", "天津河北大胡同"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Hebei Dazhantong, Tianjin (1920)",
+        "天津河北大胡同（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hu-Pei-Ta-Hoh-tung%2C_Tientsin.jpg",
@@ -776,42 +903,48 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hu-Pei-Ta-Hoh-tung%2C_Tientsin.jpg",
       "text": [
-        "Public-domain historical record depicting Hu-Pei-Ta-Hoh-tung, Tientsin (1920, Unknown author Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津河北大胡同」（1920，Unknown author Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows Hebei Dazhantong in Tianjin crowded with shops, signs and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津河北大胡同密集的商铺招牌与行人。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tien Tsin", "天津历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Tianjin (early 20th century)",
+        "天津旧影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-tianjin-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tien_Tsin.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tien_Tsin.jpg",
       "text": [
-        "Public-domain historical record depicting Tien Tsin (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows a general view of Tianjin's streets and buildings in the early twentieth century. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了20世纪初天津的街道与建筑远景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Tiencienwey .", "天津历史风光旧影（1607）"],
-      "creator": "Wenceslaus Hollar",
-      "date": "1607-1677",
+      "title": [
+        "Tianjin Wei Fort Plan (1607–1677)",
+        "天津卫城图（1607–1677）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1607–1677",
       "image": "pd-tianjin-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Tiencienwey.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Wenceslaus Hollar · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Wenceslas_Hollar_-_Tiencienwey.jpg",
       "text": [
-        "Public-domain historical record depicting Tiencienwey . (1607-1677, Wenceslaus Hollar). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1607）」（1607-1677，Wenceslaus Hollar）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1607–1677 shows an early plan or view of the walled town of Tianjin Wei. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1607–1677的影像或版画记录了早期天津卫城圈与城门的图绘。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "William Alexander - View Near the City of Tientsin - B1975.3.1083 - Yale Center for British Art",
-        "天津历史风光旧影（1800）"
+        "View near Tianjin by William Alexander (1800)",
+        "天津城郊风景（威廉·亚历山大绘，1800）"
       ],
       "creator": "William Alexander",
       "date": "1800",
@@ -821,16 +954,16 @@
       "attribution": "William Alexander · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:William_Alexander_-_View_Near_the_City_of_Tientsin_-_B1975.3.1083_-_Yale_Center_for_British_Art.jpg",
       "text": [
-        "Public-domain historical record depicting William Alexander - View Near the City of Tientsin - B1975.3.1083 - Yale Center for British Art (1800, William Alexander). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1800）」（1800，William Alexander）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1800 shows William Alexander's watercolour of the countryside near Tianjin with water, boats and low banks. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1800的影像或版画记录了威廉·亚历山大笔下的天津近郊：水面、舟船与低岸。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Yaohua School Auditorium Architectural Plan Design Drawing",
-        "天津学堂旧影（1932）"
+        "Yaohua School Auditorium Design Drawing (1932)",
+        "耀华学校礼堂设计图（1932）"
       ],
-      "creator": "英商永固工程司 Edwin Cook ,H.M.Anderson",
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-tianjin-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yaohua_School_Auditorium_Architectural_Plan_Design_Drawing.jpg",
@@ -838,12 +971,15 @@
       "attribution": "英商永固工程司 Edwin Cook ,H.M.Anderson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yaohua_School_Auditorium_Architectural_Plan_Design_Drawing.jpg",
       "text": [
-        "Public-domain historical record depicting Yaohua School Auditorium Architectural Plan Design Drawing (1932, 英商永固工程司 Edwin Cook ,H.M.Anderson). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津学堂旧影（1932）」（1932，英商永固工程司 Edwin Cook ,H.M.Anderson）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1932 shows an architectural plan and design drawing for the Yaohua School auditorium. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1932的影像或版画记录了耀华学校礼堂的建筑设计图纸。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Ztyenfort", "天津江河旧影（1750）"],
+      "title": [
+        "Ztyenfort",
+        "天津江河旧影（1750）"
+      ],
       "creator": "F. de Bakker",
       "date": "1750",
       "image": "pd-tianjin-museum-057.webp",
@@ -854,11 +990,15 @@
       "text": [
         "Public-domain historical record depicting Ztyenfort (1750, F. de Bakker). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津江河旧影（1750）」（1750，F. de Bakker）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["万国桥竣工典礼剪彩", "万国桥竣工典礼剪彩"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Wanguo Bridge Opening Ceremony (1927)",
+        "万国桥竣工典礼剪彩（1927）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1927",
       "image": "pd-tianjin-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%87%E5%9B%BD%E6%A1%A5%E7%AB%A3%E5%B7%A5%E5%85%B8%E7%A4%BC%E5%89%AA%E5%BD%A9.jpg",
@@ -866,12 +1006,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%B8%87%E5%9B%BD%E6%A1%A5%E7%AB%A3%E5%B7%A5%E5%85%B8%E7%A4%BC%E5%89%AA%E5%BD%A9.jpg",
       "text": [
-        "Public-domain historical record depicting 万国桥竣工典礼剪彩 (1927, Unknown author Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「万国桥竣工典礼剪彩」（1927，Unknown author Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1927 shows the opening ceremony and ribbon-cutting for the Wanguo Bridge in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1927的影像或版画记录了天津万国桥竣工典礼上的剪彩仪式。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 02 031 \"李公祠 （天津）\"", "亜細亜大観"],
+      "title": [
+        "亜細亜大観 02 031 \"李公祠 （天津）\"",
+        "亜細亜大観"
+      ],
       "creator": "Black Dragon Society",
       "date": "Early 20th century",
       "image": "pd-tianjin-museum-059.webp",
@@ -882,10 +1025,14 @@
       "text": [
         "Public-domain historical record depicting 亜細亜大観 02 031 \"李公祠 （天津）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜細亜大観 02 032 \"李公祠の祭門 （天津）\"", "亜細亜大観"],
+      "title": [
+        "亜細亜大観 02 032 \"李公祠の祭門 （天津）\"",
+        "亜細亜大観"
+      ],
       "creator": "Black Dragon Society",
       "date": "Early 20th century",
       "image": "pd-tianjin-museum-060.webp",
@@ -896,11 +1043,15 @@
       "text": [
         "Public-domain historical record depicting 亜細亜大観 02 032 \"李公祠の祭門 （天津）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["京奉铁路上的天津西站", "京奉铁路上的天津西站"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Tianjin West Station on the Jingfeng Railway (1920)",
+        "京奉铁路上的天津西站（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E5%A5%89%E9%93%81%E8%B7%AF%E4%B8%8A%E7%9A%84%E5%A4%A9%E6%B4%A5%E8%A5%BF%E7%AB%99.jpg",
@@ -908,13 +1059,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%AC%E5%A5%89%E9%93%81%E8%B7%AF%E4%B8%8A%E7%9A%84%E5%A4%A9%E6%B4%A5%E8%A5%BF%E7%AB%99.jpg",
       "text": [
-        "Public-domain historical record depicting 京奉铁路上的天津西站 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「京奉铁路上的天津西站」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows Tianjin West Station on the Beijing–Mukden railway with its tracks and station buildings. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了京奉铁路天津西站的站房与轨道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["劝业会场内部", "劝业会场内部"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Inside the Quanye Exhibition Hall (1902)",
+        "劝业会场内部（1902）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-tianjin-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8A%9D%E4%B8%9A%E4%BC%9A%E5%9C%BA%E5%86%85%E9%83%A8.jpg",
@@ -922,30 +1076,33 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8A%9D%E4%B8%9A%E4%BC%9A%E5%9C%BA%E5%86%85%E9%83%A8.jpg",
       "text": [
-        "Public-domain historical record depicting 劝业会场内部 (1902, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「劝业会场内部」（1902，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1902 shows the interior of the Quanye exhibition hall in Tianjin with display stands and banners. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1902的影像或版画记录了天津劝业会场内部的展台与布置。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "十九世纪六十年代的大理道与河北路交口",
-        "十九世纪六十年代的大理道与河北路交口"
+        "Dali Road and Hebei Road Junction in the 1960s",
+        "1960年代大理道与河北路交口"
       ],
-      "creator": "Tiger Wang",
-      "date": "1960",
+      "creator": "Unknown author / 佚名",
+      "date": "1960s",
       "image": "pd-tianjin-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%81%E4%B9%9D%E4%B8%96%E7%BA%AA%E5%85%AD%E5%8D%81%E5%B9%B4%E4%BB%A3%E7%9A%84%E5%A4%A7%E7%90%86%E9%81%93%E4%B8%8E%E6%B2%B3%E5%8C%97%E8%B7%AF%E4%BA%A4%E5%8F%A3.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Tiger Wang · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8D%81%E4%B9%9D%E4%B8%96%E7%BA%AA%E5%85%AD%E5%8D%81%E5%B9%B4%E4%BB%A3%E7%9A%84%E5%A4%A7%E7%90%86%E9%81%93%E4%B8%8E%E6%B2%B3%E5%8C%97%E8%B7%AF%E4%BA%A4%E5%8F%A3.jpg",
       "text": [
-        "Public-domain historical record depicting 十九世纪六十年代的大理道与河北路交口 (1960, Tiger Wang). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「十九世纪六十年代的大理道与河北路交口」（1960，Tiger Wang）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1960s shows the junction of Dali Road and Hebei Road in Tianjin in the 1960s. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1960s的影像或版画记录了1960年代天津大理道与河北路交口的街景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["原天津意租界马可波罗广场旧照", "原天津意租界马可波罗广场旧照"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Former Italian Concession Marco Polo Square (1940)",
+        "原天津意租界马可波罗广场（1940）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1940",
       "image": "pd-tianjin-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E5%A4%A9%E6%B4%A5%E6%84%8F%E7%A7%9F%E7%95%8C%E9%A9%AC%E5%8F%AF%E6%B3%A2%E7%BD%97%E5%B9%BF%E5%9C%BA%E6%97%A7%E7%85%A7.jpg",
@@ -953,12 +1110,15 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E5%A4%A9%E6%B4%A5%E6%84%8F%E7%A7%9F%E7%95%8C%E9%A9%AC%E5%8F%AF%E6%B3%A2%E7%BD%97%E5%B9%BF%E5%9C%BA%E6%97%A7%E7%85%A7.jpg",
       "text": [
-        "Public-domain historical record depicting 原天津意租界马可波罗广场旧照 (1940, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「原天津意租界马可波罗广场旧照」（1940，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1940 shows Marco Polo Square in the former Italian concession of Tianjin with its buildings and open space. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1940的影像或版画记录了原天津意租界马可波罗广场的建筑与开阔场地。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["原天津日租界武德殿旧照", "原天津日租界武德殿旧照"],
+      "title": [
+        "原天津日租界武德殿旧照",
+        "原天津日租界武德殿旧照"
+      ],
       "creator": "不详",
       "date": "1940",
       "image": "pd-tianjin-museum-065.webp",
@@ -969,11 +1129,15 @@
       "text": [
         "Public-domain historical record depicting 原天津日租界武德殿旧照 (1940, 不详). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「原天津日租界武德殿旧照」（1940，不详）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["原天津法租界法兰西公园旧照", "原天津法租界法兰西公园旧照"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Former French Concession French Garden (1940)",
+        "原天津法租界法兰西公园（1940）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1940",
       "image": "pd-tianjin-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E5%A4%A9%E6%B4%A5%E6%B3%95%E7%A7%9F%E7%95%8C%E6%B3%95%E5%85%B0%E8%A5%BF%E5%85%AC%E5%9B%AD%E6%97%A7%E7%85%A7.jpg",
@@ -981,13 +1145,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E5%A4%A9%E6%B4%A5%E6%B3%95%E7%A7%9F%E7%95%8C%E6%B3%95%E5%85%B0%E8%A5%BF%E5%85%AC%E5%9B%AD%E6%97%A7%E7%85%A7.jpg",
       "text": [
-        "Public-domain historical record depicting 原天津法租界法兰西公园旧照 (1940, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「原天津法租界法兰西公园旧照」（1940，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1940 shows the French Garden in the former French concession of Tianjin with trees and paths. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1940的影像或版画记录了原天津法租界法兰西公园的树木与园路。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["四面钟", "四面钟"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Four-Faced Clock, Tianjin (1920)",
+        "天津四面钟（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E9%9D%A2%E9%92%9F.jpg",
@@ -995,12 +1162,15 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E9%9D%A2%E9%92%9F.jpg",
       "text": [
-        "Public-domain historical record depicting 四面钟 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「四面钟」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows a four-faced street clock standing at a Tianjin road junction. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津路口高大的四面钟。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["大和公园中的天津日本公会堂", "大和公园中的天津日本公会堂"],
+      "title": [
+        "大和公园中的天津日本公会堂",
+        "大和公园中的天津日本公会堂"
+      ],
       "creator": "天津双龙洋行",
       "date": "1920",
       "image": "pd-tianjin-museum-068.webp",
@@ -1011,11 +1181,15 @@
       "text": [
         "Public-domain historical record depicting 大和公园中的天津日本公会堂 (1920, 天津双龙洋行). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大和公园中的天津日本公会堂」（1920，天津双龙洋行）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["大比国驻津工部局", "大比国驻津工部局"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Former Belgian Municipal Council, Tianjin (1920)",
+        "原比利时驻津工部局（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%AF%94%E5%9B%BD%E9%A9%BB%E6%B4%A5%E5%B7%A5%E9%83%A8%E5%B1%80.jpg",
@@ -1023,13 +1197,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%AF%94%E5%9B%BD%E9%A9%BB%E6%B4%A5%E5%B7%A5%E9%83%A8%E5%B1%80.jpg",
       "text": [
-        "Public-domain historical record depicting 大比国驻津工部局 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大比国驻津工部局」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the former Belgian municipal council building in Tianjin with its facade and entrance. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了原比利时驻津工部局建筑的立面与入口。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["天津俄租界工部局办公楼", "天津俄租界工部局办公楼"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Former Russian Municipal Council Office (I) (1920)",
+        "天津俄租界工部局办公楼（一）（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%BF%84%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%8A%9E%E5%85%AC%E6%A5%BC.jpg",
@@ -1037,13 +1214,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%BF%84%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%8A%9E%E5%85%AC%E6%A5%BC.jpg",
       "text": [
-        "Public-domain historical record depicting 天津俄租界工部局办公楼 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津俄租界工部局办公楼」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the office building of the former Russian municipal council in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津俄租界工部局办公楼。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["天津俄租界工部局大楼", "天津俄租界工部局大楼"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Former Russian Municipal Council Building (II) (1920)",
+        "天津俄租界工部局大楼（二）（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%BF%84%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%A4%A7%E6%A5%BC.jpg",
@@ -1051,27 +1231,33 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%BF%84%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80%E5%A4%A7%E6%A5%BC.jpg",
       "text": [
-        "Public-domain historical record depicting 天津俄租界工部局大楼 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津俄租界工部局大楼」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows a second view of the former Russian municipal council building in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津俄租界工部局大楼的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["天津塘沽永利碱厂旧影", "天津塘沽永利碱厂旧影"],
-      "creator": "Anonymous Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Yongli Alkali Works, Tanggu (early 20th century)",
+        "塘沽永利碱厂（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-tianjin-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%A1%98%E6%B2%BD%E6%B0%B8%E5%88%A9%E7%A2%B1%E5%8E%82%E6%97%A7%E5%BD%B1.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%A1%98%E6%B2%BD%E6%B0%B8%E5%88%A9%E7%A2%B1%E5%8E%82%E6%97%A7%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 天津塘沽永利碱厂旧影 (Early 20th century, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津塘沽永利碱厂旧影」（Early 20th century，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows the Yongli alkali works at Tanggu with factory buildings and chimneys. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了塘沽永利碱厂的厂房与烟囱。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["天津意租界工部局", "天津意租界工部局"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Former Italian Municipal Council, Tianjin (1920)",
+        "天津意租界工部局（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%84%8F%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80.jpg",
@@ -1079,12 +1265,15 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%84%8F%E7%A7%9F%E7%95%8C%E5%B7%A5%E9%83%A8%E5%B1%80.jpg",
       "text": [
-        "Public-domain historical record depicting 天津意租界工部局 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津意租界工部局」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the former Italian municipal council building in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津意租界工部局建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["天津李公祠", "天津李公祠"],
+      "title": [
+        "天津李公祠",
+        "天津李公祠"
+      ],
       "creator": "Anonymous Unknown author",
       "date": "1900",
       "image": "pd-tianjin-museum-074.webp",
@@ -1095,25 +1284,32 @@
       "text": [
         "Public-domain historical record depicting 天津李公祠 (1900, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「天津李公祠」（1900，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["巴斯德化验所旧影", "巴斯德化验所旧影"],
-      "creator": "法国外交部",
-      "date": "Early 20th century",
+      "title": [
+        "Pasteur Laboratory, Tianjin (early 20th century)",
+        "巴斯德化验所（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-tianjin-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%B7%B4%E6%96%AF%E5%BE%B7%E5%8C%96%E9%AA%8C%E6%89%80%E6%97%A7%E5%BD%B1.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "法国外交部 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%B7%B4%E6%96%AF%E5%BE%B7%E5%8C%96%E9%AA%8C%E6%89%80%E6%97%A7%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 巴斯德化验所旧影 (Early 20th century, 法国外交部). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「巴斯德化验所旧影」（Early 20th century，法国外交部）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows the Pasteur laboratory in Tianjin with its building and entrance. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了天津巴斯德化验所的建筑与入口。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["意国工部局全景", "意国工部局全景"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Panorama of the Italian Municipal Council (1920)",
+        "意国工部局全景（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%84%8F%E5%9B%BD%E5%B7%A5%E9%83%A8%E5%B1%80%E5%85%A8%E6%99%AF.jpg",
@@ -1121,27 +1317,33 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%84%8F%E5%9B%BD%E5%B7%A5%E9%83%A8%E5%B1%80%E5%85%A8%E6%99%AF.jpg",
       "text": [
-        "Public-domain historical record depicting 意国工部局全景 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「意国工部局全景」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows a wide view of the former Italian municipal council building and its surroundings in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津意国工部局建筑及周边环境的全景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["法国公议局", "法国公议局"],
-      "creator": "法国外交部",
-      "date": "Early 20th century",
+      "title": [
+        "French Municipal Council, Tianjin (early 20th century)",
+        "天津法国公议局（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-tianjin-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%9B%BD%E5%85%AC%E8%AE%AE%E5%B1%80.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "法国外交部 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%9B%BD%E5%85%AC%E8%AE%AE%E5%B1%80.jpg",
       "text": [
-        "Public-domain historical record depicting 法国公议局 (Early 20th century, 法国外交部). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「法国公议局」（Early 20th century，法国外交部）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows the French municipal council building in Tianjin with its formal facade. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了天津法国公议局的规整立面。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["法国电灯房旧影", "法国电灯房旧影"],
-      "creator": "法国外交部",
+      "title": [
+        "French Electricity Works (1920)",
+        "法国电灯房（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%9B%BD%E7%94%B5%E7%81%AF%E6%88%BF%E6%97%A7%E5%BD%B1.jpg",
@@ -1149,13 +1351,16 @@
       "attribution": "法国外交部 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B3%95%E5%9B%BD%E7%94%B5%E7%81%AF%E6%88%BF%E6%97%A7%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 法国电灯房旧影 (1920, 法国外交部). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「法国电灯房旧影」（1920，法国外交部）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the French electricity generating station in Tianjin with its industrial buildings. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津法国电灯房的工业厂房。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["泰安道旧影", "泰安道旧影"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Tai'an Road, Tianjin (1920)",
+        "天津泰安道（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B3%B0%E5%AE%89%E9%81%93%E6%97%A7%E5%BD%B1.jpg",
@@ -1163,13 +1368,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B3%B0%E5%AE%89%E9%81%93%E6%97%A7%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 泰安道旧影 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「泰安道旧影」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows Tai'an Road in Tianjin lined with villas, walls and trees. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津泰安道两侧的洋房、院墙与树木。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["私立南开大学校木斋图书馆", "私立南开大学校木斋图书馆"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Muzhai Library, Nankai University (I) (1930)",
+        "南开大学木斋图书馆（一）（1930）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-tianjin-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E7%A7%81%E7%AB%8B%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6%E6%A0%A1%E6%9C%A8%E6%96%8B%E5%9B%BE%E4%B9%A6%E9%A6%86.jpg",
@@ -1177,13 +1385,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%A7%81%E7%AB%8B%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6%E6%A0%A1%E6%9C%A8%E6%96%8B%E5%9B%BE%E4%B9%A6%E9%A6%86.jpg",
       "text": [
-        "Public-domain historical record depicting 私立南开大学校木斋图书馆 (1930, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「私立南开大学校木斋图书馆」（1930，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1930 shows the Muzhai Library of Nankai University with its reading rooms and campus surroundings. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1930的影像或版画记录了南开大学木斋图书馆的馆舍与校园环境。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["私立南开大学校木斋图书馆3", "私立南开大学校木斋图书馆3"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Muzhai Library, Nankai University (II) (1930)",
+        "南开大学木斋图书馆（二）（1930）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-tianjin-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E7%A7%81%E7%AB%8B%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6%E6%A0%A1%E6%9C%A8%E6%96%8B%E5%9B%BE%E4%B9%A6%E9%A6%863.jpg",
@@ -1191,16 +1402,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%A7%81%E7%AB%8B%E5%8D%97%E5%BC%80%E5%A4%A7%E5%AD%A6%E6%A0%A1%E6%9C%A8%E6%96%8B%E5%9B%BE%E4%B9%A6%E9%A6%863.jpg",
       "text": [
-        "Public-domain historical record depicting 私立南开大学校木斋图书馆3 (1930, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「私立南开大学校木斋图书馆3」（1930，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1930 shows another view of the Muzhai Library at Nankai University. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1930的影像或版画记录了南开大学木斋图书馆的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "红三角牌纯碱1930年获比利时工商博览会金奖证书",
-        "红三角牌纯碱1930年获比利时工商博览会金奖证书"
+        "Red Triangle Soda Ash Gold Medal Certificate (1930)",
+        "红三角牌纯碱比利时工商博览会金奖证书（1930）"
       ],
-      "creator": "Anonymous Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-tianjin-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E4%B8%89%E8%A7%92%E7%89%8C%E7%BA%AF%E7%A2%B11930%E5%B9%B4%E8%8E%B7%E6%AF%94%E5%88%A9%E6%97%B6%E5%B7%A5%E5%95%86%E5%8D%9A%E8%A7%88%E4%BC%9A%E9%87%91%E5%A5%96%E8%AF%81%E4%B9%A6.jpg",
@@ -1208,13 +1419,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%BA%A2%E4%B8%89%E8%A7%92%E7%89%8C%E7%BA%AF%E7%A2%B11930%E5%B9%B4%E8%8E%B7%E6%AF%94%E5%88%A9%E6%97%B6%E5%B7%A5%E5%95%86%E5%8D%9A%E8%A7%88%E4%BC%9A%E9%87%91%E5%A5%96%E8%AF%81%E4%B9%A6.jpg",
       "text": [
-        "Public-domain historical record depicting 红三角牌纯碱1930年获比利时工商博览会金奖证书 (1930, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「红三角牌纯碱1930年获比利时工商博览会金奖证书」（1930，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1930 shows the 1930 gold medal certificate awarded to Red Triangle soda ash at the Belgian industrial and commercial exposition. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1930的影像或版画记录了红三角牌纯碱在比利时工商博览会获金奖的证书。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["老龙头铁桥", "老龙头铁桥"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Laolongtou Iron Bridge, Tianjin (1920)",
+        "天津老龙头铁桥（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E8%80%81%E9%BE%99%E5%A4%B4%E9%93%81%E6%A1%A5.jpg",
@@ -1222,12 +1436,15 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%80%81%E9%BE%99%E5%A4%B4%E9%93%81%E6%A1%A5.jpg",
       "text": [
-        "Public-domain historical record depicting 老龙头铁桥 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「老龙头铁桥」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the iron Laolongtou Bridge in Tianjin spanning a waterway with buildings and boats nearby. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津横跨水道的铁制老龙头桥与周边建筑舟船。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["观音阁远望梁思成摄", "观音阁远望梁思成摄"],
+      "title": [
+        "View of Guanyin Pavilion by Liang Sicheng (1930)",
+        "梁思成摄观音阁远景（1930）"
+      ],
       "creator": "梁思成",
       "date": "1930",
       "image": "pd-tianjin-museum-084.webp",
@@ -1236,27 +1453,33 @@
       "attribution": "梁思成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%A7%82%E9%9F%B3%E9%98%81%E8%BF%9C%E6%9C%9B%E6%A2%81%E6%80%9D%E6%88%90%E6%91%84.jpg",
       "text": [
-        "Public-domain historical record depicting 观音阁远望梁思成摄 (1930, 梁思成). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「观音阁远望梁思成摄」（1930，梁思成）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1930 shows Liang Sicheng's 1930 photograph of the distant Guanyin Pavilion and its setting. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1930的影像或版画记录了梁思成1930年拍摄的观音阁远景与周边环境。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["赤峰道旧影", "赤峰道旧影"],
-      "creator": "法国外交部",
-      "date": "Early 20th century",
+      "title": [
+        "Chifeng Road, Tianjin (early 20th century)",
+        "天津赤峰道（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-tianjin-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E5%B3%B0%E9%81%93%E6%97%A7%E5%BD%B1.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "法国外交部 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%B5%A4%E5%B3%B0%E9%81%93%E6%97%A7%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 赤峰道旧影 (Early 20th century, 法国外交部). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「赤峰道旧影」（Early 20th century，法国外交部）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from early 20th century shows Chifeng Road in Tianjin with houses, walls and trees along the street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了天津赤峰道的沿街房屋、院墙与树木。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["重庆道东端旧影", "重庆道东端旧影"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "East End of Chongqing Road, Tianjin (1920)",
+        "天津重庆道东端（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E9%81%93%E4%B8%9C%E7%AB%AF%E6%97%A7%E5%BD%B1.jpg",
@@ -1264,13 +1487,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E9%81%93%E4%B8%9C%E7%AB%AF%E6%97%A7%E5%BD%B1.jpg",
       "text": [
-        "Public-domain historical record depicting 重庆道东端旧影 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「重庆道东端旧影」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the eastern end of Chongqing Road in Tianjin with villas and tree-lined pavement. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津重庆道东端的洋房与林荫人行道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["顺直咨议局大楼全貌", "顺直咨议局大楼全貌"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Shunzhi Provincial Assembly Building (1910)",
+        "顺直咨议局大楼全景（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-tianjin-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%A1%BA%E7%9B%B4%E5%92%A8%E8%AE%AE%E5%B1%80%E5%A4%A7%E6%A5%BC%E5%85%A8%E8%B2%8C.JPG",
@@ -1278,13 +1504,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%A1%BA%E7%9B%B4%E5%92%A8%E8%AE%AE%E5%B1%80%E5%A4%A7%E6%A5%BC%E5%85%A8%E8%B2%8C.JPG",
       "text": [
-        "Public-domain historical record depicting 顺直咨议局大楼全貌 (1910, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「顺直咨议局大楼全貌」（1910，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1910 shows the Shunzhi provincial assembly building in Tianjin with its Western-style facade and forecourt. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1910的影像或版画记录了顺直咨议局大楼的西式立面与前方空地。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["马大夫纪念医院", "马大夫纪念医院"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Matthew Memorial Hospital (1920)",
+        "马大夫纪念医院（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-tianjin-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%A4%A7%E5%A4%AB%E7%BA%AA%E5%BF%B5%E5%8C%BB%E9%99%A2.jpg",
@@ -1292,12 +1521,15 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%A4%A7%E5%A4%AB%E7%BA%AA%E5%BF%B5%E5%8C%BB%E9%99%A2.jpg",
       "text": [
-        "Public-domain historical record depicting 马大夫纪念医院 (1920, Anonymous Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「马大夫纪念医院」（1920，Anonymous Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1920 shows the Mackenzie Memorial Hospital in Tianjin with its buildings, gates and courtyard. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1920的影像或版画记录了天津马大夫纪念医院的建筑、院门与院落。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["黎元洪灵柩奉厝容安别墅", "黎元洪灵柩奉厝容安别墅"],
+      "title": [
+        "黎元洪灵柩奉厝容安别墅",
+        "黎元洪灵柩奉厝容安别墅"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1928",
       "image": "pd-tianjin-museum-089.webp",
@@ -1308,14 +1540,15 @@
       "text": [
         "Public-domain historical record depicting 黎元洪灵柩奉厝容安别墅 (1928, Unknown author Unknown author). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「黎元洪灵柩奉厝容安别墅」（1928，Unknown author Unknown author）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "天津历史风光旧影（1928）"
+        "Tianjin from the Collin de Plancy Postcard Album (I) (1928)",
+        "科兰·德·普朗西明信片相册中的天津（一）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-tianjin-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28131_of_220%29.jpg",
@@ -1323,16 +1556,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28131_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1928 shows a photograph from a 1928 album of postcards showing a street or building in Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1928的影像或版画记录了1928年明信片相册中的一幅天津街景或建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "天津历史风光旧影（1928）"
+        "Tianjin from the Collin de Plancy Postcard Album (II) (1928)",
+        "科兰·德·普朗西明信片相册中的天津（二）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-tianjin-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28137_of_220%29.jpg",
@@ -1340,16 +1573,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28137_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1928 shows a second 1928 album photograph of Tianjin's streets and architecture. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1928的影像或版画记录了1928年相册中天津街道与建筑的第二幅影像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "天津历史风光旧影（1928）"
+        "Tianjin from the Collin de Plancy Postcard Album (III) (1928)",
+        "科兰·德·普朗西明信片相册中的天津（三）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-tianjin-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28139_of_220%29.jpg",
@@ -1357,8 +1590,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28139_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 天津 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天津历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的天津历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or engraving from 1928 shows a third 1928 album photograph of Tianjin. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张出自1928的影像或版画记录了1928年相册中天津的第三幅影像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     }
   ],

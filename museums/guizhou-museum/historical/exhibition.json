@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Bouyei Community in Zhenning", "镇宁布依族"],
+      "title": [
+        "Bouyei Community in Zhenning",
+        "镇宁布依族"
+      ],
       "creator": "Unknown photographer",
       "date": "1853",
       "image": "pd-guizhou-museum.jpg",
@@ -20,10 +23,10 @@
     },
     {
       "title": [
-        "Zhi li ge sheng yu di quan tu - Zhang zong jing - btv1b55009450c (19 of 22)",
-        "贵州历史影像"
+        "Map of Guizhou from the 1806 Provincial Atlas",
+        "《直隶各省舆地全图》贵州分幅（1806）"
       ],
-      "creator": "Chang-Tsung-ching (17..-18.. ; cartographe). Auteur du texte",
+      "creator": "Chang Tsung-ching",
       "date": "1806",
       "image": "pd-guizhou-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zhi_li_ge_sheng_yu_di_quan_tu_-_Zhang_zong_jing_-_btv1b55009450c_%2819_of_22%29.jpg",
@@ -31,13 +34,16 @@
       "attribution": "Chang-Tsung-ching (17..-18.. ; cartographe). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Zhi_li_ge_sheng_yu_di_quan_tu_-_Zhang_zong_jing_-_btv1b55009450c_%2819_of_22%29.jpg",
       "text": [
-        "This historical image, dated 1806, shows Zhi li ge sheng yu di quan tu - Zhang zong jing - btv1b55009450c (19 of 22). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1806）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A sheet from the 1806 atlas Zhi li ge sheng yu di quan tu showing Guizhou within a latitude-longitude grid. Look at the mountain symbols, rivers and Latin lettering across the top.",
+        "这幅1806年《直隶各省舆地全图》贵州分幅带有经纬网格。留意山形符号、河流与图上方的拉丁字母标注。"
       ]
     },
     {
-      "title": ["Bouyei woman in Anshun", "贵州历史影像"],
-      "creator": "unknown",
+      "title": [
+        "Bouyei Woman in Anshun (1911)",
+        "安顺布依族妇女（1911）"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1911",
       "image": "pd-guizhou-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bouyei_woman_in_Anshun.jpg",
@@ -45,13 +51,16 @@
       "attribution": "unknown · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bouyei_woman_in_Anshun.jpg",
       "text": [
-        "This historical image, dated 1911, shows Bouyei woman in Anshun. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A Bouyei woman in Anshun wears traditional dress in this 1911 photograph. Look at her headdress, embroidered jacket and the plain background.",
+        "1911年安顺布依族妇女的传统装束。留意头饰、绣花上衣与素净背景。"
       ]
     },
     {
-      "title": ["Bouyei woman in Guanling, Anshun (1852)", "贵州历史影像"],
-      "creator": "unknown",
+      "title": [
+        "Bouyei Woman in Guanling, Anshun (1852)",
+        "关岭布依族妇女（1852）"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1852",
       "image": "pd-guizhou-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bouyei_woman_in_Guanling%2C_Anshun_%281852%29.jpg",
@@ -59,13 +68,16 @@
       "attribution": "unknown · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bouyei_woman_in_Guanling%2C_Anshun_%281852%29.jpg",
       "text": [
-        "This historical image, dated 1852, shows Bouyei woman in Guanling, Anshun (1852). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1852）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "An early photograph shows a Bouyei woman from Guanling near Anshun in 1852. Look at her layered clothing, headwrap and the simple studio setting.",
+        "1852年关岭布依族妇女的早期影像。留意层叠衣裙、包头与简朴的拍摄背景。"
       ]
     },
     {
-      "title": ["KouyTcheou Mission 1876", "贵州历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Kouy-Tcheou Mission (1876)",
+        "贵州传教团（1876）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1876",
       "image": "pd-guizhou-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KouyTcheou_Mission_1876.jpg",
@@ -73,16 +85,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KouyTcheou_Mission_1876.jpg",
       "text": [
-        "This historical image, dated 1876, shows KouyTcheou Mission 1876. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1876）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A group photograph of the Kouy-Tcheou mission in 1876. Look at the rows of men in Chinese and Western dress and the building behind them.",
+        "1876年贵州传教团的集体合影。留意穿着中式与西式服装的成员及身后建筑。"
       ]
     },
     {
       "title": [
-        "亚新地学社1936年《袖珍中华全图》--18贵州省",
-        "亚新地学社1936年《袖珍中华全图》--18贵州省"
+        "Guizhou in the 1936 Pocket Atlas of China",
+        "《袖珍中华全图》贵州省图（1936）"
       ],
-      "creator": "武昌亚新地学社",
+      "creator": "Wuchang Yaxin Geographical Society / 武昌亚新地学社",
       "date": "1936",
       "image": "pd-guizhou-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--18%E8%B4%B5%E5%B7%9E%E7%9C%81.jpg",
@@ -90,12 +102,15 @@
       "attribution": "武昌亚新地学社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--18%E8%B4%B5%E5%B7%9E%E7%9C%81.jpg",
       "text": [
-        "This historical image, dated 1936, shows 亚新地学社1936年《袖珍中华全图》--18贵州省. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了亚新地学社1936年《袖珍中华全图》--18贵州省（1936）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1936 map of Guizhou shows colored administrative divisions with roads and rivers marked across the province. Look at the mountain areas in the west and the scale or legend along the margin.",
+        "这幅1936年贵州省图以彩色区分行政区域并标出道路河流。留意西部山区与图边比例尺或图例。"
       ]
     },
     {
-      "title": ["Map of Guizhou Province by Tōjō Kindai", "贵州历史影像"],
+      "title": [
+        "Map of Guizhou Province by Tōjō Kindai (1848)",
+        "《贵州全省图》（1848）"
+      ],
       "creator": "Tōjō Kindai",
       "date": "1848",
       "image": "pd-guizhou-museum-07.webp",
@@ -104,13 +119,16 @@
       "attribution": "Tōjō Kindai · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Map_of_Guizhou_Province_by_T%C5%8Dj%C5%8D_Kindai.jpg",
       "text": [
-        "This historical image, dated 1848, shows Map of Guizhou Province by Tōjō Kindai. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1848）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "An 1848 map of Guizhou with colored administrative areas and a column of explanatory text beside the main map. Look at the county boundaries and the rivers winding through the mountains.",
+        "1848年绘制的贵州全省图以彩色区分行政区，主图旁有竖排说明。留意府县边界与穿行山间的河流。"
       ]
     },
     {
-      "title": ["Guizhou quan tu LOC gm71005121", "贵州历史影像"],
-      "creator": "Hubei Official Press",
+      "title": [
+        "Complete Map of Guizhou (1864)",
+        "《贵州全图》（1864）"
+      ],
+      "creator": "Hubei Official Press / 湖北官书局",
       "date": "1864",
       "image": "pd-guizhou-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guizhou_quan_tu_LOC_gm71005121.jpg",
@@ -118,33 +136,33 @@
       "attribution": "Hubei Official Press · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guizhou_quan_tu_LOC_gm71005121.jpg",
       "text": [
-        "This historical image, dated 1864, shows Guizhou quan tu LOC gm71005121. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1864）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A woodblock map of Guizhou printed by the Hubei Official Press in 1864. Look at the bold province outline, densely packed mountain symbols and the names of prefectures and counties.",
+        "1864年湖北官书局刻印的《贵州全图》。留意醒目的省界、密集山形符号与府县地名。"
       ]
     },
     {
       "title": [
-        "亚新地学社1939年《云贵两省明细地图》",
-        "亚新地学社1939年《云贵两省明细地图》"
+        "Yunnan and Guizhou Detail Map (1939)",
+        "《云贵两省明细地图》（1939）"
       ],
       "creator": "亚新地学社",
-      "date": "in 1939-08",
+      "date": "1939-08",
       "image": "pd-guizhou-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1939%E5%B9%B4%E3%80%8A%E4%BA%91%E8%B4%B5%E4%B8%A4%E7%9C%81%E6%98%8E%E7%BB%86%E5%9C%B0%E5%9B%BE%E3%80%8B.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亚新地学社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1939%E5%B9%B4%E3%80%8A%E4%BA%91%E8%B4%B5%E4%B8%A4%E7%9C%81%E6%98%8E%E7%BB%86%E5%9C%B0%E5%9B%BE%E3%80%8B.jpg",
       "text": [
-        "This historical image, dated in 1939-08, shows 亚新地学社1939年《云贵两省明细地图》. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了亚新地学社1939年《云贵两省明细地图》（in 1939-08）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A detailed 1939 map of Yunnan and Guizhou provinces showing roads, rivers and county seats. Look at the dense place names, the red route lines and the insets along the border.",
+        "1939年出版的云贵两省明细地图，标出道路、河流与县城。留意密集地名、红色路线与图边附图。"
       ]
     },
     {
       "title": [
-        "Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0086 of 1602)",
-        "贵州历史影像"
+        "Map of Guizhou from the Description de la Chine (I) (1707)",
+        "《中国志》贵州地图（一）（1707）"
       ],
-      "creator": "Lu Yingyang (17..-17..?). Auteur du texte",
+      "creator": "Lu Yingyang / 陆应阳",
       "date": "1707",
       "image": "pd-guizhou-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280086_of_1602%29.jpg",
@@ -152,16 +170,16 @@
       "attribution": "Lu Yingyang (17..-17..?). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280086_of_1602%29.jpg",
       "text": [
-        "This historical image, dated 1707, shows Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0086 of 1602). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1707）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A woodblock map of Guizhou from the 1707 Description de la Chine. Look at the vertical province label, the mountain symbols and the rivers crossing the page.",
+        "1707年《中国志》中的贵州地图。留意竖排省名、山形符号与横穿图面的河流。"
       ]
     },
     {
       "title": [
-        "Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0087 of 1602)",
-        "贵州历史影像"
+        "Map of Guizhou from the Description de la Chine (II) (1707)",
+        "《中国志》贵州地图（二）（1707）"
       ],
-      "creator": "Lu Yingyang (17..-17..?). Auteur du texte",
+      "creator": "Lu Yingyang / 陆应阳",
       "date": "1707",
       "image": "pd-guizhou-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280087_of_1602%29.jpg",
@@ -169,16 +187,16 @@
       "attribution": "Lu Yingyang (17..-17..?). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Description_de_la_Chine_-_par_Lu-Ying-Yang%2C_r%C3%A9dig%C3%A9e_en_1686_-_btv1b53170136z_%280087_of_1602%29.jpg",
       "text": [
-        "This historical image, dated 1707, shows Description de la Chine - par Lu-Ying-Yang, rédigée en 1686 - btv1b53170136z (0087 of 1602). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1707）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A second map page from the 1707 Description de la Chine shows Guizhou with fine rivers and small place names. Look at the arrangement of mountains and waterways in relation to the companion page.",
+        "1707年《中国志》中的另一幅贵州地图，细线绘河流、小字标地名。留意山脉与水系的布局并与同书另一页对照。"
       ]
     },
     {
       "title": [
-        "Gallica bnf fr btv1b53187476g f398 Lucas Auger",
-        "贵州历史影像"
+        "Map of Guizhou from the Bibliothèque nationale de France (1735)",
+        "法国国家图书馆藏贵州地图（1735）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown cartographer / 佚名制图者",
       "date": "1735",
       "image": "pd-guizhou-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gallica_bnf_fr_btv1b53187476g_f398_Lucas_Auger.jpg",
@@ -186,14 +204,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gallica_bnf_fr_btv1b53187476g_f398_Lucas_Auger.jpg",
       "text": [
-        "This historical image, dated 1735, shows Gallica bnf fr btv1b53187476g f398 Lucas Auger. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1735）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A 1735 French manuscript or printed map of Guizhou held in the Bibliothèque nationale de France. Look at the hand-drawn rivers, mountain shading and French annotations.",
+        "法国国家图书馆藏1735年贵州地图。留意手绘河流、山脉阴影与法文注记。"
       ]
     },
     {
       "title": [
-        "Du Halde - Description de la Chine - Villes de la province de Koei Tcheou",
-        "贵州历史影像"
+        "Cities of Guizhou from Du Halde (1736)",
+        "《中华帝国志》贵州城图（1736）"
       ],
       "creator": "Jean-Baptiste Du Halde",
       "date": "1736",
@@ -203,14 +221,14 @@
       "attribution": "Jean-Baptiste Du Halde · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Du_Halde_-_Description_de_la_Chine_-_Villes_de_la_province_de_Koei_Tcheou.jpg",
       "text": [
-        "This historical image, dated 1736, shows Du Halde - Description de la Chine - Villes de la province de Koei Tcheou. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1736）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A plate from Du Halde's Description de la Chine showing the cities of Guizhou. Look at the small bird's-eye town plans arranged across the page, with walls, gates and labeled streets.",
+        "杜赫德《中华帝国志》中描绘贵州各城的图版。留意页面上排列的多幅鸟瞰城图，可见城墙、城门与标注街巷。"
       ]
     },
     {
       "title": [
-        "Zhi li ge sheng yu di quan tu - Zhang Zongjing - btv1b53103898v (53 of 69)",
-        "贵州历史影像"
+        "Guizhou in the 1808 Provincial Atlas",
+        "《直隶各省舆地全图》贵州分幅（1808）"
       ],
       "creator": "Zhang Zongjing",
       "date": "1808",
@@ -220,16 +238,16 @@
       "attribution": "Zhang Zongjing · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Zhi_li_ge_sheng_yu_di_quan_tu_-_Zhang_Zongjing_-_btv1b53103898v_%2853_of_69%29.jpg",
       "text": [
-        "This historical image, dated 1808, shows Zhi li ge sheng yu di quan tu - Zhang Zongjing - btv1b53103898v (53 of 69). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1808）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "An 1808 map sheet of Guizhou from the provincial atlas by Zhang Zongjing. Look at the grid lines, river valleys and dense Chinese place names.",
+        "1808年张宗京绘制的贵州分幅地图。留意经纬网线、河谷与密集的中文地名。"
       ]
     },
     {
       "title": [
-        "Atlas de la Chine, en japonais - btv1b531701399 (16 of 95)",
-        "贵州历史影像"
+        "Map of Guizhou from a Japanese Atlas (1911)",
+        "日本版中国地图集贵州图（1911）"
       ],
-      "creator": "Unknown",
+      "creator": "Unknown cartographer / 佚名",
       "date": "1911",
       "image": "pd-guizhou-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Atlas_de_la_Chine%2C_en_japonais_-_btv1b531701399_%2816_of_95%29.jpg",
@@ -237,13 +255,16 @@
       "attribution": "Unknown · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Atlas_de_la_Chine%2C_en_japonais_-_btv1b531701399_%2816_of_95%29.jpg",
       "text": [
-        "This historical image, dated 1911, shows Atlas de la Chine, en japonais - btv1b531701399 (16 of 95). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A 1911 Japanese-produced atlas map of Guizhou. Look at the colored provincial boundaries, the roads and the Japanese annotations beside Chinese place names.",
+        "1911年日本出版的中国地图集中的贵州图。留意彩色省界、道路以及中文地名旁的日文注记。"
       ]
     },
     {
-      "title": ["BiênGiớiViệtTrung1896", "贵州历史影像"],
-      "creator": "Li Peilan",
+      "title": [
+        "Map of the Vietnam–China Border (1896)",
+        "中越边界地图（1896）"
+      ],
+      "creator": "Li Peilan / 李培兰",
       "date": "1896",
       "image": "pd-guizhou-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bi%C3%AAnGi%E1%BB%9BiVi%E1%BB%87tTrung1896.jpg",
@@ -251,16 +272,16 @@
       "attribution": "Li Peilan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bi%C3%AAnGi%E1%BB%9BiVi%E1%BB%87tTrung1896.jpg",
       "text": [
-        "This historical image, dated 1896, shows BiênGiớiViệtTrung1896. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1896）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A map of the Vietnam–China border region made in 1896. Look at the boundary line, the rivers and mountain passes and the Chinese characters marking boundary markers.",
+        "1896年绘制的中越边界地图。留意边界线、河流山口与标注界碑的中文文字。"
       ]
     },
     {
       "title": [
-        "Da qing di guo quan tu - btv1b531099163 (28 of 37)",
-        "贵州历史影像"
+        "Guizhou in the 1906 Da Qing Atlas",
+        "《大清帝国全图》贵州图（1906）"
       ],
-      "creator": "Chang Wou Yin Chou Kouán (Shanghai, Chine). Fonction indéterminée",
+      "creator": "Chang Wou Yin Chou Kouán",
       "date": "1906",
       "image": "pd-guizhou-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Da_qing_di_guo_quan_tu_-_btv1b531099163_%2828_of_37%29.jpg",
@@ -268,12 +289,15 @@
       "attribution": "Chang Wou Yin Chou Kouán (Shanghai, Chine). Fonction indéterminée · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Da_qing_di_guo_quan_tu_-_btv1b531099163_%2828_of_37%29.jpg",
       "text": [
-        "This historical image, dated 1906, shows Da qing di guo quan tu - btv1b531099163 (28 of 37). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1906）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A 1906 map of Guizhou from the Da Qing diguo quan tu. Look at the province border, the colored prefectures and the surrounding provinces named in Chinese.",
+        "1906年《大清帝国全图》中的贵州图。留意省界、彩色府州与周围邻省名称。"
       ]
     },
     {
-      "title": ["Du Halde, map of Guiyang", "贵州历史影像"],
+      "title": [
+        "Map of Guiyang from Du Halde (1736)",
+        "《中华帝国志》贵阳图（1736）"
+      ],
       "creator": "Jean-Baptiste du Halde",
       "date": "1736",
       "image": "pd-guizhou-museum-18.webp",
@@ -282,16 +306,16 @@
       "attribution": "Jean-Baptiste du Halde · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Du_Halde%2C_map_of_Guiyang.jpg",
       "text": [
-        "This historical image, dated 1736, shows Du Halde, map of Guiyang. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1736）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A 1736 map of Guiyang from Du Halde's Description de la Chine. Look at the town inset, the surrounding mountains and rivers and the French and Chinese place names.",
+        "杜赫德《中华帝国志》中的贵阳地图。留意城厢插图、周围山川与法文、中文地名。"
       ]
     },
     {
       "title": [
-        "Huang chao zhi sheng di yu quan tu - btv1b531099218 (24 of 38)",
-        "贵州历史影像"
+        "Guizhou in the 1879 Imperial Atlas",
+        "《皇朝直省地舆全图》贵州图（1879）"
       ],
-      "creator": "Shenbao",
+      "creator": "Shanghai Shenbao / 申报馆",
       "date": "1879",
       "image": "pd-guizhou-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Huang_chao_zhi_sheng_di_yu_quan_tu_-_btv1b531099218_%2824_of_38%29.jpg",
@@ -299,12 +323,15 @@
       "attribution": "Shenbao · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Huang_chao_zhi_sheng_di_yu_quan_tu_-_btv1b531099218_%2824_of_38%29.jpg",
       "text": [
-        "This historical image, dated 1879, shows Huang chao zhi sheng di yu quan tu - btv1b531099218 (24 of 38). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1879）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "An 1879 map of Guizhou from the Huang chao zhi sheng di yu quan tu published in Shanghai. Look at the province outline, mountain chains and the names of prefectures and districts.",
+        "1879年申报馆《皇朝直省地舆全图》中的贵州图。留意省域轮廓、山脉与府县名称。"
       ]
     },
     {
-      "title": ["Mission du Kouy-tcheou", "贵州历史影像"],
+      "title": [
+        "Kouy-tcheou Mission (1889)",
+        "《贵州传教团》书影（1889）"
+      ],
       "creator": "Adrien-Charles Launay",
       "date": "1889",
       "image": "pd-guizhou-museum-20.webp",
@@ -313,184 +340,184 @@
       "attribution": "Adrien-Charles Launay · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Mission_du_Kouy-tcheou.jpg",
       "text": [
-        "This historical image, dated 1889, shows Mission du Kouy-tcheou. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（1889）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A plate from Adrien-Charles Launay's 1889 account of the Guizhou mission. Look at the mission buildings or figures depicted and the caption that documents the journey.",
+        "阿德里安-夏尔·洛奈1889年《贵州传教团》中的图版。留意描绘的传教站建筑或人物与说明文字。"
       ]
     },
     {
       "title": [
-        "STANFORD(1917) p57 PLATE17. KWEICHOW (14597174929)",
-        "贵州历史影像"
+        "Map of Guizhou from Stanford's 1917 Atlas",
+        "斯坦福中国地图集贵州图（1917）"
       ],
-      "creator": "Stanford, Edward, 1856-1917 (China Inland Mission)",
-      "date": "copyrighted 1917",
+      "creator": "Edward Stanford (China Inland Mission)",
+      "date": "1917",
       "image": "pd-guizhou-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:STANFORD%281917%29_p57_PLATE17._KWEICHOW_%2814597174929%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Stanford, Edward, 1856-1917 (China Inland Mission) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:STANFORD%281917%29_p57_PLATE17._KWEICHOW_%2814597174929%29.jpg",
       "text": [
-        "This historical image, dated copyrighted 1917, shows STANFORD(1917) p57 PLATE17. KWEICHOW (14597174929). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了贵州历史影像（copyrighted 1917）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A 1917 map of Kweichow (Guizhou) from Stanford's atlas for the China Inland Mission. Look at the province border, the rivers, mountain hachures and the mission station symbols.",
+        "1917年斯坦福为中国内地会地图集绘制的贵州图。留意省界、河流、晕滃山脉与传教站符号。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 175",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 175"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 175",
+        "《三国志通俗演义》刻本页（万历十九年，第175页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_175.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_175.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 175. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 175（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 175 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第175页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 176",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 176"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 176",
+        "《三国志通俗演义》刻本页（万历十九年，第176页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_176.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_176.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 176. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 176（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 176 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第176页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 177",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 177"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 177",
+        "《三国志通俗演义》刻本页（万历十九年，第177页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_177.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_177.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 177. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 177（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 177 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第177页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 178",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 178"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 178",
+        "《三国志通俗演义》刻本页（万历十九年，第178页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_178.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_178.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 178. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 178（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 178 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第178页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 179",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 179"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 179",
+        "《三国志通俗演义》刻本页（万历十九年，第179页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_179.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_179.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 179. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 179（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 179 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第179页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 180",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 180"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 180",
+        "《三国志通俗演义》刻本页（万历十九年，第180页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_180.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_180.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 180. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 180（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 180 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第180页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 181",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 181"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 181",
+        "《三国志通俗演义》刻本页（万历十九年，第181页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-28.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_181.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_181.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 181. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 181（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 181 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第181页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 182",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 182"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 182",
+        "《三国志通俗演义》刻本页（万历十九年，第182页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-29.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_182.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_182.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 182. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 182（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 182 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第182页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 183",
-        "新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 183"
+        "Page from the Romance of the Three Kingdoms (1591), Folio 183",
+        "《三国志通俗演义》刻本页（万历十九年，第183页）"
       ],
-      "creator": "周曰校（Before 1640）",
-      "date": "1591-12-31",
+      "creator": "周曰校",
+      "date": "1591",
       "image": "pd-guizhou-museum-30.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_183.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "周曰校（Before 1640） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%88%8A%E6%A0%A1%E6%AD%A3%E5%8F%A4%E6%9C%AC%E5%A4%A7%E5%AD%97%E9%9F%B3%E9%87%8A%E4%B8%89%E5%9B%BD%E5%BF%97%E9%80%9A%E4%BF%97%E6%BC%94%E4%B9%89_%E6%98%8E%E4%B8%87%E5%8E%86%E5%8D%81%E4%B9%9D%E5%B9%B4%E4%B9%A6%E6%9E%97%E5%91%A8%E6%9B%B0%E6%A0%A1%E5%88%8A%E6%9C%AC_183.jpg",
       "text": [
-        "This historical image, dated 1591-12-31, shows 新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 183. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了新刊校正古本大字音释三国志通俗演义 明万历十九年书林周曰校刊本 183（1591-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Folio 183 from the 1591 Zhou Yuexiao edition of the Romance of the Three Kingdoms. Look at the vertical columns of text, the ruled borders and the woodblock impression; the page preserves a Ming-era popular novel printing.",
+        "1591年周曰校刊《三国志通俗演义》第183页。留意竖排文字、界栏与木刻印痕；此页保存了明代通俗小说刻本的版式。"
       ]
     },
     {
       "title": [
-        "A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 1",
-        "贵州教堂旧影（1915）"
+        "Plate I from A Brief History of Protestant Missions in Yunnan, Kweichow and Szechwan (1915)",
+        "《云南、贵州、四川新教传教简史》图版一（1915）"
       ],
       "creator": "China Continuation Committee",
       "date": "1915",
@@ -500,14 +527,14 @@
       "attribution": "China Continuation Committee · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Brief_History_of_the_Protestant_Missions_in_Yunnan%2C_Kweichow_and_Szechwan_1.png",
       "text": [
-        "Public-domain historical record depicting A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 1 (1915, China Continuation Committee). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贵州教堂旧影（1915）」（1915，China Continuation Committee）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Plate I from the 1915 China Continuation Committee volume on Protestant missions in Yunnan, Guizhou and Sichuan. Look at the printed layout, the map or halftone illustration and the short captions describing mission stations.",
+        "1915年中国续行委员会《云南、贵州、四川新教传教简史》的图版一。留意版式、地图或照相插图，以及介绍传教站的说明文字。"
       ]
     },
     {
       "title": [
-        "A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 2",
-        "贵州教堂旧影（1915）"
+        "Plate II from A Brief History of Protestant Missions in Yunnan, Kweichow and Szechwan (1915)",
+        "《云南、贵州、四川新教传教简史》图版二（1915）"
       ],
       "creator": "China Continuation Committee",
       "date": "1915",
@@ -517,14 +544,14 @@
       "attribution": "China Continuation Committee · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Brief_History_of_the_Protestant_Missions_in_Yunnan%2C_Kweichow_and_Szechwan_2.png",
       "text": [
-        "Public-domain historical record depicting A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 2 (1915, China Continuation Committee). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贵州教堂旧影（1915）」（1915，China Continuation Committee）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Plate II from the 1915 China Continuation Committee volume on Protestant missions in Yunnan, Guizhou and Sichuan. Look at the printed layout, the map or halftone illustration and the short captions describing mission stations.",
+        "1915年中国续行委员会《云南、贵州、四川新教传教简史》的图版二。留意版式、地图或照相插图，以及介绍传教站的说明文字。"
       ]
     },
     {
       "title": [
-        "A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 3",
-        "贵州教堂旧影（1915）"
+        "Plate III from A Brief History of Protestant Missions in Yunnan, Kweichow and Szechwan (1915)",
+        "《云南、贵州、四川新教传教简史》图版三（1915）"
       ],
       "creator": "China Continuation Committee",
       "date": "1915",
@@ -534,14 +561,14 @@
       "attribution": "China Continuation Committee · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Brief_History_of_the_Protestant_Missions_in_Yunnan%2C_Kweichow_and_Szechwan_3.png",
       "text": [
-        "Public-domain historical record depicting A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 3 (1915, China Continuation Committee). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贵州教堂旧影（1915）」（1915，China Continuation Committee）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Plate III from the 1915 China Continuation Committee volume on Protestant missions in Yunnan, Guizhou and Sichuan. Look at the printed layout, the map or halftone illustration and the short captions describing mission stations.",
+        "1915年中国续行委员会《云南、贵州、四川新教传教简史》的图版三。留意版式、地图或照相插图，以及介绍传教站的说明文字。"
       ]
     },
     {
       "title": [
-        "A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 4",
-        "贵州教堂旧影（1915）"
+        "Plate IV from A Brief History of Protestant Missions in Yunnan, Kweichow and Szechwan (1915)",
+        "《云南、贵州、四川新教传教简史》图版四（1915）"
       ],
       "creator": "China Continuation Committee",
       "date": "1915",
@@ -551,14 +578,14 @@
       "attribution": "China Continuation Committee · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Brief_History_of_the_Protestant_Missions_in_Yunnan%2C_Kweichow_and_Szechwan_4.png",
       "text": [
-        "Public-domain historical record depicting A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 4 (1915, China Continuation Committee). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贵州教堂旧影（1915）」（1915，China Continuation Committee）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Plate IV from the 1915 China Continuation Committee volume on Protestant missions in Yunnan, Guizhou and Sichuan. Look at the printed layout, the map or halftone illustration and the short captions describing mission stations.",
+        "1915年中国续行委员会《云南、贵州、四川新教传教简史》的图版四。留意版式、地图或照相插图，以及介绍传教站的说明文字。"
       ]
     },
     {
       "title": [
-        "A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 5",
-        "贵州教堂旧影（1915）"
+        "Plate V from A Brief History of Protestant Missions in Yunnan, Kweichow and Szechwan (1915)",
+        "《云南、贵州、四川新教传教简史》图版五（1915）"
       ],
       "creator": "China Continuation Committee",
       "date": "1915",
@@ -568,14 +595,14 @@
       "attribution": "China Continuation Committee · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Brief_History_of_the_Protestant_Missions_in_Yunnan%2C_Kweichow_and_Szechwan_5.png",
       "text": [
-        "Public-domain historical record depicting A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 5 (1915, China Continuation Committee). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贵州教堂旧影（1915）」（1915，China Continuation Committee）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Plate V from the 1915 China Continuation Committee volume on Protestant missions in Yunnan, Guizhou and Sichuan. Look at the printed layout, the map or halftone illustration and the short captions describing mission stations.",
+        "1915年中国续行委员会《云南、贵州、四川新教传教简史》的图版五。留意版式、地图或照相插图，以及介绍传教站的说明文字。"
       ]
     },
     {
       "title": [
-        "A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 6",
-        "贵州教堂旧影（1915）"
+        "Plate VI from A Brief History of Protestant Missions in Yunnan, Kweichow and Szechwan (1915)",
+        "《云南、贵州、四川新教传教简史》图版六（1915）"
       ],
       "creator": "China Continuation Committee",
       "date": "1915",
@@ -585,47 +612,50 @@
       "attribution": "China Continuation Committee · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Brief_History_of_the_Protestant_Missions_in_Yunnan%2C_Kweichow_and_Szechwan_6.png",
       "text": [
-        "Public-domain historical record depicting A Brief History of the Protestant Missions in Yunnan, Kweichow and Szechwan 6 (1915, China Continuation Committee). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贵州教堂旧影（1915）」（1915，China Continuation Committee）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Plate VI from the 1915 China Continuation Committee volume on Protestant missions in Yunnan, Guizhou and Sichuan. Look at the printed layout, the map or halftone illustration and the short captions describing mission stations.",
+        "1915年中国续行委员会《云南、贵州、四川新教传教简史》的图版六。留意版式、地图或照相插图，以及介绍传教站的说明文字。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 59 Guizhou 2",
-        "西安历史舆图古地图旧影"
+        "Map Page from the Guang Yu Tu: Guizhou (II) (1558)",
+        "《广舆图》贵州图页（二）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-guizhou-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_59_Guizhou_2.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_59_Guizhou_2.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 59 Guizhou 2 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A woodblock page from the 1558 Guang Yu Tu showing the Guizhou section of Luo Hongxian's atlas. Look at the hand-carved mountains, rivers and place names against the ruled border.",
+        "1558年《广舆图》贵州图页之一。留意版刻山脉、河流与界栏内的地名。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 60 Guizhou 3",
-        "西安历史舆图古地图旧影"
+        "Map Page from the Guang Yu Tu: Guizhou (III) (1558)",
+        "《广舆图》贵州图页（三）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-guizhou-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_60_Guizhou_3.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_60_Guizhou_3.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 60 Guizhou 3 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion page from the Guizhou section of the 1558 Guang Yu Tu. Look at the mountain symbols, river lines and small administrative labels.",
+        "1558年《广舆图》贵州部分的又一图页。留意山形符号、河道与细小行政地名。"
       ]
     },
     {
-      "title": ["Anshun in 1902 (No.10128)", "安顺历史风光旧影（1902）"],
-      "creator": "鳥居龍蔵（1870-1953）",
+      "title": [
+        "Anshun in 1902",
+        "安顺城景（1902）"
+      ],
+      "creator": "鳥居龍蔵 / Torii Ryūzō",
       "date": "1902",
       "image": "pd-guizhou-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Anshun_in_1902_%28No.10128%29.jpg",
@@ -633,16 +663,16 @@
       "attribution": "鳥居龍蔵（1870-1953） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Anshun_in_1902_%28No.10128%29.jpg",
       "text": [
-        "Public-domain historical record depicting Anshun in 1902 (No.10128) (1902, 鳥居龍蔵（1870-1953）). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「安顺历史风光旧影（1902）」（1902，鳥居龍蔵（1870-1953））。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Torii Ryūzō photographed the town of Anshun in 1902. Look at the tiled roofs, the city wall or gate and the mountains behind the town.",
+        "鸟居龙藏于1902年拍摄的安顺城景。留意瓦顶、城墙或城门以及城后群山。"
       ]
     },
     {
       "title": [
-        "People of Anshun in 1902 (No.10172)",
-        "安顺历史风光旧影（1902）"
+        "People of Anshun in 1902",
+        "安顺人物（1902）"
       ],
-      "creator": "鳥居龍蔵（1870-1953）",
+      "creator": "鳥居龍蔵 / Torii Ryūzō",
       "date": "1902",
       "image": "pd-guizhou-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:People_of_Anshun_in_1902_%28No.10172%29.jpg",
@@ -650,12 +680,15 @@
       "attribution": "鳥居龍蔵（1870-1953） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:People_of_Anshun_in_1902_%28No.10172%29.jpg",
       "text": [
-        "Public-domain historical record depicting People of Anshun in 1902 (No.10172) (1902, 鳥居龍蔵（1870-1953）). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「安顺历史风光旧影（1902）」（1902，鳥居龍蔵（1870-1953））。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A group of local people in Anshun is photographed in 1902 by Torii Ryūzō. Look at their clothing, headwraps and the way they stand together in front of the camera.",
+        "鸟居龙藏1902年拍摄的安顺人物群像。留意他们的衣着、头巾与面对镜头时的站姿。"
       ]
     },
     {
-      "title": ["1935-04 贵州赤水国共内战军情", "贵州赤水国共内战军情"],
+      "title": [
+        "1935-04 贵州赤水国共内战军情",
+        "贵州赤水国共内战军情"
+      ],
       "creator": "《国闻周报》",
       "date": "1935",
       "image": "pd-guizhou-museum-041.webp",
@@ -666,7 +699,8 @@
       "text": [
         "Public-domain historical record depicting 1935-04 贵州赤水国共内战军情 (1935, 《国闻周报》). Selected independently as visual heritage context for 贵州 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「贵州赤水国共内战军情」（1935，《国闻周报》）。本展厅为独立策展的贵州历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     }
   ],
   "theme": "jade"

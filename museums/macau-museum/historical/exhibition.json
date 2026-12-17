@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Ma Kok Temple, Macao", "澳门妈阁庙"],
+      "title": [
+        "Ma Kok Temple, Macao",
+        "澳门妈阁庙"
+      ],
       "creator": "Lai Afong",
       "date": "1860–1880",
       "image": "pd-macau-museum.jpg",
@@ -19,8 +22,11 @@
       ]
     },
     {
-      "title": ["1874 typhoon damaged Macao 3", "澳门港口旧影（1874）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Ship Damaged by the 1874 Typhoon near Macao",
+        "1874年台风吹袭澳门：受损船只"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1874",
       "image": "pd-macau-museum-002.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1874_typhoon_damaged_Macao_3.png",
@@ -28,13 +34,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1874_typhoon_damaged_Macao_3.png",
       "text": [
-        "Public-domain historical record depicting 1874 typhoon damaged Macao 3 (1874, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门港口旧影（1874）」（1874，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A steamship lies at anchor near Macao after the great typhoon of 1874, with its masts and rigging still visible. Look at the tilted hull and the quiet stretch of shore behind it; the photograph records the storm's impact on shipping.",
+        "1874年大台风过后，一艘蒸汽船停泊在澳门附近，桅杆与索具仍然可见。留意倾斜的船身与后方平静的岸线；照片记录了风暴对航运的冲击。"
       ]
     },
     {
-      "title": ["1874 typhoon damaged Macao", "澳门老建筑旧影（1874）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Macao Waterfront after the 1874 Typhoon",
+        "1874年台风后的澳门海滨"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1874",
       "image": "pd-macau-museum-003.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1874_typhoon_damaged_Macao.png",
@@ -42,14 +51,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1874_typhoon_damaged_Macao.png",
       "text": [
-        "Public-domain historical record depicting 1874 typhoon damaged Macao (1874, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门老建筑旧影（1874）」（1874，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Ruined waterfront buildings along the Praya Grande after the typhoon of 22 September 1874. Look at the collapsed roofs, the empty street and the damaged facades stretching into the distance.",
+        "1874年9月22日台风过后，南湾海滨一带房屋受损。留意坍塌的屋顶、空荡的街道与向远处延伸的破损立面。"
       ]
     },
     {
       "title": [
-        "A-Ma Temple Macao 1844 (1)",
-        "法國業餘攝影師于勒·埃及爾於1844年拍攝的澳門媽"
+        "A-Ma Temple, Macao (1844), I",
+        "澳门妈祖阁（1844年影像之一）"
       ],
       "creator": "Jules Itier",
       "date": "1844",
@@ -59,14 +68,14 @@
       "attribution": "Jules Itier · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A-Ma_Temple_Macao_1844_%281%29.jpg",
       "text": [
-        "Public-domain historical record depicting A-Ma Temple Macao 1844 (1) (1844, Jules Itier). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「法國業餘攝影師于勒·埃及爾於1844年拍攝的澳門媽」（1844，Jules Itier）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "One of the earliest photographs taken in China shows the gateway of the A-Ma Temple in Macao. Look at the stone gate, the steps and the surrounding masonry; the image was made by the French photographer Jules Itier in 1844.",
+        "这是中国最早拍摄的照片之一，记录澳门妈祖阁的山门。留意石构门楼、台阶与周围石墙；影像由法国摄影师于勒·埃及尔于1844年拍摄。"
       ]
     },
     {
       "title": [
-        "A-Ma Temple Macao 1844 (2)",
-        "法國業餘攝影師于勒·埃及爾於1844年拍攝的澳門媽"
+        "A-Ma Temple, Macao (1844), II",
+        "澳门妈祖阁（1844年影像之二）"
       ],
       "creator": "Jules Itier",
       "date": "1844",
@@ -76,33 +85,33 @@
       "attribution": "Jules Itier · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A-Ma_Temple_Macao_1844_%282%29.jpg",
       "text": [
-        "Public-domain historical record depicting A-Ma Temple Macao 1844 (2) (1844, Jules Itier). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「法國業餘攝影師于勒·埃及爾於1844年拍攝的澳門媽」（1844，Jules Itier）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A second view of the A-Ma Temple from the same 1844 sitting by Jules Itier. Look at the temple facade, its circular ornament and the stone base; the pair shows how the gateway appeared in the earliest photography of Macao.",
+        "这是埃及尔1844年同一次拍摄中的另一幅妈祖阁影像。留意庙宇立面、圆形装饰与石基；两幅照片共同呈现了最早摄影中的妈祖阁山门。"
       ]
     },
     {
       "title": [
-        "Antigo Palácio do Governador de Macau, c. 1908",
-        "澳门港口宫殿旧影（1908）"
+        "Palace of the Portuguese Governor of Macao (c. 1908)",
+        "澳门总督府（约1908）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1908",
+      "creator": "Unknown photographer / 佚名",
+      "date": "c. 1908",
       "image": "pd-macau-museum-006.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Antigo_Pal%C3%A1cio_do_Governador_de_Macau%2C_c._1908.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Antigo_Pal%C3%A1cio_do_Governador_de_Macau%2C_c._1908.png",
       "text": [
-        "Public-domain historical record depicting Antigo Palácio do Governador de Macau, c. 1908 (1908, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门港口宫殿旧影（1908）」（1908，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A street view of the Portuguese Governor's Palace in Macao, with pedestrians and a carriage in front. Look at the arcaded facade, the upper veranda and the public life on the lane below.",
+        "澳门总督府临街而立，门前有行人与马车。留意底层拱廊立面、上层外廊与街上往来的行人。"
       ]
     },
     {
       "title": [
-        "At the top of Penha Hill circa 1955",
-        "澳门历史风光旧影（1955）"
+        "At the Top of Penha Hill (1955)",
+        "西望洋山顶（1955）"
       ],
-      "creator": "The World Art Co. - Macau",
+      "creator": "The World Art Co., Macau",
       "date": "1955",
       "image": "pd-macau-museum-007.webp",
       "source": "https://commons.wikimedia.org/wiki/File:At_the_top_of_Penha_Hill_circa_1955.jpg",
@@ -110,28 +119,31 @@
       "attribution": "The World Art Co. - Macau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:At_the_top_of_Penha_Hill_circa_1955.jpg",
       "text": [
-        "Public-domain historical record depicting At the top of Penha Hill circa 1955 (1955, The World Art Co. - Macau). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1955）」（1955，The World Art Co. - Macau）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A building with stone arches and green shutters stands among trees at the top of Penha Hill. Look at the pale walls, the tiled roof and the shadowed path leading up; the photograph dates from 1955.",
+        "西望洋山顶的林木间立着一座带石拱与绿百叶窗的建筑。留意浅色墙面、瓦顶与通向建筑的小径；照片拍摄于1955年。"
       ]
     },
     {
-      "title": ["Camoes & Casa Garden", "英國東印度公司澳門分公司"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Camoes Garden and Casa Garden, Macao",
+        "贾梅士花园与白鸽巢公园（20世纪初）"
+      ],
+      "creator": "Unknown photographer / 佚名",
+      "date": "early 20th century",
       "image": "pd-macau-museum-008.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Camoes_%26_Casa_Garden.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Camoes_%26_Casa_Garden.jpg",
       "text": [
-        "Public-domain historical record depicting Camoes & Casa Garden (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「英國東印度公司澳門分公司」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph of the Camoes Garden and Casa Garden area in Macao. Look at the garden paths, the dense trees and the old buildings partly hidden among the foliage; the site was associated with the East India Company's Macao branch.",
+        "照片展示澳门贾梅士花园与白鸽巢一带。留意园中路径、浓密树木与掩映于枝叶间的旧建筑；这里曾与英国东印度公司澳门分公司相关。"
       ]
     },
     {
       "title": [
-        "Destruction of the Great Typhoon of 1937 in Macau (1)",
-        "澳门历史风光旧影（1937）"
+        "Aftermath of the 1937 Typhoon in Macao, I",
+        "1937年澳门大台风灾后（一）"
       ],
       "creator": "The Hongkong Telegraph",
       "date": "1937",
@@ -141,14 +153,14 @@
       "attribution": "The Hongkong Telegraph · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Destruction_of_the_Great_Typhoon_of_1937_in_Macau_%281%29.png",
       "text": [
-        "Public-domain historical record depicting Destruction of the Great Typhoon of 1937 in Macau (1) (1937, The Hongkong Telegraph). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1937）」（1937，The Hongkong Telegraph）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Wrecked buildings and debris after the great typhoon of 1937 in Macao. Look at the broken roofs, exposed timbers and collapsed walls; the photograph was published in The Hongkong Telegraph.",
+        "1937年大台风过后，澳门的房屋损毁严重。留意破碎的屋顶、外露的梁木与倒塌的墙体；照片刊于《香港电讯报》。"
       ]
     },
     {
       "title": [
-        "Destruction of the Great Typhoon of 1937 in Macau (2)",
-        "澳门历史风光旧影（1937）"
+        "Aftermath of the 1937 Typhoon in Macao, II",
+        "1937年澳门大台风灾后（二）"
       ],
       "creator": "The Hongkong Telegraph",
       "date": "1937",
@@ -158,14 +170,14 @@
       "attribution": "The Hongkong Telegraph · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Destruction_of_the_Great_Typhoon_of_1937_in_Macau_%282%29.png",
       "text": [
-        "Public-domain historical record depicting Destruction of the Great Typhoon of 1937 in Macau (2) (1937, The Hongkong Telegraph). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1937）」（1937，The Hongkong Telegraph）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A second view of the destruction left by the 1937 typhoon in Macao. Look at the tangled beams, the torn roofs and the narrow lanes blocked by debris.",
+        "这是1937年台风后澳门灾情的另一视角。留意交错的梁木、被掀翻的屋顶与堆满瓦砾的窄巷。"
       ]
     },
     {
       "title": [
-        "Destruction of the Great Typhoon of 1937 in Macau (3)",
-        "澳门历史风光旧影（1937）"
+        "Aftermath of the 1937 Typhoon in Macao, III",
+        "1937年澳门大台风灾后（三）"
       ],
       "creator": "The Hongkong Telegraph",
       "date": "1937",
@@ -175,14 +187,14 @@
       "attribution": "The Hongkong Telegraph · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Destruction_of_the_Great_Typhoon_of_1937_in_Macau_%283%29.png",
       "text": [
-        "Public-domain historical record depicting Destruction of the Great Typhoon of 1937 in Macau (3) (1937, The Hongkong Telegraph). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1937）」（1937，The Hongkong Telegraph）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A damaged wall and stripped tree after the 1937 typhoon in Macao. Look at the broken masonry and the bare branches against the empty sky.",
+        "1937年台风后的澳门，一段残墙与一棵被折断的树。留意破损的砖石与空荡天空下的枯枝。"
       ]
     },
     {
       "title": [
-        "Destruction of the Great Typhoon of 1937 in Macau (4)",
-        "澳门历史风光旧影（1937）"
+        "Aftermath of the 1937 Typhoon in Macao, IV",
+        "1937年澳门大台风灾后（四）"
       ],
       "creator": "The Hongkong Telegraph",
       "date": "1937",
@@ -192,12 +204,15 @@
       "attribution": "The Hongkong Telegraph · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Destruction_of_the_Great_Typhoon_of_1937_in_Macau_%284%29.png",
       "text": [
-        "Public-domain historical record depicting Destruction of the Great Typhoon of 1937 in Macau (4) (1937, The Hongkong Telegraph). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1937）」（1937，The Hongkong Telegraph）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A wrecked boat and scattered timbers after the 1937 typhoon in Macao. Look at the tilted hull and the debris piled around it.",
+        "1937年台风过后，一艘木船残骸与散落的木料。留意倾斜的船身与周围堆积的碎片。"
       ]
     },
     {
-      "title": ["Fan-tan gambling house", "澳门历史风光旧影（1900）"],
+      "title": [
+        "Fan-tan Gambling House (1900)",
+        "番摊赌馆（1900）"
+      ],
       "creator": "A. Chan",
       "date": "1900",
       "image": "pd-macau-museum-013.webp",
@@ -206,44 +221,50 @@
       "attribution": "A. Chan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Fan-tan_gambling_house.jpg",
       "text": [
-        "Public-domain historical record depicting Fan-tan gambling house (1900, A. Chan). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1900）」（1900，A. Chan）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Men gather around a table in a fan-tan gambling house in Macao in 1900. Look at the counters on the table, the watching players and the signboards above; the photograph records an old gaming house interior.",
+        "1900年，一群男子围坐在澳门番摊赌馆的桌前。留意桌上的筹码、围观下注的赌客与上方的招牌；照片记录了旧时赌馆内部。"
       ]
     },
     {
       "title": [
-        "Ilha Verde Cement Factories circa 1900",
-        "澳门历史风光旧影（1900）"
+        "Ilha Verde Cement Works (c. 1900)",
+        "青洲水泥厂（约1900）"
       ],
-      "creator": "M. Sternberg - Hong Kong",
-      "date": "1900",
+      "creator": "M. Sternberg, Hong Kong",
+      "date": "c. 1900",
       "image": "pd-macau-museum-014.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ilha_Verde_Cement_Factories_circa_1900.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "M. Sternberg - Hong Kong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ilha_Verde_Cement_Factories_circa_1900.jpg",
       "text": [
-        "Public-domain historical record depicting Ilha Verde Cement Factories circa 1900 (1900, M. Sternberg - Hong Kong). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1900）」（1900，M. Sternberg - Hong Kong）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view across the water toward the cement works on Ilha Verde (Green Island). Look at the low factory buildings, the chimney and the wooded hill behind the shore.",
+        "隔水望向青洲（绿岛）的水泥厂。留意低矮的厂房、烟囱以及岸后树木覆盖的小山。"
       ]
     },
     {
-      "title": ["KiangWuHospital", "澳门医院旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Kiang Wu Hospital (early 20th century)",
+        "镜湖医院（20世纪初）"
+      ],
+      "creator": "Historical Archive / 佚名",
+      "date": "early 20th century",
       "image": "pd-macau-museum-015.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KiangWuHospital.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KiangWuHospital.jpg",
       "text": [
-        "Public-domain historical record depicting KiangWuHospital (Early 20th century, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门医院旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The buildings and courtyard wall of Kiang Wu Hospital in Macao. Look at the tiled roof, the gateway and the trees beside the wall; the hospital served the Chinese community of Macao.",
+        "画面展示澳门镜湖医院的建筑与院墙。留意瓦顶、院门与墙边树木；这所医院长期服务澳门华人社群。"
       ]
     },
     {
-      "title": ["Ktmsoldphoto1", "澳门学堂旧影（1946）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "School Building in Macao (1946)",
+        "澳门学堂校舍（1946）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1946",
       "image": "pd-macau-museum-016.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ktmsoldphoto1.jpg",
@@ -251,12 +272,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ktmsoldphoto1.jpg",
       "text": [
-        "Public-domain historical record depicting Ktmsoldphoto1 (1946, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门学堂旧影（1946）」（1946，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A three-storey arcaded building stands in Macao, identified as a school in the 1946 photograph. Look at the open balconies, the shuttered windows and the narrow street beside it.",
+        "1946年的照片中，一座三层带外廊的建筑矗立在澳门，被认为是校舍。留意开敞的阳台、百叶窗与旁侧的窄街。"
       ]
     },
     {
-      "title": ["View of Macau", "澳门历史风光旧影（1870）"],
+      "title": [
+        "View of Macao (1870)",
+        "澳门远景（1870）"
+      ],
       "creator": "Lai Afong",
       "date": "1870",
       "image": "pd-macau-museum-017.webp",
@@ -265,55 +289,67 @@
       "attribution": "Lai Afong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Lai_Afong%2C_view_of_Macau%2C_1870s-1890s.jpg",
       "text": [
-        "Public-domain historical record depicting View of Macau (1870, Lai Afong). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1870）」（1870，Lai Afong）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Lai Afong's view looks across the rooftops and hills of Macao toward the harbour. Look at the dense clusters of houses, the church tower and the hazy ridge in the distance.",
+        "黎芳拍摄的澳门远景越过层叠屋顶与山丘望向港湾。留意密集的屋舍、教堂塔楼与远处朦胧的山脊。"
       ]
     },
     {
-      "title": ["LargoDaCaldeira1870s", "澳门历史风光旧影（1870）"],
-      "creator": "unknown authorship",
-      "date": "1870",
+      "title": [
+        "Largo da Caldeira (1870s)",
+        "烧灰炉口广场（1870年代）"
+      ],
+      "creator": "Unknown photographer / 佚名",
+      "date": "1870s",
       "image": "pd-macau-museum-018.webp",
       "source": "https://commons.wikimedia.org/wiki/File:LargoDaCaldeira1870s.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "unknown authorship · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:LargoDaCaldeira1870s.jpg",
       "text": [
-        "Public-domain historical record depicting LargoDaCaldeira1870s (1870, unknown authorship). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1870）」（1870，unknown authorship）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A street scene at Largo da Caldeira in Macao, with arcaded buildings and people crossing the square. Look at the verandas, the hanging signs and the porters or carriages in the foreground.",
+        "澳门烧灰炉口广场的街景，两侧是带廊建筑与往来行人。留意外廊、悬挂招牌以及前景中的挑夫或车辆。"
       ]
     },
     {
-      "title": ["Macao frontier gate", "澳门城门旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Macao Frontier Gate (early 20th century)",
+        "澳门关闸（20世纪初）"
+      ],
+      "creator": "Historical Archive / 佚名",
+      "date": "early 20th century",
       "image": "pd-macau-museum-019.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Macao_frontier_gate.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macao_frontier_gate.jpg",
       "text": [
-        "Public-domain historical record depicting Macao frontier gate (Early 20th century, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门城门旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The masonry arch of the Portas do Cerco (Barrier Gate) spans the road at the Macao frontier. Look at the arch, the flag above it and the trees and road on either side.",
+        "澳门关闸（Portas do Cerco）的石砌拱门横跨边境道路。留意拱门、上方旗帜与两侧树木道路。"
       ]
     },
     {
-      "title": ["Macao-02-General View", "澳门历史风光旧影（1908）"],
-      "creator": "Unknown multiple authors before 1908",
-      "date": "1908",
+      "title": [
+        "General View of Macao (before 1908)",
+        "澳门全景（1908年前）"
+      ],
+      "creator": "Unknown multiple authors",
+      "date": "before 1908",
       "image": "pd-macau-museum-020.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Macao-02-General_View.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown multiple authors before 1908 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macao-02-General_View.jpg",
       "text": [
-        "Public-domain historical record depicting Macao-02-General View (1908, Unknown multiple authors before 1908). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1908）」（1908，Unknown multiple authors before 1908）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A panoramic view over Macao's roofs toward the hills and harbour. Look at the layered rooftops, the church spires and the curve of the bay.",
+        "从高处俯瞰澳门，屋顶、山丘与港湾尽收眼底。留意层层叠叠的屋面、教堂尖顶与弯曲的海岸线。"
       ]
     },
     {
-      "title": ["Macao-14 Boa Vista Hotel", "澳门历史风光旧影（1908）"],
-      "creator": "Unknown multiple authors before 1908",
+      "title": [
+        "Boa Vista Hotel, Macao (1908)",
+        "Boa Vista Hotel（望景酒店，1908）"
+      ],
+      "creator": "Unknown multiple authors",
       "date": "1908",
       "image": "pd-macau-museum-021.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Macao-14_Boa_Vista_Hotel.jpg",
@@ -321,13 +357,16 @@
       "attribution": "Unknown multiple authors before 1908 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macao-14_Boa_Vista_Hotel.jpg",
       "text": [
-        "Public-domain historical record depicting Macao-14 Boa Vista Hotel (1908, Unknown multiple authors before 1908). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1908）」（1908，Unknown multiple authors before 1908）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A large colonial hotel building with arcaded verandas stands on a hillside above Macao. Look at the rows of arches, the dark roof and the scrubby slope in front.",
+        "一幢带拱廊外廊的殖民风格酒店立于澳门山坡上。留意成排拱券、深色屋顶与前方长满灌木的坡地。"
       ]
     },
     {
-      "title": ["Macau scene 01", "廈門之風景"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "View of Macao (1950)",
+        "澳门海湾城市景观（1950）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1950",
       "image": "pd-macau-museum-022.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Macau_scene_01.jpg",
@@ -335,14 +374,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macau_scene_01.jpg",
       "text": [
-        "Public-domain historical record depicting Macau scene 01 (1950, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廈門之風景」（1950，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A high view looks across the rooftops and bay of Macao, with wooded hills behind. Look at the dense town, the curve of the shore and the hills across the water.",
+        "从高处望向澳门城区与海湾，后方是林木覆盖的山丘。留意密集的城镇、弯曲的岸线与隔水相望的山峦。"
       ]
     },
     {
       "title": [
-        "Panorama bestaande uit 2 foto's van Macao, RP-F-2016-76-104",
-        "澳门历史风光旧影（1865）"
+        "Panorama of Macao (1865)",
+        "澳门港湾全景（1865）"
       ],
       "creator": "Rijksmuseum",
       "date": "1865",
@@ -352,13 +391,16 @@
       "attribution": "Rijksmuseum · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Panorama_bestaande_uit_2_foto%27s_van_Macao%2C_RP-F-2016-76-104.jpg",
       "text": [
-        "Public-domain historical record depicting Panorama bestaande uit 2 foto's van Macao, RP-F-2016-76-104 (1865, Rijksmuseum). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1865）」（1865，Rijksmuseum）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A two-part panoramic photograph looks across Macao's harbour and hills. Look at the shoreline, the boats and the layered ridges stretching across both halves of the panorama.",
+        "这幅由两幅照片拼成的全景俯瞰澳门港湾与山丘。留意岸线、船只以及横贯左右两半的层叠山脊。"
       ]
     },
     {
-      "title": ["Porta do Cerco em Macau", "澳门港口旧影（1910）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Portas do Cerco (1910)",
+        "关闸（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-macau-museum-024.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Porta_do_Cerco_em_Macau.png",
@@ -366,33 +408,33 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Porta_do_Cerco_em_Macau.png",
       "text": [
-        "Public-domain historical record depicting Porta do Cerco em Macau (1910, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门港口旧影（1910）」（1910，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The Portas do Cerco, Macao's border gate, is shown with its arched masonry and flagstaff. Look at the road passing through the gate and the buildings on either side.",
+        "澳门的关闸呈现石砌拱门与旗杆。留意从拱门穿过的道路以及两侧建筑。"
       ]
     },
     {
       "title": [
-        "Pregnant girl in Macao, 1861-1864 (Vintage.es)",
-        "澳门历史风光旧影（1861）"
+        "Portrait of a Pregnant Woman in Macao (1861–1864)",
+        "澳门孕妇肖像（1861–1864）"
       ],
-      "creator": "Uncredited photographer.",
-      "date": "1861-1864",
+      "creator": "Uncredited photographer",
+      "date": "1861–1864",
       "image": "pd-macau-museum-025.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Pregnant_girl_in_Macao%2C_1861-1864_%28Vintage.es%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Uncredited photographer. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pregnant_girl_in_Macao%2C_1861-1864_%28Vintage.es%29.jpg",
       "text": [
-        "Public-domain historical record depicting Pregnant girl in Macao, 1861-1864 (Vintage.es) (1861-1864, Uncredited photographer.). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1861）」（1861-1864，Uncredited photographer.）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A seated pregnant woman poses for an early studio portrait in Macao. Look at her long robe, the simple chair and the plain background; the photograph is one of the earliest images of local daily life.",
+        "一位孕妇坐着拍摄早期影楼肖像。留意她宽松的长衣、简朴的座椅与素净背景；这是记录当地日常生活的最早影像之一。"
       ]
     },
     {
       "title": [
-        "Statue of Lieutenant Mesquita at Senado Square circa 1955",
-        "澳门历史风光旧影（1955）"
+        "Statue of Lieutenant Mesquita, Senado Square (1955)",
+        "议事亭前地梅斯基塔中尉雕像（1955）"
       ],
-      "creator": "The World Art Co. - Macau",
+      "creator": "The World Art Co., Macau",
       "date": "1955",
       "image": "pd-macau-museum-026.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Lieutenant_Mesquita_at_Senado_Square_circa_1955.jpg",
@@ -400,8 +442,8 @@
       "attribution": "The World Art Co. - Macau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Statue_of_Lieutenant_Mesquita_at_Senado_Square_circa_1955.jpg",
       "text": [
-        "Public-domain historical record depicting Statue of Lieutenant Mesquita at Senado Square circa 1955 (1955, The World Art Co. - Macau). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1955）」（1955，The World Art Co. - Macau）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A statue on a column stands in the middle of Senado Square in Macao. Look at the surrounding colonial buildings, the paved square and the trees at the edge.",
+        "议事亭前地中央立着一座柱上雕像。留意四周的殖民风格建筑、铺地广场与边缘树木。"
       ]
     },
     {
@@ -419,14 +461,15 @@
       "text": [
         "Public-domain historical record depicting Sun-Yat-sen&KiangWuHospital (1912, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「年5月孫中山在澳門盧園春草堂前門廊與鏡湖醫院值理等」（1912，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "View of Praia Grande Bay circa 1955",
-        "南湾历史风光旧影（1955）"
+        "Praia Grande Bay (1955)",
+        "南湾海湾（1955）"
       ],
-      "creator": "The World Art Co. - Macau",
+      "creator": "The World Art Co., Macau",
       "date": "1955",
       "image": "pd-macau-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Praia_Grande_Bay_circa_1955.jpg",
@@ -434,16 +477,16 @@
       "attribution": "The World Art Co. - Macau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_of_Praia_Grande_Bay_circa_1955.jpg",
       "text": [
-        "Public-domain historical record depicting View of Praia Grande Bay circa 1955 (1955, The World Art Co. - Macau). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南湾历史风光旧影（1955）」（1955，The World Art Co. - Macau）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A colour view of Praia Grande Bay in Macao, with the curved shoreline and green hills behind. Look at the waterfront road, the building by the shore and the traffic in the foreground.",
+        "彩色影像呈现澳门南湾海湾、弧形岸线与青翠山丘。留意海滨道路、岸边建筑与前景中的车辆。"
       ]
     },
     {
       "title": [
-        "White, H.C. - Tempel von Ah Ma, Macau (Zeno Fotografie)",
-        "澳门历史风光旧影（1900）"
+        "A-Ma Temple by H. C. White (1900)",
+        "妈祖阁（1900）"
       ],
-      "creator": "White, H.C.",
+      "creator": "H. C. White",
       "date": "1900",
       "image": "pd-macau-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:White%2C_H.C._-_Tempel_von_Ah_Ma%2C_Macau_%28Zeno_Fotografie%29.jpg",
@@ -451,16 +494,16 @@
       "attribution": "White, H.C. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:White%2C_H.C._-_Tempel_von_Ah_Ma%2C_Macau_%28Zeno_Fotografie%29.jpg",
       "text": [
-        "Public-domain historical record depicting White, H.C. - Tempel von Ah Ma, Macau (Zeno Fotografie) (1900, White, H.C.). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1900）」（1900，White, H.C.）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph of the A-Ma Temple gate and rock inscriptions. Look at the stone gateway, the carved characters and the rocky slope behind; the temple is one of Macao's oldest religious sites.",
+        "照片展示妈祖阁山门与岩壁题刻。留意石砌门楼、摩崖文字与后方岩坡；这里是澳门最古老的宗教场所之一。"
       ]
     },
     {
       "title": [
-        "鏡湖醫院新舊值理舉行交代典禮合照（1940年）",
-        "鏡湖醫院新舊值理舉行交代典禮合照（1940年"
+        "Kiang Wu Hospital Committee Handover (1940)",
+        "镜湖医院新旧值理交接典礼合影（1940）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1940",
       "image": "pd-macau-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%8F%A1%E6%B9%96%E9%86%AB%E9%99%A2%E6%96%B0%E8%88%8A%E5%80%BC%E7%90%86%E8%88%89%E8%A1%8C%E4%BA%A4%E4%BB%A3%E5%85%B8%E7%A6%AE%E5%90%88%E7%85%A7%EF%BC%881940%E5%B9%B4%EF%BC%89.jpg",
@@ -468,91 +511,100 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%8F%A1%E6%B9%96%E9%86%AB%E9%99%A2%E6%96%B0%E8%88%8A%E5%80%BC%E7%90%86%E8%88%89%E8%A1%8C%E4%BA%A4%E4%BB%A3%E5%85%B8%E7%A6%AE%E5%90%88%E7%85%A7%EF%BC%881940%E5%B9%B4%EF%BC%89.jpg",
       "text": [
-        "Public-domain historical record depicting 鏡湖醫院新舊值理舉行交代典禮合照（1940年） (1940, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「鏡湖醫院新舊值理舉行交代典禮合照（1940年」（1940，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A formal group photograph of the old and new directors of Kiang Wu Hospital. Look at the rows of men in long gowns and Western suits and the banner hanging behind them; the image records a community ceremony in 1940.",
+        "镜湖医院新旧值理交接典礼的正式合影。留意身着长衫与西装的男士、身后的横幅与整齐的排位；照片记录了1940年的一场社群典礼。"
       ]
     },
     {
-      "title": ["Praia Grande, Macau; Porto Interior, Macau", "澳门港口旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Praia Grande and Inner Harbour (Stereoview)",
+        "南湾与内港（立体照片）"
+      ],
+      "creator": "Historical Archive / 佚名",
+      "date": "early 20th century",
       "image": "pd-macau-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:ACM-Praia_Grande_and_Porto_Interior%2C_Macau-03539.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:ACM-Praia_Grande_and_Porto_Interior%2C_Macau-03539.jpg",
       "text": [
-        "Public-domain historical record depicting Praia Grande, Macau; Porto Interior, Macau (Early 20th century, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门港口旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A stereocard presents two views of Macao's Praia Grande and Inner Harbour side by side. Look at the waterfront buildings, the moored boats and the hills behind each view.",
+        "立体照片卡左右并排放映澳门南湾与内港景色。留意两幅画面中的海滨建筑、停泊船只与背景山丘。"
       ]
     },
     {
-      "title": ["Amacao", "澳门海港旧影"],
+      "title": [
+        "Street Scene in Amacao (late 16th century)",
+        "《澳门图》中的城市街景（16世纪末）"
+      ],
       "creator": "Theodor de Bry",
-      "date": "Early 20th century",
+      "date": "late 16th century",
       "image": "pd-macau-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Amacao.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Theodor de Bry · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Amacao.jpg",
       "text": [
-        "Public-domain historical record depicting Amacao (Early 20th century, Theodor de Bry). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门海港旧影」（Early 20th century，Theodor de Bry）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A detail from an early engraved map of Amacao shows Western residents carried in palanquins or walking with servants and umbrellas. Look at the costumes, the litters and the harbour and houses behind them.",
+        "早期《澳门图》版画的局部，描绘西人乘轿或由仆从撑伞随行。留意人物服饰、轿子以及后方的港湾与房屋。"
       ]
     },
     {
       "title": [
-        "Dutch: De rede van Macao title QS:P1476,nl:\"De rede van Macao \" label QS:Lnl,\"De rede van Macao \"",
-        "澳门历史风光旧影（1710）"
+        "De Rede van Macao (Painting)",
+        "澳门泊地绘画（18世纪）"
       ],
-      "creator": "Historical Archive",
-      "date": "1825",
+      "creator": "Historical Archive / 佚名",
+      "date": "c. 18th–19th century",
       "image": "pd-macau-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Anoniem_%28schilder%29%2C_China_-_De_rede_van_Macao_-_A.1710%2802%291_-_Het_Scheepvaartmuseum.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Anoniem_%28schilder%29%2C_China_-_De_rede_van_Macao_-_A.1710%2802%291_-_Het_Scheepvaartmuseum.jpg",
       "text": [
-        "Public-domain historical record depicting Dutch: De rede van Macao title QS:P1476,nl:\"De rede van Macao \" label QS:Lnl,\"De rede van Macao \" (1825, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1710）」（1825，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A painted view of the anchorage at Macao shows ships and small boats before the low hills of the peninsula. Look at the rigging, the pale water and the settlement along the shore.",
+        "绘画呈现澳门泊地的船只与低缓半岛。留意密集的桅索、浅色水面与沿岸建筑。"
       ]
     },
     {
       "title": [
-        "Dutch: De rede van Macao title QS:P1476,nl:\"De rede van Macao \" label QS:Lnl,\"De rede van Macao \"",
-        "澳门历史风光旧影（1947）"
+        "De Rede van Macao (Variant)",
+        "澳门泊地绘画（另一版）"
       ],
-      "creator": "Historical Archive",
-      "date": "1825",
+      "creator": "Historical Archive / 佚名",
+      "date": "c. 18th–19th century",
       "image": "pd-macau-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Anoniem_%28schilder%29%2C_China_-_De_rede_van_Macao_-_A.1947%2801%29_-_Het_Scheepvaartmuseum.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Anoniem_%28schilder%29%2C_China_-_De_rede_van_Macao_-_A.1947%2801%29_-_Het_Scheepvaartmuseum.jpg",
       "text": [
-        "Public-domain historical record depicting Dutch: De rede van Macao title QS:P1476,nl:\"De rede van Macao \" label QS:Lnl,\"De rede van Macao \" (1825, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1947）」（1825，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion painting of the roadstead at Macao, with boats resting on the water before the shore. Look at the fine details of the rigging, the reflections and the low hills.",
+        "这是澳门泊地绘画的另一版本，舟船停泊岸边水面上。留意细致的桅索、倒影与低矮山丘。"
       ]
     },
     {
       "title": [
-        "Dutch: De rede van Macao title QS:P1476,nl:\"De rede van Macao \" label QS:Lnl,\"De rede van Macao \"",
-        "澳门历史风光旧影（1825）"
+        "De Rede van Macao (Harbour View)",
+        "澳门泊地绘画（港湾远眺）"
       ],
-      "creator": "Historical Archive",
-      "date": "1825",
+      "creator": "Historical Archive / 佚名",
+      "date": "c. 18th–19th century",
       "image": "pd-macau-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Anoniem_%28schilder%29%2C_China_-_De_rede_van_Macao_-_A.3229%2803%29_-_Het_Scheepvaartmuseum.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Anoniem_%28schilder%29%2C_China_-_De_rede_van_Macao_-_A.3229%2803%29_-_Het_Scheepvaartmuseum.jpg",
       "text": [
-        "Public-domain historical record depicting Dutch: De rede van Macao title QS:P1476,nl:\"De rede van Macao \" label QS:Lnl,\"De rede van Macao \" (1825, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1825）」（1825，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A further painted harbour view at Macao, showing a cluster of vessels near the shore. Look at the varied sails, the pale sky and the fortifications or buildings behind.",
+        "又一幅澳门港湾绘画，船只聚泊岸旁。留意不同形制的船帆、浅色天空与后方城垒建筑。"
       ]
     },
     {
-      "title": ["Ansicht der Stadt Macao in China", "澳门历史风光旧影（1813）"],
+      "title": [
+        "View of Macao (1813)",
+        "澳门城远景（1813）"
+      ],
       "creator": "Wilhelm Gottlob Tilesius von Tilenau",
       "date": "1813",
       "image": "pd-macau-museum-036.webp",
@@ -561,14 +613,14 @@
       "attribution": "Wilhelm Gottlob Tilesius von Tilenau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ansicht_der_Stadt_Macao_in_China.jpg",
       "text": [
-        "Public-domain historical record depicting Ansicht der Stadt Macao in China (1813, Wilhelm Gottlob Tilesius von Tilenau). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1813）」（1813，Wilhelm Gottlob Tilesius von Tilenau）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "An early engraved panorama of Macao from the sea, with low hills and the town along the shore. Look at the church tower, the line of houses and the boats on the water in the foreground.",
+        "这幅早期版画从海上远眺澳门城，低缓山丘与沿岸市镇相接。留意教堂塔楼、成排屋舍与前景水面的舟船。"
       ]
     },
     {
       "title": [
-        "Atlas du voyage de La Pérouse (Milet de Mureau, 1797)",
-        "澳门古地图旧影（1797）"
+        "Map of Macao from La Pérouse's Atlas (1797)",
+        "《拉彼鲁兹航海图集》中的澳门图（1797）"
       ],
       "creator": "Louis-Antoine Destouff Milet-Mureau",
       "date": "1797",
@@ -578,13 +630,16 @@
       "attribution": "Louis-Antoine Destouff Milet-Mureau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Atlas_du_voyage_de_La_P%C3%A9rouse_%28Milet_de_Mureau%2C_1797%29.f43.jpg",
       "text": [
-        "Public-domain historical record depicting Atlas du voyage de La Pérouse (Milet de Mureau, 1797) (1797, Louis-Antoine Destouff Milet-Mureau). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门古地图旧影（1797）」（1797，Louis-Antoine Destouff Milet-Mureau）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A chart of Macao and its harbour from the atlas of La Pérouse's voyage. Look at the coastline, the island outlines and the navigation marks; the map records European hydrography of the region.",
+        "这幅澳门及港口海图出自拉彼鲁兹航海图集。留意海岸线、岛屿轮廓与航行标记；地图体现了当时欧洲人对该海域的水文测绘。"
       ]
     },
     {
-      "title": ["Barrier wall, Macao", "澳门城墙旧影（1844）"],
-      "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
+      "title": [
+        "Barrier Wall at Macao (1844)",
+        "澳门关闸界墙（1844）"
+      ],
+      "creator": "E. T. Wigan (wood engraving)",
       "date": "1844",
       "image": "pd-macau-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Barrier_wall%2C_Macao.jpg",
@@ -592,12 +647,15 @@
       "attribution": "\"Drawn on wood by E. T. Wigan\", p. xviii · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Barrier_wall%2C_Macao.jpg",
       "text": [
-        "Public-domain historical record depicting Barrier wall, Macao (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门城墙旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A wood engraving shows the barrier wall and gate separating Macao from the mainland. Look at the long wall crossing the narrow strip of land, the hills behind and the figures on the road.",
+        "木刻版画描绘分隔澳门与内地的界墙与关闸。留意横跨狭长地带的墙体、后方山丘与路上行人。"
       ]
     },
     {
-      "title": ["Macao Street Scene", "澳门街道市井旧影（1840）"],
+      "title": [
+        "Street Scene in Macao (1840)",
+        "澳门街景（1840）"
+      ],
       "creator": "George Chinnery",
       "date": "1840",
       "image": "pd-macau-museum-039.webp",
@@ -606,16 +664,16 @@
       "attribution": "George Chinnery · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macao_Street_Scene.jpg",
       "text": [
-        "Public-domain historical record depicting Macao Street Scene (1840, George Chinnery). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门街道市井旧影（1840）」（1840，George Chinnery）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "George Chinnery's painting shows a street in Macao with low buildings and figures going about daily life. Look at the hanging signs, shopfronts and shadows in the narrow lane.",
+        "乔治·钱纳利绘制的澳门街景中，低矮房屋间行人往来。留意悬挂招牌、店铺门面与窄巷里的光影。"
       ]
     },
     {
       "title": [
-        "Fliegender Fisch, aus dem Neuhoff · Das Dorf Lantang bey Macao",
-        "澳门舟楫旧影（1750）"
+        "Fly-fish and Lantang Village near Macao (1750)",
+        "澳门附近兰塘村与飞鱼版画（1750）"
       ],
-      "creator": "Marstaller",
+      "creator": "Marstaller (after Nieuhof)",
       "date": "1750",
       "image": "pd-macau-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Peixe-voador_e_povoa%C3%A7%C3%A3o_de_Lantang_perto_de_Macau%2C_Leipzig%2C_1750%2C_vol._VI%2C_n.%C2%BA_46.jpg",
@@ -623,13 +681,16 @@
       "attribution": "Marstaller · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peixe-voador_e_povoa%C3%A7%C3%A3o_de_Lantang_perto_de_Macau%2C_Leipzig%2C_1750%2C_vol._VI%2C_n.%C2%BA_46.jpg",
       "text": [
-        "Public-domain historical record depicting Fliegender Fisch, aus dem Neuhoff · Das Dorf Lantang bey Macao (1750, Marstaller). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门舟楫旧影（1750）」（1750，Marstaller）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This plate pairs a flying fish over a fleet of boats above with the village of Lantang near Macao below. Look at the sails in the upper scene and the houses and junks along the shore in the lower one.",
+        "这幅版画上下两景：上方为船队上空的飞鱼，下方为澳门附近的兰塘村。留意上景的船帆与下景岸边的屋舍、帆船。"
       ]
     },
     {
-      "title": ["1874 typhoon damaged Macao 2", "澳门教堂老建筑旧影（1874）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Ruins near St Paul's after the 1874 Typhoon",
+        "1874年台风后的废墟（圣保禄教堂附近）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1874",
       "image": "pd-macau-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1874_typhoon_damaged_Macao_2.png",
@@ -637,16 +698,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1874_typhoon_damaged_Macao_2.png",
       "text": [
-        "Public-domain historical record depicting 1874 typhoon damaged Macao 2 (1874, Unknown author Unknown author). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门教堂老建筑旧影（1874）」（1874，Unknown author Unknown author）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Buildings near St Paul's Church lie in ruins after the typhoon and fire of September 1874. Look at the broken walls, the steps and the scattered masonry in the foreground.",
+        "1874年9月台风与火灾后，圣保禄教堂附近的建筑化为废墟。留意断壁、台阶与散落前景的石块。"
       ]
     },
     {
       "title": [
-        "Album de 149 phot. de Chine, don Yvonne de Coppet en 1943, en souvenir de son frère, Paul Marre Philipon",
-        "澳门历史风光旧影（1943）"
+        "Ruins of St Paul's from a Historical Album (1943)",
+        "大三巴牌坊台阶（历史相册，1943）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Historical Archive / 佚名",
       "date": "1943",
       "image": "pd-macau-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Album_de_149_phot._de_Chine%2C_don_Yvonne_de_Coppet_en_1943%2C_en_souvenir_de_son_fr%C3%A8re%2C_Paul_Marre_Philipon_-_btv1b53246409m_%28123_of_169%29.jpg",
@@ -654,12 +715,15 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Album_de_149_phot._de_Chine%2C_don_Yvonne_de_Coppet_en_1943%2C_en_souvenir_de_son_fr%C3%A8re%2C_Paul_Marre_Philipon_-_btv1b53246409m_%28123_of_169%29.jpg",
       "text": [
-        "Public-domain historical record depicting Album de 149 phot. de Chine, don Yvonne de Coppet en 1943, en souvenir de son frère, Paul Marre Philipon (1943, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1943）」（1943，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A framed album print shows the grand steps and facade of St Paul's in Macao. Look at the wide staircase, the stone balustrades and the shadow near the top.",
+        "历史相册中的一幅装帧照片呈现大三巴牌坊与宽阔石阶。留意层层台阶、石栏与顶端的光影。"
       ]
     },
     {
-      "title": ["Cathedral of Saint Paul Macau", "澳門大三巴牌坊"],
+      "title": [
+        "Ruins of St Paul's, Macao (1869)",
+        "大三巴牌坊（1869）"
+      ],
       "creator": "Milton Miller",
       "date": "1869",
       "image": "pd-macau-museum-043.webp",
@@ -668,12 +732,15 @@
       "attribution": "Milton Miller · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Cathedral_of_Saint_Paul_Macau.jpg",
       "text": [
-        "Public-domain historical record depicting Cathedral of Saint Paul Macau (1869, Milton Miller). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳門大三巴牌坊」（1869，Milton Miller）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Milton Miller photographed the facade and broad steps of St Paul's in 1869. Look at the carved stone front, the steep staircase and the visitors resting at the base.",
+        "米尔顿·米勒于1869年拍摄大三巴牌坊与宽阔石阶。留意雕花石立面、陡峭台阶与阶下休憩的游人。"
       ]
     },
     {
-      "title": ["Jesuit Convent, Macao", "澳门教堂旧影（1854）"],
+      "title": [
+        "Jesuit Convent, Macao (1854)",
+        "圣保禄教堂旧址（1854年画）"
+      ],
       "creator": "Wilhelm Heine",
       "date": "1854",
       "image": "pd-macau-museum-044.webp",
@@ -682,16 +749,16 @@
       "attribution": "Wilhelm Heine · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jesuit_Convent%2C_Macao.jpg",
       "text": [
-        "Public-domain historical record depicting Jesuit Convent, Macao (1854, Wilhelm Heine). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门教堂旧影（1854）」（1854，Wilhelm Heine）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A lithograph titled “Jesuit Convent, Macao” shows the facade of St Paul's with its steps and surrounding walls. Look at the figures and the buildings around the square.",
+        "这幅题为“Jesuit Convent, Macao”的石版画描绘圣保禄教堂立面、石阶与周围院墙。留意广场上的人物与两侧建筑。"
       ]
     },
     {
       "title": [
-        "Ruins of St. Paul's Cathedral seen from the Hill Fortress circa 1955",
-        "大三巴牌坊教堂旧影（1955）"
+        "St Paul's from the Hill Fortress (1955)",
+        "从大炮台俯瞰圣保禄遗址（1955）"
       ],
-      "creator": "The World Art Co. - Macau",
+      "creator": "The World Art Co., Macau",
       "date": "1955",
       "image": "pd-macau-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ruins_of_St._Paul%27s_Cathedral_seen_from_the_Hill_Fortress_circa_1955.jpg",
@@ -699,12 +766,15 @@
       "attribution": "The World Art Co. - Macau · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ruins_of_St._Paul%27s_Cathedral_seen_from_the_Hill_Fortress_circa_1955.jpg",
       "text": [
-        "Public-domain historical record depicting Ruins of St. Paul's Cathedral seen from the Hill Fortress circa 1955 (1955, The World Art Co. - Macau). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大三巴牌坊教堂旧影（1955）」（1955，The World Art Co. - Macau）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A colour view looks from the hill fortress toward the ruins of St Paul's and the city beyond. Look at the fort wall in the foreground and the staircase leading down to the facade.",
+        "从大炮台山俯瞰圣保禄教堂遗址与远处城区。留意前景的炮台城墙与通向牌坊的石阶。"
       ]
     },
     {
-      "title": ["St Paul's Macao interior ruin", "澳门教堂旧影（1835）"],
+      "title": [
+        "Burnt Ruins of St Paul's Interior (1835)",
+        "圣保禄教堂火灾后的主祭坛废墟（1835）"
+      ],
       "creator": "George Chinnery",
       "date": "1835",
       "image": "pd-macau-museum-046.webp",
@@ -713,12 +783,15 @@
       "attribution": "George Chinnery · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:St_Paul%27s_Macao_interior_ruin.jpg",
       "text": [
-        "Public-domain historical record depicting St Paul's Macao interior ruin (1835, George Chinnery). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门教堂旧影（1835）」（1835，George Chinnery）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "George Chinnery drew the burnt-out interior of St Paul's Church a few days after the fire of 1835. Look at the surviving stone altar, the broken columns and the arched ribs above.",
+        "乔治·钱纳利在1835年大火后数日描绘圣保禄教堂焦毁的内部。留意残存石祭坛、断裂石柱与上方残拱。"
       ]
     },
     {
-      "title": ["St-pauls-church-macao", "澳门教堂旧影（1854）"],
+      "title": [
+        "St Paul's Church, Macao (1854)",
+        "圣保禄教堂遗址（1854年版画）"
+      ],
       "creator": "Wilhelm Heine",
       "date": "1854",
       "image": "pd-macau-museum-047.webp",
@@ -727,12 +800,15 @@
       "attribution": "Wilhelm Heine · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:St-pauls-church-macao.png",
       "text": [
-        "Public-domain historical record depicting St-pauls-church-macao (1854, Wilhelm Heine). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门教堂旧影（1854）」（1854，Wilhelm Heine）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A lithograph shows the remaining facade and steps of St Paul's Church in 1854. Look at the carved facade, the staircase and the small figures gathered at its foot.",
+        "1854年的石版画描绘圣保禄教堂残存立面与台阶。留意雕刻立面、石阶以及阶下聚集的小人影。"
       ]
     },
     {
-      "title": ["St. Pauls Cathedral, Macao", "澳门教堂旧影（1869）"],
+      "title": [
+        "St Paul's Cathedral, Macao (1869)",
+        "大三巴牌坊（约翰·汤姆逊摄，1869）"
+      ],
       "creator": "John Thomson",
       "date": "1869",
       "image": "pd-macau-museum-048.webp",
@@ -741,14 +817,14 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:St._Pauls_Cathedral%2C_Macao_MET_DP165625.jpg",
       "text": [
-        "Public-domain historical record depicting St. Pauls Cathedral, Macao (1869, John Thomson). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门教堂旧影（1869）」（1869，John Thomson）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "John Thomson photographed the facade of St Paul's in 1869. Look at the tall carved front, the stairway and the people standing beneath the stone tiers.",
+        "约翰·汤姆逊于1869年拍摄大三巴牌坊。留意高耸的雕花立面、石阶与牌坊下站立的人。"
       ]
     },
     {
       "title": [
-        "聖保祿教堂大火後教堂主祭壇廢墟",
-        "聖保祿教堂大火後教堂主祭壇廢墟"
+        "Ruins of St Paul's after the Fire (1835)",
+        "圣保禄教堂大火后的残迹（1835）"
       ],
       "creator": "George Chinnery",
       "date": "1835",
@@ -758,16 +834,16 @@
       "attribution": "George Chinnery · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%81%96%E4%BF%9D%E7%A5%BF%E6%95%99%E5%A0%82%E5%A4%A7%E7%81%AB%E5%BE%8C%E6%95%99%E5%A0%82%E4%B8%BB%E7%A5%AD%E5%A3%87%E5%BB%A2%E5%A2%9F.png",
       "text": [
-        "Public-domain historical record depicting 聖保祿教堂大火後教堂主祭壇廢墟 (1835, George Chinnery). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「聖保祿教堂大火後教堂主祭壇廢墟」（1835，George Chinnery）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A sketch records the ruins of St Paul's after the 1835 fire. Look at the surviving stonework, the foliage growing around it and the steps leading into the ruins.",
+        "速写记录了1835年大火后圣保禄教堂的残迹。留意残存石构、四周蔓生的草木与通往废墟的台阶。"
       ]
     },
     {
       "title": [
-        "Album de 149 phot. de Chine, don Yvonne de Coppet en 1943, en souvenir de son frère, Paul Marre Philipon",
-        "澳门历史风光旧影（1943）"
+        "Macao from a Historical Album (II) (1943)",
+        "澳门历史相册影像（二）（1943）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Historical Archive / 佚名",
       "date": "1943",
       "image": "pd-macau-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Album_de_149_phot._de_Chine%2C_don_Yvonne_de_Coppet_en_1943%2C_en_souvenir_de_son_fr%C3%A8re%2C_Paul_Marre_Philipon_-_btv1b53246409m_%28118_of_169%29.jpg",
@@ -775,14 +851,14 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Album_de_149_phot._de_Chine%2C_don_Yvonne_de_Coppet_en_1943%2C_en_souvenir_de_son_fr%C3%A8re%2C_Paul_Marre_Philipon_-_btv1b53246409m_%28118_of_169%29.jpg",
       "text": [
-        "Public-domain historical record depicting Album de 149 phot. de Chine, don Yvonne de Coppet en 1943, en souvenir de son frère, Paul Marre Philipon (1943, Historical Archive). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1943）」（1943，Historical Archive）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A framed album print shows a white building and trees in Macao. Look at the quiet facade, the garden wall and the overhanging boughs.",
+        "历史相册中的装帧照片呈现澳门一座白色建筑与树木。留意安静的立面、院墙与垂下的枝叶。"
       ]
     },
     {
       "title": [
-        "Auguste Borget Die Schreiber vor den Toren A-Ma Tempels in Macau",
-        "澳门历史风光旧影（1838）"
+        "Scribe before the Gate of A-Ma Temple (1838)",
+        "妈祖阁门前的书吏（博尔热绘，1838）"
       ],
       "creator": "Auguste Borget",
       "date": "1838",
@@ -792,12 +868,15 @@
       "attribution": "Auguste Borget · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Auguste_Borget_Die_Schreiber_vor_den_Toren_A-Ma_Tempels_in_Macau.jpg",
       "text": [
-        "Public-domain historical record depicting Auguste Borget Die Schreiber vor den Toren A-Ma Tempels in Macau (1838, Auguste Borget). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1838）」（1838，Auguste Borget）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Auguste Borget's painting shows a scribe seated at a table before the gate of the A-Ma Temple. Look at the figures gathered around the table, the temple wall and the trees overhead.",
+        "奥古斯特·博尔热的画作中，一位书吏坐在妈祖阁山门前桌前。留意围聚桌旁的人、庙墙与头顶的大树。"
       ]
     },
     {
-      "title": ["Chapel in the great temple of Macao", "澳门寺庙旧影（1843）"],
+      "title": [
+        "Chapel in the Great Temple of Macao (1843)",
+        "妈祖阁内殿（1843年版画）"
+      ],
       "creator": "Thomas Allom",
       "date": "1843",
       "image": "pd-macau-museum-052.webp",
@@ -806,12 +885,15 @@
       "attribution": "Thomas Allom · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chapel_in_the_great_temple_of_Macao.jpg",
       "text": [
-        "Public-domain historical record depicting Chapel in the great temple of Macao (1843, Thomas Allom). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门寺庙旧影（1843）」（1843，Thomas Allom）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A steel engraving shows the interior of a chapel in the great temple at Macao, with figures before the altar. Look at the hanging lamps, the columns and the offerings on the altar.",
+        "钢版画描绘澳门妈祖阁内殿，信众立于祭坛前。留意悬挂的灯饰、立柱与供桌上的陈设。"
       ]
     },
     {
-      "title": ["Facade of the great temple at Macao", "澳门寺庙旧影（1843）"],
+      "title": [
+        "Facade of the Great Temple at Macao (1843)",
+        "妈祖阁山门（1843年版画）"
+      ],
       "creator": "Thomas Allom",
       "date": "1843",
       "image": "pd-macau-museum-053.webp",
@@ -820,14 +902,14 @@
       "attribution": "Thomas Allom · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Facade_of_the_great_temple_at_Macao.jpg",
       "text": [
-        "Public-domain historical record depicting Facade of the great temple at Macao (1843, Thomas Allom). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门寺庙旧影（1843）」（1843，Thomas Allom）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "An engraving shows the temple facade and courtyard at Macao, with banyan trees and figures in the foreground. Look at the tiled roofs, the carved gate and the people resting beneath the trees.",
+        "版画描绘妈祖阁山门与院落，前景有榕树与人影。留意瓦顶、雕饰门楼与树下歇息的人。"
       ]
     },
     {
       "title": [
-        "Inner Harbor of Macao & Ma Kok Temple",
-        "澳门寺庙海港旧影（1788）"
+        "Inner Harbour and Ma Kok Temple (1788)",
+        "妈祖阁与内港（1788）"
       ],
       "creator": "John Webber",
       "date": "1788",
@@ -837,30 +919,33 @@
       "attribution": "John Webber · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Inner_Harbor_of_Macao_%26_Ma_Kok_Temple.jpg",
       "text": [
-        "Public-domain historical record depicting Inner Harbor of Macao & Ma Kok Temple (1788, John Webber). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门寺庙海港旧影（1788）」（1788，John Webber）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "John Webber's drawing shows the inner harbour of Macao with the Ma Kok Temple along the shore. Look at the boats anchored in the foreground, the temple buildings and the hills behind.",
+        "约翰·韦伯的图画呈现澳门内港与岸边的妈祖阁。留意前景停泊的船只、庙宇建筑与后方山丘。"
       ]
     },
     {
-      "title": ["Interior of the A-Ma (Ma Kok) temple, Macao", "澳门寺庙旧影"],
-      "creator": "William Prinsep, Anglo-Indian merchant and amateur artist.",
-      "date": "Early 20th century",
+      "title": [
+        "Interior of the A-Ma Temple (William Prinsep)",
+        "妈祖阁殿内（威廉·普林塞普绘）"
+      ],
+      "creator": "William Prinsep",
+      "date": "early 19th century",
       "image": "pd-macau-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_A-Ma_%28Ma_Kok%29_temple_Macao_by_William_Prinsep.jpeg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "William Prinsep, Anglo-Indian merchant and amateur artist. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Interior_of_the_A-Ma_%28Ma_Kok%29_temple_Macao_by_William_Prinsep.jpeg",
       "text": [
-        "Public-domain historical record depicting Interior of the A-Ma (Ma Kok) temple, Macao (Early 20th century, William Prinsep, Anglo-Indian merchant and amateur artist.). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门寺庙旧影」（Early 20th century，William Prinsep, Anglo-Indian merchant and amateur artist.）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A painting shows the dim interior of the A-Ma Temple with worshippers and hanging decorations. Look at the altars, the columns and the warm light falling into the hall.",
+        "画作描绘妈祖阁幽暗的殿内，信众与悬挂装饰隐约可见。留意祭坛、立柱与落入殿中的暖光。"
       ]
     },
     {
       "title": [
-        "Album of Hongkong Canton Macao Amoy Foochow 01",
-        "广州历史风光旧影（1868）"
+        "View of Macao Harbour (1868)",
+        "澳门港湾远景（1868）"
       ],
-      "creator": "William Pryor Floyd [2]",
+      "creator": "William Pryor Floyd",
       "date": "1868",
       "image": "pd-macau-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Album_of_Hongkong_Canton_Macao_Amoy_Foochow_01.jpg",
@@ -868,14 +953,14 @@
       "attribution": "William Pryor Floyd [2] · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Album_of_Hongkong_Canton_Macao_Amoy_Foochow_01.jpg",
       "text": [
-        "Public-domain historical record depicting Album of Hongkong Canton Macao Amoy Foochow 01 (1868, William Pryor Floyd [2]). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1868）」（1868，William Pryor Floyd [2]）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph from the Album of Hongkong, Canton, Macao, Amoy and Foochow looks across the water at Macao. Look at the low hills, the boats on the bay and the buildings along the shore.",
+        "这张照片出自《香港、广州、澳门、厦门、福州影集》，隔水望向澳门。留意低缓山丘、海湾舟船与沿岸建筑。"
       ]
     },
     {
       "title": [
-        "Album of Hongkong Canton Macao Amoy Foochow 002",
-        "广州历史风光旧影（1893）"
+        "Macao Harbour (1893)",
+        "澳门港口（1893）"
       ],
       "creator": "George Ernest Morrison",
       "date": "1893",
@@ -885,16 +970,16 @@
       "attribution": "George Ernest Morrison · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Album_of_Hongkong_Canton_Macao_Amoy_Foochow_002.jpg",
       "text": [
-        "Public-domain historical record depicting Album of Hongkong Canton Macao Amoy Foochow 002 (1893, George Ernest Morrison). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1893）」（1893，George Ernest Morrison）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view across the harbour at Macao shows boats moored before the low waterfront. Look at the hulls in the foreground and the island and buildings beyond.",
+        "望向澳门港口的照片中，船只停靠在低矮岸线前。留意前景的船身以及远处岛屿与建筑。"
       ]
     },
     {
       "title": [
-        "Album of Hongkong Canton Macao Amoy Foochow 003",
-        "广州历史风光旧影（1870）"
+        "Waterfront Buildings, Macao (1870)",
+        "澳门海滨建筑（1870）"
       ],
-      "creator": "William Pryor Floyd [2]",
+      "creator": "William Pryor Floyd",
       "date": "1870",
       "image": "pd-macau-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Album_of_Hongkong_Canton_Macao_Amoy_Foochow_003.jpg",
@@ -902,12 +987,15 @@
       "attribution": "William Pryor Floyd [2] · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Album_of_Hongkong_Canton_Macao_Amoy_Foochow_003.jpg",
       "text": [
-        "Public-domain historical record depicting Album of Hongkong Canton Macao Amoy Foochow 003 (1870, William Pryor Floyd [2]). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1870）」（1870，William Pryor Floyd [2]）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph shows the western waterfront of Macao with a row of buildings behind moored boats. Look at the arcaded facades, the masts and the shoreline.",
+        "照片展示澳门海滨西侧的一排建筑与停泊的舟船。留意拱廊立面、桅杆与岸线。"
       ]
     },
     {
-      "title": ["Photographic Views of Canton 10", "广州历史风光旧影（1893）"],
+      "title": [
+        "View on the Pearl River, Canton (1893)",
+        "广州珠江景色（1893）"
+      ],
       "creator": "George Ernest Morrison",
       "date": "1893",
       "image": "pd-macau-museum-059.webp",
@@ -916,12 +1004,15 @@
       "attribution": "George Ernest Morrison · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Photographic_Views_of_Canton_10.jpg",
       "text": [
-        "Public-domain historical record depicting Photographic Views of Canton 10 (1893, George Ernest Morrison). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1893）」（1893，George Ernest Morrison）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph from the Photographic Views of Canton looks across the river with boats and a small figure near the water. Look at the long shoreline, the anchored vessels and the distant buildings.",
+        "这张照片出自《广州摄影集》，隔江望向对岸，水面有舟船与小小人影。留意长长的岸线、停泊的船只与远处建筑。"
       ]
     },
     {
-      "title": ["Photographic Views of Canton 11", "广州历史风光旧影（1893）"],
+      "title": [
+        "Trees near Canton (1893)",
+        "广州郊外林木（1893）"
+      ],
       "creator": "George Ernest Morrison",
       "date": "1893",
       "image": "pd-macau-museum-060.webp",
@@ -930,12 +1021,15 @@
       "attribution": "George Ernest Morrison · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Photographic_Views_of_Canton_11.jpg",
       "text": [
-        "Public-domain historical record depicting Photographic Views of Canton 11 (1893, George Ernest Morrison). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1893）」（1893，George Ernest Morrison）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A dense cluster of trees and branches fills the frame on the outskirts of Canton. Look at the interlaced boughs, the shaded ground and the light filtering through the leaves.",
+        "广州郊外，一丛浓密的树木与枝干充满画面。留意交错的枝条、阴影下的地面与透过叶隙的光。"
       ]
     },
     {
-      "title": ["Photographic Views of Canton 12", "广州历史风光旧影（1893）"],
+      "title": [
+        "Street in Canton (1893)",
+        "广州街市（1893）"
+      ],
       "creator": "George Ernest Morrison",
       "date": "1893",
       "image": "pd-macau-museum-061.webp",
@@ -944,12 +1038,15 @@
       "attribution": "George Ernest Morrison · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Photographic_Views_of_Canton_12.jpg",
       "text": [
-        "Public-domain historical record depicting Photographic Views of Canton 12 (1893, George Ernest Morrison). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1893）」（1893，George Ernest Morrison）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A street in Canton is lined with arcaded shop buildings and pedestrians. Look at the continuous covered walkways, the shop signs and the people moving along the lane.",
+        "广州一条街道两侧是带拱廊的店铺建筑与行人。留意连绵的廊道、店铺招牌与沿街往来的居民。"
       ]
     },
     {
-      "title": ["Macao", "澳门历史风光旧影（1869）"],
+      "title": [
+        "Panorama of Macao (1869)",
+        "澳门全景（1869）"
+      ],
       "creator": "John Thomson",
       "date": "1869",
       "image": "pd-macau-museum-062.webp",
@@ -958,12 +1055,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macao_MET_DP165622.jpg",
       "text": [
-        "Public-domain historical record depicting Macao (1869, John Thomson). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1869）」（1869，John Thomson）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A high view looks over the rooftops and hills of Macao toward the harbour. Look at the crowded houses, the church towers and the bay beyond.",
+        "从高处俯瞰澳门屋顶与山丘，港湾在望。留意密集的房屋、教堂塔楼与远处海湾。"
       ]
     },
     {
-      "title": ["Macao, by John Thomson", "澳门历史风光旧影（1898）"],
+      "title": [
+        "Macao (John Thomson, 1898)",
+        "澳门港湾（约翰·汤姆逊摄，1898）"
+      ],
       "creator": "John Thomson",
       "date": "1898",
       "image": "pd-macau-museum-063.webp",
@@ -972,81 +1072,93 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macao%2C_by_John_Thomson.jpg",
       "text": [
-        "Public-domain historical record depicting Macao, by John Thomson (1898, John Thomson). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "John Thomson's view of Macao shows the town and its harbour from a height. Look at the curve of the bay, the boats on the water and the hills along the horizon.",
+        "约翰·汤姆逊的澳门影像从高处展现城镇与港湾。留意弯曲的海湾、水面舟船与地平线上的山峦。"
       ]
     },
     {
-      "title": ["MACAO", "澳门港口旧影"],
+      "title": [
+        "Macao, an Ancient Island (John Thomson)",
+        "澳门历史建筑与海岸（约翰·汤姆逊影集）"
+      ],
       "creator": "John Thomson",
-      "date": "Early 20th century",
+      "date": "late 19th century",
       "image": "pd-macau-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:MACAO.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:MACAO.jpg",
       "text": [
-        "Public-domain historical record depicting MACAO (Early 20th century, John Thomson). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门港口旧影」（Early 20th century，John Thomson）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from John Thomson's China series shows Macao's shoreline and buildings. Look at the buildings behind the trees and the low waterfront in front.",
+        "这张照片出自约翰·汤姆逊的中国影集，记录澳门海岸与建筑。留意树木后的楼舍与前方低矮的岸线。"
       ]
     },
     {
-      "title": ["Macau c1870 by W.P. Floyd 4", "澳门历史风光旧影（1870）"],
-      "creator": "William Pryor Floyd (1830 - c.1900)",
-      "date": "1870",
+      "title": [
+        "Macao Street and Buildings (W. P. Floyd, c. 1870)",
+        "澳门街市与建筑（弗洛伊德摄，约1870）"
+      ],
+      "creator": "William Pryor Floyd",
+      "date": "c. 1870",
       "image": "pd-macau-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Macau_c1870_by_W.P._Floyd_4.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "William Pryor Floyd (1830 - c.1900) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macau_c1870_by_W.P._Floyd_4.jpg",
       "text": [
-        "Public-domain historical record depicting Macau c1870 by W.P. Floyd 4 (1870, William Pryor Floyd (1830 - c.1900)). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1870）」（1870，William Pryor Floyd (1830 - c.1900)）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph by William Pryor Floyd shows buildings and street life in Macao around 1870. Look at the colonial facades, the open ground and the figures moving through the scene.",
+        "威廉·普赖尔·弗洛伊德拍摄的澳门街景与建筑。留意殖民风格立面、开阔场地与画面中来往的人影。"
       ]
     },
     {
-      "title": ["Macau c1870 by W.P. Floyd 5", "澳门历史风光旧影（1870）"],
-      "creator": "William Pryor Floyd (1830 - c.1900)",
-      "date": "1870",
+      "title": [
+        "Macao Building and Bandstand (W. P. Floyd, c. 1870)",
+        "澳门建筑与凉亭（弗洛伊德摄，约1870）"
+      ],
+      "creator": "William Pryor Floyd",
+      "date": "c. 1870",
       "image": "pd-macau-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Macau_c1870_by_W.P._Floyd_5.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "William Pryor Floyd (1830 - c.1900) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Macau_c1870_by_W.P._Floyd_5.jpg",
       "text": [
-        "Public-domain historical record depicting Macau c1870 by W.P. Floyd 5 (1870, William Pryor Floyd (1830 - c.1900)). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影（1870）」（1870，William Pryor Floyd (1830 - c.1900)）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A long white building with arched verandas stands behind a fenced garden and an octagonal bandstand. Look at the row of arches, the pavilion roof and the tall trees at the edge.",
+        "一座带连续拱廊的白色长廊建筑立于围栏与八角凉亭之后。留意成排拱券、凉亭屋顶与边缘的高树。"
       ]
     },
     {
       "title": [
-        "George Chinnery (1774-1852), Street scene , Macao , with pigs. Oil on canvas, 20.6 x 24.4 cm Victoria and...",
-        "澳门街道市井旧影（1774）"
+        "Street Scene with Pigs, Macao (George Chinnery)",
+        "澳门街景与猪（钱纳利绘）"
       ],
       "creator": "George Chinnery",
-      "date": "1825",
+      "date": "c. 1825",
       "image": "pd-macau-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:George_Chinnery_%281774-1852%29%2C_Street_scene_%2C_Macao_%2C_with_pigs._Oil_on_canvas%2C_20.6_x_24.4_cm_Victoria_and_Albert_Museum%2C_London.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "George Chinnery · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:George_Chinnery_%281774-1852%29%2C_Street_scene_%2C_Macao_%2C_with_pigs._Oil_on_canvas%2C_20.6_x_24.4_cm_Victoria_and_Albert_Museum%2C_London.jpg",
       "text": [
-        "Public-domain historical record depicting George Chinnery (1774-1852), Street scene , Macao , with pigs. Oil on canvas, 20.6 x 24.4 cm Victoria and... (1825, George Chinnery). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门街道市井旧影（1774）」（1825，George Chinnery）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "George Chinnery's oil painting shows a street scene in Macao with figures around a food stall and pigs in the foreground. Look at the large umbrella, the steaming pot and the worn buildings behind.",
+        "乔治·钱纳利的油画描绘澳门街景：人物围在食摊旁，前景有猪。留意大伞、冒着热气的锅与后方陈旧的房屋。"
       ]
     },
     {
-      "title": ["Praiagrandesc", "澳门历史风光旧影"],
+      "title": [
+        "Street and Church in Contemporary Macao",
+        "澳门当代街道与教堂"
+      ],
       "creator": "Uilianpd",
-      "date": "Early 20th century",
+      "date": "contemporary",
       "image": "pd-macau-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Praiagrandesc.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Uilianpd · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Praiagrandesc.jpg",
       "text": [
-        "Public-domain historical record depicting Praiagrandesc (Early 20th century, Uilianpd). Selected independently as visual heritage context for 澳门 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「澳门历史风光旧影」（Early 20th century，Uilianpd）。本展厅为独立策展的澳门历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This contemporary photograph shows a quiet street in Macao with a church spire rising in the distance. Look at the utility poles, the low buildings and the wet road leading toward the church.",
+        "这张当代照片呈现澳门一条安静的街道，远处教堂尖顶耸立。留意电线杆、低矮建筑与通向教堂的湿润路面。"
       ]
     }
   ],

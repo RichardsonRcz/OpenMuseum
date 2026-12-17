@@ -1,8 +1,14 @@
 {
-  "title": ["Jehol in 1906 (Independent PD)", "热河旧影（独立策展·非馆藏）"],
+  "title": [
+    "Jehol in 1906 (Independent PD)",
+    "热河旧影（独立策展·非馆藏）"
+  ],
   "items": [
     {
-      "title": ["Postcard of Jehol", "热河明信片"],
+      "title": [
+        "Postcard of Jehol",
+        "热河明信片"
+      ],
       "creator": "Unlisted author",
       "date": "1906",
       "image": "pd-hebei-museum.jpg",
@@ -16,7 +22,10 @@
       ]
     },
     {
-      "title": ["Beijing 1900 Vicinity FR", "河北历史影像"],
+      "title": [
+        "Beijing 1900 Vicinity FR",
+        "河北历史影像"
+      ],
       "creator": "Le Service, Paris",
       "date": "c. 1900",
       "image": "pd-hebei-museum-02.webp",
@@ -27,31 +36,32 @@
       "text": [
         "This historical image, dated c. 1900, shows Beijing 1900 Vicinity FR. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了河北历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Matteo Ripa001 - Morning Glow on the Western Ridge",
-        "河北历史影像"
+        "Morning Glow on the Western Ridge (Matteo Ripa, 1711–1713)",
+        "西山晨霞（马国贤绘，1711–1713）"
       ],
       "creator": "Matteo Ripa",
-      "date": "between 1711 and 1713",
+      "date": "1711–1713",
       "image": "pd-hebei-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Matteo_Ripa001_-_Morning_Glow_on_the_Western_Ridge.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Matteo Ripa · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Matteo_Ripa001_-_Morning_Glow_on_the_Western_Ridge.jpg",
       "text": [
-        "This historical image, dated between 1711 and 1713, shows Matteo Ripa001 - Morning Glow on the Western Ridge. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（between 1711 and 1713）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Matteo Ripa's copperplate view shows morning light spreading over the Western Ridge at the Chengde mountain resort. Look at the layered peaks, the pale mist and the small buildings tucked into the slopes; the image comes from his early eighteenth-century series of the imperial retreat.",
+        "马国贤的铜版画描绘晨光洒向承德避暑山庄西山。留意层叠峰峦、淡淡晨雾与隐于山坡的小建筑；此图出自他18世纪初绘制的御苑景册。"
       ]
     },
     {
       "title": [
-        "33. Pont de marbre aux Tombeaux Si-Ling, pres Pekin",
-        "河北历史影像"
+        "Marble Bridge at the Western Qing Tombs (1899)",
+        "清西陵石桥（1899）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1899",
       "image": "pd-hebei-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:33._Pont_de_marbre_aux_Tombeaux_Si-Ling%2C_pres_Pekin.jpg",
@@ -59,16 +69,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:33._Pont_de_marbre_aux_Tombeaux_Si-Ling%2C_pres_Pekin.jpg",
       "text": [
-        "This historical image, dated 1899, shows 33. Pont de marbre aux Tombeaux Si-Ling, pres Pekin. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（1899）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A photograph of the marble bridge at the Western Qing Tombs near Beijing. Look at the carved stone balustrades, the arch over the stream and the ceremonial avenue beyond.",
+        "照片记录北京附近清西陵的神道石桥。留意雕刻石栏、跨水的桥拱与远处延伸的神道。"
       ]
     },
     {
       "title": [
-        "Morning Mist on West Ridge, from the \"Imperial Poems on the Mountain Estate for Escaping the Heat\"",
-        "河北历史影像"
+        "Morning Mist on the West Ridge (1711)",
+        "《御制避暑山庄诗图》西山晨雾（1711）"
       ],
-      "creator": "Zhu Gui and Mei Yufeng after Shen Yu",
+      "creator": "Zhu Gui; Mei Yufeng (after Shen Yu)",
       "date": "1711",
       "image": "pd-hebei-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Morning_Mist_on_West_Ridge%2C_from_the_%22Imperial_Poems_on_the_Mountain_Estate_for_Escaping_the_Heat%22.jpg",
@@ -76,13 +86,16 @@
       "attribution": "Zhu Gui and Mei Yufeng after Shen Yu · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Morning_Mist_on_West_Ridge%2C_from_the_%22Imperial_Poems_on_the_Mountain_Estate_for_Escaping_the_Heat%22.jpg",
       "text": [
-        "This historical image, dated 1711, shows Morning Mist on West Ridge, from the \"Imperial Poems on the Mountain Estate for Escaping the Heat\". Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（1711）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A woodblock illustration from the imperial poems on the Chengde mountain resort shows mist drifting across the West Ridge. Look at the soft ink washes, the distant peaks and the small trees in the foreground.",
+        "《御制避暑山庄诗图》中的木刻插图描绘西山晨雾。留意柔和的墨色渲染、远山峰影与前景小树。"
       ]
     },
     {
-      "title": ["Banquet in Wanshuyuan Garden", "河北历史影像"],
-      "creator": "Giuseppe Castiglione, Jean-Denis Attiret and others",
+      "title": [
+        "Banquet in the Wanshu Garden (c. 1755)",
+        "万树园宴饮图（约1755）"
+      ],
+      "creator": "Giuseppe Castiglione; Jean-Denis Attiret et al.",
       "date": "c. 1755",
       "image": "pd-hebei-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Banquet_in_Wanshuyuan_Garden.jpg",
@@ -90,8 +103,8 @@
       "attribution": "Giuseppe Castiglione, Jean-Denis Attiret and others · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Banquet_in_Wanshuyuan_Garden.jpg",
       "text": [
-        "This historical image, dated c. 1755, shows Banquet in Wanshuyuan Garden. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（c. 1755）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A court painting records a grand outdoor banquet in the Wanshu Garden at Chengde. Look at the large tents, the seated guests and the riders and attendants moving around the open grassland.",
+        "宫廷绘画记录承德万树园盛大的露天宴饮。留意巨大的宴帐、席地而坐的宾客以及草原上往来的骑从与侍者。"
       ]
     },
     {
@@ -109,11 +122,15 @@
       "text": [
         "This historical image, dated Autumn 1937, shows Sentry at Chajianling Great Wall, autumn 1937. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了河北历史影像（Autumn 1937）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Peking and Nanking Ancient and Modern (I)", "河北历史影像"],
-      "creator": "Albert Herrmann &amp; Georg Westermann",
+      "title": [
+        "Peking and Nanking Ancient and Modern (I) (1935)",
+        "《古今北京与南京》地图（一）（1935）"
+      ],
+      "creator": "Albert Herrmann; Georg Westermann",
       "date": "1935",
       "image": "pd-hebei-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Peking_and_Nanking_Ancient_and_Modern_%28I%29.jpg",
@@ -121,81 +138,93 @@
       "attribution": "Albert Herrmann &amp; Georg Westermann · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking_and_Nanking_Ancient_and_Modern_%28I%29.jpg",
       "text": [
-        "This historical image, dated 1935, shows Peking and Nanking Ancient and Modern (I). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（1935）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A 1935 historical map comparing Peking and Nanking across different periods. Look at the juxtaposed city plans, the colored boundaries and the small explanatory labels.",
+        "这幅1935年的历史地图对照古今北京与南京。留意并置的城市平面、彩色界线与细小说明文字。"
       ]
     },
     {
-      "title": ["Im Schlosspark von Jehol Ⅱ", "河北历史影像"],
+      "title": [
+        "In the Jehol Palace Park (II) (before 1902)",
+        "热河行宫园林（二）（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A1.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A1.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Im Schlosspark von Jehol Ⅱ. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A photograph of the imperial garden at Jehol (Chengde) before 1902, showing trees, rocks and a pavilion. Look at the shaded path, the weathered garden stones and the traditional roofs partly hidden by foliage.",
+        "1902年前热河行宫园林的影像，可见树木、山石与亭榭。留意林荫小径、风化的园石与枝叶间隐现的传统屋顶。"
       ]
     },
     {
-      "title": ["Eingang in's Grab 2", "河北历史影像"],
+      "title": [
+        "Entrance to the Tomb (II) (before 1902)",
+        "陵寝入口（二）（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Eingang_in%27s_Grab_2.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Eingang_in%27s_Grab_2.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Eingang in's Grab 2. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The entrance passage to an imperial tomb near Jehol, photographed before 1902. Look at the stone gateway, the descending walls and the path leading into the enclosure.",
+        "1902年前拍摄的热河附近皇陵入口。留意石质门楼、两侧墙垣与通向陵院的道路。"
       ]
     },
     {
       "title": [
-        "Gesamtansicht von der gegenüberliegenden Nordmauer des Kaiserlichen Schlossparks aufgenommen",
-        "河北历史影像"
+        "General View of the Jehol Palace from the North Wall (before 1902)",
+        "热河行宫全景（自北墙对面望，1902年前）"
       ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gesamtansicht_von_der_gegen%C3%BCberliegenden_Nordmauer_des_Kaiserlichen_Schlossparks_aufgenommen.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gesamtansicht_von_der_gegen%C3%BCberliegenden_Nordmauer_des_Kaiserlichen_Schlossparks_aufgenommen.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Gesamtansicht von der gegenüberliegenden Nordmauer des Kaiserlichen Schlossparks aufgenommen. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A wide view of the Jehol palace complex taken from the opposite north wall. Look at the clustered roofs, the trees and the hills rising behind the palace precinct.",
+        "从北墙对面远望热河行宫建筑群。留意密集屋顶、树木与宫苑后方起伏的山丘。"
       ]
     },
     {
-      "title": ["Das Hauptgebäude", "河北历史影像"],
+      "title": [
+        "Main Hall of the Jehol Palace (before 1902)",
+        "热河行宫主殿（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Das_Hauptgeb%C3%A4ude.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Das_Hauptgeb%C3%A4ude.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Das Hauptgebäude. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The main hall of the Jehol imperial palace is shown before 1902, with its broad tiled roof and raised terrace. Look at the deep eaves, the carved balustrade and the open courtyard before it.",
+        "1902年前的热河行宫主殿，屋顶宽阔、台基高起。留意深远飞檐、雕花栏杆与殿前开阔院落。"
       ]
     },
     {
-      "title": ["Im Schlosspark von Jehol Ⅰ", "河北历史影像"],
+      "title": [
+        "In the Jehol Palace Park (I) (before 1902)",
+        "热河行宫园林（一）（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A0.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A0.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Im Schlosspark von Jehol Ⅰ. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A companion view of the Jehol palace garden before 1902. Look at the winding path, the rocks and trees and the temple roofs appearing among the greenery.",
+        "1902年前热河行宫园林的另一视角。留意曲折小径、山石树木与绿荫间隐现的殿顶。"
       ]
     },
     {
@@ -213,27 +242,31 @@
       "text": [
         "This historical image, dated before or in 1902, shows Tempel am Meere, von den deutschen Truppen besetzt. 4 km von Shanhaikuan. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Marmorbrücken und Pavillon mit Gedenkstein vor dem Tailing",
-        "河北历史影像"
+        "Marble Bridges and Pavilion before Tailing (before 1902)",
+        "泰陵前的石桥与碑亭（1902年前）"
       ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Marmorbr%C3%BCcken_und_Pavillon_mit_Gedenkstein_vor_dem_Tailing.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Marmorbr%C3%BCcken_und_Pavillon_mit_Gedenkstein_vor_dem_Tailing.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Marmorbrücken und Pavillon mit Gedenkstein vor dem Tailing. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Photographed before 1902, the marble bridges and memorial pavilion stand before Tailing, the tomb of the Yongzheng Emperor. Look at the arched bridges, the inscribed stele pavilion and the walls leading up to the tomb.",
+        "1902年前拍摄的泰陵（雍正帝陵）前石桥与碑亭。留意拱形石桥、碑亭与通向陵寝的围墙。"
       ]
     },
     {
-      "title": ["Karte der Umgebung von Peking, Scobel 1900", "河北历史影像"],
+      "title": [
+        "Karte der Umgebung von Peking, Scobel 1900",
+        "河北历史影像"
+      ],
       "creator": "Scobel, Albert (1851-1912). Auteur du texte",
       "date": "1900",
       "image": "pd-hebei-museum-16.webp",
@@ -244,139 +277,167 @@
       "text": [
         "This historical image, dated 1900, shows Karte der Umgebung von Peking, Scobel 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了河北历史影像（1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Der Schlosspark und die Tempel von Jehol nach einer alten chinesischen Handzeichnung",
-        "河北历史影像"
+        "Jehol Palace Park and Temples after an Old Chinese Drawing (before 1902)",
+        "据旧中国画绘制的热河行宫与寺庙图（1902年前）"
       ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Der_Schlosspark_und_die_Tempel_von_Jehol_nach_einer_alten_chinesischen_Handzeichnung.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Der_Schlosspark_und_die_Tempel_von_Jehol_nach_einer_alten_chinesischen_Handzeichnung.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Der Schlosspark und die Tempel von Jehol nach einer alten chinesischen Handzeichnung. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A reproduced Chinese drawing shows the palace park and temples of Jehol. Look at the bird's-eye arrangement of halls, pavilions and hills, and the tiny labels marking individual buildings.",
+        "一幅据旧中国画复制的热河行宫与寺庙图。留意殿阁亭台的鸟瞰布局、山丘以及标注各处建筑的小字。"
       ]
     },
     {
-      "title": ["Erster Hof des Tailing", "河北历史影像"],
+      "title": [
+        "First Courtyard of Tailing (before 1902)",
+        "泰陵第一进院落（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Erster_Hof_des_Tailing.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Erster_Hof_des_Tailing.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Erster Hof des Tailing. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The first courtyard of Tailing, the Western Qing tomb of Emperor Yongzheng, is seen before 1902. Look at the gate, the flanking buildings and the paved court leading inward.",
+        "1902年前的泰陵第一进院落。留意前门、两侧配殿与通往内部的铺石庭院。"
       ]
     },
     {
-      "title": ["Zweiter Hof und Hauptopferhalle im Tailing", "河北历史影像"],
+      "title": [
+        "Second Courtyard and Main Offering Hall of Tailing (before 1902)",
+        "泰陵第二进院落与主享殿（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zweiter_Hof_und_Hauptopferhalle_im_Tailing.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Zweiter_Hof_und_Hauptopferhalle_im_Tailing.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Zweiter Hof und Hauptopferhalle im Tailing. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The second courtyard of Tailing contains the main offering hall for the Yongzheng Emperor. Look at the large tiled hall, the stone terrace and the smaller side buildings enclosing the court.",
+        "泰陵第二进院落与主享殿。留意大型瓦顶殿宇、石台基与围合院落的配殿。"
       ]
     },
     {
-      "title": ["Aufgang zum dritten Hof", "河北历史影像"],
+      "title": [
+        "Steps to the Third Courtyard of Tailing (before 1902)",
+        "泰陵通往第三进院落的台阶（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Aufgang_zum_dritten_Hof.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Aufgang_zum_dritten_Hof.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Aufgang zum dritten Hof. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A stone staircase rises toward the third courtyard of Tailing. Look at the stepped passage, the retaining walls and the higher platform leading to the burial mound.",
+        "通往泰陵第三进院落的石阶。留意阶梯通道、挡土墙与通往宝顶的高台。"
       ]
     },
     {
-      "title": ["Tumulus mit Altar für die Opfer des Kaisers", "河北历史影像"],
+      "title": [
+        "Tumulus and Altar of Tailing (before 1902)",
+        "泰陵宝顶与祭台（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tumulus_mit_Altar_f%C3%BCr_die_Opfer_des_Kaisers.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tumulus_mit_Altar_f%C3%BCr_die_Opfer_des_Kaisers.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Tumulus mit Altar für die Opfer des Kaisers. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The burial mound of Tailing rises behind its stone altar and surrounding walls. Look at the rounded earth tumulus, the offering terrace and the balustrades encircling the grave.",
+        "泰陵宝顶位于祭台与围墙之后。留意圆形土冢、祭台与环护陵墓的石栏。"
       ]
     },
     {
-      "title": ["Kaiserlicher Reisepalast bei Changshanyü Ⅱ", "河北历史影像"],
+      "title": [
+        "Imperial Palace at Changshanyu (II) (before 1902)",
+        "常山峪行宫（二）（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kaiserlicher_Reisepalast_bei_Changshany%C3%BC_%E2%85%A1.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaiserlicher_Reisepalast_bei_Changshany%C3%BC_%E2%85%A1.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Kaiserlicher Reisepalast bei Changshanyü Ⅱ. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A view of the imperial travel palace at Changshanyu in the mountains before 1902. Look at the courtyard buildings, the trees and the steep slopes rising directly behind the palace.",
+        "1902年前的常山峪行宫。留意院落建筑、树木与紧贴宫后的陡峭山坡。"
       ]
     },
     {
-      "title": ["Kaiserlicher Reisepalast bei Changshanyü Ⅳ", "河北历史影像"],
+      "title": [
+        "Imperial Palace at Changshanyu (IV) (before 1902)",
+        "常山峪行宫（四）（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kaiserlicher_Reisepalast_bei_Changshany%C3%BC_%E2%85%A3.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaiserlicher_Reisepalast_bei_Changshany%C3%BC_%E2%85%A3.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Kaiserlicher Reisepalast bei Changshanyü Ⅳ. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Another view of the Changshanyu imperial travel palace before 1902. Look at the side halls, the stone walls and the mountain path passing the compound.",
+        "常山峪行宫的另一视角。留意配殿、石墙与经过宫院旁的山路。"
       ]
     },
     {
-      "title": ["Kaiserlicher Reisepalast bei Changshanyü Ⅲ", "河北历史影像"],
+      "title": [
+        "Imperial Palace at Changshanyu (III) (before 1902)",
+        "常山峪行宫（三）（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kaiserlicher_Reisepalast_bei_Changshany%C3%BC_%E2%85%A2.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaiserlicher_Reisepalast_bei_Changshany%C3%BC_%E2%85%A2.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Kaiserlicher Reisepalast bei Changshanyü Ⅲ. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A third view of the Changshanyu palace, showing its gate and tiled roofs against the mountains. Look at the row of buildings, the walled court and the vegetation around it.",
+        "常山峪行宫的第三幅影像，可见宫门与山前的瓦顶建筑。留意成排房屋、院墙与周围植被。"
       ]
     },
     {
-      "title": ["Aeusserer Anstieg des Passes von Tzekingkuan", "河北历史影像"],
+      "title": [
+        "Outer Ascent of Zijingguan Pass (before 1902)",
+        "紫荆关山口外景（1902年前）"
+      ],
       "creator": "Alfons von Mumm",
-      "date": "before or in 1902",
+      "date": "before 1902",
       "image": "pd-hebei-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Aeusserer_Anstieg_des_Passes_von_Tzekingkuan.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Aeusserer_Anstieg_des_Passes_von_Tzekingkuan.jpg",
       "text": [
-        "This historical image, dated before or in 1902, shows Aeusserer Anstieg des Passes von Tzekingkuan. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The outer approach to the mountain pass at Zijingguan is shown before 1902. Look at the rough track climbing between steep slopes and the fortification walls or gate in the distance.",
+        "1902年前的紫荆关山口外侧。留意陡坡间攀升的土路与远处关墙、关门。"
       ]
     },
     {
-      "title": ["LordMacartneyEmbassyToChina1793", "河北历史影像"],
+      "title": [
+        "LordMacartneyEmbassyToChina1793",
+        "河北历史影像"
+      ],
       "creator": "William Alexander",
       "date": "1793",
       "image": "pd-hebei-museum-26.webp",
@@ -387,24 +448,31 @@
       "text": [
         "This historical image, dated 1793, shows LordMacartneyEmbassyToChina1793. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了河北历史影像（1793）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Le Tour du monde-10-p317", "河北历史影像"],
+      "title": [
+        "Chinese Street Scene from Le Tour du Monde (1864)",
+        "《环球游记》中国街市版画（1864）"
+      ],
       "creator": "Édouard Vaumort",
-      "date": "1864-07-01",
+      "date": "1864",
       "image": "pd-hebei-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-10-p317.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Édouard Vaumort · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Le_Tour_du_monde-10-p317.jpg",
       "text": [
-        "This historical image, dated 1864-07-01, shows Le Tour du monde-10-p317. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（1864-07-01）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This wood engraving from Le Tour du Monde depicts a crowded Chinese street in 1864. Look at the shop signs and lanterns above, the travellers bargaining below and the animals moving through the market.",
+        "《环球游记》中的木刻版画描绘1864年熙攘的中国街市。留意上方招牌灯笼、下方议价的旅人以及穿行市集的牲畜。"
       ]
     },
     {
-      "title": ["Séminaristes chinois", "河北历史影像"],
+      "title": [
+        "Chinese Seminarians (1900)",
+        "中国修生合影（1900）"
+      ],
       "creator": "H.-J. Leroy, s.j.",
       "date": "1900",
       "image": "pd-hebei-museum-28.webp",
@@ -413,197 +481,203 @@
       "attribution": "H.-J. Leroy, s.j. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:S%C3%A9minaristes_chinois.JPG",
       "text": [
-        "This historical image, dated 1900, shows Séminaristes chinois. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了河北历史影像（1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A group of Chinese seminarians poses for a photograph in 1900. Look at their long robes, the older priests among them and the plain wall or doorway behind the group.",
+        "1900年一群中国神学院修生合影。留意他们整齐的长袍、其中的年长神父与身后的素墙或门洞。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 024 \"北響堂山の第二窟（1）（河南省）\"",
-        "第二窟（1）（河南省"
+        "Northern Xiangtangshan Cave 2 (I)",
+        "响堂山北第二窟（一）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_024_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E3%81%AE%E7%AC%AC%E4%BA%8C%E7%AA%9F%EF%BC%881%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_024_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E3%81%AE%E7%AC%AC%E4%BA%8C%E7%AA%9F%EF%BC%881%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 024 \"北響堂山の第二窟（1）（河南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「第二窟（1）（河南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records the entrance and carved walls of the second cave at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山第二窟的洞口与雕饰岩壁。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 025 \"南響堂山の全景（直隷省）\"",
-        "全景（直隷省"
+        "Southern Xiangtangshan Panorama",
+        "响堂山南全景"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_025_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E3%81%AE%E5%85%A8%E6%99%AF%EF%BC%88%E7%9B%B4%E9%9A%B7%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_025_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E3%81%AE%E5%85%A8%E6%99%AF%EF%BC%88%E7%9B%B4%E9%9A%B7%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 025 \"南響堂山の全景（直隷省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「全景（直隷省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records the whole cliff of the southern caves seen from a distance at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山从远处望见的南响堂山整面崖壁。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 026 \"南響堂山下段窟第一窟の仙龕（直隷省）\"",
-        "南響堂山下段窟第一窟"
+        "Southern Xiangtangshan, Lower Cave 1: Niche",
+        "响堂山南下层第一窟佛龛"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_026_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E4%B8%8B%E6%AE%B5%E7%AA%9F%E7%AC%AC%E4%B8%80%E7%AA%9F%E3%81%AE%E4%BB%99%E9%BE%95%EF%BC%88%E7%9B%B4%E9%9A%B7%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_026_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E4%B8%8B%E6%AE%B5%E7%AA%9F%E7%AC%AC%E4%B8%80%E7%AA%9F%E3%81%AE%E4%BB%99%E9%BE%95%EF%BC%88%E7%9B%B4%E9%9A%B7%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 026 \"南響堂山下段窟第一窟の仙龕（直隷省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南響堂山下段窟第一窟」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records a carved niche with Buddhist figures in the lower first cave at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山南响堂山下层第一窟内的佛龛造像。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 027 \"北響堂山第二窟（2）（河南省）\"",
-        "北響堂山第二窟（2）（河南省"
+        "Northern Xiangtangshan Cave 2 (II)",
+        "响堂山北第二窟（二）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_027_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%BA%8C%E7%AA%9F%EF%BC%882%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_027_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%BA%8C%E7%AA%9F%EF%BC%882%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 027 \"北響堂山第二窟（2）（河南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北響堂山第二窟（2）（河南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records a closer view of the sculptures in the second northern cave at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山北响堂山第二窟造像的近景。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 028 \"北響堂山第二窟（3）（河南省）\"",
-        "北響堂山第二窟（3）（河南省"
+        "Northern Xiangtangshan Cave 2 (III)",
+        "响堂山北第二窟（三）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_028_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%BA%8C%E7%AA%9F%EF%BC%883%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_028_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%BA%8C%E7%AA%9F%EF%BC%883%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 028 \"北響堂山第二窟（3）（河南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北響堂山第二窟（3）（河南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records the weathered stone figures and cave wall of the second northern cave at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山北响堂山第二窟风化的石像与洞壁。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 029 \"南響堂山の中段窟（直隷省）\"",
-        "中段窟（直隷省"
+        "Middle Cave, Southern Xiangtangshan",
+        "响堂山南中层窟"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_029_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E3%81%AE%E4%B8%AD%E6%AE%B5%E7%AA%9F%EF%BC%88%E7%9B%B4%E9%9A%B7%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_029_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E3%81%AE%E4%B8%AD%E6%AE%B5%E7%AA%9F%EF%BC%88%E7%9B%B4%E9%9A%B7%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 029 \"南響堂山の中段窟（直隷省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「中段窟（直隷省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records the middle tier of caves cut into the southern cliff at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山开凿于南响堂山崖壁中层的洞窟。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 030 \"北響堂山第一窟（河南省）\"",
-        "北響堂山第一窟（河南省"
+        "Northern Xiangtangshan Cave 1",
+        "响堂山北第一窟"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_030_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%B8%80%E7%AA%9F%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_030_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%B8%80%E7%AA%9F%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 030 \"北響堂山第一窟（河南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北響堂山第一窟（河南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records the entrance and interior carvings of the first northern cave at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山北响堂山第一窟的洞口与内部雕刻。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 031 \"支提塔支ふる怪獸（北響堂山第三窟）（河南省）\"",
-        "怪獸（北響堂山第三窟）（河南省"
+        "Monster Figure on the Chaitya Tower, Northern Xiangtangshan Cave 3",
+        "响堂山北第三窟支提塔怪兽"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_031_%22%E6%94%AF%E6%8F%90%E5%A1%94%E6%94%AF%E3%81%B5%E3%82%8B%E6%80%AA%E7%8D%B8%EF%BC%88%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%B8%89%E7%AA%9F%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_031_%22%E6%94%AF%E6%8F%90%E5%A1%94%E6%94%AF%E3%81%B5%E3%82%8B%E6%80%AA%E7%8D%B8%EF%BC%88%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%B8%89%E7%AA%9F%EF%BC%89%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 031 \"支提塔支ふる怪獸（北響堂山第三窟）（河南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「怪獸（北響堂山第三窟）（河南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records a fierce carved monster supporting the chaitya tower in the third cave at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山北响堂山第三窟支提塔上承托的怪兽雕饰。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 032 \"南響堂山下段窟第二窟の本尊佛（直隸省）\"",
-        "南響堂山下段窟第二窟"
+        "Main Buddha, Lower Cave 2, Southern Xiangtangshan",
+        "响堂山南下层第二窟主佛"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_032_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E4%B8%8B%E6%AE%B5%E7%AA%9F%E7%AC%AC%E4%BA%8C%E7%AA%9F%E3%81%AE%E6%9C%AC%E5%B0%8A%E4%BD%9B%EF%BC%88%E7%9B%B4%E9%9A%B8%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_032_%22%E5%8D%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E4%B8%8B%E6%AE%B5%E7%AA%9F%E7%AC%AC%E4%BA%8C%E7%AA%9F%E3%81%AE%E6%9C%AC%E5%B0%8A%E4%BD%9B%EF%BC%88%E7%9B%B4%E9%9A%B8%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 032 \"南響堂山下段窟第二窟の本尊佛（直隸省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南響堂山下段窟第二窟」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records the main Buddha statue seated in the lower second cave at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山南响堂山下层第二窟的主尊佛像。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 033 \"北響堂山第三窟（河南省）\"",
-        "北響堂山第三窟（河南省"
+        "Northern Xiangtangshan Cave 3",
+        "响堂山北第三窟"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_033_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%B8%89%E7%AA%9F%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_033_%22%E5%8C%97%E9%9F%BF%E5%A0%82%E5%B1%B1%E7%AC%AC%E4%B8%89%E7%AA%9F%EF%BC%88%E6%B2%B3%E5%8D%97%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 033 \"北響堂山第三窟（河南省）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北響堂山第三窟（河南省」（Early 20th century，亜東印画協会）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from the Toa Eiga series records the third cave at northern Xiangtangshan and its carved interior at Xiangtangshan. Look at the rock-cut openings, the weathered stone carving and the dark cave interiors; the caves are among northern China's major Buddhist sculptural sites.",
+        "这张《亚东印画辑》影像记录响堂山北响堂山第三窟及其内部造像。留意依崖开凿的洞口、风化的石雕与幽暗的洞窟；响堂山是中国北方重要的佛教石窟造像地。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 035 \"華鮮混住の町 （岔溝門）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Town of Chagoumen (from Ajia Taikan)",
+        "岔沟门街市（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_035_%22%E8%8F%AF%E9%AE%AE%E6%B7%B7%E4%BD%8F%E3%81%AE%E7%94%BA_%EF%BC%88%E5%B2%94%E6%BA%9D%E9%96%80%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_035_%22%E8%8F%AF%E9%AE%AE%E6%B7%B7%E4%BD%8F%E3%81%AE%E7%94%BA_%EF%BC%88%E5%B2%94%E6%BA%9D%E9%96%80%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 035 \"華鮮混住の町 （岔溝門）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A street scene at Chagoumen, a border town with mixed Chinese and Korean residents, published in Ajia Taikan. Look at the low houses with hanging signs, the people in the lane and the hills behind.",
+        "《亚洲大观》中岔沟门的街景，这座边地城镇中朝居民杂居。留意挂着招牌的低矮房屋、街巷行人以及后方山丘。"
       ]
     },
     {
-      "title": ["23. Tombeau d'une Impératrice aux Si Ling", "清西陵石五供"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Tomb of an Empress at the Western Qing Tombs (1900)",
+        "清西陵皇后陵寝（1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-hebei-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:23._Tombeau_d%27une_Imp%C3%A9ratrice_aux_Si_Ling.jpg",
@@ -611,12 +685,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:23._Tombeau_d%27une_Imp%C3%A9ratrice_aux_Si_Ling.jpg",
       "text": [
-        "Public-domain historical record depicting 23. Tombeau d'une Impératrice aux Si Ling (1900, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「清西陵石五供」（1900，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph of an empress's tomb at the Western Qing Tombs near Beijing in 1900. Look at the gate, the walled precinct and the bare hills behind the enclosure.",
+        "1900年清西陵皇后陵寝的影像。留意陵门、围墙与陵区后方光秃的山丘。"
       ]
     },
     {
-      "title": ["Chinese court, Baoding", "保定清朝官员审判"],
+      "title": [
+        "Chinese court, Baoding",
+        "保定清朝官员审判"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1901",
       "image": "pd-hebei-museum-041.webp",
@@ -627,14 +704,15 @@
       "text": [
         "Public-domain historical record depicting Chinese court, Baoding (1901, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「保定清朝官员审判」（1901，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Jehol postcard from 1906 (ChinaZeug.de) 02",
-        "热河承德明信片旧影（1906）"
+        "Jehol Postcard (1906)",
+        "热河承德明信片（1906）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author / 佚名",
       "date": "1906",
       "image": "pd-hebei-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jehol_postcard_from_1906_%28ChinaZeug.de%29_02.jpg",
@@ -642,13 +720,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jehol_postcard_from_1906_%28ChinaZeug.de%29_02.jpg",
       "text": [
-        "Public-domain historical record depicting Jehol postcard from 1906 (ChinaZeug.de) 02 (1906, Unlisted author.). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德明信片旧影（1906）」（1906，Unlisted author.）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1906 postcard view of the Jehol (Chengde) landscape, with mountains and traditional buildings. Look at the cluster of roofs, the winding path and the bare ridges behind.",
+        "1906年热河承德风光明信片，可见山峦与传统建筑。留意聚拢的屋顶、曲折小道与后方裸露山脊。"
       ]
     },
     {
-      "title": ["Stadtmauer in Jehol (1905) 01", "热河承德明信片旧影（1905）"],
-      "creator": "Unlisted author.",
+      "title": [
+        "City Wall of Jehol (1905), I",
+        "热河承德城墙（1905年明信片之一）"
+      ],
+      "creator": "Unlisted author / 佚名",
       "date": "1905",
       "image": "pd-hebei-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Stadtmauer_in_Jehol_%281905%29_01.jpg",
@@ -656,13 +737,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Stadtmauer_in_Jehol_%281905%29_01.jpg",
       "text": [
-        "Public-domain historical record depicting Stadtmauer in Jehol (1905) 01 (1905, Unlisted author.). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德明信片旧影（1905）」（1905，Unlisted author.）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A postcard showing the city wall of Jehol (Chengde) in 1905. Look at the long masonry wall, the gate tower and the hills rising beyond.",
+        "1905年明信片中的热河承德城墙。留意长长的砖石城墙、城楼与远方山峦。"
       ]
     },
     {
-      "title": ["Stadtmauer in Jehol (1905) 02", "热河承德明信片旧影（1905）"],
-      "creator": "Unlisted author.",
+      "title": [
+        "City Wall of Jehol (1905), II",
+        "热河承德城墙（1905年明信片之二）"
+      ],
+      "creator": "Unlisted author / 佚名",
       "date": "1905",
       "image": "pd-hebei-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Stadtmauer_in_Jehol_%281905%29_02.jpg",
@@ -670,13 +754,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Stadtmauer_in_Jehol_%281905%29_02.jpg",
       "text": [
-        "Public-domain historical record depicting Stadtmauer in Jehol (1905) 02 (1905, Unlisted author.). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德明信片旧影（1905）」（1905，Unlisted author.）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A second 1905 postcard view of the Jehol city wall. Look at the wall running across the slope, the simple gate and the open ground in front.",
+        "热河承德城墙的另一幅1905年明信片。留意沿山坡延伸的城墙、简朴城门与前方空地。"
       ]
     },
     {
-      "title": ["Stadtmauer in Jehol (1905) 03", "热河承德明信片旧影（1905）"],
-      "creator": "Unlisted author.",
+      "title": [
+        "City Wall of Jehol (1905), III",
+        "热河承德城墙（1905年明信片之三）"
+      ],
+      "creator": "Unlisted author / 佚名",
       "date": "1905",
       "image": "pd-hebei-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Stadtmauer_in_Jehol_%281905%29_03.jpg",
@@ -684,12 +771,15 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Stadtmauer_in_Jehol_%281905%29_03.jpg",
       "text": [
-        "Public-domain historical record depicting Stadtmauer in Jehol (1905) 03 (1905, Unlisted author.). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德明信片旧影（1905）」（1905，Unlisted author.）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A third view of the Jehol city wall in 1905, showing the ramparts from another angle. Look at the crenellated top, the adjoining towers and the valley outside.",
+        "1905年热河承德城墙的第三幅影像，从另一角度呈现城垣。留意带垛口的墙顶、相连敌楼与城外谷地。"
       ]
     },
     {
-      "title": ["Putala. Hauptaufgang", "河北历史风光旧影（1902）"],
+      "title": [
+        "Main Approach of Putuo Zongcheng Temple (1902)",
+        "普陀宗乘之庙主台阶（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-046.webp",
@@ -698,12 +788,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Putala._Hauptaufgang.jpg",
       "text": [
-        "Public-domain historical record depicting Putala. Hauptaufgang (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The main staircase of Putuo Zongcheng Temple at Jehol climbs toward the great red building. Look at the broad stone steps, the white walls and the temple roofs stacked above them.",
+        "热河普陀宗乘之庙的主台阶向上延伸至大红台。留意宽阔石阶、白墙与逐层升高的殿顶。"
       ]
     },
     {
-      "title": ["Ritt nach Jehol 1", "热河承德历史风光旧影（1902）"],
+      "title": [
+        "Ride to Jehol (I) (1902)",
+        "前往热河途中（一）（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-047.webp",
@@ -712,12 +805,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ritt_nach_Jehol_1.jpg",
       "text": [
-        "Public-domain historical record depicting Ritt nach Jehol 1 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The first of two views taken on the ride to Jehol in 1902, showing the open country and hills along the route. Look at the track, the scattered trees and the distant mountain profiles.",
+        "1902年前往热河途中的第一幅影像，呈现沿途原野与山丘。留意土路、零星树木与远处山影。"
       ]
     },
     {
-      "title": ["Ritt nach Jehol 2", "热河承德历史风光旧影（1902）"],
+      "title": [
+        "Ride to Jehol (II) (1902)",
+        "前往热河途中（二）（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-048.webp",
@@ -726,14 +822,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ritt_nach_Jehol_2.jpg",
       "text": [
-        "Public-domain historical record depicting Ritt nach Jehol 2 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The second view from the ride to Jehol in 1902, showing a valley and mountain pass along the road. Look at the winding route, the rocky slopes and the open sky.",
+        "1902年热河旅途的第二幅影像，呈现山谷与山口。留意蜿蜒道路、岩石坡面与开阔天空。"
       ]
     },
     {
       "title": [
-        "Tempel der Kuangin (Göttin der Barmherzigkeit) vor Jehol 2",
-        "热河承德历史风光旧影（1902）"
+        "Guanyin Temple near Jehol (II) (1902)",
+        "热河附近观音庙（二）（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -743,14 +839,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tempel_der_Kuangin_%28G%C3%B6ttin_der_Barmherzigkeit%29_vor_Jehol_2.jpg",
       "text": [
-        "Public-domain historical record depicting Tempel der Kuangin (Göttin der Barmherzigkeit) vor Jehol 2 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The second photograph of the Guanyin (Goddess of Mercy) temple before Jehol, taken in 1902. Look at the gate, the temple roofs and the trees around the courtyard.",
+        "1902年拍摄的热河附近观音庙第二幅影像。留意山门、殿顶与院落周围的树木。"
       ]
     },
     {
       "title": [
-        "Tempel der Kuangin (Göttin der Barmherzigkeit) vor Jehol",
-        "热河承德历史风光旧影（1902）"
+        "Guanyin Temple near Jehol (I) (1902)",
+        "热河附近观音庙（一）（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -760,41 +856,50 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tempel_der_Kuangin_%28G%C3%B6ttin_der_Barmherzigkeit%29_vor_Jehol.jpg",
       "text": [
-        "Public-domain historical record depicting Tempel der Kuangin (Göttin der Barmherzigkeit) vor Jehol (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion view of the Guanyin temple near Jehol in 1902. Look at the temple building against the hillside and the path leading up to its entrance.",
+        "热河附近观音庙的另一视角。留意依山而建的庙宇与通向山门的小径。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 034 \"小さな商人 （岔溝門）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Small Merchant at Chagoumen (from Ajia Taikan)",
+        "岔沟门小商贩（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_034_%22%E5%B0%8F%E3%81%95%E3%81%AA%E5%95%86%E4%BA%BA_%EF%BC%88%E5%B2%94%E6%BA%9D%E9%96%80%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_034_%22%E5%B0%8F%E3%81%95%E3%81%AA%E5%95%86%E4%BA%BA_%EF%BC%88%E5%B2%94%E6%BA%9D%E9%96%80%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 034 \"小さな商人 （岔溝門）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A small merchant stands with his goods at Chagoumen, published in Ajia Taikan. Look at the carrying pole or basket, the modest wares and the low houses along the street.",
+        "《亚洲大观》中岔沟门的小商贩。留意担子或竹篮、简朴的货物与街边低矮房屋。"
       ]
     },
     {
-      "title": ["亜細亜大観 07 036 \"町には町の風 （岔溝門）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Street Scene at Chagoumen (from Ajia Taikan)",
+        "岔沟门街景（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-hebei-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_036_%22%E7%94%BA%E3%81%AB%E3%81%AF%E7%94%BA%E3%81%AE%E9%A2%A8_%EF%BC%88%E5%B2%94%E6%BA%9D%E9%96%80%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_07_036_%22%E7%94%BA%E3%81%AB%E3%81%AF%E7%94%BA%E3%81%AE%E9%A2%A8_%EF%BC%88%E5%B2%94%E6%BA%9D%E9%96%80%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 07 036 \"町には町の風 （岔溝門）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Another street view at Chagoumen showing daily life in the border town. Look at the tiled roofs, the people in the lane and the signs or objects outside the shops.",
+        "岔沟门的另一幅街景，展现边地城镇的日常生活。留意瓦顶、巷中行人以及店外的招牌器物。"
       ]
     },
     {
-      "title": ["Kalgan 1698", "西安历史风光旧影（1698）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Kalgan (Zhangjiakou) in 1698",
+        "张家口旧景（1698）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1698",
       "image": "pd-hebei-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kalgan_1698.jpg",
@@ -802,14 +907,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kalgan_1698.jpg",
       "text": [
-        "Public-domain historical record depicting Kalgan 1698 (1698, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史风光旧影（1698）」（1698，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "An early engraved view of Kalgan (Zhangjiakou) shows the walled town below bare mountains. Look at the town walls, the travellers and pack animals on the road and the hills behind.",
+        "早期版画描绘群山下的张家口城镇。留意城墙、路上往来的旅人与驮畜以及后方山丘。"
       ]
     },
     {
       "title": [
-        "Floor plan, south elevation and section of Mani Hall, Longxing Temple, Zhengding",
-        "河北寺庙旧影（1933）"
+        "Plan, South Elevation and Section of Mani Hall, Longxing Temple (1933)",
+        "正定隆兴寺摩尼殿平面、南立面与剖面图（1933）"
       ],
       "creator": "梁思成",
       "date": "1933",
@@ -819,16 +924,16 @@
       "attribution": "梁思成 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Floor_plan%2C_south_elevation_and_section_of_Mani_Hall%2C_Longxing_Temple%2C_Zhengding.png",
       "text": [
-        "Public-domain historical record depicting Floor plan, south elevation and section of Mani Hall, Longxing Temple, Zhengding (1933, 梁思成). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北寺庙旧影（1933）」（1933，梁思成）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Liang Sicheng's 1933 architectural drawing records the plan, south elevation and section of Mani Hall at Longxing Temple in Zhengding. Look at the cruciform layout, the bracket sets and the measured annotations.",
+        "梁思成1933年绘制的正定隆兴寺摩尼殿测绘图，包含平面、南立面与剖面。留意十字形平面、斗拱结构与尺寸标注。"
       ]
     },
     {
       "title": [
-        "17. PÉKIN - Arc de Triomphe à l'entrée du Palais Impérial",
-        "应为清西陵大红门及牌楼"
+        "Ceremonial Archway at the Western Qing Tombs (1910)",
+        "清西陵大红门牌楼（1910年明信片）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-hebei-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:17._P%C3%89KIN_-_Arc_de_Triomphe_%C3%A0_l%27entr%C3%A9e_du_Palais_Imp%C3%A9rial.jpg",
@@ -836,16 +941,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:17._P%C3%89KIN_-_Arc_de_Triomphe_%C3%A0_l%27entr%C3%A9e_du_Palais_Imp%C3%A9rial.jpg",
       "text": [
-        "Public-domain historical record depicting 17. PÉKIN - Arc de Triomphe à l'entrée du Palais Impérial (1910, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「应为清西陵大红门及牌楼」（1910，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1910 postcard shows a grand ceremonial archway (pailou) at the Western Qing Tombs. Look at the painted beams, the multi-tiered roofs and the wall or gateway behind.",
+        "1910年明信片呈现清西陵大红门牌楼。留意彩绘梁枋、重檐屋顶与后方门墙。"
       ]
     },
     {
       "title": [
-        "Tombear des Empereurs aux Si-Ling, Pekin",
-        "河北历史风光旧影（1900）"
+        "Tombs of the Qing Emperors at the Western Tombs (1900)",
+        "清西陵帝陵（1900）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-hebei-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tombear_des_Empereurs_aux_Si-Ling%2C_Pekin.jpg",
@@ -853,16 +958,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tombear_des_Empereurs_aux_Si-Ling%2C_Pekin.jpg",
       "text": [
-        "Public-domain historical record depicting Tombear des Empereurs aux Si-Ling, Pekin (1900, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1900）」（1900，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1900 photograph shows the imperial tombs at the Western Qing Tombs near Beijing. Look at the walled enclosure, the gate and the bare hills surrounding the site.",
+        "1900年清西陵帝陵的影像。留意围墙院落、陵门与环绕陵区的荒山。"
       ]
     },
     {
       "title": [
-        "Tombeau d'une Imperatrice aux Si-Ling, pres Peking",
-        "北京历史风光旧影（1900）"
+        "Tomb of an Empress at the Western Tombs (1900)",
+        "清西陵皇后陵（1900）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-hebei-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tombeau_d%27une_Imperatrice_aux_Si-Ling%2C_pres_Peking.jpg",
@@ -870,13 +975,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tombeau_d%27une_Imperatrice_aux_Si-Ling%2C_pres_Peking.jpg",
       "text": [
-        "Public-domain historical record depicting Tombeau d'une Imperatrice aux Si-Ling, pres Peking (1900, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1900）」（1900，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion photograph of an empress's tomb at the Western Qing Tombs. Look at the entrance, the long wall and the grassy slope rising behind.",
+        "清西陵皇后陵的另一幅照片。留意入口、长长围墙与后方长草的山坡。"
       ]
     },
     {
-      "title": ["Western Tombs near J. Tshou", "河北历史风光旧影（1900）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Western Qing Tombs near Zhuozhou (1900)",
+        "涿州附近的清西陵（1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-hebei-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Western_Tombs_near_J._Tshou.jpg",
@@ -884,29 +992,32 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Western_Tombs_near_J._Tshou.jpg",
       "text": [
-        "Public-domain historical record depicting Western Tombs near J. Tshou (1900, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1900）」（1900，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view of the Western Qing Tombs near Zhuozhou taken in 1900. Look at the tomb buildings, the courtyards and the mountain background beyond the walls.",
+        "1900年拍摄的涿州附近清西陵。留意陵寝建筑、院落与墙外远山。"
       ]
     },
     {
       "title": [
-        "Bird's-eye view of Rehe Imperial Palace, Chengde (热河行宮全图), between 1736-1775, from the Library of Congress...",
-        "热河行宮全图"
+        "Bird's-Eye View of the Rehe Imperial Palace (1736–1775)",
+        "热河行宫全图（清乾隆时期）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1736",
+      "creator": "Unknown artist / 佚名",
+      "date": "1736–1775",
       "image": "pd-hebei-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_view_of_Rehe_Imperial_Palace%2C_Chengde_%28%E7%83%AD%E6%B2%B3%E8%A1%8C%E5%AE%AE%E5%85%A8%E5%9B%BE%29%2C_between_1736-1775%2C_from_the_Library_of_Congress_-_master-gmd-gmd7-g7824-g7824c-ct002207Z.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_view_of_Rehe_Imperial_Palace%2C_Chengde_%28%E7%83%AD%E6%B2%B3%E8%A1%8C%E5%AE%AE%E5%85%A8%E5%9B%BE%29%2C_between_1736-1775%2C_from_the_Library_of_Congress_-_master-gmd-gmd7-g7824-g7824c-ct002207Z.tif",
       "text": [
-        "Public-domain historical record depicting Bird's-eye view of Rehe Imperial Palace, Chengde (热河行宮全图), between 1736-1775, from the Library of Congress... (1736, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河行宮全图」（1736，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A Chinese bird's-eye painting shows the Rehe (Chengde) imperial palace, its lakes, pavilions and surrounding temples. Look at the winding waterways, the clusters of buildings and the mountains enclosing the resort.",
+        "这幅中国传统鸟瞰图描绘热河行宫（避暑山庄）的湖泊、亭台与周围寺宇。留意曲折水系、成片建筑与环抱园林的山峦。"
       ]
     },
     {
-      "title": ["Im Schlosspark von Jehol Ⅳ 1", "热河承德历史风光旧影（1902）"],
+      "title": [
+        "In the Jehol Palace Park (IV, 1) (1902)",
+        "热河行宫园林（四之一）（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-060.webp",
@@ -915,12 +1026,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A3_1.jpg",
       "text": [
-        "Public-domain historical record depicting Im Schlosspark von Jehol Ⅳ 1 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view inside the Jehol palace park in 1902, showing a garden path and pavilion among trees. Look at the shaded walk, the rocks and the tiled roof beside it.",
+        "1902年热河行宫园林内景。留意林荫步道、山石与旁侧瓦顶亭榭。"
       ]
     },
     {
-      "title": ["Im Schlosspark von Jehol Ⅳ 2", "热河承德历史风光旧影（1902）"],
+      "title": [
+        "In the Jehol Palace Park (IV, 2) (1902)",
+        "热河行宫园林（四之二）（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-061.webp",
@@ -929,12 +1043,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A3_2.jpg",
       "text": [
-        "Public-domain historical record depicting Im Schlosspark von Jehol Ⅳ 2 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion view from the same part of the Jehol garden in 1902. Look at the trees framing the courtyard and the low buildings hidden in the greenery.",
+        "热河行宫园林同一区域的另一幅影像。留意框住院落的树木与绿荫中隐现的低矮建筑。"
       ]
     },
     {
-      "title": ["Im Schlosspark von Jehol Ⅴ 1", "热河承德历史风光旧影（1902）"],
+      "title": [
+        "In the Jehol Palace Park (V, 1) (1902)",
+        "热河行宫园林（五之一）（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-062.webp",
@@ -943,12 +1060,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A4_1.jpg",
       "text": [
-        "Public-domain historical record depicting Im Schlosspark von Jehol Ⅴ 1 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view of the Jehol palace garden in 1902, with a winding path and traditional buildings. Look at the open ground, the scattered pines and the roofs in the distance.",
+        "1902年热河行宫园林的景象。留意开阔地面、疏落松树与远处屋顶。"
       ]
     },
     {
-      "title": ["Im Schlosspark von Jehol Ⅴ 2", "热河承德历史风光旧影（1902）"],
+      "title": [
+        "In the Jehol Palace Park (V, 2) (1902)",
+        "热河行宫园林（五之二）（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-063.webp",
@@ -957,30 +1077,33 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Im_Schlosspark_von_Jehol_%E2%85%A4_2.jpg",
       "text": [
-        "Public-domain historical record depicting Im Schlosspark von Jehol Ⅴ 2 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A second view from the fifth group of Jehol garden photographs in 1902. Look at the hillside, the rockery and the quiet courtyards among the trees.",
+        "热河行宫园林第五组的另一幅影像。留意山坡、假山与林木间安静的院落。"
       ]
     },
     {
       "title": [
-        "Imperial Hunting Park near Jehol",
-        "热河承德历史风光旧影（1900）"
+        "Imperial Hunting Park near Jehol (c. 1900)",
+        "热河皇家猎苑（约1900）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1900",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1900",
       "image": "pd-hebei-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Imperial_Hunting_Park_near_Jehol.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Imperial_Hunting_Park_near_Jehol.jpg",
       "text": [
-        "Public-domain historical record depicting Imperial Hunting Park near Jehol (1900, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「热河承德历史风光旧影（1900）」（1900，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A colour postcard shows the imperial hunting park near Jehol, with still water reflecting tall pines and a pagoda in the distance. Look at the rocky bank, the trees and the calm lake.",
+        "彩色明信片呈现热河皇家猎苑：静水倒映高松，远处可见一座塔。留意石岸、树木与平静湖面。"
       ]
     },
     {
-      "title": ["Imperial Park-east", "河北历史风光旧影（1804）"],
-      "creator": "Drawn by Wm. Alexander",
+      "title": [
+        "Lake Scene in the East of the Imperial Park (William Alexander, 1804)",
+        "皇家园林东部湖景（威廉·亚历山大绘，1804）"
+      ],
+      "creator": "William Alexander",
       "date": "1804",
       "image": "pd-hebei-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Imperial_Park-east.png",
@@ -988,8 +1111,8 @@
       "attribution": "Drawn by Wm. Alexander · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Imperial_Park-east.png",
       "text": [
-        "Public-domain historical record depicting Imperial Park-east (1804, Drawn by Wm. Alexander). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1804）」（1804，Drawn by Wm. Alexander）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "William Alexander's watercolour shows a lake in the imperial park with a large sailing boat in the foreground and a pagoda on the hill behind. Look at the weeping willow, the rocky shore and the boats on the water.",
+        "威廉·亚历山大绘制的皇家园林湖景：前景有大型帆船，山丘上露出古塔。留意垂柳、石岸与水上舟船。"
       ]
     },
     {
@@ -1007,7 +1130,8 @@
       "text": [
         "Public-domain historical record depicting Tcitp d046 emperor of china receiving lord macartney (1908, Arnold Wright). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「河北历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1024,7 +1148,8 @@
       "text": [
         "Public-domain historical record depicting The Approach of the Emperor of China to His Tent in Tartary to Receive the British Ambassador (1793, William Alexander). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「河北历史风光旧影（1793）」（1793，William Alexander）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1041,12 +1166,13 @@
       "text": [
         "Public-domain historical record depicting UB Maastricht - Staunton 1798 - plate XXVII (1798, Sir George Staunton, 1st Baronet). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「河北历史风光旧影（1798）」（1798，Sir George Staunton, 1st Baronet）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Kaiserlicher Reisepalast bei Changshanyü Ⅰ. Inneres Thor",
-        "长沙历史风光旧影（1902）"
+        "Inner Gate of the Changshanyu Palace (I) (1902)",
+        "常山峪行宫内门（一）（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -1056,12 +1182,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaiserlicher_Reisepalast_bei_Changshany%C3%BC_%E2%85%A0._Inneres_Thor.jpg",
       "text": [
-        "Public-domain historical record depicting Kaiserlicher Reisepalast bei Changshanyü Ⅰ. Inneres Thor (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「长沙历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The inner gate of the imperial travel palace at Changshanyu, photographed in 1902. Look at the doorway, the tiled roof above it and the walls enclosing the courtyard.",
+        "1902年拍摄的常山峪行宫内门。留意门洞、上方瓦顶与围合院落的墙垣。"
       ]
     },
     {
-      "title": ["1941jcj", "袭击涞源的晋察冀一分区一团"],
+      "title": [
+        "1941jcj",
+        "袭击涞源的晋察冀一分区一团"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1941",
       "image": "pd-hebei-museum-070.webp",
@@ -1072,12 +1201,13 @@
       "text": [
         "Public-domain historical record depicting 1941jcj (1941, Unknown author Unknown author). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「袭击涞源的晋察冀一分区一团」（1941，Unknown author Unknown author）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Blick über Malanyü, Residenz der Kaiserlichen Prinzen im Gräberbezirk",
-        "河北历史风光旧影（1902）"
+        "View over Malanyu and the Princely Tombs (1902)",
+        "马兰峪王公陵寝区远景（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -1087,14 +1217,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Blick_%C3%BCber_Malany%C3%BC%2C_Residenz_der_Kaiserlichen_Prinzen_im_Gr%C3%A4berbezirk.jpg",
       "text": [
-        "Public-domain historical record depicting Blick über Malanyü, Residenz der Kaiserlichen Prinzen im Gräberbezirk (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view over Malanyu, the residence area near the Qing tombs, with princely graves in the landscape. Look at the clusters of buildings, the walled enclosures and the hills beyond.",
+        "马兰峪一带的景象，可见王公陵寝与周边聚落。留意成片建筑、围墙陵院与远处山峦。"
       ]
     },
     {
       "title": [
-        "Der im Bau befindliche Tumulus im Grabe der Kaiserin Regentin 1",
-        "河北历史风光旧影（1902）"
+        "Tumulus under Construction at the Empress's Tomb (1902)",
+        "正在营建的皇后陵宝顶（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -1104,14 +1234,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Der_im_Bau_befindliche_Tumulus_im_Grabe_der_Kaiserin_Regentin_1.jpg",
       "text": [
-        "Public-domain historical record depicting Der im Bau befindliche Tumulus im Grabe der Kaiserin Regentin 1 (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph taken in 1902 shows the burial mound of the empress's tomb under construction. Look at the unfinished earth mound, the scaffolding or retaining walls and the bare hillside.",
+        "1902年拍摄的皇后陵宝顶营建现场。留意尚未完工的土冢、脚手架或挡墙与光秃山坡。"
       ]
     },
     {
       "title": [
-        "Grab des Herzogs Fu-hêng, eines Neffen von Kanghsi",
-        "河北历史风光旧影（1902）"
+        "Tomb of Duke Fuheng (1902)",
+        "福恒公爵墓（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -1121,12 +1251,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Grab_des_Herzogs_Fu-h%C3%AAng%2C_eines_Neffen_von_Kanghsi.jpg",
       "text": [
-        "Public-domain historical record depicting Grab des Herzogs Fu-hêng, eines Neffen von Kanghsi (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1902 photograph of the tomb of Duke Fuheng near the Western Qing Tombs. Look at the tomb enclosure, the gate and the surrounding trees and slopes.",
+        "1902年清西陵附近福恒公爵墓的影像。留意陵院、门楼与周围树木坡地。"
       ]
     },
     {
-      "title": ["Grab des Herzogs Fuhêng", "河北历史风光旧影（1902）"],
+      "title": [
+        "Tomb of Duke Fuheng (another view, 1902)",
+        "福恒公爵墓（另一景，1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-074.webp",
@@ -1135,14 +1268,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Grab_des_Herzogs_Fuh%C3%AAng.jpg",
       "text": [
-        "Public-domain historical record depicting Grab des Herzogs Fuhêng (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Another view of Duke Fuheng's tomb enclosure in 1902. Look at the stone structures, the walled court and the open landscape around.",
+        "福恒公爵墓园的另一视角。留意石构、围墙院落与四周开阔地景。"
       ]
     },
     {
       "title": [
-        "Inneres der im Bau begriffenen Haupthalle des Grabes der Kaiserin-Regentin",
-        "河北历史风光旧影（1902）"
+        "Interior of the Main Hall under Construction at the Empress's Tomb (1902)",
+        "皇后陵主享殿内部营建场景（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -1152,14 +1285,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Inneres_der_im_Bau_begriffenen_Haupthalle_des_Grabes_der_Kaiserin-Regentin.jpg",
       "text": [
-        "Public-domain historical record depicting Inneres der im Bau begriffenen Haupthalle des Grabes der Kaiserin-Regentin (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The main hall of the empress's tomb is under construction in this 1902 photograph. Look at the timber frame, the brick walls and the builders' materials inside the roofless hall.",
+        "1902年皇后陵主享殿的营建现场。留意木构梁架、砖墙与无顶殿内的建筑材料。"
       ]
     },
     {
       "title": [
-        "Marmorpailou vor dem Haupteingang der Gräber",
-        "河北历史风光旧影（1902）"
+        "Marble Pailou before the Main Entrance of the Tombs (1902)",
+        "陵寝正门前的石牌楼（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -1169,12 +1302,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Marmorpailou_vor_dem_Haupteingang_der_Gr%C3%A4ber.jpg",
       "text": [
-        "Public-domain historical record depicting Marmorpailou vor dem Haupteingang der Gräber (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A marble pailou stands before the main entrance to the Western Qing Tombs in 1902. Look at the carved pillars, the inscribed plaque and the avenue passing beneath the arch.",
+        "1902年清西陵正门前的石牌楼。留意雕花石柱、匾额与穿过牌楼的通道。"
       ]
     },
     {
-      "title": ["Berge in der Umgebung", "河北历史风光旧影（1902）"],
+      "title": [
+        "Mountains around the Tomb Area (1902)",
+        "陵区周围山景（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-077.webp",
@@ -1183,12 +1319,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Berge_in_der_Umgebung.jpg",
       "text": [
-        "Public-domain historical record depicting Berge in der Umgebung (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1902 view of the bare mountains surrounding the Western Qing tomb area. Look at the ridgelines, the eroded slopes and the valley between them.",
+        "1902年清西陵陵区周围的山景。留意山脊轮廓、侵蚀坡面与群山间的谷地。"
       ]
     },
     {
-      "title": ["Glockenthurm in Shanhaikuan", "山海关历史风光旧影（1902）"],
+      "title": [
+        "Bell Tower at Shanhaiguan (1902)",
+        "山海关钟楼（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-078.webp",
@@ -1197,14 +1336,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Glockenthurm_in_Shanhaikuan.jpg",
       "text": [
-        "Public-domain historical record depicting Glockenthurm in Shanhaikuan (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山海关历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The bell tower at Shanhaiguan is shown in 1902 within the old city. Look at the timber tower, the tiled roof and the streets and roofs around it.",
+        "1902年山海关城内的钟楼。留意木构楼阁、瓦顶与周围街巷屋舍。"
       ]
     },
     {
       "title": [
-        "Stadtthor und Yamen von Shanhaikuan",
-        "山海关历史风光旧影（1902）"
+        "City Gate and Yamen at Shanhaiguan (1902)",
+        "山海关城门与衙署（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -1214,12 +1353,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Stadtthor_und_Yamen_von_Shanhaikuan.jpg",
       "text": [
-        "Public-domain historical record depicting Stadtthor und Yamen von Shanhaikuan (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「山海关历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A 1902 photograph shows a city gate and the yamen compound at Shanhaiguan. Look at the wall, the gate tower and the low official buildings behind it.",
+        "1902年山海关城门与衙署的影像。留意城墙、城楼与后方低矮官署建筑。"
       ]
     },
     {
-      "title": ["Zweig der Grossen Mauer", "河北历史风光旧影（1902）"],
+      "title": [
+        "Branch of the Great Wall (1902)",
+        "长城支线（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-080.webp",
@@ -1228,12 +1370,15 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Zweig_der_Grossen_Mauer.jpg",
       "text": [
-        "Public-domain historical record depicting Zweig der Grossen Mauer (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A branch of the Great Wall winds over the hills near Shanhaiguan in 1902. Look at the crenellated wall, the watchtower and the bare slopes around it.",
+        "1902年山海关附近的一段长城支线。留意带垛口的墙体、敌楼与周围荒坡。"
       ]
     },
     {
-      "title": ["Ⅱ. Die Grosse Mauer", "河北历史风光旧影（1902）"],
+      "title": [
+        "The Great Wall at Shanhaiguan (1902)",
+        "山海关长城（1902）"
+      ],
       "creator": "Alfons von Mumm",
       "date": "1902",
       "image": "pd-hebei-museum-081.webp",
@@ -1242,8 +1387,8 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E2%85%A1._Die_Grosse_Mauer.jpg",
       "text": [
-        "Public-domain historical record depicting Ⅱ. Die Grosse Mauer (1902, Alfons von Mumm). Selected independently as visual heritage context for 河北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「河北历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的河北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view of the Great Wall at Shanhaiguan in 1902, with the fortified wall descending toward the plain. Look at the brick battlements, the towers and the landscape beyond.",
+        "1902年山海关长城的景象，城墙向平原下降。留意砖砌垛口、敌楼与远处原野。"
       ]
     }
   ],

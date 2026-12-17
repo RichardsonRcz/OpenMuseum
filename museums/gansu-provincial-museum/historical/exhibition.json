@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["West Gate of Lanzhou", "兰州西门"],
+      "title": [
+        "West Gate of Lanzhou",
+        "兰州西门"
+      ],
       "creator": "Adolf Nikolay Boyarsky (Russian expedition)",
       "date": "1875",
       "image": "pd-gansu-provincial-museum.png",
@@ -19,8 +22,11 @@
       ]
     },
     {
-      "title": ["Donor portrait, Mo-Kao-Khu Cave 17", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Donor Portrait from Mogao Cave 17 (983)",
+        "莫高窟第17窟供养人画像（983年）"
+      ],
+      "creator": "Unknown artist / 佚名",
       "date": "983",
       "image": "pd-gansu-provincial-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Donor_portrait%2C_Mo-Kao-Khu_Cave_17.jpg",
@@ -28,27 +34,33 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Donor_portrait%2C_Mo-Kao-Khu_Cave_17.jpg",
       "text": [
-        "This historical image, dated 983, shows Donor portrait, Mo-Kao-Khu Cave 17. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（983）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A donor portrait from Cave 17 at the Mogao Caves at Dunhuang shows a lay worshipper in a long robe. Look at the figure's posture, the halo or inscription beside them and the faded mineral colours of the painting.",
+        "这幅出自敦煌莫高窟第17窟的供养人画像中，一位世俗信众身着长袍。留意人物姿态、身旁的题记或背光，以及褪色的矿物彩绘。"
       ]
     },
     {
-      "title": ["Buddhist donatress Chang, Mo-kao Caves", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "10 th century",
+      "title": [
+        "Buddhist Donatress of the Zhang Family, Mogao Caves (10th century)",
+        "莫高窟张氏女供养人像（10世纪）"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buddhist_donatress_Chang%2C_Mo-kao_Caves.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buddhist_donatress_Chang%2C_Mo-kao_Caves.jpg",
       "text": [
-        "This historical image, dated 10 th century, shows Buddhist donatress Chang, Mo-kao Caves. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（10 th century）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A female donor of the Zhang family kneels in a long patterned robe on a painted wall at the Mogao Caves. Look at her elaborate hair ornaments, the layered sleeves and the floral details around her.",
+        "莫高窟壁画中，一位张氏女供养人跪坐于地，身着花纹长衣。留意繁复的头饰、层叠衣袖与周围的团花装饰。"
       ]
     },
     {
-      "title": ["Stele of Sulaiman (1348)", "甘肃历史影像"],
-      "creator": "Charles-Eudes Bonin (1865–1929)",
+      "title": [
+        "Stele of Sulaiman (1348), photographed in 1904",
+        "苏莱曼碑（1348年，1904年拍摄）"
+      ],
+      "creator": "Charles-Eudes Bonin",
       "date": "1904",
       "image": "pd-gansu-provincial-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Stele_of_Sulaiman_%281348%29.jpg",
@@ -56,40 +68,49 @@
       "attribution": "Charles-Eudes Bonin (1865–1929) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Stele_of_Sulaiman_%281348%29.jpg",
       "text": [
-        "This historical image, dated 1904, shows Stele of Sulaiman (1348). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（1904）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Photographed by Charles-Eudes Bonin in 1904, this stone stele is dated 1348 and carries inscriptions in several scripts. Look at the carved surface, the worn edges and the traces of writing across the slab.",
+        "夏尔-厄德·博南于1904年拍摄的这块石碑纪年1348年，碑面刻有数种文字。留意风化的石面、残损的边缘与碑文痕迹。"
       ]
     },
     {
-      "title": ["British Library Or 12380 2581", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "12 th century",
+      "title": [
+        "Dunhuang Manuscript Or 12380, Folio 2581 (12th century)",
+        "敦煌写本 Or 12380 第2581号（12世纪）"
+      ],
+      "creator": "Unknown scribe / 佚名抄写者",
+      "date": "12th century",
       "image": "pd-gansu-provincial-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:British_Library_Or_12380_2581.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:British_Library_Or_12380_2581.jpg",
       "text": [
-        "This historical image, dated 12 th century, shows British Library Or 12380 2581. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（12 th century）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A Buddhist manuscript leaf from Dunhuang held in the British Library, numbered Or 12380, folio 2581. Look at the columns of Chinese characters, the ink variation and the paper joins along the sheet.",
+        "大英图书馆藏敦煌写本 Or 12380 号第2581页。留意竖排汉字、墨色浓淡与纸张粘接的痕迹。"
       ]
     },
     {
-      "title": ["British Library Or 12380 3907", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "12 th century",
+      "title": [
+        "Dunhuang Manuscript Or 12380, Folio 3907 (12th century)",
+        "敦煌写本 Or 12380 第3907号（12世纪）"
+      ],
+      "creator": "Unknown scribe / 佚名抄写者",
+      "date": "12th century",
       "image": "pd-gansu-provincial-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:British_Library_Or_12380_3907.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:British_Library_Or_12380_3907.jpg",
       "text": [
-        "This historical image, dated 12 th century, shows British Library Or 12380 3907. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（12 th century）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Another leaf from the same Dunhuang manuscript, British Library Or 12380, folio 3907. Look at the dense lines of writing and the repair or border marks on the paper.",
+        "同属大英图书馆 Or 12380 号敦煌写本的又一页，编号第3907页。留意密集的文字行与纸面的修补或边框痕迹。"
       ]
     },
     {
-      "title": ["Famille Ma", "甘肃历史影像"],
+      "title": [
+        "Famille Ma",
+        "甘肃历史影像"
+      ],
       "creator": "Popolon",
       "date": "1934 [ 1 ]",
       "image": "pd-gansu-provincial-museum-07.webp",
@@ -100,10 +121,14 @@
       "text": [
         "This historical image, dated 1934 [ 1 ], shows Famille Ma. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了甘肃历史影像（1934 [ 1 ]）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Fred Andrews PHOTO392 48 38", "甘肃历史影像"],
+      "title": [
+        "Fred Andrews PHOTO392 48 38",
+        "甘肃历史影像"
+      ],
       "creator": "F.H. Andrews",
       "date": "c. 1900",
       "image": "pd-gansu-provincial-museum-08.webp",
@@ -114,25 +139,32 @@
       "text": [
         "This historical image, dated c. 1900, shows Fred Andrews PHOTO392 48 38. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了甘肃历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["China Kan-Sou, Tsing Iang Fou Pagoda (1905)", "甘肃历史影像"],
-      "creator": "Unlisted author.",
-      "date": "1913",
+      "title": [
+        "Pagoda at Qingyang Prefecture (1905)",
+        "庆阳府古塔（1905）"
+      ],
+      "creator": "Unlisted author / 佚名",
+      "date": "1905",
       "image": "pd-gansu-provincial-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China_Kan-Sou%2C_Tsing_Iang_Fou_Pagoda_%281905%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China_Kan-Sou%2C_Tsing_Iang_Fou_Pagoda_%281905%29.jpg",
       "text": [
-        "This historical image, dated 1913, shows China Kan-Sou, Tsing Iang Fou Pagoda (1905). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（1913）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This early twentieth-century photograph shows a tall brick pagoda at Qingyang Fu (Qingyang) in Gansu. Look at the tiered eaves, the arched openings and the low houses around its base.",
+        "这张20世纪初的影像记录了甘肃庆阳府的古塔。留意层叠塔檐、拱形券洞与塔脚周围低矮的民居。"
       ]
     },
     {
-      "title": ["Islam Akhun Forgery BLY1 OR13873 58 A", "甘肃历史影像"],
-      "creator": "en:Islam Akhun",
+      "title": [
+        "Islam Akhun's Forged Manuscript Leaf (1896)",
+        "所谓“阿库恩伪造写本”残页（1896）"
+      ],
+      "creator": "Islam Akhun / 伊斯拉姆·阿库恩",
       "date": "1896",
       "image": "pd-gansu-provincial-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Islam_Akhun_Forgery_BLY1_OR13873_58_A.jpg",
@@ -140,30 +172,33 @@
       "attribution": "en:Islam Akhun · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Islam_Akhun_Forgery_BLY1_OR13873_58_A.jpg",
       "text": [
-        "This historical image, dated 1896, shows Islam Akhun Forgery BLY1 OR13873 58 A. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（1896）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A manuscript leaf associated with Islam Akhun, who sold forged Central Asian manuscripts to collectors in the 1890s. Look at the invented script, the faded ink and the irregular page edge.",
+        "这页写本与伊斯拉姆·阿库恩有关，他在19世纪90年代向收藏者出售伪造的中亚写本。留意其自创的书写符号、褪色墨迹与不规则的纸边。"
       ]
     },
     {
       "title": [
-        "Mogao Cave 61, painting of Mount Wutai monasteries",
-        "甘肃历史影像"
+        "Monasteries in the Mount Wutai Painting, Mogao Cave 61 (10th century)",
+        "莫高窟第61窟《五台山图》寺院细节（10世纪）"
       ],
-      "creator": "Chinese artist(s) from the 10th century",
-      "date": "10 th century",
+      "creator": "Chinese artist(s) / 中国画工",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Mogao_Cave_61%2C_painting_of_Mount_Wutai_monasteries.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Chinese artist(s) from the 10th century · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Mogao_Cave_61%2C_painting_of_Mount_Wutai_monasteries.jpg",
       "text": [
-        "This historical image, dated 10 th century, shows Mogao Cave 61, painting of Mount Wutai monasteries. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（10 th century）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A detail from the Mount Wutai panorama in Mogao Cave 61 shows monasteries and shrines scattered among mountains and paths. Look at the tiled temple roofs, the winding routes and the tiny figures on the slopes.",
+        "莫高窟第61窟《五台山图》的局部，描绘山峦与小径之间的寺院殿宇。留意瓦顶佛殿、蜿蜒山路与山坡上的小小人物。"
       ]
     },
     {
-      "title": ["Buddhist donors, Guiyi era", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Buddhist Donors of the Guiyi Era (983)",
+        "归义军时期供养人像（983）"
+      ],
+      "creator": "Unknown artist / 佚名",
       "date": "983",
       "image": "pd-gansu-provincial-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buddhist_donors%2C_Guiyi_era.jpg",
@@ -171,22 +206,25 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buddhist_donors%2C_Guiyi_era.jpg",
       "text": [
-        "This historical image, dated 983, shows Buddhist donors, Guiyi era. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（983）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A group of Buddhist donors from the Guiyi period is painted on a Dunhuang wall, dated to 983. Look at the rows of robed figures, their differing headgear and the inscription panels beside them.",
+        "归义军时期（983年）的敦煌壁画供养人行列。留意成排的长袍人物、各异的冠帽与身旁的榜题。"
       ]
     },
     {
-      "title": ["Eleven-Headed Guanyin (1943.57.14)", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "0985",
+      "title": [
+        "Eleven-Headed Guanyin (985)",
+        "十一面观音像（985）"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "985",
       "image": "pd-gansu-provincial-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Eleven-Headed_Guanyin_%281943.57.14%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Eleven-Headed_Guanyin_%281943.57.14%29.jpg",
       "text": [
-        "This historical image, dated 0985, shows Eleven-Headed Guanyin (1943.57.14). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（0985）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "An eleven-headed Guanyin from Dunhuang is shown as a many-armed bodhisattva surrounded by attendants. Look at the stacked heads, the radiating arms and the dense ornaments of the crown and robes.",
+        "敦煌藏经洞所出十一面观音像，多臂菩萨周围环绕胁侍。留意层叠的头部、放射状手臂与冠饰衣纹。"
       ]
     },
     {
@@ -204,14 +242,15 @@
       "text": [
         "This historical image, dated 1939, shows Anti-Japanese Muslim guerillas in Northwest China, c. 1939. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了甘肃历史影像（1939）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Beginnings of the Mongol Empire -- Boundaries of 1234 AD",
-        "甘肃历史影像"
+        "Map of the Mongol Empire's Early Boundaries (1935)",
+        "蒙古帝国初期疆界图（1935）"
       ],
-      "creator": "Albert Herrmann &amp; Georg Westermann",
+      "creator": "Albert Herrmann; Georg Westermann",
       "date": "1935",
       "image": "pd-gansu-provincial-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Beginnings_of_the_Mongol_Empire_--_Boundaries_of_1234_AD.jpg",
@@ -219,12 +258,15 @@
       "attribution": "Albert Herrmann &amp; Georg Westermann · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Beginnings_of_the_Mongol_Empire_--_Boundaries_of_1234_AD.jpg",
       "text": [
-        "This historical image, dated 1935, shows Beginnings of the Mongol Empire -- Boundaries of 1234 AD. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（1935）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A historical map from 1935 shows the early Mongol Empire and its boundaries around 1234. Look at the colored territories stretching across Asia, the mountain ranges and the route lines linking east and west.",
+        "这幅1935年的历史地图标示约1234年蒙古帝国初期的疆界。留意横跨亚洲的彩色区域、山脉符号与连接东西方的路线。"
       ]
     },
     {
-      "title": ["Opstanden, revolutie, SFA022823302", "甘肃历史影像"],
+      "title": [
+        "Opstanden, revolutie, SFA022823302",
+        "甘肃历史影像"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1923",
       "image": "pd-gansu-provincial-museum-16.webp",
@@ -235,53 +277,66 @@
       "text": [
         "This historical image, dated 1923, shows Opstanden, revolutie, SFA022823302. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了甘肃历史影像（1923）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Scène de banquet, fresque, Herculanum", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 50-79 AD",
+      "title": [
+        "Banquet Fresco from Herculaneum (1st century AD)",
+        "赫库兰尼姆宴饮壁画（公元1世纪）"
+      ],
+      "creator": "Unknown Roman artist / 古罗马佚名画师",
+      "date": "c. 50–79 AD",
       "image": "pd-gansu-provincial-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Sc%C3%A8ne_de_banquet%2C_fresque%2C_Herculanum.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Sc%C3%A8ne_de_banquet%2C_fresque%2C_Herculanum.jpg",
       "text": [
-        "This historical image, dated c. 50-79 AD, shows Scène de banquet, fresque, Herculanum. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（c. 50-79 AD）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This Roman fresco from Herculaneum shows a woman reclining at a banquet while a man raises a drinking cup and a child servant stands nearby. Look at the small table with vessels, the flowing robes and the faded wall plaster.",
+        "这幅出自赫库兰尼姆的古罗马壁画中，一位女子斜倚宴席，男子举起酒杯，旁边有童仆侍立。留意摆着器皿的小桌、飘动的衣袍与斑驳墙面。"
       ]
     },
     {
-      "title": ["Selichot 9th century Dunhuang", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "c. 9th c",
+      "title": [
+        "9th-Century Selichot Fragment from Dunhuang",
+        "敦煌所出9世纪祈福诗（Selichot）残页"
+      ],
+      "creator": "Unknown scribe / 佚名抄写者",
+      "date": "c. 9th century",
       "image": "pd-gansu-provincial-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Selichot_9th_century_Dunhuang.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Selichot_9th_century_Dunhuang.jpg",
       "text": [
-        "This historical image, dated c. 9th c, shows Selichot 9th century Dunhuang. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（c. 9th c）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A Hebrew manuscript fragment of selichot prayers found at Dunhuang, dating from about the ninth century. Look at the Hebrew letters, the uneven spacing and the worn parchment surface.",
+        "敦煌发现的希伯来文祈福诗（Selichot）残页，约9世纪。留意希伯来文字母、疏密不一的排列与磨损的纸面。"
       ]
     },
     {
-      "title": ["Tang 334 134 24", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "12 th century",
+      "title": [
+        "Dunhuang Mural Detail, Cave 334 (12th century)",
+        "莫高窟第334窟壁画局部（12世纪）"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "12th century",
       "image": "pd-gansu-provincial-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tang_334_134_24.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tang_334_134_24.jpg",
       "text": [
-        "This historical image, dated 12 th century, shows Tang 334 134 24. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（12 th century）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A detail of a Buddhist mural from Cave 334 at the Mogao Caves. Look at the flowing outlines, the mineral pigments and the decorative patterns surrounding the figures.",
+        "莫高窟第334窟佛教壁画的局部。留意流畅的线条、矿物颜料与人物周围的装饰纹样。"
       ]
     },
     {
-      "title": ["Wang Yuanlu", "甘肃历史影像"],
-      "creator": "Aurel Stein [ 1 ]",
+      "title": [
+        "Wang Yuanlu (1921), photographed by Aurel Stein",
+        "王圆箓像（1921年，斯坦因摄）"
+      ],
+      "creator": "Aurel Stein",
       "date": "1921",
       "image": "pd-gansu-provincial-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Wang_Yuanlu.jpg",
@@ -289,13 +344,16 @@
       "attribution": "Aurel Stein [ 1 ] · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Wang_Yuanlu.jpg",
       "text": [
-        "This historical image, dated 1921, shows Wang Yuanlu. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（1921）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Aurel Stein photographed Wang Yuanlu, the Daoist caretaker associated with the discovery of the Dunhuang library cave, in 1921. Look at the seated figure, the plain clothing and the open ground around him.",
+        "斯坦因于1921年拍摄王圆箓，这位道士与敦煌藏经洞的发现密切相关。留意端坐的人物、朴素的衣着与周围开阔的地面。"
       ]
     },
     {
-      "title": ["Buddhist donor, Guiyi era, 983 AD", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Buddhist Donors of the Guiyi Era (983), Detail",
+        "归义军时期供养人像局部（983）"
+      ],
+      "creator": "Unknown artist / 佚名",
       "date": "983",
       "image": "pd-gansu-provincial-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buddhist_donor%2C_Guiyi_era%2C_983_AD.jpg",
@@ -303,12 +361,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buddhist_donor%2C_Guiyi_era%2C_983_AD.jpg",
       "text": [
-        "This historical image, dated 983, shows Buddhist donor, Guiyi era, 983 AD. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（983）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A smaller donor composition from the Guiyi period at Dunhuang, dated 983. Look at the long robes, the folded hands and the dark outlines that define the figures against the wall.",
+        "归义军时期（983年）敦煌供养人图像的局部。留意长袍、拱手的姿态与勾勒人物的墨线。"
       ]
     },
     {
-      "title": ["Fred Andrews PHOTO392 48 38 crop", "甘肃历史影像"],
+      "title": [
+        "Fred Andrews PHOTO392 48 38 crop",
+        "甘肃历史影像"
+      ],
       "creator": "F.H. Andrews",
       "date": "c. 1900",
       "image": "pd-gansu-provincial-museum-22.webp",
@@ -319,31 +380,32 @@
       "text": [
         "This historical image, dated c. 1900, shows Fred Andrews PHOTO392 48 38 crop. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了甘肃历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Sakyamuni cuts his hair, detail, Tang Dynasty",
-        "甘肃历史影像"
+        "Sakyamuni Cuts His Hair, Detail (Tang dynasty)",
+        "释迦牟尼剃发图局部（唐代）"
       ],
-      "creator": "Chinese artist",
-      "date": "Tang Dynasty (618–907 AD)",
+      "creator": "Chinese artist / 中国画师",
+      "date": "Tang dynasty (618–907)",
       "image": "pd-gansu-provincial-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Sakyamuni_cuts_his_hair%2C_detail%2C_Tang_Dynasty.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Chinese artist · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Sakyamuni_cuts_his_hair%2C_detail%2C_Tang_Dynasty.jpg",
       "text": [
-        "This historical image, dated Tang Dynasty (618–907 AD), shows Sakyamuni cuts his hair, detail, Tang Dynasty. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（Tang Dynasty (618–907 AD)）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A Tang-dynasty Buddhist painting detail shows Sakyamuni cutting off his hair as he leaves lay life. Look at the raised blade, the flowing robes and the sparse landscape behind the figures.",
+        "唐代佛教绘画细节描绘释迦牟尼剃发修行的场面。留意举起的手臂、飘动的衣带与人物身后简略的山水。"
       ]
     },
     {
       "title": [
-        "Detail, Anonymous-Bodhisattva Leading the Way (cropped)",
-        "甘肃历史影像"
+        "Detail of the Bodhisattva Leading the Way (c. 875)",
+        "引路菩萨图局部（约875）"
       ],
-      "creator": "anonymous",
+      "creator": "Unknown artist / 佚名",
       "date": "c. 875",
       "image": "pd-gansu-provincial-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Detail%2C_Anonymous-Bodhisattva_Leading_the_Way_%28cropped%29.jpg",
@@ -351,39 +413,42 @@
       "attribution": "anonymous · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Detail%2C_Anonymous-Bodhisattva_Leading_the_Way_%28cropped%29.jpg",
       "text": [
-        "This historical image, dated c. 875, shows Detail, Anonymous-Bodhisattva Leading the Way (cropped). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（c. 875）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A cropped detail from a Dunhuang painting of the Bodhisattva Leading the Way, dated about 875. Look at the fine line work, the jewellery and the soft folds of the heavenly garments.",
+        "敦煌《引路菩萨图》局部，约875年。留意精细的线描、璎珞饰品与天衣柔和的衣褶。"
       ]
     },
     {
       "title": [
-        "Moon-Water Bodhisattva Kuanyin, detail of entertainers. China, Tangut State of Xi-Xia, Khara Khoto. 10-13th century. Sta",
-        "甘肃历史影像"
+        "Entertainers in a Moon-Water Guanyin Painting (Tangut Khara Khoto, 10th–13th century)",
+        "水月观音图中的乐舞人物（西夏黑水城，10–13世纪）"
       ],
-      "creator": "Tenth–thirteenth century artist",
-      "date": "Tenth–thirteenth century",
+      "creator": "Tangut artist / 西夏画师",
+      "date": "10th–13th century",
       "image": "pd-gansu-provincial-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Moon-Water_Bodhisattva_Kuanyin%2C_detail_of_entertainers._China%2C_Tangut_State_of_Xi-Xia%2C_Khara_Khoto._10-13th_century._State_Hermitage_Museum.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Tenth–thirteenth century artist · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Moon-Water_Bodhisattva_Kuanyin%2C_detail_of_entertainers._China%2C_Tangut_State_of_Xi-Xia%2C_Khara_Khoto._10-13th_century._State_Hermitage_Museum.jpg",
       "text": [
-        "This historical image, dated Tenth–thirteenth century, shows Moon-Water Bodhisattva Kuanyin, detail of entertainers. China, Tangut State of Xi-Xia, Khara Khoto. 10-13th century. Sta. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（Tenth–thirteenth century）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A detail from a Moon-Water Guanyin painting from Khara Khoto shows musicians and dancers among rock and cloud. Look at the instruments, the swirling sashes and the pale mineral colours.",
+        "黑水城所出水月观音图中的局部，描绘乐舞人物与山石云气。留意乐器、旋转的飘带与淡雅的矿物色彩。"
       ]
     },
     {
-      "title": ["Tang-4", "甘肃历史影像"],
-      "creator": "Unknown author Unknown author",
-      "date": "Date unknown",
+      "title": [
+        "Tang Silk Painting of a Bodhisattva (Tang-4)",
+        "敦煌唐代绢画菩萨像（编号 Tang-4）"
+      ],
+      "creator": "Chinese artist / 中国画师",
+      "date": "Tang dynasty",
       "image": "pd-gansu-provincial-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tang-4.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tang-4.jpg",
       "text": [
-        "This historical image, dated Date unknown, shows Tang-4. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了甘肃历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A standing bodhisattva on a lotus pedestal fills this Tang silk painting, with a small attendant kneeling in the lower right corner. Look at the flame-like halo, the flowing scarves and the offerings held in the hands.",
+        "这幅唐代绢画中，菩萨立于莲台之上，右下角有一位小小的侍者跪拜。留意焰形背光、飘曳的帛带与手中的供物。"
       ]
     },
     {
@@ -401,7 +466,8 @@
       "text": [
         "Public-domain historical record depicting An arch pailou in honor of Ma Anliang (1933, Unknown, photographed in Republic of China). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「甘肃历史风光旧影（1933）」（1933，Unknown, photographed in Republic of China）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -418,10 +484,14 @@
       "text": [
         "Public-domain historical record depicting Troops Carrying Flags in Military Formation, Preceded by Four Cannons. Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Ma Anliang pailou arch", "甘肃历史风光旧影（1933）"],
+      "title": [
+        "Ma Anliang pailou arch",
+        "甘肃历史风光旧影（1933）"
+      ],
       "creator": "Carter D. Holton",
       "date": "1933",
       "image": "pd-gansu-provincial-museum-029.webp",
@@ -432,10 +502,14 @@
       "text": [
         "Public-domain historical record depicting Ma Anliang pailou arch (1933, Carter D. Holton). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「甘肃历史风光旧影（1933）」（1933，Carter D. Holton）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Ma yuanchang", "甘肃历史风光旧影（1933）"],
+      "title": [
+        "Ma yuanchang",
+        "甘肃历史风光旧影（1933）"
+      ],
       "creator": "Claude Pickens",
       "date": "1933",
       "image": "pd-gansu-provincial-museum-030.webp",
@@ -446,7 +520,8 @@
       "text": [
         "Public-domain historical record depicting Ma yuanchang (1933, Claude Pickens). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「甘肃历史风光旧影（1933）」（1933，Claude Pickens）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -463,7 +538,8 @@
       "text": [
         "Public-domain historical record depicting Quarters for Chinese Troops. Gansu, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -480,7 +556,8 @@
       "text": [
         "Public-domain historical record depicting Quarters for Chinese Troops. Gansu, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -497,14 +574,15 @@
       "text": [
         "Public-domain historical record depicting Shiumoguan Fortress, a Picturesque Common Structure Fenced with an Earthen Wall with Signal Turrets at the... (1875, Boiarskii, Adolf-Nikolay Erazmovich). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「兰州城墙集市旧影（1875）」（1875，Boiarskii, Adolf-Nikolay Erazmovich）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "The Town of Qinzhou, a Major Trading Post and Center for Export of Manchurian Deer Antlers, Showing a...",
-        "西安集市港口旧影（1875）"
+        "Town of Qinzhou (1875)",
+        "秦州城景（1875）"
       ],
-      "creator": "Boiarskii, Adolf-Nikolay Erazmovich",
+      "creator": "Adolf-Nikolay Erazmovich Boiarskii",
       "date": "1875",
       "image": "pd-gansu-provincial-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Town_of_Qinzhou%2C_a_Major_Trading_Post_and_Center_for_Export_of_Manchurian_Deer_Antlers%2C_Showing_a_Single_Pitched_Roof_with_Raised_Ridge._Gansu_Province%2C_China%2C_1875_WDL2083.png",
@@ -512,8 +590,8 @@
       "attribution": "Boiarskii, Adolf-Nikolay Erazmovich · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Town_of_Qinzhou%2C_a_Major_Trading_Post_and_Center_for_Export_of_Manchurian_Deer_Antlers%2C_Showing_a_Single_Pitched_Roof_with_Raised_Ridge._Gansu_Province%2C_China%2C_1875_WDL2083.png",
       "text": [
-        "Public-domain historical record depicting The Town of Qinzhou, a Major Trading Post and Center for Export of Manchurian Deer Antlers, Showing a... (1875, Boiarskii, Adolf-Nikolay Erazmovich). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Boiarskii, Adolf-Nikolay Erazmovich）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The Boyarsky expedition photographed the town of Qinzhou in 1875, a trading post in Gansu. Look at the city walls, the tiled roofs and the mountain slopes behind the settlement.",
+        "1875年博亚尔斯基考察队拍摄的甘肃秦州城。留意城墙、瓦顶与城镇后方的山坡。"
       ]
     },
     {
@@ -531,7 +609,8 @@
       "text": [
         "Public-domain historical record depicting Three-Wheeled Wooden Vehicle with Chinese Artillery. Lanzhou, Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「兰州集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -548,7 +627,8 @@
       "text": [
         "Public-domain historical record depicting Three-Wheeled Wooden Vehicle with Chinese Dragon Artillery (Longshen Pao). Lanzhou, Gansu Province, China,... (1875, Boiarskii, Adolf-Nikolay Erazmovich). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「兰州集市港口旧影（1875）」（1875，Boiarskii, Adolf-Nikolay Erazmovich）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -565,14 +645,15 @@
       "text": [
         "Public-domain historical record depicting Town of Ganzhou after Dungan Uprising. Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Town of Ganzhou Surrounded by a City Wall with Four Gates. Gansu Province, China, 1875",
-        "西安城门城墙旧影（1875）"
+        "Ganzhou City Wall and Gates (1875)",
+        "甘州城墙与城门（1875）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf-Nikolay Erazmovich Boiarskii",
       "date": "1875",
       "image": "pd-gansu-provincial-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Town_of_Ganzhou_Surrounded_by_a_City_Wall_with_Four_Gates._Gansu_Province%2C_China%2C_1875_WDL2080.png",
@@ -580,8 +661,8 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Town_of_Ganzhou_Surrounded_by_a_City_Wall_with_Four_Gates._Gansu_Province%2C_China%2C_1875_WDL2080.png",
       "text": [
-        "Public-domain historical record depicting Town of Ganzhou Surrounded by a City Wall with Four Gates. Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安城门城墙旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view of Ganzhou (Zhangye) in 1875 shows the town enclosed by a long city wall with gate towers. Look at the brick ramparts, the four gate positions and the flat landscape beyond.",
+        "1875年的甘州（张掖）城由长长的城墙与门楼环绕。留意砖砌城垣、四处城门与城外平坦的原野。"
       ]
     },
     {
@@ -599,14 +680,15 @@
       "text": [
         "Public-domain historical record depicting Town of Suzhou Fu, which was Razed to the Ground in 1872 during the Uprising. Jiuquan, Gansu Province,... (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1872）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Town of Yongchang, Gansu Province, China, 1875",
-        "西安集市港口旧影（1875）"
+        "Town of Yongchang (1875)",
+        "永昌县城（1875）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf-Nikolay Erazmovich Boiarskii",
       "date": "1875",
       "image": "pd-gansu-provincial-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Town_of_Yongchang%2C_Gansu_Province%2C_China%2C_1875_WDL2072.png",
@@ -614,8 +696,8 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Town_of_Yongchang%2C_Gansu_Province%2C_China%2C_1875_WDL2072.png",
       "text": [
-        "Public-domain historical record depicting Town of Yongchang, Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The Boyarsky expedition photographed the small town of Yongchang in Gansu in 1875. Look at the low houses, the town wall and the bare hills rising behind.",
+        "1875年博亚尔斯基考察队拍摄的甘肃永昌县城。留意低矮民居、城垣与后方光秃的山丘。"
       ]
     },
     {
@@ -633,7 +715,8 @@
       "text": [
         "Public-domain historical record depicting Troops Carrying Flags in Military Formation, Preceded by Four Cannons. Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -650,14 +733,15 @@
       "text": [
         "Public-domain historical record depicting Troops Carrying Flags in Military Formation, Preceded by Four Cannons. Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "View of the North-Eastern Part of Lanzhou, Gansu Province, China, 1875",
-        "兰州集市港口旧影（1875）"
+        "North-Eastern View of Lanzhou (1875)",
+        "兰州城东北部远景（1875）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf-Nikolay Erazmovich Boiarskii",
       "date": "1875",
       "image": "pd-gansu-provincial-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_the_North-Eastern_Part_of_Lanzhou%2C_Gansu_Province%2C_China%2C_1875_WDL2078.png",
@@ -665,16 +749,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_of_the_North-Eastern_Part_of_Lanzhou%2C_Gansu_Province%2C_China%2C_1875_WDL2078.png",
       "text": [
-        "Public-domain historical record depicting View of the North-Eastern Part of Lanzhou, Gansu Province, China, 1875 (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view over the north-eastern part of Lanzhou in 1875 shows houses, walls and the Yellow River valley. Look at the clustered roofs, the city wall and the bare hills in the distance.",
+        "1875年兰州城东北部的远景，可见房屋、城墙与黄河河谷。留意密集屋顶、城墙与远处荒山。"
       ]
     },
     {
       "title": [
-        "Water-Lifting Wheel on the Huang He (Yellow River), Northern Part of City Wall of Lanzhou, Gansu Province,...",
-        "兰州城墙集市旧影（1875）"
+        "Water-Lifting Wheel on the Yellow River, Lanzhou (1875)",
+        "兰州黄河水车（1875）"
       ],
-      "creator": "Boiarskii, Adolf-Nikolay Erazmovich",
+      "creator": "Adolf-Nikolay Erazmovich Boiarskii",
       "date": "1875",
       "image": "pd-gansu-provincial-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Water-Lifting_Wheel_on_the_Huang_He_%28Yellow_River%29%2C_Northern_Part_of_City_Wall_of_Lanzhou%2C_Gansu_Province%2C_China%2C_1875_WDL2076.png",
@@ -682,30 +766,33 @@
       "attribution": "Boiarskii, Adolf-Nikolay Erazmovich · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Water-Lifting_Wheel_on_the_Huang_He_%28Yellow_River%29%2C_Northern_Part_of_City_Wall_of_Lanzhou%2C_Gansu_Province%2C_China%2C_1875_WDL2076.png",
       "text": [
-        "Public-domain historical record depicting Water-Lifting Wheel on the Huang He (Yellow River), Northern Part of City Wall of Lanzhou, Gansu Province,... (1875, Boiarskii, Adolf-Nikolay Erazmovich). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州城墙集市旧影（1875）」（1875，Boiarskii, Adolf-Nikolay Erazmovich）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A large wooden water-lifting wheel stands at the Yellow River beside the northern city wall of Lanzhou. Look at the wheel's spokes, the wooden trough and the river flowing past.",
+        "兰州北城墙外的黄河边立着一架巨大的木制水车。留意车轮的辐条、木水槽与流过的大河。"
       ]
     },
     {
-      "title": ["DunhuangHebrewpage", "敦煌历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Dunhuang Hebrew Manuscript Page",
+        "敦煌希伯来文写本残页"
+      ],
+      "creator": "Unknown scribe / 佚名抄写者",
+      "date": "medieval manuscript; early 20th-century photograph",
       "image": "pd-gansu-provincial-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:DunhuangHebrewpage.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:DunhuangHebrewpage.jpg",
       "text": [
-        "Public-domain historical record depicting DunhuangHebrewpage (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「敦煌历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A page of Hebrew manuscript found at Dunhuang, photographed in the early twentieth century. Look at the lines of Hebrew script, the margins and the dark age marks on the paper.",
+        "敦煌出土的希伯来文写本残页，20世纪初拍摄。留意希伯来文行款、页边与纸面的岁月痕迹。"
       ]
     },
     {
       "title": [
-        "Paul Pelliot examining manuscripts in Cave 17 at Mogao Caves in 1908",
-        "莫高窟历史风光旧影（1908）"
+        "Paul Pelliot Examining Manuscripts in Cave 17 (1908)",
+        "伯希和在莫高窟第17窟检视写本（1908）"
       ],
-      "creator": "Charles Nouette (1869-1910)",
+      "creator": "Charles Nouette",
       "date": "1908",
       "image": "pd-gansu-provincial-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Paul_Pelliot_examining_manuscripts_in_Cave_17_at_Mogao_Caves_in_1908.jpg",
@@ -713,42 +800,48 @@
       "attribution": "Charles Nouette (1869-1910) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Paul_Pelliot_examining_manuscripts_in_Cave_17_at_Mogao_Caves_in_1908.jpg",
       "text": [
-        "Public-domain historical record depicting Paul Pelliot examining manuscripts in Cave 17 at Mogao Caves in 1908 (1908, Charles Nouette (1869-1910)). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「莫高窟历史风光旧影（1908）」（1908，Charles Nouette (1869-1910)）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Charles Nouette photographed Paul Pelliot seated among piles of manuscripts inside Cave 17 at the Mogao Caves in 1908. Look at the scholar bent over a document, the heaps of scrolls and the rough cave wall.",
+        "夏尔·努埃特于1908年拍摄伯希和在莫高窟第17窟写本堆中翻阅文书。留意俯身阅读的学者、成堆卷轴与粗糙洞壁。"
       ]
     },
     {
-      "title": ["Pelliot hébreu", "敦煌历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Pelliot Hebrew Manuscript Fragment",
+        "敦煌希伯来文写本残页（伯希和藏品）"
+      ],
+      "creator": "Unknown scribe / 佚名抄写者",
+      "date": "medieval manuscript",
       "image": "pd-gansu-provincial-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Pelliot_h%C3%A9breu.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pelliot_h%C3%A9breu.jpg",
       "text": [
-        "Public-domain historical record depicting Pelliot hébreu (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「敦煌历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A Hebrew manuscript fragment collected by Paul Pelliot at Dunhuang. Look at the surviving lines of writing, the torn edges and the traces of handling on the paper.",
+        "伯希和在敦煌收集的希伯来文写本残片。留意残存的文字行、撕裂的纸边与翻阅留下的痕迹。"
       ]
     },
     {
-      "title": ["Pelliot hébreu 1", "敦煌历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Pelliot Hebrew Manuscript Fragment (II)",
+        "敦煌希伯来文写本残页（另一件）"
+      ],
+      "creator": "Unknown scribe / 佚名抄写者",
+      "date": "medieval manuscript",
       "image": "pd-gansu-provincial-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Pelliot_h%C3%A9breu_1.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pelliot_h%C3%A9breu_1.jpg",
       "text": [
-        "Public-domain historical record depicting Pelliot hébreu 1 (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「敦煌历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A second Hebrew fragment from the Pelliot collection at Dunhuang, shown as a small manuscript leaf. Look at the script, the condition of the paper and the stains along the edge.",
+        "伯希和敦煌藏品中的另一件希伯来文写本残片。留意文字、纸张状况与边缘污渍。"
       ]
     },
     {
       "title": [
-        "Stein Photo BLP433 PHOTO392 27 366",
-        "甘肃历史风光旧影（1908）"
+        "Stein's Central Asian Expedition Photograph (1908)",
+        "斯坦因西域考察影像（1908）"
       ],
       "creator": "Aurel Stein",
       "date": "1908",
@@ -758,8 +851,8 @@
       "attribution": "Aurel Stein · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Stein_Photo_BLP433_PHOTO392_27_366.jpg",
       "text": [
-        "Public-domain historical record depicting Stein Photo BLP433 PHOTO392 27 366 (1908, Aurel Stein). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影（1908）」（1908，Aurel Stein）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A field photograph from Aurel Stein's 1908 Central Asian expedition in Gansu. Look at the terrain, the small figures and the stark light of the desert landscape.",
+        "奥雷尔·斯坦因1908年甘肃考察的野外影像。留意地形、小小的人影与荒漠强烈的光线。"
       ]
     },
     {
@@ -777,7 +870,8 @@
       "text": [
         "Public-domain historical record depicting 1958年，王俊在兰州炼油厂向朱德汇报工作情况 (1958, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「王俊在兰州炼油厂向朱德汇报工作情况」（1958，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -794,14 +888,15 @@
       "text": [
         "Public-domain historical record depicting 1959年10月14日，周恩来（中）与甘肃省主席张仲良（左二）在兰州炼油厂听取技术人员汇报 (1959, 《兰州炼油化工总厂志》编纂委员会). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「周恩来（中）与甘肃省主席张仲良（左二）在兰州炼油厂」（1959，《兰州炼油化工总厂志》编纂委员会）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Eroded dry eastern Gansu hill country",
-        "甘肃历史风光旧影（1912）"
+        "Eroded Hills of Eastern Gansu (1912)",
+        "陇东黄土丘陵（1912）"
       ],
-      "creator": "Unknown, photographed in Republic of China",
+      "creator": "Unknown photographer / 佚名",
       "date": "1912",
       "image": "pd-gansu-provincial-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Eroded_dry_eastern_Gansu_hill_country.jpg",
@@ -809,59 +904,59 @@
       "attribution": "Unknown, photographed in Republic of China · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Eroded_dry_eastern_Gansu_hill_country.jpg",
       "text": [
-        "Public-domain historical record depicting Eroded dry eastern Gansu hill country (1912, Unknown, photographed in Republic of China). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影（1912）」（1912，Unknown, photographed in Republic of China）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The dry hill country of eastern Gansu is deeply cut by erosion into gullies and ridges. Look at the pale bare slopes, the winding valley floors and the sparse scrub.",
+        "陇东干旱的黄土丘陵被侵蚀切割成沟壑与山脊。留意苍白的裸露坡面、曲折谷底与稀疏灌木。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 22 Shaanxi 4",
-        "宁夏历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Shaanxi (IV) (1558)",
+        "《广舆图》陕西图（四）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-gansu-provincial-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_22_Shaanxi_4.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_22_Shaanxi_4.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 22 Shaanxi 4 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A woodblock map page from the 1558 Guang Yutu showing part of Shaanxi and the neighbouring Gansu–Ningxia region. Look at the mountain ranges, river lines and hand-carved place names.",
+        "1558年《广舆图》中的陕西图页之一，涵盖陕西及相邻甘肃、宁夏一带。留意山脉、河流与刻印地名。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 23 Shaanxi 5",
-        "宁夏历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Shaanxi (V) (1558)",
+        "《广舆图》陕西图（五）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-gansu-provincial-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_23_Shaanxi_5.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_23_Shaanxi_5.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 23 Shaanxi 5 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion page from the Shaanxi section of the 1558 Guang Yutu. Look at the dense mountain symbols, the rivers and the administrative labels.",
+        "1558年《广舆图》陕西部分的又一页。留意密集的山形符号、河流与行政地名标注。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 24 Shaanxi 6",
-        "宁夏历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Shaanxi (VI) (1558)",
+        "《广舆图》陕西图（六）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-gansu-provincial-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_24_Shaanxi_6.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_24_Shaanxi_6.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 24 Shaanxi 6 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Another page from the Shaanxi map in the 1558 Guang Yutu. Look at the border lines, the waterways and the small text carved beside towns.",
+        "1558年《广舆图》陕西图的另一页。留意边界线、水道与城镇旁的小字标注。"
       ]
     },
     {
@@ -879,14 +974,15 @@
       "text": [
         "Public-domain historical record depicting Jiakouyi Settlement with Typical Signs of Destruction Inflicted upon Many Towns by Insurgents. Gansu... (1875, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1875）」（1875，Adolf Nikolay Boyarsky）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Workers hired by Langdon Warner pose for a picture with ‘Kneeling Attendant Bodhisattva’ after they moved...",
-        "敦煌历史风光旧影（1924）"
+        "Workers with a Kneeling Bodhisattva (1924)",
+        "朗登·沃纳雇工与跪姿菩萨像合影（1924）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown photographer / 佚名",
       "date": "1924",
       "image": "pd-gansu-provincial-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Workers_hired_by_Langdon_Warner_pose_for_a_picture_with_%E2%80%98Kneeling_Attendant_Bodhisattva%E2%80%99_after_they_moved_it_out_of_Cave_328_in_Dunhuang%2C_Gansu_province%2C_1924.jpg",
@@ -894,13 +990,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Workers_hired_by_Langdon_Warner_pose_for_a_picture_with_%E2%80%98Kneeling_Attendant_Bodhisattva%E2%80%99_after_they_moved_it_out_of_Cave_328_in_Dunhuang%2C_Gansu_province%2C_1924.jpg",
       "text": [
-        "Public-domain historical record depicting Workers hired by Langdon Warner pose for a picture with ‘Kneeling Attendant Bodhisattva’ after they moved... (1924, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「敦煌历史风光旧影（1924）」（1924，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Five men in padded winter clothes stand behind a kneeling Bodhisattva sculpture after it was moved from its cave. Look at the sculpture's joined hands, the draped robe and the plain earthen wall behind the group.",
+        "五名身穿厚棉衣的雇工站在一尊跪姿菩萨像后方，塑像已从洞窟中移出。留意菩萨合十的双手、下垂衣褶与人群身后的土墙。"
       ]
     },
     {
-      "title": ["兰州炼油厂真空蒸馏车间", "兰州炼油厂真空蒸馏车间"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Vacuum Distillation Unit, Lanzhou Refinery (1957)",
+        "兰州炼油厂真空蒸馏车间（1957）"
+      ],
+      "creator": "Unknown photographer / 佚名",
       "date": "1957",
       "image": "pd-gansu-provincial-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%85%B0%E5%B7%9E%E7%82%BC%E6%B2%B9%E5%8E%82%E7%9C%9F%E7%A9%BA%E8%92%B8%E9%A6%8F%E8%BD%A6%E9%97%B4.jpg",
@@ -908,8 +1007,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%85%B0%E5%B7%9E%E7%82%BC%E6%B2%B9%E5%8E%82%E7%9C%9F%E7%A9%BA%E8%92%B8%E9%A6%8F%E8%BD%A6%E9%97%B4.jpg",
       "text": [
-        "Public-domain historical record depicting 兰州炼油厂真空蒸馏车间 (1957, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州炼油厂真空蒸馏车间」（1957，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Inside the Lanzhou oil refinery in 1957, tall distillation columns, pipes and walkways fill the factory hall. Look at the industrial towers, the workers' small figures and the bright factory lighting.",
+        "1957年的兰州炼油厂真空蒸馏车间内，高耸的塔器、管道与平台布满厂房。留意工业塔体、工人的身影与明亮的厂房灯光。"
       ]
     },
     {
@@ -927,12 +1026,13 @@
       "text": [
         "Public-domain historical record depicting 大公报 《解放军进入长沙》《赣南客遂川万安》《解放天水城》 (1949, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「解放军进入长沙」（1949，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "1958年8月2日，第一列玉门原油车抵达兰炼",
-        "第一列玉门原油车抵达兰炼"
+        "First Yumen Crude Oil Train Arrives at Lanzhou Refinery (1958)",
+        "第一列玉门原油车抵达兰州炼油厂（1958）"
       ],
       "creator": "《兰州炼油化工总厂志》编纂委员会",
       "date": "1958",
@@ -942,84 +1042,84 @@
       "attribution": "《兰州炼油化工总厂志》编纂委员会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1958%E5%B9%B48%E6%9C%882%E6%97%A5%EF%BC%8C%E7%AC%AC%E4%B8%80%E5%88%97%E7%8E%89%E9%97%A8%E5%8E%9F%E6%B2%B9%E8%BD%A6%E6%8A%B5%E8%BE%BE%E5%85%B0%E7%82%BC.png",
       "text": [
-        "Public-domain historical record depicting 1958年8月2日，第一列玉门原油车抵达兰炼 (1958, 《兰州炼油化工总厂志》编纂委员会). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「第一列玉门原油车抵达兰炼」（1958，《兰州炼油化工总厂志》编纂委员会）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "On 2 August 1958 the first train of Yumen crude oil arrived at the Lanzhou refinery. Look at the tank wagons on the siding, the crowd gathered beside them and the industrial buildings beyond.",
+        "1958年8月2日，首列玉门原油列车抵达兰州炼油厂。留意铁路线上的油罐车、围聚的人群与后方厂房。"
       ]
     },
     {
       "title": [
-        "Guang yu tu - er juan LOC 2008623187-22",
-        "西宁历史舆图古地图旧影"
+        "Statistical Table from the Guang Yu Tu Volume (I)",
+        "《广舆图》册页·钱粮统计表（一）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-gansu-provincial-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-22.jpg",
       "text": [
-        "Public-domain historical record depicting Guang yu tu - er juan LOC 2008623187-22 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西宁历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A printed table page from the volume associated with the Guang Yutu atlas, filled with columns of Chinese characters and figures. Look at the ruled grid, the vertical headings and the rows of official figures.",
+        "与《广舆图》相关册页中的雕版统计表页，填满竖排汉字与数字。留意界格、竖排标题与一列列官方数目。"
       ]
     },
     {
       "title": [
-        "Guang yu tu - er juan LOC 2008623187-22",
-        "西宁历史舆图古地图旧影"
+        "Statistical Table from the Guang Yu Tu Volume (II)",
+        "《广舆图》册页·钱粮统计表（二）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-gansu-provincial-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-22.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-22.tif",
       "text": [
-        "Public-domain historical record depicting Guang yu tu - er juan LOC 2008623187-22 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西宁历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A companion table page from the same volume, with tightly packed columns of characters and numbers. Look at the layout, the column headings and the uneven ink impressions of the woodblock.",
+        "同一册页中的另一幅统计表页，汉字与数字密排成列。留意版式、栏头与木刻印墨的深浅不均。"
       ]
     },
     {
       "title": [
-        "Guang yu tu - er juan LOC 2008623187-25",
-        "兰州历史舆图古地图旧影"
+        "Statistical Table from the Guang Yu Tu Volume (III)",
+        "《广舆图》册页·钱粮统计表（三）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-gansu-provincial-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-25.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-25.jpg",
       "text": [
-        "Public-domain historical record depicting Guang yu tu - er juan LOC 2008623187-25 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A further statistical page from the Guang Yu Tu volume, printed in a ruled grid with court and provincial figures. Look at the rows of numerals and the small headings running down the page.",
+        "《广舆图》册页中的又一幅统计表，以界格刻印官署与地方数目。留意成行的数字与竖排小标题。"
       ]
     },
     {
       "title": [
-        "Guang yu tu - er juan LOC 2008623187-25",
-        "兰州历史舆图古地图旧影"
+        "Statistical Table from the Guang Yu Tu Volume (IV)",
+        "《广舆图》册页·钱粮统计表（四）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-gansu-provincial-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-25.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-25.tif",
       "text": [
-        "Public-domain historical record depicting Guang yu tu - er juan LOC 2008623187-25 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "One more table page from the same atlas volume, showing dense columns of administrative records. Look at the paper joins, the ink of the border lines and the many small figures.",
+        "同一图册中的又一幅统计表页，密排行政与钱粮记录。留意纸张接缝、边框墨线与密集的小字数字。"
       ]
     },
     {
       "title": [
-        "The famine victims of Lanzhou at Zhongshan bridge",
-        "兰州饥民在中山桥乞食状况"
+        "Famine Victims at Zhongshan Bridge, Lanzhou (1928)",
+        "1928年兰州中山桥头的饥民"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown photographer / 佚名",
       "date": "1928",
       "image": "pd-gansu-provincial-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_famine_victims_of_Lanzhou_at_Zhongshan_bridge.jpg",
@@ -1027,195 +1127,219 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_famine_victims_of_Lanzhou_at_Zhongshan_bridge.jpg",
       "text": [
-        "Public-domain historical record depicting The famine victims of Lanzhou at Zhongshan bridge (1928, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州饥民在中山桥乞食状况」（1928，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A photograph from 1928 records famine victims gathered near Zhongshan Bridge in Lanzhou. Look at the group's worn clothes, the bridge structure and the street behind them; the image is a grave record of the famine years in Gansu.",
+        "这张1928年的照片记录了兰州中山桥附近聚集的饥民。留意人群破旧的衣着、桥梁结构与身后的街景；这是甘肃灾荒年代的沉痛影像。"
       ]
     },
     {
       "title": [
-        "9th-century face detail, Anonymous-Bodhisattva Leading the Way (cropped)",
-        "甘肃历史风光旧影"
+        "Face Detail from the Bodhisattva Leading the Way (9th century)",
+        "引路菩萨面部特写（9世纪）"
       ],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "creator": "Unknown artist / 佚名",
+      "date": "9th century",
       "image": "pd-gansu-provincial-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:9th-century_face_detail%2C_Anonymous-Bodhisattva_Leading_the_Way_%28cropped%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:9th-century_face_detail%2C_Anonymous-Bodhisattva_Leading_the_Way_%28cropped%29.jpg",
       "text": [
-        "Public-domain historical record depicting 9th-century face detail, Anonymous-Bodhisattva Leading the Way (cropped) (Early 20th century, Historical Archive). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A close detail of the face of the Bodhisattva Leading the Way from Dunhuang, painted in the ninth century. Look at the lowered eyes, the fine eyebrows and the soft shading of the cheek.",
+        "敦煌《引路菩萨图》中菩萨面部的特写，绘于9世纪。留意微垂的双眼、细眉与面颊柔和的晕染。"
       ]
     },
     {
-      "title": ["Anonymous-Bodhisattva Leading the Way", "甘肃历史风光旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Bodhisattva Leading the Way (9th century)",
+        "引路菩萨图（9世纪）"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "9th century",
       "image": "pd-gansu-provincial-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Anonymous-Bodhisattva_Leading_the_Way.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Anonymous-Bodhisattva_Leading_the_Way.jpg",
       "text": [
-        "Public-domain historical record depicting Anonymous-Bodhisattva Leading the Way (Early 20th century, Historical Archive). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "The Bodhisattva Leading the Way from Dunhuang leads a soul toward the Pure Land, surrounded by clouds and banners. Look at the tall figure, the small attendant or believer below and the curling cloud trails.",
+        "敦煌《引路菩萨图》描绘菩萨引导亡者往生净土，四周云气与幡带环绕。留意高立菩萨、下方的小人物与卷曲云尾。"
       ]
     },
     {
-      "title": ["Buda Tejaprabhā - Mercurio y Júpiter", "甘肃历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Tejaprabha Buddha with Mercury and Jupiter",
+        "炽盛光佛与水星、木星（敦煌绢画）"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "10th–11th century",
       "image": "pd-gansu-provincial-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buda_Tejaprabh%C4%81_-_Mercurio_y_J%C3%BApiter.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buda_Tejaprabh%C4%81_-_Mercurio_y_J%C3%BApiter.jpg",
       "text": [
-        "Public-domain historical record depicting Buda Tejaprabhā - Mercurio y Júpiter (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A Dunhuang painting of Tejaprabha Buddha includes personified planets such as Mercury and Jupiter among his attendants. Look at the flame-backed Buddha, the courtly figures around him and the zodiac signs.",
+        "敦煌炽盛光佛绢画中，水星、木星等行星被拟人化为佛的胁侍。留意火焰背光中的佛像、周围文士与黄道星座符号。"
       ]
     },
     {
       "title": [
-        "Buda Tejaprabhā - Venus como un varón con laúd",
-        "甘肃历史风光旧影"
+        "Tejaprabha Buddha with Venus as a Lute Player",
+        "炽盛光佛与手持琵琶的太白金星"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown artist / 佚名",
+      "date": "10th–11th century",
       "image": "pd-gansu-provincial-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buda_Tejaprabh%C4%81_-_Venus_como_un_var%C3%B3n_con_la%C3%BAd.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buda_Tejaprabh%C4%81_-_Venus_como_un_var%C3%B3n_con_la%C3%BAd.jpg",
       "text": [
-        "Public-domain historical record depicting Buda Tejaprabhā - Venus como un varón con laúd (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "In this Dunhuang Tejaprabha painting, Venus appears as a young man holding a lute. Look at the musician's robe, the instrument and the surrounding planets and stars.",
+        "在这幅敦煌炽盛光佛图中，太白金星被描绘为手持琵琶的青年。留意乐师的衣袍、乐器与周围星辰。"
       ]
     },
     {
       "title": [
-        "Buda Tejaprabhā sentado en un carro tirado por un buey y rodeado por los cinco planetas",
-        "甘肃历史风光旧影"
+        "Tejaprabha Buddha on an Ox-Drawn Cart",
+        "炽盛光佛乘牛车图"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown artist / 佚名",
+      "date": "10th–11th century",
       "image": "pd-gansu-provincial-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buda_Tejaprabh%C4%81_sentado_en_un_carro_tirado_por_un_buey_y_rodeado_por_los_cinco_planetas.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buda_Tejaprabh%C4%81_sentado_en_un_carro_tirado_por_un_buey_y_rodeado_por_los_cinco_planetas.jpg",
       "text": [
-        "Public-domain historical record depicting Buda Tejaprabhā sentado en un carro tirado por un buey y rodeado por los cinco planetas (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A Dunhuang painting shows Tejaprabha Buddha seated on a cart drawn by an ox and surrounded by the five planets. Look at the wooden cart, the ox and the attendant figures with their celestial emblems.",
+        "敦煌绢画中，炽盛光佛坐于牛拉的车舆上，五曜环绕。留意木车、拉车的牛与带有星曜标志的从者。"
       ]
     },
     {
       "title": [
-        "Buddhist donatress label QS:Len,\"Buddhist donatress\"",
-        "甘肃历史风光旧影"
+        "Buddhist Donatress",
+        "佛教女供养人像"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buddhist_donor%2C_Guiyi_era.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buddhist_donor%2C_Guiyi_era.jpg",
       "text": [
-        "Public-domain historical record depicting Buddhist donatress label QS:Len,\"Buddhist donatress\" (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A Buddhist donatress from Dunhuang kneels in a long patterned robe. Look at the ornate hair, the layered sleeves and the faded colours of the wall painting.",
+        "敦煌佛教女供养人跪坐于地，身着花纹长衣。留意繁复的发饰、层叠衣袖与壁画的褪色。"
       ]
     },
     {
-      "title": ["Buddhist donors from Cave 98 at Mo-kao", "甘肃历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Buddhist Donors from Cave 98 at Mogao",
+        "莫高窟第98窟供养人像"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buddhist_donors_from_Cave_98_at_Mo-kao.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buddhist_donors_from_Cave_98_at_Mo-kao.jpg",
       "text": [
-        "Public-domain historical record depicting Buddhist donors from Cave 98 at Mo-kao (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A row of Buddhist donors painted in Mogao Cave 98 stands in long robes with distinguishing headgear. Look at the changing costumes, the inscription tablets beside each figure and the worn pigment.",
+        "莫高窟第98窟壁画中的供养人行列，长袍与冠帽各具特征。留意服饰变化、人物身旁的榜题与斑驳颜料。"
       ]
     },
     {
       "title": [
-        "Buddhist donors in T'ang costume, Mo-kao Cave",
-        "甘肃历史风光旧影"
+        "Buddhist Donors in Tang Costume",
+        "唐代服饰供养人像"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buddhist_donors_in_T%27ang_costume%2C_Mo-kao_Cave.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buddhist_donors_in_T%27ang_costume%2C_Mo-kao_Cave.jpg",
       "text": [
-        "Public-domain historical record depicting Buddhist donors in T'ang costume, Mo-kao Cave (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Buddhist donors wearing Tang-style dress appear in a Dunhuang wall painting. Look at their wide sleeves, round collars and the layered skirts that show the fashion of the period.",
+        "敦煌壁画中身着唐式服装的供养人。留意宽袖、圆领与层叠裙裾所呈现的时代风尚。"
       ]
     },
     {
-      "title": ["Divinité terrible", "甘肃历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Fierce Deity (Dunhuang Painting)",
+        "威猛神灵像（敦煌绢画）"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Divinit%C3%A9_terrible.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Divinit%C3%A9_terrible.jpg",
       "text": [
-        "Public-domain historical record depicting Divinité terrible (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A fierce protective deity from Dunhuang is painted with glaring eyes, muscular limbs and flame-like hair. Look at the raised weapons, the flowing scarves and the billowing fire around the figure.",
+        "敦煌绢画中的威猛护法神，怒目圆睁、肢体有力，发如火焰。留意高举的兵器、飘动的帛带与周身火焰。"
       ]
     },
     {
-      "title": ["FireLanceAndGrenade10thCenturyDunhuang", "敦煌历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Fire Lance and Grenade in a 10th-Century Dunhuang Painting",
+        "敦煌壁画中的火枪与手榴弹（10世纪）"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:FireLanceAndGrenade10thCenturyDunhuang.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:FireLanceAndGrenade10thCenturyDunhuang.jpg",
       "text": [
-        "Public-domain historical record depicting FireLanceAndGrenade10thCenturyDunhuang (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「敦煌历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A detail from a Dunhuang painting shows a figure holding a fire-lance and another object resembling early grenades. Look at the long tube, the small round projectile and the stance of the figure.",
+        "敦煌绘画细节中，一人手持长管火枪与类似早期手榴弹的器物。留意长管、圆形弹体与人物姿态。"
       ]
     },
     {
-      "title": ["Full Portrait of Lady Liang-kuo", "甘肃港口人物肖像旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Full Portrait of Lady Liangguo",
+        "凉国夫人全像"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Full_Portrait_of_Lady_Liang-kuo.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Full_Portrait_of_Lady_Liang-kuo.png",
       "text": [
-        "Public-domain historical record depicting Full Portrait of Lady Liang-kuo (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃港口人物肖像旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A full-length portrait from Dunhuang shows Lady Liangguo standing in an elaborate robe and headdress. Look at the long sleeves, the floral ornaments and the small attendants at her sides.",
+        "敦煌所出凉国夫人全身像，人物身着华服、头戴繁复冠饰。留意长袖、花饰与两侧侍从。"
       ]
     },
     {
-      "title": ["Lady Chai, aka Lady Liang-kuo", "甘肃历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Lady Chai, also known as Lady Liangguo",
+        "柴氏夫人（凉国夫人）像"
+      ],
+      "creator": "Unknown artist / 佚名",
+      "date": "10th century",
       "image": "pd-gansu-provincial-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Lady_Chai%2C_aka_Lady_Liang-kuo.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Lady_Chai%2C_aka_Lady_Liang-kuo.jpg",
       "text": [
-        "Public-domain historical record depicting Lady Chai, aka Lady Liang-kuo (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「甘肃历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A portrait identifies Lady Chai, also titled Lady Liangguo, in ceremonial dress. Look at the elaborate crown, the layered robes and the inscription identifying the sitter.",
+        "画像署明柴氏夫人，即凉国夫人，身着礼服。留意华丽冠饰、层叠衣袍与标明身份的题记。"
       ]
     },
     {
-      "title": ["Map of cave 16 and 17", "敦煌历史舆图旧影（1908）"],
+      "title": [
+        "Plan of Mogao Caves 16 and 17 (1908)",
+        "莫高窟第16、17窟平面图（1908）"
+      ],
       "creator": "Aurel Stein",
       "date": "1908",
       "image": "pd-gansu-provincial-museum-078.webp",
@@ -1224,8 +1348,8 @@
       "attribution": "Aurel Stein · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Map_of_cave_16_and_17.jpg",
       "text": [
-        "Public-domain historical record depicting Map of cave 16 and 17 (1908, Aurel Stein). Selected independently as visual heritage context for 甘肃 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「敦煌历史舆图旧影（1908）」（1908，Aurel Stein）。本展厅为独立策展的甘肃历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Aurel Stein's plan of Mogao Caves 16 and 17 shows the outer cave and the small library cave where manuscripts were found. Look at the walls, doorways and the narrow chamber labelled 17.",
+        "斯坦因绘制的莫高窟第16、17窟平面图，标出外层洞窟与发现写本的小型藏经洞。留意墙体、门道与标注为17的狭小石室。"
       ]
     }
   ],

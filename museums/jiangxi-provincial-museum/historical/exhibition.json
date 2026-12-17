@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Kiukiang Wharf", "九江码头"],
+      "title": [
+        "Kiukiang Wharf",
+        "九江码头"
+      ],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum.jpg",
@@ -20,10 +23,10 @@
     },
     {
       "title": [
-        "Zhi li ge sheng yu di quan tu - Zhang zong jing - btv1b55009450c (07 of 22)",
-        "江西历史影像"
+        "Map of Jiangxi from the 1806 Provincial Atlas",
+        "《直隶各省舆地全图》江西分幅（1806）"
       ],
-      "creator": "Chang-Tsung-ching (17..-18.. ; cartographe). Auteur du texte",
+      "creator": "Chang Tsung-ching",
       "date": "1806",
       "image": "pd-jiangxi-provincial-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zhi_li_ge_sheng_yu_di_quan_tu_-_Zhang_zong_jing_-_btv1b55009450c_%2807_of_22%29.jpg",
@@ -31,12 +34,15 @@
       "attribution": "Chang-Tsung-ching (17..-18.. ; cartographe). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Zhi_li_ge_sheng_yu_di_quan_tu_-_Zhang_zong_jing_-_btv1b55009450c_%2807_of_22%29.jpg",
       "text": [
-        "This historical image, dated 1806, shows Zhi li ge sheng yu di quan tu - Zhang zong jing - btv1b55009450c (07 of 22). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1806）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This sheet from the 1806 atlas Zhi li ge sheng yu di quan tu depicts Jiangxi within a grid of latitude and longitude. Look at the fine river lines, the mountain symbols and the Latin lettering across the top; settlements are marked with small labels.",
+        "这幅地图出自1806年《直隶各省舆地全图》的江西分幅，以经纬网格经纬排布。留意细密的河流线条、山形符号与图上方的拉丁字母标注；城镇散布在小字标签之间。"
       ]
     },
     {
-      "title": ["KIU-KIANG", "江西历史影像"],
+      "title": [
+        "Kiukiang Bund and Foreign Buildings (before 1898)",
+        "九江江岸与西式建筑（1898年前）"
+      ],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum-03.webp",
@@ -45,12 +51,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KIU-KIANG.jpg",
       "text": [
-        "This historical image, dated before 1898, shows KIU-KIANG. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The waterfront at Kiukiang (Jiujiang) is lined with Western-style buildings and boats along the river. Look at the colonnaded facades, the jetties and the low hills behind; the photograph shows the treaty-port landscape before 1898.",
+        "九江江岸上排列着西式建筑，江面停泊着船只。留意成排的柱廊立面、栈桥与远处低缓的山丘；照片记录了1898年前通商口岸的风貌。"
       ]
     },
     {
-      "title": ["STREET GROUPS, KIU-KIANG", "江西历史影像"],
+      "title": [
+        "Street Group at Kiukiang",
+        "九江街头人群"
+      ],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum-04.webp",
@@ -59,30 +68,33 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:STREET_GROUPS%2C_KIU-KIANG.jpg",
       "text": [
-        "This historical image, dated before 1898, shows STREET GROUPS, KIU-KIANG. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A group of townspeople gathers in a street in Kiukiang, with a child in a bright hat in the foreground. Look at the varied clothing, the doorway behind them and the observant poses.",
+        "九江街头聚集着一群居民，前景中有一个戴着醒目帽子的孩子。留意各异的衣着、身后的门廊与众人观看镜头的姿态。"
       ]
     },
     {
       "title": [
-        "Intelligence for children in Jiangxi province, 1930",
-        "江西历史影像"
+        "Intelligence Test Diagram, Jiangxi (1930)",
+        "江西儿童智力测验图示（1930）"
       ],
       "creator": "Jiangxi Bureau for Intelligence Testing",
-      "date": "1930-02",
+      "date": "1930",
       "image": "pd-jiangxi-provincial-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Intelligence_for_children_in_Jiangxi_province%2C_1930.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Jiangxi Bureau for Intelligence Testing · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Intelligence_for_children_in_Jiangxi_province%2C_1930.png",
       "text": [
-        "This historical image, dated 1930-02, shows Intelligence for children in Jiangxi province, 1930. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930-02）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This simple outline map was reproduced in a 1930 report on children's intelligence testing in Jiangxi. Look at the province outline, the straight lines linking places and the small Chinese labels; it shows how a test diagram was used.",
+        "这幅简明的轮廓地图出自1930年一份关于江西儿童智力测验的报告。留意省界轮廓、连接各地的直线与细小中文标注；它展示了测验图形如何被使用。"
       ]
     },
     {
-      "title": ["PSM V67 D532 A view of the college halls", "江西历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "College Halls in the Mountains (1905)",
+        "山间书院建筑（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-jiangxi-provincial-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:PSM_V67_D532_A_view_of_the_college_halls.png",
@@ -90,13 +102,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:PSM_V67_D532_A_view_of_the_college_halls.png",
       "text": [
-        "This historical image, dated 1905, shows PSM V67 D532 A view of the college halls. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1905）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A cluster of traditional tiled buildings sits among trees and hills, described in the source as a view of college halls. Look at the stepped roofs, the wooded slopes behind and the quiet courtyard spaces.",
+        "传统瓦顶建筑群掩映在树木与山丘之间，原始资料称其为书院殿舍。留意层叠的屋顶、后方林木覆盖的山坡与安静的院落空间。"
       ]
     },
     {
-      "title": ["PSM V67 D525 View on ascending kuling pass", "江西历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Ascending Kuling Pass (1905)",
+        "登牯岭山道（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-jiangxi-provincial-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:PSM_V67_D525_View_on_ascending_kuling_pass.png",
@@ -104,16 +119,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:PSM_V67_D525_View_on_ascending_kuling_pass.png",
       "text": [
-        "This historical image, dated 1905, shows PSM V67 D525 View on ascending kuling pass. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1905）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A stone path climbs steeply between rocky cliffs on the way to Kuling. Look at the rough steps, the dark rock walls and the vegetation clinging to the slopes; the photograph comes from a 1905 article on the region.",
+        "一条石阶山路在岩石峭壁之间陡峭上升，通往牯岭。留意粗糙的台阶、深色岩壁与附着在坡上的植被；照片出自1905年介绍该地区的文章。"
       ]
     },
     {
       "title": [
-        "Streets in Nanchang, Jiangxi, Postcard, 1920s",
-        "江西历史影像"
+        "Street in Nanchang (1920s)",
+        "南昌街市（1920年代）"
       ],
-      "creator": "Unknown photographer",
+      "creator": "Unknown photographer / 佚名",
       "date": "1920s",
       "image": "pd-jiangxi-provincial-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Streets_in_Nanchang%2C_Jiangxi%2C_Postcard%2C_1920s.jpg",
@@ -121,12 +136,15 @@
       "attribution": "Unknown photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Streets_in_Nanchang%2C_Jiangxi%2C_Postcard%2C_1920s.jpg",
       "text": [
-        "This historical image, dated 1920s, shows Streets in Nanchang, Jiangxi, Postcard, 1920s. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1920s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A postcard view looks down a busy street in Nanchang lined with shop signs and wooden buildings. Look at the pedestrians, the vehicles and the tall poles along the road.",
+        "这张明信片展现南昌一条热闹的街道，两侧是店铺招牌与木构房屋。留意街上的行人、车辆与沿路竖立的长杆。"
       ]
     },
     {
-      "title": ["Tcitp d707 landmark at kiukiang", "江西历史影像"],
+      "title": [
+        "Rocky Landmark at Kiukiang (1908)",
+        "九江江中地标（1908）"
+      ],
       "creator": "Arnold Wright",
       "date": "1908",
       "image": "pd-jiangxi-provincial-museum-09.webp",
@@ -135,12 +153,15 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d707_landmark_at_kiukiang.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d707 landmark at kiukiang. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A steep rock formation rises from the water as a landmark near Kiukiang. Look at the dark crag, the small structure on top and the boats passing around its base.",
+        "一块陡峭的岩石从江面突起，成为九江附近的地标。留意深色崖体、顶端的小构筑物以及绕行其下的船只。"
       ]
     },
     {
-      "title": ["Tai-ping-koong", "江西历史影像"],
+      "title": [
+        "Tai-ping-koong Temple near Kiukiang",
+        "九江附近的太平宫"
+      ],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-jiangxi-provincial-museum-10.webp",
@@ -149,16 +170,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tai-ping-koong.jpg",
       "text": [
-        "This historical image, dated before 1898, shows Tai-ping-koong. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph shows the gateway and walls of Tai-ping-koong, a temple site in the hill country outside Kiukiang. Look at the tiled gate, the masonry walls and the figures gathered in front.",
+        "照片展示了九江郊外山间的太平宫，可见山门与院墙。留意瓦顶门楼、砖石墙体与门前聚集的人影。"
       ]
     },
     {
       "title": [
-        "亚新地学社1936年《袖珍中华全图》--09江西省",
-        "亚新地学社1936年《袖珍中华全图》--09江西省"
+        "Jiangxi in the 1936 Pocket Atlas of China",
+        "《袖珍中华全图》江西省图（1936）"
       ],
-      "creator": "武昌亚新地学社",
+      "creator": "Wuchang Yaxin Geographical Society / 武昌亚新地学社",
       "date": "1936",
       "image": "pd-jiangxi-provincial-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--09%E6%B1%9F%E8%A5%BF%E7%9C%81.jpg",
@@ -166,13 +187,16 @@
       "attribution": "武昌亚新地学社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--09%E6%B1%9F%E8%A5%BF%E7%9C%81.jpg",
       "text": [
-        "This historical image, dated 1936, shows 亚新地学社1936年《袖珍中华全图》--09江西省. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了亚新地学社1936年《袖珍中华全图》--09江西省（1936）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This 1936 map of Jiangxi uses colored administrative areas with railways and rivers marked across the province. Look at the mountain ranges in the south and the scale or legend along the border.",
+        "这幅1936年江西省图以彩色区分行政区域，并标出省内铁路与河流。留意南部山脉的分布以及边框旁的比例尺或图例。"
       ]
     },
     {
-      "title": ["光绪泰和城池", "光绪泰和城池"],
-      "creator": "泰和县志",
+      "title": [
+        "Plan of Taihe County City (1878)",
+        "泰和县城池图（1878）"
+      ],
+      "creator": "《泰和县志》（1878）",
       "date": "1878",
       "image": "pd-jiangxi-provincial-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E7%BB%AA%E6%B3%B0%E5%92%8C%E5%9F%8E%E6%B1%A0.jpg",
@@ -180,33 +204,33 @@
       "attribution": "泰和县志 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%85%89%E7%BB%AA%E6%B3%B0%E5%92%8C%E5%9F%8E%E6%B1%A0.jpg",
       "text": [
-        "This historical image, dated 1878, shows 光绪泰和城池. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了光绪泰和城池（1878）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A woodblock plan of Taihe's walled city from the 1878 gazetteer shows the city walls, gates and internal streets. Look at the oval wall, the gate towers and the labels inside the city; the top of the plan is oriented south.",
+        "这幅木刻城池图出自1878年《泰和县志》，描绘城墙、城门与城内街巷。留意椭圆形的城垣、城门楼与城内的小字标注；图的上方朝南。"
       ]
     },
     {
       "title": [
-        "江西一十三府一州總圖 江西通志 1683",
-        "江西一十三府一州總圖 江西通志 1683"
+        "General Map of Jiangxi's Prefectures (1683)",
+        "《江西通志》江西十三府一州总图（1683）"
       ],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
-      "date": "1883",
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
+      "date": "1683",
       "image": "pd-jiangxi-provincial-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%A5%BF%E4%B8%80%E5%8D%81%E4%B8%89%E5%BA%9C%E4%B8%80%E5%B7%9E%E7%B8%BD%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%A5%BF%E4%B8%80%E5%8D%81%E4%B8%89%E5%BA%9C%E4%B8%80%E5%B7%9E%E7%B8%BD%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "This historical image, dated 1883, shows 江西一十三府一州總圖 江西通志 1683. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西一十三府一州總圖 江西通志 1683（1883）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This double-page woodblock map comes from the 1683 Jiangxi tongzhi and shows the province's thirteen prefectures and one department. Look at the mountain chains around the border, the river systems and the names placed across the province.",
+        "这幅双页木刻地图出自1683年《江西通志》，呈现全省十三府一州。留意省界周围的山脉、汇流的河系以及分布全省的府州名称。"
       ]
     },
     {
       "title": [
-        "Farmers of forty centuries - Valley of rice fields - Kiangsi province - China",
-        "江西历史影像"
+        "Rice Fields in a Jiangxi Valley (1911)",
+        "江西山谷稻田（1911）"
       ],
-      "creator": "Underwood &amp; Underwood, N. Y.",
+      "creator": "Underwood & Underwood",
       "date": "1911",
       "image": "pd-jiangxi-provincial-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Valley_of_rice_fields_-_Kiangsi_province_-_China.jpg",
@@ -214,13 +238,16 @@
       "attribution": "Underwood &amp; Underwood, N. Y. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Farmers_of_forty_centuries_-_Valley_of_rice_fields_-_Kiangsi_province_-_China.jpg",
       "text": [
-        "This historical image, dated 1911, shows Farmers of forty centuries - Valley of rice fields - Kiangsi province - China. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A valley floor in Jiangxi is covered with young rice fields, with low hills rising on both sides. Look at the flooded plots, the dividing ridges and the figure working in the foreground; the image comes from Farmers of Forty Centuries.",
+        "江西一处山谷的田地上种着新插的秧苗，两侧低丘起伏。留意水田的田埂、蓄水的田块与前景中劳作的人；影像出自《四千年农夫》。"
       ]
     },
     {
-      "title": ["PSM V67 D520 White deer college", "江西历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "White Deer Grotto College (1905)",
+        "白鹿洞书院（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-jiangxi-provincial-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:PSM_V67_D520_White_deer_college.png",
@@ -228,234 +255,237 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:PSM_V67_D520_White_deer_college.png",
       "text": [
-        "This historical image, dated 1905, shows PSM V67 D520 White deer college. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1905）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "The buildings of White Deer Grotto College sit at the foot of wooded mountains. Look at the white walls, tiled roofs and the grove of trees framing the halls; the photograph dates from 1905.",
+        "白鹿洞书院的建筑坐落在林木葱郁的山麓。留意白墙、瓦顶与掩映殿舍的树丛；照片拍摄于1905年。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Stone Pagoda near Jiujiang",
+        "九江古塔"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2801_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2801_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A multi-storey stone pagoda stands on a hillside beside the water near Jiujiang. Look at the weathered brick body, the arched openings and the figures gathered at its base; the photograph is from Bernières's album of Kiukiang.",
+        "九江附近一处临水山坡上矗立着多层古塔。留意风化的塔身、拱形券洞与塔脚聚集的人影；照片出自伯尼埃尔的九江影集。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Boats on the River near Jiujiang",
+        "九江江面舟船"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2822_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2822_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "Several small boats with passengers and a larger vessel lie on the river near Jiujiang. Look at the low hulls, the long poles and the boatmen moving across the water; the view records river traffic in the treaty port.",
+        "九江附近的江面上停着几艘载客小舟与一艘较大的船只。留意低矮的船身、长篙与撑船渡水的人；画面记录了通商口岸的水上交通。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Women and Children at Kiukiang",
+        "九江妇女与儿童"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2827_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2827_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A group of women and children in traditional dress gathers in a courtyard with a Western-dressed man standing behind them. Look at the children's hats, the layered clothing and the brick wall of the compound.",
+        "一群身穿传统服饰的妇女与儿童聚集在院中，后方站着一位西式装束的男子。留意孩童的帽子、层叠的衣裙与院落的砖墙。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Market Street in Jiujiang",
+        "九江街市"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2823_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2823_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A market street in Jiujiang is shaded by cloth awnings, with baskets and goods spread on the ground. Look at the hanging cloth, the shoppers and the low wooden shopfronts along the lane.",
+        "九江一条集市街巷上方搭着布棚，地面摆满竹篮与货物。留意悬垂的布幔、选购的行人与沿巷低矮的木店门面。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Western Building at Kiukiang",
+        "九江西式建筑"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2829_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2829_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A large Western-style building with a veranda stands near the waterfront in Kiukiang. Look at the arched openings, the veranda posts and the trees around the compound; the architecture reflects treaty-port influence.",
+        "九江江岸附近矗立着一座带外廊的西式建筑。留意券拱开口、外廊立柱与院落周围的树木；这类建筑体现了通商口岸的影响。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Teachers and Students at Kiukiang",
+        "九江师生合影"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2816_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2816_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A group of boys and men poses in front of a building, some holding chairs or objects. Look at the rows of faces, the traditional jackets and the doorway behind the group.",
+        "一群男孩与成年男子在建筑前合影，有人手扶着椅子或物件。留意成排的面孔、传统上衣与人群身后的门洞。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Street Scene in Jiujiang",
+        "九江街巷"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2814_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2814_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A narrow street in Jiujiang is lined with tiled shopfronts and people carrying loads. Look at the sloping roofs, the baskets and the figures moving along the road.",
+        "九江的一条窄街两侧是瓦顶店铺，行人挑担往来。留意倾斜的屋面、竹篮以及沿街行走的人影。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Woman Carrying a Pole",
+        "挑担的妇人"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2821_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2821_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A woman in a large round hat balances a carrying pole with baskets on a road near Jiujiang. Look at the wide hat, the suspended baskets and the companions walking behind her; the photograph records everyday transport.",
+        "九江附近的道路上，一位戴着大圆帽的妇人挑着扁担与竹篮。留意宽大的帽子、悬垂的篮筐与身后同行的路人；照片记录了日常的挑运方式。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Ceremonial Archway in Jiujiang",
+        "九江牌坊"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2825_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2825_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "An elaborate Chinese ceremonial archway with curved tiled roofs spans a street near Jiujiang. Look at the carved brackets, the layered eaves and the people standing beneath the structure.",
+        "九江附近一座雕饰繁复的中式牌坊横跨街巷，带弯翘的瓦顶。留意雕花斗拱、层叠飞檐与牌坊下驻足的人。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Countryside near Jiujiang",
+        "九江近郊山景"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2815_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2815_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A rocky hillside dotted with trees and a few figures rises near Jiujiang. Look at the weathered stones, the sparse vegetation and the people resting among the rocks.",
+        "九江附近一处岩石山坡上点缀着树木与人影。留意风化的山石、稀疏的草木与在石间歇息的人。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Market Stall in Jiujiang",
+        "九江集市摊位"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2818_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2818_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A crowded stall in Jiujiang is filled with baskets and piles of goods, with customers gathered around. Look at the woven baskets, the produce and the hands reaching toward the counter.",
+        "九江一处拥挤的摊位堆满竹筐与货物，顾客围在摊前。留意编织的筐篓、摊上的货品与伸向柜台的手。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino",
-        "江西历史影像"
+        "Junk Harbour at Jiujiang",
+        "九江港湾帆船"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
-      "date": "1930",
+      "creator": "Auguste Mouillesaux de Bernières",
+      "date": "late 19th–early 20th century",
       "image": "pd-jiangxi-provincial-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2824_of_40%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2824_of_40%29.jpg",
       "text": [
-        "This historical image, dated 1930, shows 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes impériales chino. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了江西历史影像（1930）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "A harbour near Jiujiang is crowded with sailing junks and moored boats. Look at the tall masts, the small houseboat in the foreground and the low bank behind the fleet.",
+        "九江附近的港湾里停满帆船与木舟。留意高耸的桅杆、前景的小船屋与船队后方低矮的岸线。"
       ]
     },
     {
-      "title": ["0964.a", "江西教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Harbour View, Jiujiang",
+        "九江港口远眺"
+      ],
+      "creator": "Unknown photographer / 佚名",
+      "date": "early 20th century",
       "image": "pd-jiangxi-provincial-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2194.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2194.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江西教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A view across the water at Jiujiang shows boats and a white building on the opposite bank. Look at the stepped hulls in the foreground and the buildings rising above the waterfront.",
+        "隔水眺望九江，江面停着舟船，对岸可见一座白色建筑。留意前景层叠的船身与江岸上方升起的建筑。"
       ]
     },
     {
       "title": [
-        "36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes...",
-        "广州历史风光旧影（1930）"
+        "Group Outdoors near Guangzhou (1930)",
+        "广州郊外人群（1930）"
       ],
-      "creator": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe",
+      "creator": "Auguste Mouillesaux de Bernières",
       "date": "1930",
       "image": "pd-jiangxi-provincial-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2812_of_40%29.jpg",
@@ -463,8 +493,8 @@
       "attribution": "Mouillesaux de Bernières, Auguste (18..-19..?). Photographe · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:36_phot._de_Kiou-kiang_%28Kiangsi%29_et_de_Canton%2C_par_Aug._Mouillesaux_de_Berni%C3%A8res%2C_directeur_aux_Douanes_imp%C3%A9riales_chinoises._Don_de_Mme_Berni%C3%A8res-Henraux_en_1930_-_btv1b532161479_%2812_of_40%29.jpg",
       "text": [
-        "Public-domain historical record depicting 36 phot. de Kiou-kiang (Kiangsi) et de Canton, par Aug. Mouillesaux de Bernières, directeur aux Douanes... (1930, Mouillesaux de Bernières, Auguste (18..-19..?). Photographe). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1930）」（1930，Mouillesaux de Bernières, Auguste (18..-19..?). Photographe）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A group of people in traditional dress gathers outdoors under trees outside Guangzhou. Look at the varied hats, the seated and standing figures and the foliage around them.",
+        "一群身穿传统服饰的人聚集在广州郊外的树荫下。留意各式的帽子、坐着与站着的人以及四周的枝叶。"
       ]
     },
     {
@@ -482,7 +512,8 @@
       "text": [
         "Public-domain historical record depicting 1935 怀玉山之战后被俘的红军将领刘畴西 方志敏 王如痴 (1935, 《中华(上海)》 1935). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「怀玉山之战后被俘的红军将领刘畴西」（1935，《中华(上海)》 1935）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -499,11 +530,15 @@
       "text": [
         "Public-domain historical record depicting President Chiang Kai-shek celebrated his sixty-first birthday 03 (1947, Hu Chung-hsien). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「美國國務卿馬歇爾夫婦特自華府致電蔣主席暨夫人表示祝」（1947，Hu Chung-hsien）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Gannan 1940s 9", "江西历史风光旧影（1939）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Street Scene in Gannan (1939)",
+        "赣南城镇街景（1939）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1939",
       "image": "pd-jiangxi-provincial-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gannan_1940s_9.jpg",
@@ -511,48 +546,48 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gannan_1940s_9.jpg",
       "text": [
-        "Public-domain historical record depicting Gannan 1940s 9 (1939, Unknown author Unknown author). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江西历史风光旧影（1939）」（1939，Unknown author Unknown author）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A street in Gannan is lined with two-storey arcaded buildings and utility poles. Look at the shopfronts, the pedestrians and the long perspective down the road; the photograph dates from 1939.",
+        "赣南一条街道两侧是两层带廊建筑与电线杆。留意店铺门面、街上的行人与道路延伸的纵深；照片拍摄于1939年。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 33 Jiangxi 2",
-        "西安历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Jiangxi (II) (1558)",
+        "《广舆图》江西图页（二）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-jiangxi-provincial-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_33_Jiangxi_2.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_33_Jiangxi_2.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 33 Jiangxi 2 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This woodblock page from the 1558 Guang Yutu belongs to the Jiangxi section of Luo Hongxian's atlas. Look at the ruled frame, the vertical text and the map details; compare its layout with the other Jiangxi page in this gallery.",
+        "这一页出自罗洪先1558年增补本《广舆图》的江西部分。留意界栏、竖排文字与地图细节，并与本展厅另一幅江西图页对照。"
       ]
     },
     {
       "title": [
-        "Guang Yutu 1558 Vol 1 Pg 34 Jiangxi 3",
-        "西安历史舆图古地图旧影"
+        "Map Page from the Guang Yutu: Jiangxi (III) (1558)",
+        "《广舆图》江西图页（三）（1558）"
       ],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-jiangxi-provincial-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_34_Jiangxi_3.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_34_Jiangxi_3.jpg",
       "text": [
-        "Public-domain historical record depicting Guang Yutu 1558 Vol 1 Pg 34 Jiangxi 3 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史舆图古地图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "A further woodblock page from the 1558 Guang Yutu continues the Jiangxi section. Look at the arrangement of text and cartographic details and compare it with the companion page.",
+        "这是1558年《广舆图》中续接江西部分的又一页刻本。留意文字与地图细节的编排，并与同组图页比较。"
       ]
     },
     {
       "title": [
-        "Nieuhof-Ambassade-vers-la-Chine-1665 0769",
-        "西安古塔江河旧影（1665）"
+        "View of Peking from Nieuhof's China (1665)",
+        "《荷使初访中国记》中的北京远眺（1665）"
       ],
       "creator": "Jacob van Meurs",
       "date": "1665",
@@ -562,8 +597,8 @@
       "attribution": "Jacob van Meurs · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0769.tif",
       "text": [
-        "Public-domain historical record depicting Nieuhof-Ambassade-vers-la-Chine-1665 0769 (1665, Jacob van Meurs). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安古塔江河旧影（1665）」（1665，Jacob van Meurs）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Engraved for Nieuhof's account of the Dutch embassy to China, this plate is captioned “Pekkina” and shows a landscape with palms, steep mountains and a pagoda. Look at the travellers in the foreground and the walled buildings among the trees.",
+        "这幅铜版画出自尼霍夫《荷使初访中国记》，图版题作“Pekkina”，画面有棕榈、陡峭山峰与古塔。留意前景的旅人与林木间的城郭建筑。"
       ]
     },
     {
@@ -581,11 +616,15 @@
       "text": [
         "Public-domain historical record depicting Crew 16 of the Doolittle Raid in Nanchang following capture by Japanese (1942) (1942, unknown Japanese military photographer). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「南昌历史风光旧影（1942）」（1942，unknown Japanese military photographer）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["九江府圖 江西通志 1683", "九江府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Jiujiang Prefecture from the 1683 Jiangxi Gazetteer",
+        "九江府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -593,13 +632,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 九江府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「九江府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Jiujiang Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘九江府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["南安府圖 江西通志 1683", "南安府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Nan'an Prefecture from the 1683 Jiangxi Gazetteer",
+        "南安府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -607,13 +649,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 南安府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南安府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Nan'an Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘南安府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["吉安府圖 江西通志 1683", "吉安府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Ji'an Prefecture from the 1683 Jiangxi Gazetteer",
+        "吉安府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -621,13 +666,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%90%89%E5%AE%89%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 吉安府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「吉安府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Ji'an Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘吉安府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["廣信府圖 江西通志 1683", "廣信府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Guangxin Prefecture from the 1683 Jiangxi Gazetteer",
+        "广信府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E4%BF%A1%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -635,13 +683,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E4%BF%A1%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 廣信府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣信府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Guangxin Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘广信府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["廬山之圖 江西通志 1683", "廬山之圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Mount Lu from the 1683 Jiangxi Gazetteer",
+        "庐山图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%AC%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -649,13 +700,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%BB%AC%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 廬山之圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廬山之圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map of Mount Lu from the 1683 Jiangxi tongzhi, showing its peaks, temples and paths. Look at the clustered mountain symbols, the routes winding between shrines and the labels marking scenic sites.",
+        "这幅木刻地图出自1683年《江西通志》，描绘庐山的峰峦、寺观与山路。留意密集的山形符号、穿行于祠庙间的路径与标注景点的文字。"
       ]
     },
     {
-      "title": ["建昌府圖 江西通志 1683", "建昌府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Jianchang Prefecture from the 1683 Jiangxi Gazetteer",
+        "建昌府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%BA%E6%98%8C%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -663,13 +717,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%BB%BA%E6%98%8C%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 建昌府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「建昌府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Jianchang Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘建昌府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["彭蠡之圖 江西通志 1683", "彭蠡之圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Poyang Lake (Pengli) from the 1683 Jiangxi Gazetteer",
+        "彭蠡图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E8%A0%A1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -677,13 +734,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%BD%AD%E8%A0%A1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 彭蠡之圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「彭蠡之圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Map of Poyang Lake (Pengli) from the 1683 Jiangxi tongzhi, showing the lake, its rivers and surrounding shores. Look at the open water, the branching channels and the settlements along the edge.",
+        "这幅木刻地图出自1683年《江西通志》，描绘彭蠡（鄱阳湖）及其入湖水系与周边岸线。留意开阔的水面、分叉的河道与沿岸聚落。"
       ]
     },
     {
-      "title": ["撫州府圖 江西通志 1683", "撫州府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Fuzhou Prefecture from the 1683 Jiangxi Gazetteer",
+        "抚州府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%92%AB%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -691,13 +751,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%92%AB%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 撫州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「撫州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Fuzhou Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘抚州府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["江西郡縣圖 江西通志 1683", "江西郡縣圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Prefectures and Counties of Jiangxi from the 1683 Jiangxi Gazetteer",
+        "江西郡县图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%A5%BF%E9%83%A1%E7%B8%A3%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -705,13 +768,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%B1%9F%E8%A5%BF%E9%83%A1%E7%B8%A3%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 江西郡縣圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「江西郡縣圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "General map of Jiangxi's prefectures and counties from the 1683 gazetteer. Look at the province outline, the rivers flowing toward Poyang Lake and the many county names.",
+        "这幅地图出自1683年《江西通志》，总览全省府县。留意省域轮廓、流向鄱阳湖的河流以及密集的县名标注。"
       ]
     },
     {
-      "title": ["滕王閣章江圖 江西通志 1683", "滕王閣章江圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Tengwang Pavilion and the Zhang River from the 1683 Jiangxi Gazetteer",
+        "滕王阁章江图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E6%BB%95%E7%8E%8B%E9%96%A3%E7%AB%A0%E6%B1%9F%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -719,13 +785,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%BB%95%E7%8E%8B%E9%96%A3%E7%AB%A0%E6%B1%9F%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 滕王閣章江圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「滕王閣章江圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Map from the 1683 Jiangxi tongzhi showing Tengwang Pavilion and the Zhang River in Nanchang. Look at the pavilion, the river beside it and the surrounding city streets and gates.",
+        "这幅地图出自1683年《江西通志》，描绘南昌滕王阁与章江。留意楼阁、旁侧江水与周边的城街城门。"
       ]
     },
     {
-      "title": ["瑞州府圖 江西通志 1683", "瑞州府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Ruizhou Prefecture from the 1683 Jiangxi Gazetteer",
+        "瑞州府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -733,13 +802,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%91%9E%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 瑞州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「瑞州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Ruizhou Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘瑞州府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["臨江府圖 江西通志 1683", "臨江府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Linjiang Prefecture from the 1683 Jiangxi Gazetteer",
+        "临江府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E8%87%A8%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -747,13 +819,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%87%A8%E6%B1%9F%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 臨江府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「臨江府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Linjiang Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘临江府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["袁州府圖 江西通志 1683", "袁州府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Yuanzhou Prefecture from the 1683 Jiangxi Gazetteer",
+        "袁州府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -761,13 +836,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%A2%81%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 袁州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「袁州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Yuanzhou Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘袁州府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["西山之圖 江西通志 1683", "西山之圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Xishan (West Mountain) from the 1683 Jiangxi Gazetteer",
+        "西山图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -775,13 +853,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%B1%B1%E4%B9%8B%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 西山之圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西山之圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Map of Xishan (West Mountain) from the 1683 gazetteer, with its ridges, temples and paths. Look at the wooded mountain symbols and the sites marked along the slopes.",
+        "这幅地图出自1683年《江西通志》，描绘西山及其山岭、寺观与山径。留意以林木山形绘出的峰峦与沿坡标注的地点。"
       ]
     },
     {
-      "title": ["贛州府圖 江西通志 1683", "贛州府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Ganzhou Prefecture from the 1683 Jiangxi Gazetteer",
+        "赣州府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E8%B4%9B%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -789,13 +870,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%B4%9B%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 贛州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贛州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Ganzhou Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘赣州府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["饒州府圖 江西通志 1683", "饒州府圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Raozhou Prefecture from the 1683 Jiangxi Gazetteer",
+        "饶州府图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%A5%92%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -803,13 +887,16 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%A5%92%E5%B7%9E%E5%BA%9C%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 饒州府圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「饒州府圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Woodblock map from the 1683 Jiangxi tongzhi showing Raozhou Prefecture and its surrounding rivers, mountains and settlements. Look at the fine water lines, the mountain symbols and the small labels marking towns and offices.",
+        "这幅木刻地图出自1683年《江西通志》，描绘饶州府及其周边河流、山脉与聚落。留意细密的水道线条、山形符号与标注城镇、官署的小字。"
       ]
     },
     {
-      "title": ["龍虎山圖 江西通志 1683", "龍虎山圖"],
-      "creator": "The original uploader was Symane at Gan Wikipedia .",
+      "title": [
+        "Map of Longhu Mountain from the 1683 Jiangxi Gazetteer",
+        "龙虎山图（《江西通志》1683）"
+      ],
+      "creator": "《江西通志》编修者 / compilers of Jiangxi tongzhi (1683)",
       "date": "1683",
       "image": "pd-jiangxi-provincial-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E8%99%8E%E5%B1%B1%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
@@ -817,8 +904,8 @@
       "attribution": "The original uploader was Symane at Gan Wikipedia . · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%BE%8D%E8%99%8E%E5%B1%B1%E5%9C%96_%E6%B1%9F%E8%A5%BF%E9%80%9A%E5%BF%97_1683.jpg",
       "text": [
-        "Public-domain historical record depicting 龍虎山圖 江西通志 1683 (1683, The original uploader was Symane at Gan Wikipedia .). Selected independently as visual heritage context for 江西 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「龍虎山圖」（1683，The original uploader was Symane at Gan Wikipedia .）。本展厅为独立策展的江西历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "Map of Longhu (Dragon-Tiger) Mountain from the 1683 Jiangxi tongzhi, showing its peaks, temples and Taoist sites. Look at the clustered ridges and the paths linking shrines in the mountains.",
+        "这幅地图出自1683年《江西通志》，描绘龙虎山的峰峦、宫观与道教遗迹。留意聚拢的山脊与连接山中祠庙的路径。"
       ]
     }
   ],

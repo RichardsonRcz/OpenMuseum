@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Archway in Quanzhou", "泉州牌坊"],
+      "title": [
+        "Archway in Quanzhou",
+        "泉州牌坊"
+      ],
       "creator": "Lai Afong",
       "date": "c. 1870",
       "image": "pd-fujian-museum.jpg",
@@ -20,10 +23,10 @@
     },
     {
       "title": [
-        "Bridge across harbor, Fujian, China, ca. 1910 (impa-m14125)",
-        "福建历史影像"
+        "Bridge across Harbour, Fujian (c. 1910)",
+        "福建跨港桥梁（约1910）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "c. 1910",
       "image": "pd-fujian-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_across_harbor%2C_Fujian%2C_China%2C_ca._1910_%28impa-m14125%29.jpg",
@@ -31,16 +34,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bridge_across_harbor%2C_Fujian%2C_China%2C_ca._1910_%28impa-m14125%29.jpg",
       "text": [
-        "This historical image, dated c. 1910, shows Bridge across harbor, Fujian, China, ca. 1910 (impa-m14125). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（c. 1910）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from c. 1910 shows a bridge crossing a coastal harbour inlet in Fujian with boats nearby. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1910的影像或版画记录了福建横跨海港入口的桥梁与附近舟船。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Bridge over river, Fuzhou, Fujian, China, ca.1911-1913 (impa-m5769)",
-        "福建历史影像"
+        "Bridge over River, Fuzhou (1911–1913)",
+        "福州跨河桥（约1911–1913）"
       ],
-      "creator": "Gold, Ralph G.",
+      "creator": "Unknown author / 佚名",
       "date": "between circa 1911 and circa 1913",
       "image": "pd-fujian-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_over_river%2C_Fuzhou%2C_Fujian%2C_China%2C_ca.1911-1913_%28impa-m5769%29.jpg",
@@ -48,13 +51,16 @@
       "attribution": "Gold, Ralph G. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bridge_over_river%2C_Fuzhou%2C_Fujian%2C_China%2C_ca.1911-1913_%28impa-m5769%29.jpg",
       "text": [
-        "This historical image, dated between circa 1911 and circa 1913, shows Bridge over river, Fuzhou, Fujian, China, ca.1911-1913 (impa-m5769). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（between circa 1911 and circa 1913）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from between circa 1911 and circa 1913 shows a bridge spanning the river at Fuzhou with piers and sampans below. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自between circa 1911 and circa 1913的影像或版画记录了福州跨江桥梁、桥墩与下方舢板。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Chin-Chew", "福建历史影像"],
-      "creator": "Lai Afong",
+      "title": [
+        "Chin-Chew (1860–1880)",
+        "泉州城景（1860–1880）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "between 1860 and 1880",
       "image": "pd-fujian-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chin-Chew.jpg",
@@ -62,13 +68,16 @@
       "attribution": "Lai Afong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chin-Chew.jpg",
       "text": [
-        "This historical image, dated between 1860 and 1880, shows Chin-Chew. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（between 1860 and 1880）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from between 1860 and 1880 shows the old city of Chin-Chew (Quanzhou) with tiled roofs, walls and hills behind. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自between 1860 and 1880的影像或版画记录了泉州老城的瓦顶、城墙与远处山丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Loewentheil-JohnThomson-Island Pagoda", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Island Pagoda near Fuzhou (c. 1870)",
+        "福州附近江心塔（约1870）"
+      ],
+      "creator": "Loewentheil / John Thomson",
       "date": "c. 1870",
       "image": "pd-fujian-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Loewentheil-JohnThomson-Island_Pagoda.jpg",
@@ -76,13 +85,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Loewentheil-JohnThomson-Island_Pagoda.jpg",
       "text": [
-        "This historical image, dated c. 1870, shows Loewentheil-JohnThomson-Island Pagoda. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（c. 1870）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from c. 1870 shows a pagoda standing on an island in the river near Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1870的影像或版画记录了福州附近江心岛上耸立的古塔。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Ging-sang-se Hokchew", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Ging-sang-se, Foochow (1879)",
+        "福州金山寺（1879）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1879",
       "image": "pd-fujian-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ging-sang-se_Hokchew.jpg",
@@ -90,16 +102,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ging-sang-se_Hokchew.jpg",
       "text": [
-        "This historical image, dated 1879, shows Ging-sang-se Hokchew. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（1879）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1879 shows the temple buildings of Ging-sang-se (Jinshan Temple) on a rocky islet in the river. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1879的影像或版画记录了江中岩岛上的福州金山寺建筑。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Photograph of The Hongkong and Shanghai Banking Corporation branch in Amoy (Xiamen), China",
-        "福建历史影像"
+        "Hongkong and Shanghai Banking Corporation Branch in Amoy (1911)",
+        "厦门汇丰银行分行（1911）"
       ],
-      "creator": "William Oram",
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-fujian-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_The_Hongkong_and_Shanghai_Banking_Corporation_branch_in_Amoy_%28Xiamen%29%2C_China.jpg",
@@ -107,13 +119,16 @@
       "attribution": "William Oram · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Photograph_of_The_Hongkong_and_Shanghai_Banking_Corporation_branch_in_Amoy_%28Xiamen%29%2C_China.jpg",
       "text": [
-        "This historical image, dated 1911, shows Photograph of The Hongkong and Shanghai Banking Corporation branch in Amoy (Xiamen), China. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（1911）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1911 shows the HSBC branch building in Amoy with its facade and the street before it. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1911的影像或版画记录了厦门汇丰银行分行的立面与门前街道。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Rapids near Yen-Ping City, River Min", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Rapids near Yanping on the Min River (before 1898)",
+        "延平附近闽江险滩（1898年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1898",
       "image": "pd-fujian-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Rapids_near_Yen-Ping_City%2C_River_Min.jpg",
@@ -121,13 +136,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Rapids_near_Yen-Ping_City%2C_River_Min.jpg",
       "text": [
-        "This historical image, dated before 1898, shows Rapids near Yen-Ping City, River Min. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1898 shows rapids on the Min River near Yanping with cliffs, rocks and boats. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自before 1898的影像或版画记录了延平附近闽江急流、礁石与舟船。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Yuen-fu Monastery, Fukien Province", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Yuen-fu Monastery, Fujian (before 1898)",
+        "福建延福寺（1898年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1898",
       "image": "pd-fujian-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yuen-fu_Monastery%2C_Fukien_Province.jpg",
@@ -135,27 +153,33 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yuen-fu_Monastery%2C_Fukien_Province.jpg",
       "text": [
-        "This historical image, dated before 1898, shows Yuen-fu Monastery, Fukien Province. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1898 shows the halls and walls of Yuen-fu Monastery in Fujian. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自before 1898的影像或版画记录了福建延福寺的殿宇与院墙。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Bridge of cloudy hills", "福建历史影像"],
-      "creator": "en:Justus Doolittle",
-      "date": "Unknown date",
+      "title": [
+        "Bridge of Cloudy Hills (Fujian)",
+        "福建云山桥"
+      ],
+      "creator": "Lai Afong",
+      "date": "19th century",
       "image": "pd-fujian-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_of_cloudy_hills.JPG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "en:Justus Doolittle · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bridge_of_cloudy_hills.JPG",
       "text": [
-        "This historical image, dated Unknown date, shows Bridge of cloudy hills. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（Unknown date）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 19th century shows an arched bridge set among misty hills in Fujian. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自19th century的影像或版画记录了福建群山云雾间的拱桥。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Tcitp d034 city of amoy from the tombs", "福建历史影像"],
-      "creator": "Arnold Wright",
+      "title": [
+        "City of Amoy from the Tombs (1908)",
+        "自墓地远望厦门城（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d034_city_of_amoy_from_the_tombs.jpg",
@@ -163,13 +187,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d034_city_of_amoy_from_the_tombs.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d034 city of amoy from the tombs. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1908 shows a view from the hill of tombs over the city of Amoy and its harbour. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了从墓地山丘俯瞰厦门城与港口。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Tcitp d032 entrance into the city of amoy", "福建历史影像"],
-      "creator": "Arnold Wright",
+      "title": [
+        "Entrance into the City of Amoy (1908)",
+        "进入厦门城的城门（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d032_entrance_into_the_city_of_amoy.jpg",
@@ -177,16 +204,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d032_entrance_into_the_city_of_amoy.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d032 entrance into the city of amoy. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1908 shows the gateway and wall at the entrance to the city of Amoy. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门城门、城墙与入口道路。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d825 old spanish silver coins found in amoy",
-        "福建历史影像"
+        "Old Spanish Silver Coins Found in Amoy (1908)",
+        "厦门发现的西班牙古银币（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d825_old_spanish_silver_coins_found_in_amoy.jpg",
@@ -194,27 +221,33 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d825_old_spanish_silver_coins_found_in_amoy.jpg",
       "text": [
-        "This historical image, dated 1908, shows Tcitp d825 old spanish silver coins found in amoy. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1908 shows old Spanish silver coins unearthed or collected in Amoy. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门发现或收集的西班牙古银币。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["City of fuhchau", "福建历史影像"],
-      "creator": "en:Robert Samuel Maclay",
-      "date": "Unknown date",
+      "title": [
+        "City of Fuzhou (19th century)",
+        "福州城（19世纪）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "19th century",
       "image": "pd-fujian-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:City_of_fuhchau.JPG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "en:Robert Samuel Maclay · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:City_of_fuhchau.JPG",
       "text": [
-        "This historical image, dated Unknown date, shows City of fuhchau. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（Unknown date）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 19th century shows a general view of the city of Fuzhou with roofs, walls and river. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自19th century的影像或版画记录了福州城的屋顶、城墙与江面。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Zhenhai tower morrison", "福建历史影像"],
-      "creator": "en:George Ernest Morrison",
+      "title": [
+        "Zhenhai Tower, Fuzhou (c. 1900)",
+        "福州镇海楼（约1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1900",
       "image": "pd-fujian-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Zhenhai_tower_morrison.jpg",
@@ -222,13 +255,16 @@
       "attribution": "en:George Ernest Morrison · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Zhenhai_tower_morrison.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Zhenhai tower morrison. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from c. 1900 shows the Zhenhai Tower rising above the city wall and trees of Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1900的影像或版画记录了福州镇海楼高踞城墙与林木之上。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["THE MORNING BELL-YUEN-FU MONASTERY", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Morning Bell at Yuen-fu Monastery (before 1898)",
+        "延福寺晨钟（1898年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1898",
       "image": "pd-fujian-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:THE_MORNING_BELL-YUEN-FU_MONASTERY.jpg",
@@ -236,13 +272,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:THE_MORNING_BELL-YUEN-FU_MONASTERY.jpg",
       "text": [
-        "This historical image, dated before 1898, shows THE MORNING BELL-YUEN-FU MONASTERY. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1898 shows the bell pavilion of Yuen-fu Monastery with its great bronze bell. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自before 1898的影像或版画记录了延福寺钟楼内的铜钟。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["NATIVES-FUKIEN PROVINCE", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Natives of Fukien Province (before 1898)",
+        "福建居民（1898年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1898",
       "image": "pd-fujian-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:NATIVES-FUKIEN_PROVINCE.jpg",
@@ -250,14 +289,14 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:NATIVES-FUKIEN_PROVINCE.jpg",
       "text": [
-        "This historical image, dated before 1898, shows NATIVES-FUKIEN PROVINCE. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1898 shows a group of local residents of Fujian in traditional dress. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自before 1898的影像或版画记录了福建当地居民身着传统服装的合影。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Overlooking the Wanshou Bridge by Lai Afong, c1870",
-        "福建历史影像"
+        "Overlooking Wanshou Bridge by Lai Afong (c. 1870)",
+        "俯瞰福州万寿桥（黎芳，约1870）"
       ],
       "creator": "Lai Afong",
       "date": "c. 1870",
@@ -267,13 +306,16 @@
       "attribution": "Lai Afong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Overlooking_the_Wanshou_Bridge_by_Lai_Afong%2C_c1870.jpg",
       "text": [
-        "This historical image, dated c. 1870, shows Overlooking the Wanshou Bridge by Lai Afong, c1870. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（c. 1870）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from c. 1870 shows Lai Afong's elevated view over Wanshou Bridge, its stone piers and the river banks. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1870的影像或版画记录了黎芳于高处拍摄的万寿桥石墩与两岸。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Up country Farm, Fu kien Province", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Up-Country Farm in Fukien Province (before 1898)",
+        "福建乡间农庄（1898年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1898",
       "image": "pd-fujian-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Up_country_Farm%2C_Fu_kien_Province.jpg",
@@ -281,13 +323,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Up_country_Farm%2C_Fu_kien_Province.jpg",
       "text": [
-        "This historical image, dated before 1898, shows Up country Farm, Fu kien Province. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1898 shows a rural farmstead in Fujian with low buildings and cultivated fields. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自before 1898的影像或版画记录了福建乡间农舍与耕作田地。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Buddhist Temple, Amoy", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Buddhist Temple in Amoy (1870)",
+        "厦门佛寺（1870）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1870",
       "image": "pd-fujian-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buddhist_Temple%2C_Amoy.jpg",
@@ -295,13 +340,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buddhist_Temple%2C_Amoy.jpg",
       "text": [
-        "This historical image, dated 1870, shows Buddhist Temple, Amoy. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（1870）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1870 shows a Buddhist temple in Amoy with its courtyard, roof ridges and entrance. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1870的影像或版画记录了厦门佛寺的院落、屋脊与山门。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["YUENFU MONASTERY", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Yuenfu Monastery (before 1898)",
+        "延福寺（1898年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1898",
       "image": "pd-fujian-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:YUENFU_MONASTERY.jpg",
@@ -309,16 +357,16 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:YUENFU_MONASTERY.jpg",
       "text": [
-        "This historical image, dated before 1898, shows YUENFU MONASTERY. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1898 shows another view of the buildings and grounds of Yuenfu Monastery. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自before 1898的影像或版画记录了延福寺建筑与院落的另一视角。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "River cargo, Chiang Chin, Amoy Interiour (NYPL Hades-2359223-4043579)",
-        "福建历史影像"
+        "River Cargo at Chiang Chin, Amoy Interior (1908)",
+        "厦门内河江锦货运（1908）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-22.webp",
       "source": "https://commons.wikimedia.org/wiki/File:River_cargo%2C_Chiang_Chin%2C_Amoy_Interiour_%28NYPL_Hades-2359223-4043579%29.jpg",
@@ -326,13 +374,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:River_cargo%2C_Chiang_Chin%2C_Amoy_Interiour_%28NYPL_Hades-2359223-4043579%29.jpg",
       "text": [
-        "This historical image, dated 1908, shows River cargo, Chiang Chin, Amoy Interiour (NYPL Hades-2359223-4043579). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（1908）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1908 shows boats loaded with cargo along the river at Chiang Chin in the Amoy interior. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门内河江锦段满载货物的船只。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["AMOY HARBOUR", "福建历史影像"],
-      "creator": "John Thomson",
+      "title": [
+        "Amoy Harbour (before 1898)",
+        "厦门港（1898年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1898",
       "image": "pd-fujian-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:AMOY_HARBOUR.jpg",
@@ -340,12 +391,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:AMOY_HARBOUR.jpg",
       "text": [
-        "This historical image, dated before 1898, shows AMOY HARBOUR. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1898 shows the harbour of Amoy with ships, junks and islands in the distance. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自before 1898的影像或版画记录了厦门港内外的船只与岛屿。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["18th Royal Irish at Amoy", "福建历史影像"],
+      "title": [
+        "18th Royal Irish at Amoy",
+        "福建历史影像"
+      ],
       "creator": "Michael Angelo Hayes (artist), James Henry Lynch (lithographer)",
       "date": "1840s",
       "image": "pd-fujian-museum-24.webp",
@@ -356,10 +410,14 @@
       "text": [
         "This historical image, dated 1840s, shows 18th Royal Irish at Amoy. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了福建历史影像（1840s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["18th Royal Irish at Amoy (cropped)", "福建历史影像"],
+      "title": [
+        "18th Royal Irish at Amoy (cropped)",
+        "福建历史影像"
+      ],
       "creator": "Michael Angelo Hayes (artist), James Henry Lynch (lithographer)",
       "date": "1840s",
       "image": "pd-fujian-museum-25.webp",
@@ -370,12 +428,13 @@
       "text": [
         "This historical image, dated 1840s, shows 18th Royal Irish at Amoy (cropped). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了福建历史影像（1840s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Amoy, China a temple by John Thomson, 1870-1871",
-        "福建历史影像"
+        "Temple in Amoy by John Thomson (1870–1871)",
+        "厦门寺庙（约翰·汤姆逊，1870–1871）"
       ],
       "creator": "John Thomson",
       "date": "between 1867 and 1871",
@@ -385,8 +444,8 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Amoy%2C_China_a_temple_by_John_Thomson%2C_1870-1871.jpg",
       "text": [
-        "This historical image, dated between 1867 and 1871, shows Amoy, China a temple by John Thomson, 1870-1871. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了福建历史影像（between 1867 and 1871）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from between 1867 and 1871 shows a Chinese temple in Amoy photographed by John Thomson, with carved roof and courtyard. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自between 1867 and 1871的影像或版画记录了约翰·汤姆逊镜头下厦门寺庙的雕饰屋顶与院落。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -404,10 +463,14 @@
       "text": [
         "This historical image, dated 1840s, shows William Spooner - The 18th (Royal Irish) Regiment of Foot. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了福建历史影像（1840s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["1911 Fukien Cabinet", "福建历史风光旧影（1911）"],
+      "title": [
+        "1911 Fukien Cabinet",
+        "福建历史风光旧影（1911）"
+      ],
       "creator": "Fukien Cabinet",
       "date": "1911",
       "image": "pd-fujian-museum-028.webp",
@@ -418,11 +481,15 @@
       "text": [
         "Public-domain historical record depicting 1911 Fukien Cabinet (1911, Fukien Cabinet). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「福建历史风光旧影（1911）」（1911，Fukien Cabinet）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Missionary compound at Ing-tai", "福州城墙老建筑旧影（1907）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Missionary Compound at Ing-tai, Fuzhou (1907)",
+        "福州英台传教士院落（1907）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1907",
       "image": "pd-fujian-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Missionary_compound_at_Ing-tai.jpg",
@@ -430,13 +497,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Missionary_compound_at_Ing-tai.jpg",
       "text": [
-        "Public-domain historical record depicting Missionary compound at Ing-tai (1907, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州城墙老建筑旧影（1907）」（1907，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1907 shows a missionary compound at Ing-tai in Fuzhou with its houses, walls and trees. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1907的影像或版画记录了福州英台传教士院落的房屋、围墙与树木。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Ponasang", "福建学堂旧影（1911）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Ponasang School, Fuzhou (1911)",
+        "福州Ponasang学校（1911）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-fujian-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ponasang.jpg",
@@ -444,16 +514,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ponasang.jpg",
       "text": [
-        "Public-domain historical record depicting Ponasang (1911, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建学堂旧影（1911）」（1911，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1911 shows the school at Ponasang in Fuzhou with its buildings and pupils. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1911的影像或版画记录了福州Ponasang学校的校舍与学生。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Students of Ponasang Women's Collegel",
-        "福建历史风光旧影（1901）"
+        "Students of Ponasang Women's College (1901)",
+        "福州Ponasang女子学校学生（1901）"
       ],
-      "creator": "Some photographer from Ponasang Women's College",
+      "creator": "Unknown author / 佚名",
       "date": "1901",
       "image": "pd-fujian-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Students_of_Ponasang_Women%27s_Collegel.JPG",
@@ -461,13 +531,16 @@
       "attribution": "Some photographer from Ponasang Women's College · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Students_of_Ponasang_Women%27s_Collegel.JPG",
       "text": [
-        "Public-domain historical record depicting Students of Ponasang Women's Collegel (1901, Some photographer from Ponasang Women's College). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建历史风光旧影（1901）」（1901，Some photographer from Ponasang Women's College）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1901 shows a group of students of Ponasang Women's College posed in rows. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1901的影像或版画记录了福州Ponasang女子学校学生成排合影。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Woo-e-shan", "福建历史风光旧影（1843）"],
-      "creator": "Drawn by Thomas Allom, engraved by J. Sands",
+      "title": [
+        "Woo-e-shan (1843)",
+        "福州乌石山（1843）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1843",
       "image": "pd-fujian-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Woo-e-shan.jpg",
@@ -475,13 +548,16 @@
       "attribution": "Drawn by Thomas Allom, engraved by J. Sands · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Woo-e-shan.jpg",
       "text": [
-        "Public-domain historical record depicting Woo-e-shan (1843, Drawn by Thomas Allom, engraved by J. Sands). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建历史风光旧影（1843）」（1843，Drawn by Thomas Allom, engraved by J. Sands）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1843 shows the hill and temple buildings of Woo-e-shan (Wushi Mountain) in Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1843的影像或版画记录了福州乌石山的山岩与寺宇。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Yen Ping City and the Min River", "福建江河旧影（1880）"],
-      "creator": "J.C. Oswald",
+      "title": [
+        "Yanping City and the Min River (1880)",
+        "延平城与闽江（1880）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1880",
       "image": "pd-fujian-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yen_Ping_City_and_the_Min_River.jpeg",
@@ -489,13 +565,16 @@
       "attribution": "J.C. Oswald · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yen_Ping_City_and_the_Min_River.jpeg",
       "text": [
-        "Public-domain historical record depicting Yen Ping City and the Min River (1880, J.C. Oswald). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建江河旧影（1880）」（1880，J.C. Oswald）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1880 shows the walled town of Yanping beside the Min River with hills behind. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1880的影像或版画记录了闽江畔的延平城垣与后方山峦。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Amoy - Državni koledž ~ 1898.", "厦门历史风光旧影（1898）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Amoy – Government College (1898)",
+        "厦门政府学院（1898）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1898",
       "image": "pd-fujian-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Amoy_-_Dr%C5%BEavni_koled%C5%BE_~_1898..jpg",
@@ -503,13 +582,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Amoy_-_Dr%C5%BEavni_koled%C5%BE_~_1898..jpg",
       "text": [
-        "Public-domain historical record depicting Amoy - Državni koledž ~ 1898. (1898, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1898）」（1898，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1898 shows the Government College building in Amoy with its facade and grounds. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1898的影像或版画记录了厦门政府学院建筑与校院。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["GOVERNMENT-COLLEGE-CHIANG-CHIN", "福建历史风光旧影（1910）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Government College at Chiang Chin, Amoy (1910)",
+        "厦门政府学堂（一）（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-fujian-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:GOVERNMENT-COLLEGE-CHIANG-CHIN.jpg",
@@ -517,16 +599,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:GOVERNMENT-COLLEGE-CHIANG-CHIN.jpg",
       "text": [
-        "Public-domain historical record depicting GOVERNMENT-COLLEGE-CHIANG-CHIN (1910, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建历史风光旧影（1910）」（1910，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1910 shows the Government College at Chiang Chin in Amoy with its buildings and students. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1910的影像或版画记录了厦门政府学堂的校舍与学生。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "The Government College at Chiang-Chin, Amoy (1910)",
-        "厦门明信片旧影（1910）"
+        "Government College at Chiang Chin, Amoy (postcard, 1910)",
+        "厦门政府学堂明信片（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-fujian-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Government_College_at_Chiang-Chin%2C_Amoy_%281910%29.jpg",
@@ -534,25 +616,25 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Government_College_at_Chiang-Chin%2C_Amoy_%281910%29.jpg",
       "text": [
-        "Public-domain historical record depicting The Government College at Chiang-Chin, Amoy (1910) (1910, Unlisted author.). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1910 shows a postcard view of the Government College at Chiang Chin in Amoy. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1910的影像或版画记录了厦门政府学堂的明信片景象。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "'Tai Hing', Foochow, January 1893",
-        "福州历史风光旧影（1893）"
+        "'Tai Hing', Foochow (January 1893)",
+        "福州泰兴（1893年1月）"
       ],
-      "creator": "John Charles Oswald (1857-1930)",
-      "date": "1893",
+      "creator": "Unknown author / 佚名",
+      "date": "1893-01",
       "image": "pd-fujian-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%27Tai_Hing%27%2C_Foochow%2C_January_1893.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "John Charles Oswald (1857-1930) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%27Tai_Hing%27%2C_Foochow%2C_January_1893.jpg",
       "text": [
-        "Public-domain historical record depicting 'Tai Hing', Foochow, January 1893 (1893, John Charles Oswald (1857-1930)). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1893）」（1893，John Charles Oswald (1857-1930)）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1893-01 shows the Tai Hing establishment or vessel at Foochow with its structure and people. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1893-01的影像或版画记录了福州泰兴号商号或船只及其人物。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -570,10 +652,14 @@
       "text": [
         "Public-domain historical record depicting 1800s painting Fuzhou attack by France (1884, Anonymous Unknown author Scan: John Weedy Upload: Happyseeu ( talk · c). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「福州舟楫旧影（1884）」（1884，Anonymous Unknown author Scan: John Weedy Upload: Happyseeu ( talk · c）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["1911 Fukien Military Government", "福州历史风光旧影（1911）"],
+      "title": [
+        "1911 Fukien Military Government",
+        "福州历史风光旧影（1911）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1911",
       "image": "pd-fujian-museum-039.webp",
@@ -584,7 +670,8 @@
       "text": [
         "Public-domain historical record depicting 1911 Fukien Military Government (1911, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「福州历史风光旧影（1911）」（1911，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -601,11 +688,15 @@
       "text": [
         "Public-domain historical record depicting 1912年4月21日孙中山在福州广东会馆与留闽广东同乡会欢迎者合影 (1912, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「年4月21日孙中山在福州广东会馆与留闽广东同乡会欢」（1912，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["American cemetery in foochow", "福州历史风光旧影（1905）"],
-      "creator": "Edward Huntington Smith",
+      "title": [
+        "American Cemetery in Foochow (1905)",
+        "福州美国公墓（1905）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-fujian-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:American_cemetery_in_foochow.jpeg",
@@ -613,13 +704,16 @@
       "attribution": "Edward Huntington Smith · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:American_cemetery_in_foochow.jpeg",
       "text": [
-        "Public-domain historical record depicting American cemetery in foochow (1905, Edward Huntington Smith). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1905）」（1905，Edward Huntington Smith）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1905 shows the American cemetery in Fuzhou with grave markers and trees. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1905的影像或版画记录了福州美国公墓的墓碑与树木。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["View of Hocsieu", "福建历史风光旧影（1670）"],
-      "creator": "Jacob van Meurs",
+      "title": [
+        "View of Hocsieu (1670)",
+        "Hocsieu旧景（1670）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1670",
       "image": "pd-fujian-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:AMH-6845-KB_View_of_Hocsieu.jpg",
@@ -627,8 +721,8 @@
       "attribution": "Jacob van Meurs · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:AMH-6845-KB_View_of_Hocsieu.jpg",
       "text": [
-        "Public-domain historical record depicting View of Hocsieu (1670, Jacob van Meurs). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建历史风光旧影（1670）」（1670，Jacob van Meurs）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1670 shows an early engraved view of Hocsieu near Fuzhou with river, buildings and boats. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1670的影像或版画记录了福州附近Hocsieu的早期版画：江河、建筑与舟船。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -646,14 +740,15 @@
       "text": [
         "Public-domain historical record depicting The Dutch delegation led by Van Hoorn leaves Hocksieuw (1670, Jacob van Meurs). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「北京历史风光旧影（1670）」（1670，Jacob van Meurs）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Arbeiders in een theefabriek te Fuzhou Tea Foochaw (titel op object), RP-F-F01048-AY",
-        "福州历史风光旧影（1890）"
+        "Workers in a Tea Factory at Fuzhou (1890)",
+        "福州茶厂工人（1890）"
       ],
-      "creator": "Rijksmuseum",
+      "creator": "Unknown author / 佚名",
       "date": "1890",
       "image": "pd-fujian-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Arbeiders_in_een_theefabriek_te_Fuzhou_Tea_Foochaw_%28titel_op_object%29%2C_RP-F-F01048-AY.jpg",
@@ -661,13 +756,16 @@
       "attribution": "Rijksmuseum · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Arbeiders_in_een_theefabriek_te_Fuzhou_Tea_Foochaw_%28titel_op_object%29%2C_RP-F-F01048-AY.jpg",
       "text": [
-        "Public-domain historical record depicting Arbeiders in een theefabriek te Fuzhou Tea Foochaw (titel op object), RP-F-F01048-AY (1890, Rijksmuseum). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1890）」（1890，Rijksmuseum）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1890 shows workers sorting and processing tea inside a factory in Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1890的影像或版画记录了福州茶厂内分拣加工茶叶的工人。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Bridge in fuzhou 1932", "福州桥梁旧影（1932）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Bridge in Fuzhou (1932)",
+        "福州桥梁（1932）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-fujian-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_in_fuzhou_1932.jpeg",
@@ -675,16 +773,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bridge_in_fuzhou_1932.jpeg",
       "text": [
-        "Public-domain historical record depicting Bridge in fuzhou 1932 (1932, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州桥梁旧影（1932）」（1932，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1932 shows a bridge spanning the river in Fuzhou in 1932. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1932的影像或版画记录了1932年福州横跨江面的桥梁。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Bridge of Ten Thousand Ages and sampans",
-        "福州桥梁旧影（1907）"
+        "Bridge of Ten Thousand Ages and Sampans (1907)",
+        "福州万寿桥与舢板（1907）"
       ],
-      "creator": "Warren Swire",
+      "creator": "Unknown author / 佚名",
       "date": "1907",
       "image": "pd-fujian-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_of_Ten_Thousand_Ages_and_sampans.jpg",
@@ -692,13 +790,16 @@
       "attribution": "Warren Swire · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bridge_of_Ten_Thousand_Ages_and_sampans.jpg",
       "text": [
-        "Public-domain historical record depicting Bridge of Ten Thousand Ages and sampans (1907, Warren Swire). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州桥梁旧影（1907）」（1907，Warren Swire）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1907 shows the long stone Bridge of Ten Thousand Ages with sampans on the water below. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1907的影像或版画记录了福州万寿桥与桥下水面上的舢板。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Bridge of ten thousand ages", "福州桥梁旧影（1907）"],
-      "creator": "Warren Swire",
+      "title": [
+        "Bridge of Ten Thousand Ages (1907)",
+        "福州万寿桥（1907）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1907",
       "image": "pd-fujian-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bridge_of_ten_thousand_ages.jpeg",
@@ -706,13 +807,16 @@
       "attribution": "Warren Swire · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bridge_of_ten_thousand_ages.jpeg",
       "text": [
-        "Public-domain historical record depicting Bridge of ten thousand ages (1907, Warren Swire). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州桥梁旧影（1907）」（1907，Warren Swire）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1907 shows the stone piers and spans of the Bridge of Ten Thousand Ages in Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1907的影像或版画记录了福州万寿桥的石墩与桥面。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Foochoo", "福建历史风光旧影（1860）"],
-      "creator": "Fr. Schenck, 50 Geo. St. Edinburgh",
+      "title": [
+        "Foochow (1860)",
+        "福州旧景（1860）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1860",
       "image": "pd-fujian-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochoo_-_Twelve_Years_in_China%2C_the_people%2C_the_rebels%2C_and_the_Mandarins_by_a_British_Resident_%281860%29.jpg",
@@ -720,13 +824,16 @@
       "attribution": "Fr. Schenck, 50 Geo. St. Edinburgh · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochoo_-_Twelve_Years_in_China%2C_the_people%2C_the_rebels%2C_and_the_Mandarins_by_a_British_Resident_%281860%29.jpg",
       "text": [
-        "Public-domain historical record depicting Foochoo (1860, Fr. Schenck, 50 Geo. St. Edinburgh). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建历史风光旧影（1860）」（1860，Fr. Schenck, 50 Geo. St. Edinburgh）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1860 shows an early view of Foochow with city roofs, walls and the river. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1860的影像或版画记录了1860年福州屋顶、城墙与江面的旧景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Foochow (1910s)", "福州历史风光旧影"],
-      "creator": "Historical Archive",
+      "title": [
+        "Foochow (1910s)",
+        "福州旧景（1910年代）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910s",
       "image": "pd-fujian-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochow_%281910s%29.jpg",
@@ -734,30 +841,33 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochow_%281910s%29.jpg",
       "text": [
-        "Public-domain historical record depicting Foochow (1910s) (1910s, Historical Archive). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影」（1910s，Historical Archive）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1910s shows a view of Foochow in the 1910s with streets and buildings. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1910s的影像或版画记录了1910年代福州的街道与建筑。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Foochow Club 1890s", "福州历史风光旧影（1890）"],
-      "creator": "J.C. Oswald",
-      "date": "1890",
+      "title": [
+        "Foochow Club (1890s)",
+        "福州俱乐部（1890年代）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1890s",
       "image": "pd-fujian-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochow_Club_1890s.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "J.C. Oswald · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochow_Club_1890s.jpg",
       "text": [
-        "Public-domain historical record depicting Foochow Club 1890s (1890, J.C. Oswald). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1890）」（1890，J.C. Oswald）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1890s shows the Foochow Club building with its veranda and grounds. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1890s的影像或版画记录了福州俱乐部的外廊建筑与庭院。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Foochow mission cemetery morrison",
-        "福州历史风光旧影（1900）"
+        "Foochow Mission Cemetery, Morrison (1900)",
+        "福州传教士公墓（莫里森墓，1900）"
       ],
-      "creator": "en:George Ernest Morrison",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-fujian-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochow_mission_cemetery_morrison.jpg",
@@ -765,13 +875,16 @@
       "attribution": "en:George Ernest Morrison · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochow_mission_cemetery_morrison.jpg",
       "text": [
-        "Public-domain historical record depicting Foochow mission cemetery morrison (1900, en:George Ernest Morrison). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1900）」（1900，en:George Ernest Morrison）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1900 shows the grave and monument of Robert Morrison in the Foochow mission cemetery. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1900的影像或版画记录了福州传教士公墓中的莫里森墓与纪念碑。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Foochow ymca board 1920", "福州历史风光旧影（1920）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Foochow YMCA Board (1920)",
+        "福州基督教青年会董事会合影（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-fujian-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Foochow_ymca_board_1920.jpeg",
@@ -779,180 +892,186 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foochow_ymca_board_1920.jpeg",
       "text": [
-        "Public-domain historical record depicting Foochow ymca board 1920 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1920 shows the board members of the Foochow YMCA posed together. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1920的影像或版画记录了福州基督教青年会董事会成员合影。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Fuh-chow and river min", "福州江河旧影"],
-      "creator": "Eugene Stock",
-      "date": "Early 20th century",
+      "title": [
+        "Fuzhou and the Min River (early 20th century)",
+        "福州城与闽江（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-fujian-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Fuh-chow_and_river_min.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Eugene Stock · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Fuh-chow_and_river_min.jpg",
       "text": [
-        "Public-domain historical record depicting Fuh-chow and river min (Early 20th century, Eugene Stock). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州江河旧影」（Early 20th century，Eugene Stock）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from early 20th century shows Fuzhou beside the Min River with boats and hills along the banks. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了闽江畔的福州城、舟船与沿岸山丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110081 - Panorama of the Cow Shan monastery at Fuzhou, China - circa 1871",
-        "福州寺院旧影（1871）"
+        "Panorama of Gushan Monastery, Fuzhou (c. 1871)",
+        "福州鼓山寺院全景（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110081_-_Panorama_of_the_Cow_Shan_monastery_at_Fuzhou%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110081_-_Panorama_of_the_Cow_Shan_monastery_at_Fuzhou%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110081 - Panorama of the Cow Shan monastery at Fuzhou, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州寺院旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows a panoramic view of the monastery buildings at Gushan near Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州鼓山寺院建筑的全景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110082 - Surroundings of Fuzhou, China - circa 1871",
-        "福州历史风光旧影（1871）"
+        "Surroundings of Fuzhou (c. 1871)",
+        "福州郊外（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110082_-_Surroundings_of_Fuzhou%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110082_-_Surroundings_of_Fuzhou%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110082 - Surroundings of Fuzhou, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows the countryside around Fuzhou with fields, paths and low hills. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州郊外的田野、小路与低丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110083 - Banker's Glen at Fuzhou, China - circa 1871",
-        "福州历史风光旧影（1871）"
+        "Banker's Glen at Fuzhou (c. 1871)",
+        "福州银行家谷地（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110083_-_Banker%27s_Glen_at_Fuzhou%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110083_-_Banker%27s_Glen_at_Fuzhou%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110083 - Banker's Glen at Fuzhou, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows a rocky glen with a stream near Fuzhou known as Banker's Glen. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州附近名为银行家谷地的山涧溪石。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110084 - Environs of Fuzhou, China - circa 1871",
-        "福州历史风光旧影（1871）"
+        "Environs of Fuzhou (c. 1871, I)",
+        "福州近郊（一）（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110084_-_Environs_of_Fuzhou%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110084_-_Environs_of_Fuzhou%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110084 - Environs of Fuzhou, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows the environs of Fuzhou with wooded hills and rural paths. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州近郊林木山丘与乡野小径。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110085 - Port of Fuzhou in China - circa 1871",
-        "福州港口旧影（1871）"
+        "Port of Fuzhou (c. 1871)",
+        "福州港口（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110085_-_Port_of_Fuzhou_in_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110085_-_Port_of_Fuzhou_in_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110085 - Port of Fuzhou in China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州港口旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows the port of Fuzhou with ships, masts and waterfront buildings. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州港口的船只桅杆与沿岸建筑。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110086 - Environs of Fuzhou, China - circa 1871",
-        "福州历史风光旧影（1871）"
+        "Environs of Fuzhou (c. 1871, II)",
+        "福州近郊（二）（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110086_-_Environs_of_Fuzhou%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110086_-_Environs_of_Fuzhou%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110086 - Environs of Fuzhou, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows another view of the countryside surrounding Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州郊野的另一景象。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110087 - Environment near Fuzhou, China - circa 1871",
-        "福州历史风光旧影（1871）"
+        "Environment near Fuzhou (c. 1871)",
+        "福州附近环境（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110087_-_Environment_near_Fuzhou%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110087_-_Environment_near_Fuzhou%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110087 - Environment near Fuzhou, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows the landscape near Fuzhou with trees, slopes and small settlements. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州附近树木坡地与小聚落。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110088 - City walls at Fuzhou in China - circa 1871",
-        "福州城墙旧影（1871）"
+        "City Walls at Fuzhou (c. 1871)",
+        "福州城墙（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110088_-_City_walls_at_Fuzhou_in_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110088_-_City_walls_at_Fuzhou_in_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110088 - City walls at Fuzhou in China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州城墙旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows the long city walls and gate tower of Fuzhou rising above the plain. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州绵长城墙与门楼高出平地。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110089 - Fuzhou, China - circa 1871",
-        "福州历史风光旧影（1871）"
+        "Fuzhou (c. 1871)",
+        "福州全景（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-fujian-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110089_-_Fuzhou%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110089_-_Fuzhou%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110089 - Fuzhou, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from c. 1871 shows a wide view of Fuzhou with rooftops, walls and hills beyond. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自c. 1871的影像或版画记录了福州成片屋顶、城墙与远处山丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Min River and Tanka Boats", "福州桥梁江河旧影（1927）"],
-      "creator": "LuHungnguong",
+      "title": [
+        "Min River and Tanka Boats (1927)",
+        "闽江与疍家船（1927）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1927",
       "image": "pd-fujian-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Min_River_and_Tanka_Boats.jpg",
@@ -960,13 +1079,16 @@
       "attribution": "LuHungnguong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Min_River_and_Tanka_Boats.jpg",
       "text": [
-        "Public-domain historical record depicting Min River and Tanka Boats (1927, LuHungnguong). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州桥梁江河旧影（1927）」（1927，LuHungnguong）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1927 shows Tanka houseboats and sampans on the Min River near Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1927的影像或版画记录了闽江上的疍家船与舢板。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Panoramic view of river min 1870", "福州江河旧影（1870）"],
-      "creator": "en:George Ernest Morrison",
+      "title": [
+        "Panoramic View of the Min River (1870)",
+        "闽江全景（1870）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1870",
       "image": "pd-fujian-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_river_min_1870.jpg",
@@ -974,13 +1096,16 @@
       "attribution": "en:George Ernest Morrison · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_river_min_1870.jpg",
       "text": [
-        "Public-domain historical record depicting Panoramic view of river min 1870 (1870, en:George Ernest Morrison). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州江河旧影（1870）」（1870，en:George Ernest Morrison）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1870 shows a panoramic view of the Min River with mountains, boats and banks. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1870的影像或版画记录了1870年闽江两岸山峦、水面与舟船的全景。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Scenery of min", "福建江河旧影（1850）"],
-      "creator": "en:Justus Doolittle",
+      "title": [
+        "Scenery of the Min River (1850)",
+        "闽江风光（1850）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1850",
       "image": "pd-fujian-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Scenery_of_min.JPG",
@@ -988,13 +1113,16 @@
       "attribution": "en:Justus Doolittle · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Scenery_of_min.JPG",
       "text": [
-        "Public-domain historical record depicting Scenery of min (1850, en:Justus Doolittle). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福建江河旧影（1850）」（1850，en:Justus Doolittle）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1850 shows the scenery of the Min River in 1850 with cliffs, water and boats. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1850的影像或版画记录了1850年闽江的峭壁、江水与舟船。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["View of foochow from the club", "福州历史风光旧影（1907）"],
-      "creator": "Warren Swire",
+      "title": [
+        "View of Foochow from the Club (1907)",
+        "自俱乐部远望福州（1907）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1907",
       "image": "pd-fujian-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_foochow_from_the_club.jpeg",
@@ -1002,27 +1130,33 @@
       "attribution": "Warren Swire · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_of_foochow_from_the_club.jpeg",
       "text": [
-        "Public-domain historical record depicting View of foochow from the club (1907, Warren Swire). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州历史风光旧影（1907）」（1907，Warren Swire）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1907 shows a view over Foochow from the club, with roofs, river and hills. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1907的影像或版画记录了自俱乐部俯瞰福州屋顶、江面与山丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["View of southern suburbs of fuhchau", "福州古塔教堂旧影"],
-      "creator": "en:Justus Doolittle",
-      "date": "Early 20th century",
+      "title": [
+        "Southern Suburbs of Fuzhou (early 20th century)",
+        "福州南郊（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-fujian-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_southern_suburbs_of_fuhchau.JPG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "en:Justus Doolittle · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_of_southern_suburbs_of_fuhchau.JPG",
       "text": [
-        "Public-domain historical record depicting View of southern suburbs of fuhchau (Early 20th century, en:Justus Doolittle). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州古塔教堂旧影」（Early 20th century，en:Justus Doolittle）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from early 20th century shows the southern suburbs of Fuzhou with a pagoda, church and fields. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了福州南郊的古塔、教堂与田野。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["YMCA Hokciu", "福州老建筑旧影（1910）"],
-      "creator": "YMCA",
+      "title": [
+        "YMCA Hokciu (1910)",
+        "福州YMCA Hokciu会所（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-fujian-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:YMCA_Hokciu.jpg",
@@ -1030,41 +1164,50 @@
       "attribution": "YMCA · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:YMCA_Hokciu.jpg",
       "text": [
-        "Public-domain historical record depicting YMCA Hokciu (1910, YMCA). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「福州老建筑旧影（1910）」（1910，YMCA）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1910 shows the YMCA building at Hokciu in Fuzhou with its facade and entrance. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1910的影像或版画记录了福州YMCA Hokciu会所的立面与入口。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 04 059 \"白塔寺 （福州）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Baitasi (White Pagoda Temple), Fuzhou (from Ajia Taikan)",
+        "福州白塔寺（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-fujian-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_04_059_%22%E7%99%BD%E5%A1%94%E5%AF%BA_%EF%BC%88%E7%A6%8F%E5%B7%9E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_04_059_%22%E7%99%BD%E5%A1%94%E5%AF%BA_%EF%BC%88%E7%A6%8F%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 04 059 \"白塔寺 （福州）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from early 20th century shows the White Pagoda and temple buildings of Baitasi in Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了福州白塔寺的白塔与殿宇。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 04 060 \"奇妙な墓標 （福州）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Strange Tombstones, Fuzhou (from Ajia Taikan)",
+        "福州奇异墓碑（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-fujian-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_04_060_%22%E5%A5%87%E5%A6%99%E3%81%AA%E5%A2%93%E6%A8%99_%EF%BC%88%E7%A6%8F%E5%B7%9E%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_04_060_%22%E5%A5%87%E5%A6%99%E3%81%AA%E5%A2%93%E6%A8%99_%EF%BC%88%E7%A6%8F%E5%B7%9E%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 04 060 \"奇妙な墓標 （福州）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from early 20th century shows distinctive carved tombstones in a cemetery near Fuzhou. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自early 20th century的影像或版画记录了福州附近墓地造型奇特的雕刻墓碑。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Xiamen", "厦门历史风光旧影（1850）"],
-      "creator": "surname and name : anonymous",
+      "title": [
+        "Xiamen (1850, I)",
+        "厦门旧景（一）（1850）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1850",
       "image": "pd-fujian-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:ACM-Unknown_Chinese_Artist-Xiamen-03533.jpg",
@@ -1072,13 +1215,16 @@
       "attribution": "surname and name : anonymous · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:ACM-Unknown_Chinese_Artist-Xiamen-03533.jpg",
       "text": [
-        "Public-domain historical record depicting Xiamen (1850, surname and name : anonymous). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1850）」（1850，surname and name : anonymous）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1850 shows an early view of Xiamen (Amoy) with harbour, houses and boats. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1850的影像或版画记录了1850年厦门港湾、房屋与舟船的早期景象。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Xiamen", "厦门历史风光旧影（1850）"],
-      "creator": "surname and name : anonymous",
+      "title": [
+        "Xiamen (1850, II)",
+        "厦门旧景（二）（1850）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1850",
       "image": "pd-fujian-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:ACM-Xiamen-03539.jpg",
@@ -1086,13 +1232,16 @@
       "attribution": "surname and name : anonymous · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:ACM-Xiamen-03539.jpg",
       "text": [
-        "Public-domain historical record depicting Xiamen (1850, surname and name : anonymous). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1850）」（1850，surname and name : anonymous）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1850 shows a second 1850 view of Xiamen's coast and settlement. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1850的影像或版画记录了1850年厦门海岸与聚落的另一景象。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Amoy, from Kulangseu", "厦门历史风光旧影（1885）"],
-      "creator": "Edwin Joshua Dukes",
+      "title": [
+        "Amoy from Gulangyu (1885)",
+        "自鼓浪屿望厦门（1885）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1885",
       "image": "pd-fujian-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Amoy%2C_from_Kulangseu.jpg",
@@ -1100,13 +1249,16 @@
       "attribution": "Edwin Joshua Dukes · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Amoy%2C_from_Kulangseu.jpg",
       "text": [
-        "Public-domain historical record depicting Amoy, from Kulangseu (1885, Edwin Joshua Dukes). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1885）」（1885，Edwin Joshua Dukes）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1885 shows the view across the water from Gulangyu toward Amoy's houses and hills. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1885的影像或版画记录了自鼓浪屿隔水望厦门房屋与山丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Amoy", "厦门历史风光旧影（1902）"],
-      "creator": "Alfons von Mumm",
+      "title": [
+        "Amoy (1902)",
+        "厦门旧景（1902）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-fujian-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Amoy.jpg",
@@ -1114,13 +1266,16 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Amoy (1902, Alfons von Mumm). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1902 shows a view of Amoy in 1902 with waterfront buildings and boats. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1902的影像或版画记录了1902年厦门沿岸建筑与舟船。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Entrance to Amoy", "厦门历史风光旧影（1843）"],
-      "creator": "Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E",
+      "title": [
+        "Entrance to Amoy (1843)",
+        "厦门港入口（1843）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1843",
       "image": "pd-fujian-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Amoy.jpg",
@@ -1128,16 +1283,16 @@
       "attribution": "Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Entrance_to_Amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Entrance to Amoy (1843, Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1843）」（1843，Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1843 shows an early engraved view of the entrance to the harbour of Amoy with islands and ships. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1843的影像或版画记录了1843年厦门港入口、岛屿与船只的早期版画。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Fig91Vier chinesischeMädchen ausAmoy",
-        "厦门历史风光旧影（1904）"
+        "Four Chinese Girls from Amoy (1904)",
+        "厦门四位中国女孩（1904）"
       ],
-      "creator": "A. Schuler",
+      "creator": "Unknown author / 佚名",
       "date": "1904",
       "image": "pd-fujian-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Fig91Vier_chinesischeM%C3%A4dchen_ausAmoy.jpg",
@@ -1145,13 +1300,16 @@
       "attribution": "A. Schuler · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Fig91Vier_chinesischeM%C3%A4dchen_ausAmoy.jpg",
       "text": [
-        "Public-domain historical record depicting Fig91Vier chinesischeMädchen ausAmoy (1904, A. Schuler). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1904）」（1904，A. Schuler）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1904 shows a group portrait of four Chinese girls from Amoy in traditional dress. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1904的影像或版画记录了四位厦门中国女孩身着传统服饰的合影。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Gaoji Causeway 1957", "厦门历史风光旧影（1957）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Gaoji Causeway (1957)",
+        "厦门高集海堤（1957）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1957",
       "image": "pd-fujian-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Gaoji_Causeway_1957.jpg",
@@ -1159,12 +1317,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gaoji_Causeway_1957.jpg",
       "text": [
-        "Public-domain historical record depicting Gaoji Causeway 1957 (1957, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1957）」（1957，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1957 shows the Gaoji Causeway connecting Xiamen and Jimei with its road and railway. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1957的影像或版画记录了连接厦门与集美的高集海堤公路铁路。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Motor whaleboat Isabel NH80126", "厦门舟楫旧影（1933）"],
+      "title": [
+        "Motor whaleboat Isabel NH80126",
+        "厦门舟楫旧影（1933）"
+      ],
       "creator": "U.S. Naval Historical Center Photograph. Courtesy of Captain G. Knox B",
       "date": "1933",
       "image": "pd-fujian-museum-078.webp",
@@ -1175,11 +1336,15 @@
       "text": [
         "Public-domain historical record depicting Motor whaleboat Isabel NH80126 (1933, U.S. Naval Historical Center Photograph. Courtesy of Captain G. Knox B). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「厦门舟楫旧影（1933）」（1933，U.S. Naval Historical Center Photograph. Courtesy of Captain G. Knox B）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Ottův slovník naučný - 32 Čína6", "厦门历史风光旧影（1893）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "China Illustration from Otto's Encyclopedia (1893)",
+        "奥托百科辞典中的中国插图（1893）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1893",
       "image": "pd-fujian-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ott%C5%AFv_slovn%C3%ADk_nau%C4%8Dn%C3%BD_-_32_%C4%8C%C3%ADna6.jpg",
@@ -1187,16 +1352,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ott%C5%AFv_slovn%C3%ADk_nau%C4%8Dn%C3%BD_-_32_%C4%8C%C3%ADna6.jpg",
       "text": [
-        "Public-domain historical record depicting Ottův slovník naučný - 32 Čína6 (1893, Unknown author Unknown author). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1893）」（1893，Unknown author Unknown author）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1893 shows a Czech encyclopedia illustration of a Chinese scene with figures and architecture. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1893的影像或版画记录了捷克奥托百科辞典中的中国人物与建筑插图。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d032 amoy from the outer anchorage",
-        "厦门历史风光旧影（1908）"
+        "Amoy from the Outer Anchorage (1908)",
+        "自外锚地望厦门（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d032_amoy_from_the_outer_anchorage.jpg",
@@ -1204,16 +1369,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d032_amoy_from_the_outer_anchorage.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d032 amoy from the outer anchorage (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows a view of Amoy from the outer anchorage with ships in the foreground and hills behind. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了自外锚地远望厦门，前景舟船、后方山丘。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d071 amoy shortly after opening the port to foreign trade",
-        "厦门港口旧影（1908）"
+        "Amoy Shortly after Opening the Port to Foreign Trade (1908)",
+        "开埠不久的厦门（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d071_amoy_shortly_after_opening_the_port_to_foreign_trade.jpg",
@@ -1221,16 +1386,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d071_amoy_shortly_after_opening_the_port_to_foreign_trade.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d071 amoy shortly after opening the port to foreign trade (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门港口旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the waterfront of Amoy shortly after it opened to foreign trade, with houses and harbour. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了开埠不久厦门沿海的房屋与港口。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d098 ancient tombs near amoy",
-        "厦门历史风光旧影（1908）"
+        "Ancient Tombs near Amoy (1908)",
+        "厦门附近古墓（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d098_ancient_tombs_near_amoy.jpg",
@@ -1238,16 +1403,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d098_ancient_tombs_near_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d098 ancient tombs near amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows ancient stone tombs on a grassy hillside near Amoy. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门附近草坡上的古代石墓。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d821 talmage memorial in amoy",
-        "厦门历史风光旧影（1908）"
+        "Talmage Memorial in Amoy (1908)",
+        "厦门塔尔梅奇纪念处（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d821_talmage_memorial_in_amoy.jpg",
@@ -1255,16 +1420,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d821_talmage_memorial_in_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d821 talmage memorial in amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the Talmage memorial in Amoy set among trees and grounds. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门林木间的塔尔梅奇纪念处。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d824 anglo chinese college in amoy",
-        "厦门历史风光旧影（1908）"
+        "Anglo-Chinese College in Amoy (I) (1908)",
+        "厦门英华书院（一）（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d824_anglo_chinese_college_in_amoy.jpg",
@@ -1272,8 +1437,8 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d824_anglo_chinese_college_in_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d824 anglo chinese college in amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the buildings and grounds of the Anglo-Chinese College in Amoy. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门英华书院的校舍与校园。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
@@ -1291,14 +1456,15 @@
       "text": [
         "Public-domain historical record depicting Tcitp d829 c a v bowra - amoy commissioner of customs (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「厦门海关建筑旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tcitp d829 hongkong and shanghai bank branch in amoy",
-        "厦门历史风光旧影（1908）"
+        "Hongkong and Shanghai Bank Branch in Amoy (1908)",
+        "厦门汇丰银行分行（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d829_hongkong_and_shanghai_bank_branch_in_amoy.jpg",
@@ -1306,16 +1472,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d829_hongkong_and_shanghai_bank_branch_in_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d829 hongkong and shanghai bank branch in amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the Hongkong and Shanghai Bank branch in Amoy with its facade and street. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门汇丰银行分行的立面与街道。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d831 new amoy dock co ltd of amoy",
-        "厦门历史风光旧影（1908）"
+        "New Amoy Dock Co. Ltd. (1908)",
+        "厦门新船坞公司（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d831_new_amoy_dock_co_ltd_of_amoy.jpg",
@@ -1323,16 +1489,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d831_new_amoy_dock_co_ltd_of_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d831 new amoy dock co ltd of amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the works and waterfront of the New Amoy Dock Co. Ltd.. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门新船坞公司的船坞与厂房。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d834 anglo chinese college in amoy",
-        "厦门历史风光旧影（1908）"
+        "Anglo-Chinese College in Amoy (II) (1908)",
+        "厦门英华书院（二）（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d834_anglo_chinese_college_in_amoy.jpg",
@@ -1340,16 +1506,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d834_anglo_chinese_college_in_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d834 anglo chinese college in amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows another view of the Anglo-Chinese College in Amoy. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门英华书院校园的另一景象。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d834 hope and wilhelmina hospitals in amoy",
-        "厦门医院旧影（1908）"
+        "Hope and Wilhelmina Hospitals in Amoy (1908)",
+        "厦门希望医院与威廉明娜医院（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d834_hope_and_wilhelmina_hospitals_in_amoy.jpg",
@@ -1357,16 +1523,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d834_hope_and_wilhelmina_hospitals_in_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d834 hope and wilhelmina hospitals in amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门医院旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the Hope and Wilhelmina hospitals in Amoy with their buildings and entrances. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门希望医院与威廉明娜医院的建筑与入口。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d835 tung wen institute in amoy",
-        "厦门历史风光旧影（1908）"
+        "Tung Wen Institute in Amoy (1908)",
+        "厦门同文书院（1908）"
       ],
-      "creator": "Arnold Wright",
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d835_tung_wen_institute_in_amoy.jpg",
@@ -1374,13 +1540,16 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d835_tung_wen_institute_in_amoy.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d835 tung wen institute in amoy (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the Tung Wen Institute in Amoy with its school buildings and courtyard. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门同文书院的校舍与院落。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["Tcitp d836 the new amoy hotel", "厦门历史风光旧影（1908）"],
-      "creator": "Arnold Wright",
+      "title": [
+        "The New Amoy Hotel (1908)",
+        "厦门新饭店（1908）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1908",
       "image": "pd-fujian-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tcitp_d836_the_new_amoy_hotel.jpg",
@@ -1388,12 +1557,15 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d836_the_new_amoy_hotel.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d836 the new amoy hotel (1908, Arnold Wright). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「厦门历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1908 shows the New Amoy Hotel building with its veranda and forecourt. Look closely at the architecture, landscape and people recorded in the frame.",
+        "这张出自1908的影像或版画记录了厦门新饭店的外廊与门前区域。仔细观察画面中的建筑、景物与人物细节。"
       ]
     },
     {
-      "title": ["厦门英租界", "厦门英租界"],
+      "title": [
+        "厦门英租界",
+        "厦门英租界"
+      ],
       "creator": "清朝时期未知名者摄",
       "date": "1912",
       "image": "pd-fujian-museum-092.webp",
@@ -1404,7 +1576,8 @@
       "text": [
         "Public-domain historical record depicting 厦门英租界 (1912, 清朝时期未知名者摄). Selected independently as visual heritage context for 福建 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「厦门英租界」（1912，清朝时期未知名者摄）。本展厅为独立策展的福建历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     }
   ],
   "theme": "jade"
