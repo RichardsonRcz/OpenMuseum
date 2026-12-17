@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Kowloon Walled City from Pak Hok San", "从白鹤山俯瞰九龙寨城"],
+      "title": [
+        "Kowloon Walled City from Pak Hok San",
+        "从白鹤山俯瞰九龙寨城"
+      ],
       "creator": "Unknown photographer",
       "date": "1910s",
       "image": "pd-hk-palace-museum.jpg",
@@ -33,11 +36,15 @@
       "text": [
         "Public-domain historical record depicting HMS Thracian- IJN Patrol Boat No. 101 (1941, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港舟楫旧影（1941）」（1941，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Hong Kong Junk boats", "香港戎客船"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Hong Kong Junk Boats (1945)",
+        "香港帆船（1945）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-hk-palace-museum-003.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Junk_boats.jpg",
@@ -45,13 +52,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Junk_boats.jpg",
       "text": [
-        "Public-domain historical record depicting Hong Kong Junk boats (1945, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港戎客船」（1945，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1945 shows Chinese junks with high sterns and battened sails in Hong Kong harbour. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1945的照片、版画或明信片记录了香港港内高尾帆船与带横撑的船帆。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Im Tragstuhl bei Hong Kong", "香港历史风光旧影（1902）"],
-      "creator": "Alfons von Mumm",
+      "title": [
+        "A Man in a Sedan Chair, Hong Kong (1902)",
+        "香港轿夫与坐轿者（1902）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-hk-palace-museum-004.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Im_Tragstuhl_bei_Hong_Kong.jpg",
@@ -59,16 +69,16 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Im_Tragstuhl_bei_Hong_Kong.jpg",
       "text": [
-        "Public-domain historical record depicting Im Tragstuhl bei Hong Kong (1902, Alfons von Mumm). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1902 shows a bearer carrying a passenger in a sedan chair on a Hong Kong street. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1902的照片、版画或明信片记录了香港街头的轿夫与坐轿人。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Junk, unloading in Hong Kong - LoC 3b06391u",
-        "香港帆船旧影（1900）"
+        "Unloading a Junk in Hong Kong (1900)",
+        "香港帆船卸货（1900）"
       ],
-      "creator": "R.Y. Young",
+      "creator": "Library of Congress",
       "date": "1900",
       "image": "pd-hk-palace-museum-005.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Junk%2C_unloading_in_Hong_Kong_-_LoC_3b06391u.jpg",
@@ -76,8 +86,8 @@
       "attribution": "R.Y. Young · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Junk%2C_unloading_in_Hong_Kong_-_LoC_3b06391u.jpg",
       "text": [
-        "Public-domain historical record depicting Junk, unloading in Hong Kong - LoC 3b06391u (1900, R.Y. Young). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港帆船旧影（1900）」（1900，R.Y. Young）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1900 shows workers unloading baskets and cargo from a moored junk. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1900的照片、版画或明信片记录了工人从停泊帆船上卸下竹筐货物。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
@@ -95,94 +105,116 @@
       "text": [
         "Public-domain historical record depicting Li Hongzhang and Henry Arthur Blake (1900, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港街道市井湖泊旧影（1900）」（1900，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜東印画輯 03 108 \"横町の怪異（香港）\"", "怪異（香港"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "A Strange Alley in Hong Kong (from Toa Eiga)",
+        "香港横巷奇景（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-007.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_108_%22%E6%A8%AA%E7%94%BA%E3%81%AE%E6%80%AA%E7%95%B0%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_108_%22%E6%A8%AA%E7%94%BA%E3%81%AE%E6%80%AA%E7%95%B0%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 108 \"横町の怪異（香港）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「怪異（香港」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a narrow alley with dense shop signs and houses in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了招牌密集、屋舍相邻的香港窄巷。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 110 \"常夏の都（香港）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "The Ever-Summer City, Hong Kong (from Toa Eiga)",
+        "常夏之都香港（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-008.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_110_%22%E5%B8%B8%E5%A4%8F%E3%81%AE%E9%83%BD%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_110_%22%E5%B8%B8%E5%A4%8F%E3%81%AE%E9%83%BD%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 110 \"常夏の都（香港）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a tropical street in Hong Kong with shops and hills behind. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了店铺林立、山丘在望的香港热带街景。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 111 \"支那人街の雜沓（香港）\"", "雜沓（香港"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Crowded Chinese Street in Hong Kong (from Toa Eiga)",
+        "香港华人街市（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-009.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_111_%22%E6%94%AF%E9%82%A3%E4%BA%BA%E8%A1%97%E3%81%AE%E9%9B%9C%E6%B2%93%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_111_%22%E6%94%AF%E9%82%A3%E4%BA%BA%E8%A1%97%E3%81%AE%E9%9B%9C%E6%B2%93%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 111 \"支那人街の雜沓（香港）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「雜沓（香港」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a crowded Chinese street with pedestrians and storefronts in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了行人熙攘、店铺相接的香港华人街市。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 112 \"海上から見た香港\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Hong Kong from the Sea (from Toa Eiga)",
+        "海上望香港（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-010.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_112_%22%E6%B5%B7%E4%B8%8A%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E9%A6%99%E6%B8%AF%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_112_%22%E6%B5%B7%E4%B8%8A%E3%81%8B%E3%82%89%E8%A6%8B%E3%81%9F%E9%A6%99%E6%B8%AF%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 112 \"海上から見た香港\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows the skyline and harbour of Hong Kong seen from the water. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了自海上望见香港山城与港口。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 113 \"鳥瞰した香港（一）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Aerial View of Hong Kong (I) (from Toa Eiga)",
+        "香港鸟瞰（一）（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-011.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_113_%22%E9%B3%A5%E7%9E%B0%E3%81%97%E3%81%9F%E9%A6%99%E6%B8%AF%EF%BC%88%E4%B8%80%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_113_%22%E9%B3%A5%E7%9E%B0%E3%81%97%E3%81%9F%E9%A6%99%E6%B8%AF%EF%BC%88%E4%B8%80%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 113 \"鳥瞰した香港（一）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows an elevated view over Hong Kong's harbour, streets and hills. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了高处俯瞰香港海港、街道与山峦。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 114 \"鳥瞰した香港（二）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Aerial View of Hong Kong (II) (from Toa Eiga)",
+        "香港鸟瞰（二）（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-012.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_114_%22%E9%B3%A5%E7%9E%B0%E3%81%97%E3%81%9F%E9%A6%99%E6%B8%AF%EF%BC%88%E4%BA%8C%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_114_%22%E9%B3%A5%E7%9E%B0%E3%81%97%E3%81%9F%E9%A6%99%E6%B8%AF%EF%BC%88%E4%BA%8C%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 114 \"鳥瞰した香港（二）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows another elevated view of the city from the same series. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了同一系列中香港城市的另一俯瞰视角。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 03 115 \"英人の支配力\"", "亜東印画輯"],
+      "title": [
+        "亜東印画輯 03 115 \"英人の支配力\"",
+        "亜東印画輯"
+      ],
       "creator": "亜東印画協会",
       "date": "Early 20th century",
       "image": "pd-hk-palace-museum-013.webp",
@@ -193,45 +225,49 @@
       "text": [
         "Public-domain historical record depicting 亜東印画輯 03 115 \"英人の支配力\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜東印画輯 03 116 \"建築の殖民（香港）\"", "殖民（香港"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Colonial Buildings in Hong Kong (from Toa Eiga)",
+        "香港殖民建筑（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-014.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_116_%22%E5%BB%BA%E7%AF%89%E3%81%AE%E6%AE%96%E6%B0%91%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_116_%22%E5%BB%BA%E7%AF%89%E3%81%AE%E6%AE%96%E6%B0%91%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 116 \"建築の殖民（香港）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「殖民（香港」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a row of European-style official buildings in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了成排西式官方建筑与门前空地。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 03 117 \"斷崖を縫ふ散步道（香港）\"",
-        "散步道（香港"
+        "Cliffside Footpath in Hong Kong (from Toa Eiga)",
+        "香港崖壁步道（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-015.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_117_%22%E6%96%B7%E5%B4%96%E3%82%92%E7%B8%AB%E3%81%B5%E6%95%A3%E6%AD%A5%E9%81%93%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_03_117_%22%E6%96%B7%E5%B4%96%E3%82%92%E7%B8%AB%E3%81%B5%E6%95%A3%E6%AD%A5%E9%81%93%EF%BC%88%E9%A6%99%E6%B8%AF%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 03 117 \"斷崖を縫ふ散步道（香港）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「散步道（香港」（Early 20th century，亜東印画協会）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a narrow path cut along a steep sea cliff above Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了沿海峭壁开凿的狭窄步道。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "1846ViewFromCausewayBayOfJardinesBuilding",
-        "香港老建筑旧影（1846）"
+        "View from Causeway Bay toward Jardine's Building (1846)",
+        "自铜锣湾望怡和洋行（1846）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1846",
       "image": "pd-hk-palace-museum-016.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1846ViewFromCausewayBayOfJardinesBuilding.jpg",
@@ -239,16 +275,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1846ViewFromCausewayBayOfJardinesBuilding.jpg",
       "text": [
-        "Public-domain historical record depicting 1846ViewFromCausewayBayOfJardinesBuilding (1846, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港老建筑旧影（1846）」（1846，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1846 shows an early view of Causeway Bay with Jardine's building and ships at anchor. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1846的照片、版画或明信片记录了早期铜锣湾、怡和洋行建筑与锚泊船只。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A clipper in Chinese waters title QS:P1476,en:\"A clipper in Chinese waters \" label QS:Len,\"A clipper in...",
-        "香港港口人物肖像旧影（1850）"
+        "A Clipper in Chinese Waters (1850)",
+        "中国水域的快速帆船（1850）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Unknown author / 佚名",
       "date": "1850",
       "image": "pd-hk-palace-museum-017.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_clipper_in_Chinese_waters_RMG_BHC1172.tiff",
@@ -256,26 +292,32 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_clipper_in_Chinese_waters_RMG_BHC1172.tiff",
       "text": [
-        "Public-domain historical record depicting A clipper in Chinese waters title QS:P1476,en:\"A clipper in Chinese waters \" label QS:Len,\"A clipper in... (1850, Historical Archive). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港港口人物肖像旧影（1850）」（1850，Historical Archive）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1850 shows a fast clipper ship under sail in the waters off China. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1850的照片、版画或明信片记录了张满风帆行驶在中国近海的飞剪船。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Hong Kong Island from the harbour", "香港海港旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "Hong Kong Island from the Harbour (early 20th century)",
+        "自海港望香港岛（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-018.webp",
       "source": "https://commons.wikimedia.org/wiki/File:ACM-Hong_Kong_Island_from_the_harbour-03541.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:ACM-Hong_Kong_Island_from_the_harbour-03541.jpg",
       "text": [
-        "Public-domain historical record depicting Hong Kong Island from the harbour (Early 20th century, Historical Archive). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港海港旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows Hong Kong Island seen across the harbour with boats in the foreground. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了隔海望香港岛与前景舟船。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Agincourt 1845", "香港历史风光旧影（1845）"],
+      "title": [
+        "Agincourt 1845",
+        "香港历史风光旧影（1845）"
+      ],
       "creator": "Edward H. Cree",
       "date": "1845",
       "image": "pd-hk-palace-museum-019.webp",
@@ -286,14 +328,15 @@
       "text": [
         "Public-domain historical record depicting Agincourt 1845 (1845, Edward H. Cree). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港历史风光旧影（1845）」（1845，Edward H. Cree）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Auguste Borget's 'Bamboo Aqueduct, Hong Kong' Lithographed by E. Ciceri, 1838",
-        "香港历史风光旧影（1838）"
+        "Bamboo Aqueduct, Hong Kong (1838 lithograph)",
+        "香港竹枧渡槽（1838年石版画）"
       ],
-      "creator": "Eugène Ciceri",
+      "creator": "Auguste Borget; Eugène Cicéri",
       "date": "1838",
       "image": "pd-hk-palace-museum-020.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Auguste_Borget%27s_%27Bamboo_Aqueduct%2C_Hong_Kong%27_Lithographed_by_E._Ciceri%2C_1838.jpg",
@@ -301,13 +344,16 @@
       "attribution": "Eugène Ciceri · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Auguste_Borget%27s_%27Bamboo_Aqueduct%2C_Hong_Kong%27_Lithographed_by_E._Ciceri%2C_1838.jpg",
       "text": [
-        "Public-domain historical record depicting Auguste Borget's 'Bamboo Aqueduct, Hong Kong' Lithographed by E. Ciceri, 1838 (1838, Eugène Ciceri). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1838）」（1838，Eugène Ciceri）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1838 shows a lithograph of a bamboo aqueduct carried on tall supports above the landscape. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1838的照片、版画或明信片记录了高支架上架设的竹枧输水景观版画。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Bamboo Aqueduct at Hong Kong", "香港历史风光旧影（1843）"],
-      "creator": "Engraved by E. Brandard",
+      "title": [
+        "Bamboo Aqueduct at Hong Kong (1843)",
+        "香港竹枧（1843）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1843",
       "image": "pd-hk-palace-museum-021.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Aqueduct_at_Hong_Kong.jpg",
@@ -315,33 +361,33 @@
       "attribution": "Engraved by E. Brandard · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bamboo_Aqueduct_at_Hong_Kong.jpg",
       "text": [
-        "Public-domain historical record depicting Bamboo Aqueduct at Hong Kong (1843, Engraved by E. Brandard). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1843）」（1843，Engraved by E. Brandard）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1843 shows the bamboo water conduit near Hong Kong shown in an early engraving. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1843的照片、版画或明信片记录了早期版画中的香港竹枧水道。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Clipper Eagle Wing Off Hong Kong, circa 1860",
-        "香港历史风光旧影（1860）"
+        "Clipper Eagle Wing off Hong Kong (c. 1860)",
+        "香港海面的飞鹰号帆船（约1860）"
       ],
-      "creator": "Anonymous Unknown author",
-      "date": "1860",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1860",
       "image": "pd-hk-palace-museum-022.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Clipper_Eagle_Wing_Off_Hong_Kong%2C_circa_1860.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Clipper_Eagle_Wing_Off_Hong_Kong%2C_circa_1860.jpg",
       "text": [
-        "Public-domain historical record depicting Clipper Eagle Wing Off Hong Kong, circa 1860 (1860, Anonymous Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1860）」（1860，Anonymous Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from c. 1860 shows the clipper Eagle Wing sailing near Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自c. 1860的照片、版画或明信片记录了快速帆船飞鹰号航行于香港附近海面。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A black and white photo shows a lady with a seaview, Hong Kong",
-        "香港历史风光旧影（1930）"
+        "A Lady with a Sea View, Hong Kong (1930)",
+        "香港海景前的女子（1930）"
       ],
-      "creator": "Arthur Martin",
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-hk-palace-museum-023.webp",
       "source": "https://commons.wikimedia.org/wiki/File:DM2994-1-53-001.jpg",
@@ -349,16 +395,16 @@
       "attribution": "Arthur Martin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:DM2994-1-53-001.jpg",
       "text": [
-        "Public-domain historical record depicting A black and white photo shows a lady with a seaview, Hong Kong (1930, Arthur Martin). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1930）」（1930，Arthur Martin）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1930 shows a woman seated before a window or veranda overlooking the sea. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1930的照片、版画或明信片记录了女子坐于窗前，远处海面开阔。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Downeaster L. Schepp at Hong Kong Anchorage, circa 1884",
-        "香港历史风光旧影（1884）"
+        "Downeaster L. Schepp at Hong Kong Anchorage (1884)",
+        "L. Schepp号停泊香港锚地（1884）"
       ],
-      "creator": "Pun Woo, Hong Kong, No.84",
+      "creator": "Unknown author / 佚名",
       "date": "1884",
       "image": "pd-hk-palace-museum-024.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Downeaster_L._Schepp_at_Hong_Kong_Anchorage%2C_circa_1884.jpg",
@@ -366,30 +412,33 @@
       "attribution": "Pun Woo, Hong Kong, No.84 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Downeaster_L._Schepp_at_Hong_Kong_Anchorage%2C_circa_1884.jpg",
       "text": [
-        "Public-domain historical record depicting Downeaster L. Schepp at Hong Kong Anchorage, circa 1884 (1884, Pun Woo, Hong Kong, No.84). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1884）」（1884，Pun Woo, Hong Kong, No.84）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1884 shows a large sailing ship anchored in Hong Kong harbour. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1884的照片、版画或明信片记录了大型帆船停泊于香港锚地。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Een Chinese jonk te Hong Kong, asset pX8p9gZLYeNw87VYEWhqlAv3",
-        "香港历史风光旧影"
+        "A Chinese Junk at Hong Kong (early 20th century)",
+        "香港中国帆船（20世纪初）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Rijksmuseum",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-025.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Een_Chinese_jonk_te_Hong_Kong%2C_asset_pX8p9gZLYeNw87VYEWhqlAv3.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Een_Chinese_jonk_te_Hong_Kong%2C_asset_pX8p9gZLYeNw87VYEWhqlAv3.tif",
       "text": [
-        "Public-domain historical record depicting Een Chinese jonk te Hong Kong, asset pX8p9gZLYeNw87VYEWhqlAv3 (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a Chinese junk with battened sails moored in Hong Kong waters. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了香港水域带横撑帆的中国帆船。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Former Kitchee HQ", "香港街景旧影（1940）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Former Kitchee Sports Club Headquarters (1940)",
+        "杰志体育会旧总部（1940）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1940",
       "image": "pd-hk-palace-museum-026.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Former_Kitchee_HQ.jpg",
@@ -397,42 +446,42 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Former_Kitchee_HQ.jpg",
       "text": [
-        "Public-domain historical record depicting Former Kitchee HQ (1940, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街景旧影（1940）」（1940，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1940 shows the old headquarters building of the Kitchee sports club in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1940的照片、版画或明信片记录了杰志体育会旧总部建筑。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hong Kong 1920-1930, SFA002004696",
-        "香港历史风光旧影（1920）"
+        "Hong Kong Scene (1920–1930)",
+        "香港旧影（1920–1930）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1920",
+      "creator": "SFA",
+      "date": "1920–1930",
       "image": "pd-hk-palace-museum-027.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_1920-1930%2C_SFA002004696.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hong_Kong_1920-1930%2C_SFA002004696.jpg",
       "text": [
-        "Public-domain historical record depicting Hong Kong 1920-1930, SFA002004696 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1920–1930 shows a street or waterfront scene in Hong Kong photographed between the wars. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1920–1930的照片、版画或明信片记录了两次世界大战之间香港的街景或水岸。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hong Kong – Riviera of the Orient, c. 1930",
-        "香港历史风光旧影（1930）"
+        "Hong Kong – Riviera of the Orient (c. 1930)",
+        "东方里维埃拉：香港（约1930）"
       ],
-      "creator": "S. D. Panaiotaky",
-      "date": "1930",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1930",
       "image": "pd-hk-palace-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_%E2%80%93_Riviera_of_the_Orient%2C_c._1930.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "S. D. Panaiotaky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hong_Kong_%E2%80%93_Riviera_of_the_Orient%2C_c._1930.jpg",
       "text": [
-        "Public-domain historical record depicting Hong Kong – Riviera of the Orient, c. 1930 (1930, S. D. Panaiotaky). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1930）」（1930，S. D. Panaiotaky）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from c. 1930 shows Hong Kong's coastline presented as a sunny Riviera-like destination. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自c. 1930的照片、版画或明信片记录了阳光下的香港海岸与度假式景观。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
@@ -450,7 +499,8 @@
       "text": [
         "Public-domain historical record depicting Japanese fleet in Hong Kong 1928 (1928, 香港近衛スコットランド連隊第2大隊 香港蘇格蘭衛隊第2營 Hong Kong 2nd Battalion Scots Guards). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「於香港維多利亞港的日本艦隊」（1928，香港近衛スコットランド連隊第2大隊 香港蘇格蘭衛隊第2營 Hong Kong 2nd Battalion Scots Guards）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -467,25 +517,32 @@
       "text": [
         "Public-domain historical record depicting Junk and British battleship in Hong Kong - LoC 3c18532u (1902, C.H. Graves). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港帆船旧影（1902）」（1902，C.H. Graves）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["A Chinese Lady of High Rank", "香港历史风光旧影"],
-      "creator": "Lai Afong",
-      "date": "Early 20th century",
+      "title": [
+        "A Chinese Lady of High Rank, Hong Kong (early 20th century)",
+        "香港贵妇（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Lai-Afong%2C-A-Chinese-Lady-of-High-Rank.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Lai Afong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Lai-Afong%2C-A-Chinese-Lady-of-High-Rank.jpg",
       "text": [
-        "Public-domain historical record depicting A Chinese Lady of High Rank (Early 20th century, Lai Afong). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影」（Early 20th century，Lai Afong）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a formally dressed Chinese woman photographed in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了身着正式服装的香港中国女子肖像。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Opening of Po Leung Kuk", "香港历史风光旧影（1896）"],
-      "creator": "Not identified",
+      "title": [
+        "Opening of Po Leung Kuk (1896)",
+        "保良局开幕（1896）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1896",
       "image": "pd-hk-palace-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Opening_of_Po_Leung_Kuk.jpg",
@@ -493,8 +550,8 @@
       "attribution": "Not identified · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Opening_of_Po_Leung_Kuk.jpg",
       "text": [
-        "Public-domain historical record depicting Opening of Po Leung Kuk (1896, Not identified). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1896）」（1896，Not identified）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1896 shows the opening ceremony of Po Leung Kuk with its building and assembled guests. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1896的照片、版画或明信片记录了保良局开幕时的建筑与来宾。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
@@ -512,14 +569,15 @@
       "text": [
         "Public-domain historical record depicting Prisoner Chu Fuk in stocks accompanied by Indian-origin policemen, Hong Kong, 27 July 1903 (1903, Historical Archive). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港明信片旧影（1903）」（1903，Historical Archive）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "PSM V67 D395 Typical street scene in victoria hongkong",
-        "香港街道市井旧影（1905）"
+        "Typical Street Scene in Victoria, Hong Kong (1905)",
+        "香港维多利亚城街景（1905）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1905",
       "image": "pd-hk-palace-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:PSM_V67_D395_Typical_street_scene_in_victoria_hongkong.png",
@@ -527,30 +585,33 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:PSM_V67_D395_Typical_street_scene_in_victoria_hongkong.png",
       "text": [
-        "Public-domain historical record depicting PSM V67 D395 Typical street scene in victoria hongkong (1905, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街道市井旧影（1905）」（1905，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1905 shows a busy street in Victoria, Hong Kong, with shops, signs and passers-by. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1905的照片、版画或明信片记录了维多利亚城店铺招牌与行人往来的街道。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Shap Long Reservoir", "香港历史风光旧影"],
-      "creator": "Chingleung",
-      "date": "Early 20th century",
+      "title": [
+        "Shap Long Reservoir (early 20th century)",
+        "船湾淡水湖（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shap_Long_Reservoir.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Chingleung · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shap_Long_Reservoir.jpg",
       "text": [
-        "Public-domain historical record depicting Shap Long Reservoir (Early 20th century, Chingleung). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影」（Early 20th century，Chingleung）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows the reservoir and its surrounding hills in the New Territories. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了新界水库与周边山丘。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Ship Cowper Entering Hong Kong, 1860",
-        "香港历史风光旧影（1860）"
+        "Ship Cowper Entering Hong Kong (1860)",
+        "考珀号驶入香港（1860）"
       ],
-      "creator": "Anonymous Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1860",
       "image": "pd-hk-palace-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ship_Cowper_Entering_Hong_Kong%2C_1860.jpg",
@@ -558,8 +619,8 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ship_Cowper_Entering_Hong_Kong%2C_1860.jpg",
       "text": [
-        "Public-domain historical record depicting Ship Cowper Entering Hong Kong, 1860 (1860, Anonymous Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1860）」（1860，Anonymous Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1860 shows the ship Cowper entering Hong Kong harbour under sail. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1860的照片、版画或明信片记录了考珀号扬帆驶入香港港。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
@@ -577,7 +638,8 @@
       "text": [
         "Public-domain historical record depicting Sikh police officers posing with criminals in stock, Hong Kong, circa mid-1920's (1920, Historical Archive). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港明信片旧影（1920）」（1920，Historical Archive）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -594,7 +656,8 @@
       "text": [
         "Public-domain historical record depicting Sikh troops playing bagpipes, Hong Kong, ca (1900, Thomas Francis Hughes (1842–1901)). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港军旅旧影（1900）」（1900，Thomas Francis Hughes (1842–1901)）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -611,7 +674,8 @@
       "text": [
         "Public-domain historical record depicting Sir William Robinson and Legislative Council (1891, Not identified). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港历史风光旧影（1891）」（1891，Not identified）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -628,11 +692,15 @@
       "text": [
         "Public-domain historical record depicting Stern of USS Bennington (CVA-20) c1957 (1957, USN). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港历史风光旧影（1957）」（1957，USN）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Strasse in Hongkong", "香港街道市井旧影（1892）"],
-      "creator": "Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July",
+      "title": [
+        "Street in Hong Kong (1892)",
+        "香港街道（1892）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1892",
       "image": "pd-hk-palace-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Strasse_in_Hongkong.jpg",
@@ -640,12 +708,15 @@
       "attribution": "Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Strasse_in_Hongkong.jpg",
       "text": [
-        "Public-domain historical record depicting Strasse in Hongkong (1892, Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街道市井旧影（1892）」（1892，Otto Ehrenfried Ehler (1855-1895) – Uploaded by : Immanuel Giel 8 July）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1892 shows an 1892 view of a Hong Kong street with buildings and people. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1892的照片、版画或明信片记录了1892年香港街道、建筑与行人。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Swiftsure 1945", "香港海港旧影（1945）"],
+      "title": [
+        "Swiftsure 1945",
+        "香港海港旧影（1945）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1945",
       "image": "pd-hk-palace-museum-042.webp",
@@ -656,7 +727,8 @@
       "text": [
         "Public-domain historical record depicting Swiftsure 1945 (1945, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港海港旧影（1945）」（1945，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -673,7 +745,8 @@
       "text": [
         "Public-domain historical record depicting The Cession of Hong Kong to the British, 1841 (1923, Richard Caton Woodville Jr.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港历史风光旧影（1841）」（1923，Richard Caton Woodville Jr.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -690,12 +763,13 @@
       "text": [
         "Public-domain historical record depicting The Guard-house of the 5th Commando - Frontier Gate, New Territories, Hong Kong Art.IWMARTLD5819 (1945, Morris, James). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港城门驻防旧影旧影（1945）」（1945，Morris, James）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "The Waterfall of Hong Kong by William Havell",
-        "随阿美士德访华时绘制"
+        "The Waterfall of Hong Kong by William Havell (1816)",
+        "香港瀑布（威廉·哈维尔绘，1816）"
       ],
       "creator": "William Havell",
       "date": "1816",
@@ -705,12 +779,15 @@
       "attribution": "William Havell · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Waterfall_of_Hong_Kong_by_William_Havell.jpg",
       "text": [
-        "Public-domain historical record depicting The Waterfall of Hong Kong by William Havell (1816, William Havell). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「随阿美士德访华时绘制」（1816，William Havell）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1816 shows a watercolour view of a waterfall and wooded cliffs near Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1816的照片、版画或明信片记录了香港附近林木峭壁与瀑布水彩。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Toong-Koo encampment", "香港江河旧影（1844）"],
+      "title": [
+        "Toong-Koo encampment",
+        "香港江河旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-hk-palace-museum-046.webp",
@@ -721,10 +798,14 @@
       "text": [
         "Public-domain historical record depicting Toong-Koo encampment (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港江河旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Toong-Koo encampment", "香港江河旧影（1844）"],
+      "title": [
+        "Toong-Koo encampment",
+        "香港江河旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-hk-palace-museum-047.webp",
@@ -735,10 +816,14 @@
       "text": [
         "Public-domain historical record depicting Toong-Koo encampment (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港江河旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["USS Charlestonh NH61939", "香港历史风光旧影（1898）"],
+      "title": [
+        "USS Charlestonh NH61939",
+        "香港历史风光旧影（1898）"
+      ],
       "creator": "U.S. Naval Historical Center Photograph.",
       "date": "1898",
       "image": "pd-hk-palace-museum-048.webp",
@@ -749,7 +834,8 @@
       "text": [
         "Public-domain historical record depicting USS Charlestonh NH61939 (1898, U.S. Naval Historical Center Photograph.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港历史风光旧影（1898）」（1898，U.S. Naval Historical Center Photograph.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -766,11 +852,15 @@
       "text": [
         "Public-domain historical record depicting USS Ernest G. Small (DDR-838) at Hong Kong in 1966 (1966, Lt. Richard Dawson, USNR, USS Renville (APA-227)). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港历史风光旧影（1966）」（1966，Lt. Richard Dawson, USNR, USS Renville (APA-227)）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Victoria, Hong Kong", "香港历史风光旧影（1841）"],
-      "creator": "Edward H. Cree",
+      "title": [
+        "Victoria, Hong Kong (1841)",
+        "香港维多利亚城（1841）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1841",
       "image": "pd-hk-palace-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Victoria%2C_Hong_Kong.png",
@@ -778,13 +868,16 @@
       "attribution": "Edward H. Cree · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Victoria%2C_Hong_Kong.png",
       "text": [
-        "Public-domain historical record depicting Victoria, Hong Kong (1841, Edward H. Cree). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1841）」（1841，Edward H. Cree）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1841 shows an early view of Victoria town on Hong Kong Island with harbour and boats. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1841的照片、版画或明信片记录了早期香港岛维多利亚城与港口船只。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["View of Hong Kong", "香港江河帆船旧影（1855）"],
-      "creator": "Studio of Lam Qua",
+      "title": [
+        "View of Hong Kong (1855)",
+        "香港景观（1855）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1855",
       "image": "pd-hk-palace-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_of_Hong_Kong%2C_and_the_%27River_Bird%27_steamer.jpg",
@@ -792,12 +885,15 @@
       "attribution": "Studio of Lam Qua · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_of_Hong_Kong%2C_and_the_%27River_Bird%27_steamer.jpg",
       "text": [
-        "Public-domain historical record depicting View of Hong Kong (1855, Studio of Lam Qua). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港江河帆船旧影（1855）」（1855，Studio of Lam Qua）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1855 shows a mid-nineteenth-century view of Hong Kong's harbour and settling town. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1855的照片、版画或明信片记录了19世纪中叶香港港湾与初建城区。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Walla Walla", "嘩啦嘩啦"],
+      "title": [
+        "Walla Walla",
+        "嘩啦嘩啦"
+      ],
       "creator": "原攝影者不明。",
       "date": "1920s",
       "image": "pd-hk-palace-museum-052.webp",
@@ -808,157 +904,185 @@
       "text": [
         "Public-domain historical record depicting Walla Walla (1920s, 原攝影者不明。). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「嘩啦嘩啦」（1920s，原攝影者不明。）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "第二代中環天星碼頭（1912年-1957年）",
-        "第二代中環天星碼頭（1912年"
+        "Second Central Star Ferry Pier (1912–1957)",
+        "第二代中环天星码头（1912–1957）"
       ],
-      "creator": "原攝影者不明。",
-      "date": "Early 20th century",
+      "creator": "Unknown author / 佚名",
+      "date": "1912–1957",
       "image": "pd-hk-palace-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%BA%8C%E4%BB%A3%E4%B8%AD%E7%92%B0%E5%A4%A9%E6%98%9F%E7%A2%BC%E9%A0%AD%EF%BC%881912%E5%B9%B4-1957%E5%B9%B4%EF%BC%89.PNG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "原攝影者不明。 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%BA%8C%E4%BB%A3%E4%B8%AD%E7%92%B0%E5%A4%A9%E6%98%9F%E7%A2%BC%E9%A0%AD%EF%BC%881912%E5%B9%B4-1957%E5%B9%B4%EF%BC%89.PNG",
       "text": [
-        "Public-domain historical record depicting 第二代中環天星碼頭（1912年-1957年） (Early 20th century, 原攝影者不明。). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「第二代中環天星碼頭（1912年」（Early 20th century，原攝影者不明。）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1912–1957 shows the second Central pier of the Star Ferry with its landing and boats. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1912–1957的照片、版画或明信片记录了中环第二代天星码头与渡轮。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19040412 HK Timepiece", "香港历史风光旧影（1904）"],
-      "creator": "TheHCII",
-      "date": "1904",
+      "title": [
+        "Hong Kong Timepiece, 12 April 1904",
+        "香港时光影像（1904年4月12日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1904-04-12",
       "image": "pd-hk-palace-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19040412_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19040412_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19040412 HK Timepiece (1904, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1904）」（1904，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1904-04-12 shows a 1904 Hong Kong scene preserved in the Timepiece photographic archive. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1904-04-12的照片、版画或明信片记录了时光影像档案中的1904年香港景象。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19041217 HK Timepiece A", "香港历史风光旧影（1904）"],
-      "creator": "TheHCII",
-      "date": "1904",
+      "title": [
+        "Hong Kong Timepiece, 17 December 1904",
+        "香港时光影像（1904年12月17日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1904-12-17",
       "image": "pd-hk-palace-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19041217_HK_Timepiece_A.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19041217_HK_Timepiece_A.jpg",
       "text": [
-        "Public-domain historical record depicting 19041217 HK Timepiece A (1904, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1904）」（1904，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1904-12-17 shows a 1904 street or building scene in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1904-12-17的照片、版画或明信片记录了1904年香港街景或建筑。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19051118 HK Timepiece A", "香港历史风光旧影（1905）"],
-      "creator": "TheHCII",
-      "date": "1905",
+      "title": [
+        "Hong Kong Timepiece, 18 November 1905",
+        "香港时光影像（1905年11月18日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1905-11-18",
       "image": "pd-hk-palace-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19051118_HK_Timepiece_A.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19051118_HK_Timepiece_A.jpg",
       "text": [
-        "Public-domain historical record depicting 19051118 HK Timepiece A (1905, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1905）」（1905，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1905-11-18 shows a 1905 view from the Timepiece archive of Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1905-11-18的照片、版画或明信片记录了时光影像档案中的1905年香港。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19060313 HK Timepiece", "香港历史风光旧影（1906）"],
-      "creator": "TheHCII",
-      "date": "1906",
+      "title": [
+        "Hong Kong Timepiece, 13 March 1906",
+        "香港时光影像（1906年3月13日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1906-03-13",
       "image": "pd-hk-palace-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19060313_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19060313_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19060313 HK Timepiece (1906, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1906）」（1906，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1906-03-13 shows an early twentieth-century Hong Kong scene recorded in 1906. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1906-03-13的照片、版画或明信片记录了1906年记录的香港旧影。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19060621 HK Timepiece", "香港历史风光旧影（1906）"],
-      "creator": "TheHCII",
-      "date": "1906",
+      "title": [
+        "Hong Kong Timepiece, 21 June 1906",
+        "香港时光影像（1906年6月21日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1906-06-21",
       "image": "pd-hk-palace-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19060621_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19060621_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19060621 HK Timepiece (1906, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1906）」（1906，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1906-06-21 shows a 1906 photograph of Hong Kong from the Timepiece collection. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1906-06-21的照片、版画或明信片记录了时光影像集中的1906年香港。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19071219 HK Timepiece", "香港历史风光旧影（1907）"],
-      "creator": "TheHCII",
-      "date": "1907",
+      "title": [
+        "Hong Kong Timepiece, 19 July 1907",
+        "香港时光影像（1907年7月19日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1907-07-19",
       "image": "pd-hk-palace-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19071219_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19071219_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19071219 HK Timepiece (1907, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1907）」（1907，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1907-07-19 shows a 1907 street or waterfront view in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1907-07-19的照片、版画或明信片记录了1907年香港街道或水岸影像。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19090105 HK Timepiece", "香港历史风光旧影（1909）"],
-      "creator": "TheHCII",
-      "date": "1909",
+      "title": [
+        "Hong Kong Timepiece, 5 January 1909",
+        "香港时光影像（1909年1月5日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1909-01-05",
       "image": "pd-hk-palace-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19090105_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19090105_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19090105 HK Timepiece (1909, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1909）」（1909，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1909-01-05 shows a 1909 Hong Kong scene from the Timepiece archive. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1909-01-05的照片、版画或明信片记录了1909年香港旧影。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19090326 HK Timepiece", "香港历史风光旧影（1909）"],
-      "creator": "TheHCII",
-      "date": "1909",
+      "title": [
+        "Hong Kong Timepiece, 26 March 1909",
+        "香港时光影像（1909年3月26日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1909-03-26",
       "image": "pd-hk-palace-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19090326_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19090326_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19090326 HK Timepiece (1909, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1909）」（1909，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1909-03-26 shows an early 1909 view of Hong Kong streets and buildings. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1909-03-26的照片、版画或明信片记录了1909年初的香港街道与建筑。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "1920s The Chinese burial ground (West Point), Hong Kong",
-        "香港医院旧影（1920）"
+        "Chinese Burial Ground at West Point, Hong Kong (1920s)",
+        "香港西环华人墓地（1920年代）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1920",
+      "creator": "Unknown author / 佚名",
+      "date": "1920s",
       "image": "pd-hk-palace-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1920s_The_Chinese_burial_ground_%28West_Point%29%2C_Hong_Kong.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1920s_The_Chinese_burial_ground_%28West_Point%29%2C_Hong_Kong.jpg",
       "text": [
-        "Public-domain historical record depicting 1920s The Chinese burial ground (West Point), Hong Kong (1920, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港医院旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1920s shows a hillside burial ground above West Point in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1920s的照片、版画或明信片记录了香港西环山坡上的华人墓地。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19290000 HK Timepiece", "香港历史风光旧影（1929）"],
-      "creator": "TheHCII",
+      "title": [
+        "Hong Kong Timepiece, 1929",
+        "香港时光影像（1929）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1929",
       "image": "pd-hk-palace-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19290000_HK_Timepiece.jpg",
@@ -966,13 +1090,16 @@
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19290000_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19290000 HK Timepiece (1929, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1929）」（1929，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1929 shows a 1929 scene of Hong Kong from the Timepiece archive. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1929的照片、版画或明信片记录了1929年香港旧影。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19300000 HK Timepiece", "香港历史风光旧影（1930）"],
-      "creator": "TheHCII",
+      "title": [
+        "Hong Kong Timepiece, 1930",
+        "香港时光影像（1930）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-hk-palace-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19300000_HK_Timepiece.jpg",
@@ -980,100 +1107,118 @@
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19300000_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19300000 HK Timepiece (1930, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1930）」（1930，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1930 shows a street or harbour scene in Hong Kong around 1930. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1930的照片、版画或明信片记录了约1930年香港街景或海港。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19590907 HK Timepiece", "香港历史风光旧影（1959）"],
-      "creator": "TheHCII",
-      "date": "1959",
+      "title": [
+        "Hong Kong Timepiece, 7 September 1959",
+        "香港时光影像（1959年9月7日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1959-09-07",
       "image": "pd-hk-palace-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19590907_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19590907_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19590907 HK Timepiece (1959, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1959）」（1959，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1959-09-07 shows a 1959 view of Hong Kong from the Timepiece archive. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1959-09-07的照片、版画或明信片记录了1959年香港旧影。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19611102 HK Timepiece", "香港历史风光旧影（1961）"],
-      "creator": "TheHCII",
-      "date": "1961",
+      "title": [
+        "Hong Kong Timepiece, 2 November 1961",
+        "香港时光影像（1961年11月2日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1961-11-02",
       "image": "pd-hk-palace-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19611102_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19611102_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19611102 HK Timepiece (1961, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1961）」（1961，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1961-11-02 shows a 1961 photograph of Hong Kong streets and buildings. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1961-11-02的照片、版画或明信片记录了1961年香港街道建筑影像。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19620512 HK Timepiece", "香港历史风光旧影（1962）"],
-      "creator": "TheHCII",
-      "date": "1962",
+      "title": [
+        "Hong Kong Timepiece, 12 May 1962",
+        "香港时光影像（1962年5月12日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1962-05-12",
       "image": "pd-hk-palace-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19620512_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19620512_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19620512 HK Timepiece (1962, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1962）」（1962，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1962-05-12 shows a 1962 Hong Kong scene from the Timepiece collection. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1962-05-12的照片、版画或明信片记录了时光影像集中的1962年香港。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19621031 HK Timepiece", "香港历史风光旧影（1962）"],
-      "creator": "TheHCII",
-      "date": "1962",
+      "title": [
+        "Hong Kong Timepiece, 31 October 1962",
+        "香港时光影像（1962年10月31日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1962-10-31",
       "image": "pd-hk-palace-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19621031_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19621031_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19621031 HK Timepiece (1962, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1962）」（1962，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1962-10-31 shows another 1962 view of Hong Kong from the archive. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1962-10-31的照片、版画或明信片记录了1962年香港的另一幅影像。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19650823 HK Timepiece", "香港历史风光旧影（1965）"],
-      "creator": "TheHCII",
-      "date": "1965",
+      "title": [
+        "Hong Kong Timepiece, 23 August 1965",
+        "香港时光影像（1965年8月23日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1965-08-23",
       "image": "pd-hk-palace-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19650823_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19650823_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19650823 HK Timepiece (1965, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1965）」（1965，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1965-08-23 shows a 1965 view of Hong Kong city life from the Timepiece archive. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1965-08-23的照片、版画或明信片记录了1965年香港城市生活影像。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["19810206 HK Timepiece", "香港历史风光旧影（1981）"],
-      "creator": "TheHCII",
-      "date": "1981",
+      "title": [
+        "Hong Kong Timepiece, 6 February 1981",
+        "香港时光影像（1981年2月6日）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1981-02-06",
       "image": "pd-hk-palace-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19810206_HK_Timepiece.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "TheHCII · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19810206_HK_Timepiece.jpg",
       "text": [
-        "Public-domain historical record depicting 19810206 HK Timepiece (1981, TheHCII). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1981）」（1981，TheHCII）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1981-02-06 shows a 1981 Hong Kong scene preserved in the archive. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1981-02-06的照片、版画或明信片记录了1981年香港旧影。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "香港历史风光旧影（1928）"
+        "China Postcard Album: Hong Kong (I) (1928)",
+        "中国明信片相册中的香港（一）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-hk-palace-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28027_of_220%29.jpg",
@@ -1081,16 +1226,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28027_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1928 shows a Hong Kong view from a 1928 album of Chinese postcards. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1928的照片、版画或明信片记录了1928年明信片相册中的香港影像。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "香港历史风光旧影（1928）"
+        "China Postcard Album: Hong Kong (II) (1928)",
+        "中国明信片相册中的香港（二）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-hk-palace-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28035_of_220%29.jpg",
@@ -1098,16 +1243,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28035_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1928 shows a second Hong Kong scene from the same postcard album. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1928的照片、版画或明信片记录了同一相册中的另一幅香港旧影。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "香港历史风光旧影（1928）"
+        "China Postcard Album: Hong Kong (III) (1928)",
+        "中国明信片相册中的香港（三）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-hk-palace-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28039_of_220%29.jpg",
@@ -1115,33 +1260,33 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28039_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1928 shows a third view of Hong Kong from the 1928 album. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1928的照片、版画或明信片记录了1928年相册中的第三幅香港影像。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Chinese Highclas Restaulant West Point, Hongkong, asset y2GdnbJdRKMXPKhSOeOb1ypw",
-        "香港历史风光旧影"
+        "High-class Chinese Restaurant, West Point, Hong Kong (early 20th century)",
+        "西环高级中餐馆（20世纪初）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chinese_Highclas_Restaulant_West_Point%2C_Hongkong%2C_asset_y2GdnbJdRKMXPKhSOeOb1ypw.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chinese_Highclas_Restaulant_West_Point%2C_Hongkong%2C_asset_y2GdnbJdRKMXPKhSOeOb1ypw.jpg",
       "text": [
-        "Public-domain historical record depicting Chinese Highclas Restaulant West Point, Hongkong, asset y2GdnbJdRKMXPKhSOeOb1ypw (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a well-furnished Chinese restaurant in West Point, Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了香港西环陈设讲究的中餐馆。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Cricket Ground, New Naval Docks - Hong Kong harbour in 1910 (ChinaZeug.de)",
-        "香港海港明信片旧影（1910）"
+        "Cricket Ground, New Naval Docks, Hong Kong (1910)",
+        "新海军船坞板球场（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-hk-palace-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Cricket_Ground%2C_New_Naval_Docks_-_Hong_Kong_harbour_in_1910_%28ChinaZeug.de%29.jpg",
@@ -1149,13 +1294,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Cricket_Ground%2C_New_Naval_Docks_-_Hong_Kong_harbour_in_1910_%28ChinaZeug.de%29.jpg",
       "text": [
-        "Public-domain historical record depicting Cricket Ground, New Naval Docks - Hong Kong harbour in 1910 (ChinaZeug.de) (1910, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港海港明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1910 shows a cricket ground beside the naval docks at Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1910的照片、版画或明信片记录了海军船坞旁的板球场。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Daibutsu Company 大佛洋行", "大佛洋行"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Daibutsu Company, Hong Kong (1920)",
+        "香港大佛洋行（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-hk-palace-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Daibutsu_Company_%E5%A4%A7%E4%BD%9B%E6%B4%8B%E8%A1%8C.jpg",
@@ -1163,33 +1311,33 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Daibutsu_Company_%E5%A4%A7%E4%BD%9B%E6%B4%8B%E8%A1%8C.jpg",
       "text": [
-        "Public-domain historical record depicting Daibutsu Company 大佛洋行 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大佛洋行」（1920，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1920 shows the Daibutsu company building and signage in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1920的照片、版画或明信片记录了香港大佛洋行建筑与招牌。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Flower Market Hongkong, asset w1xpUbgC6VSYABqAiRGGy15S",
-        "香港集市旧影"
+        "Flower Market, Hong Kong (early 20th century)",
+        "香港花市（20世纪初）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Flower_Market_Hongkong%2C_asset_w1xpUbgC6VSYABqAiRGGy15S.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Flower_Market_Hongkong%2C_asset_w1xpUbgC6VSYABqAiRGGy15S.jpg",
       "text": [
-        "Public-domain historical record depicting Flower Market Hongkong, asset w1xpUbgC6VSYABqAiRGGy15S (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港集市旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows vendors selling flowers in a busy Hong Kong market. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了香港花市中卖花的摊贩。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "German Club - Chinese Women carrying Baby - Peak Tramway - Chinese Tailor-Women in Street (1911)",
-        "香港街道市井明信片旧影（1911）"
+        "German Club, Chinese Women, Peak Tramway and Tailors (1911)",
+        "德国会所、抱婴妇女、山顶缆车与女裁缝（1911）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-hk-palace-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:German_Club_-_Chinese_Women_carrying_Baby_-_Peak_Tramway_-_Chinese_Tailor-Women_in_Street_%281911%29.jpg",
@@ -1197,13 +1345,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:German_Club_-_Chinese_Women_carrying_Baby_-_Peak_Tramway_-_Chinese_Tailor-Women_in_Street_%281911%29.jpg",
       "text": [
-        "Public-domain historical record depicting German Club - Chinese Women carrying Baby - Peak Tramway - Chinese Tailor-Women in Street (1911) (1911, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街道市井明信片旧影（1911）」（1911，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1911 shows a composite postcard showing a German club, Chinese women with a baby, the Peak Tram and tailor-women. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1911的照片、版画或明信片记录了明信片 group：德国会所、抱婴妇女、山顶缆车与街头女裁缝。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["HappyvalleyfireHK1918", "香港历史风光旧影（1918）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Happy Valley Fire, Hong Kong (1918)",
+        "香港跑马地火灾（1918）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1918",
       "image": "pd-hk-palace-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HappyvalleyfireHK1918.jpg",
@@ -1211,13 +1362,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HappyvalleyfireHK1918.jpg",
       "text": [
-        "Public-domain historical record depicting HappyvalleyfireHK1918 (1918, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影（1918）」（1918，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1918 shows firefighters and onlookers at the Happy Valley fire in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1918的照片、版画或明信片记录了跑马地火灾现场的消防人员与围观者。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["HKFlowerStc 1920", "香港街道市井明信片旧影（1920）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Flower Street, Hong Kong (1920)",
+        "香港花街（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-hk-palace-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HKFlowerStc_1920.JPG",
@@ -1225,13 +1379,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HKFlowerStc_1920.JPG",
       "text": [
-        "Public-domain historical record depicting HKFlowerStc 1920 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街道市井明信片旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1920 shows a street lined with flower stalls and shoppers in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1920的照片、版画或明信片记录了排列花摊、顾客往来的香港花街。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Hong Kong scene 09", "香港之風景"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Hong Kong Scene 09 (1920)",
+        "香港风景（九）（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-hk-palace-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong_scene_09.jpg",
@@ -1239,16 +1396,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hong_Kong_scene_09.jpg",
       "text": [
-        "Public-domain historical record depicting Hong Kong scene 09 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港之風景」（1920，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1920 shows a 1920 view of Hong Kong streets, hills or harbour. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1920的照片、版画或明信片记录了1920年香港街道、山峦或海港风景。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hong Kong-Admiralty House-1935.preview",
-        "香港街景明信片旧影（1935）"
+        "Admiralty House, Hong Kong (1935)",
+        "香港海军部大楼（1935）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1935",
       "image": "pd-hk-palace-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hong_Kong-Admiralty_House-1935.preview.jpg",
@@ -1256,43 +1413,49 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hong_Kong-Admiralty_House-1935.preview.jpg",
       "text": [
-        "Public-domain historical record depicting Hong Kong-Admiralty House-1935.preview (1935, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街景明信片旧影（1935）」（1935，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1935 shows the Admiralty House building in Hong Kong with its facade and grounds. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1935的照片、版画或明信片记录了香港海军部大楼立面与庭院。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Hong Kongfromtheharbour c1920", "香港海港明信片旧影（1920）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1920",
+      "title": [
+        "Hong Kong from the Harbour (c. 1920)",
+        "自海港望香港（约1920）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1920",
       "image": "pd-hk-palace-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hong_Kongfromtheharbour_c1920.JPG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hong_Kongfromtheharbour_c1920.JPG",
       "text": [
-        "Public-domain historical record depicting Hong Kongfromtheharbour c1920 (1920, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港海港明信片旧影（1920）」（1920，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from c. 1920 shows Hong Kong seen from the harbour with vessels in the foreground. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自c. 1920的照片、版画或明信片记录了前景舟船与远处香港城区。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hongkong Chines Procession, asset sShVYICgmgYWZhSWN4d1cSzK",
-        "香港历史风光旧影"
+        "Chinese Procession in Hong Kong (early 20th century)",
+        "香港华人巡游（20世纪初）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hk-palace-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hongkong_Chines_Procession%2C_asset_sShVYICgmgYWZhSWN4d1cSzK.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hongkong_Chines_Procession%2C_asset_sShVYICgmgYWZhSWN4d1cSzK.jpg",
       "text": [
-        "Public-domain historical record depicting Hongkong Chines Procession, asset sShVYICgmgYWZhSWN4d1cSzK (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from early 20th century shows a Chinese ceremonial procession moving through a Hong Kong street. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或明信片记录了华人仪仗队伍穿行香港街头。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
-      "title": ["Hongkong Parade ground 1903", "香港历史风光旧影（1903）"],
+      "title": [
+        "Hongkong Parade ground 1903",
+        "香港历史风光旧影（1903）"
+      ],
       "creator": "uploaded by Immanuel Giel",
       "date": "1903",
       "image": "pd-hk-palace-museum-085.webp",
@@ -1303,31 +1466,32 @@
       "text": [
         "Public-domain historical record depicting Hongkong Parade ground 1903 (1903, uploaded by Immanuel Giel). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「香港历史风光旧影（1903）」（1903，uploaded by Immanuel Giel）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Hongkong, Flower Street (ca. 1910)",
-        "香港街道市井明信片旧影（1910）"
+        "Flower Street, Hong Kong (c. 1910)",
+        "香港花街（约1910）"
       ],
-      "creator": "Unlisted author.",
-      "date": "1910",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1910",
       "image": "pd-hk-palace-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Flower_Street_%28ca._1910%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Flower_Street_%28ca._1910%29.jpg",
       "text": [
-        "Public-domain historical record depicting Hongkong, Flower Street (ca. 1910) (1910, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街道市井明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from c. 1910 shows a turn-of-the-century flower street in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自c. 1910的照片、版画或明信片记录了20世纪初香港售卖鲜花街道。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hongkong, Peak Hotel (1911)",
-        "香港街道市井明信片旧影（1911）"
+        "Peak Hotel, Hong Kong (1911)",
+        "香港山顶酒店（1911）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-hk-palace-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Peak_Hotel_%281911%29.jpg",
@@ -1335,33 +1499,33 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Peak_Hotel_%281911%29.jpg",
       "text": [
-        "Public-domain historical record depicting Hongkong, Peak Hotel (1911) (1911, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街道市井明信片旧影（1911）」（1911，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1911 shows the Peak Hotel building above Hong Kong harbour. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1911的照片、版画或明信片记录了香港山顶酒店建筑。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hongkong, Public Rickshaws (ca. 1910)",
-        "香港街道市井明信片旧影（1910）"
+        "Public Rickshaws, Hong Kong (c. 1910)",
+        "香港公共人力车（约1910）"
       ],
-      "creator": "Unlisted author.",
-      "date": "1910",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1910",
       "image": "pd-hk-palace-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Public_Rickshaws_%28ca._1910%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Public_Rickshaws_%28ca._1910%29.jpg",
       "text": [
-        "Public-domain historical record depicting Hongkong, Public Rickshaws (ca. 1910) (1910, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港街道市井明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from c. 1910 shows public rickshaws waiting along a Hong Kong street. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自c. 1910的照片、版画或明信片记录了香港街头等候乘客的公共人力车。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hongkong, Union Church (gelaufen 1900 nach Darmstadt von-nach Kaiserlich Deutsche Marine Schiffspost Nr....",
-        "香港教堂街道市井旧影（1900）"
+        "Union Church, Hong Kong (postcard I, 1900)",
+        "香港联合教堂明信片（一）（1900）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-hk-palace-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Union_Church_%28gelaufen_1900_nach_Darmstadt_von-nach_Kaiserlich_Deutsche_Marine_Schiffspost_Nr._04%29_01.jpg",
@@ -1369,16 +1533,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Union_Church_%28gelaufen_1900_nach_Darmstadt_von-nach_Kaiserlich_Deutsche_Marine_Schiffspost_Nr._04%29_01.jpg",
       "text": [
-        "Public-domain historical record depicting Hongkong, Union Church (gelaufen 1900 nach Darmstadt von-nach Kaiserlich Deutsche Marine Schiffspost Nr.... (1900, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港教堂街道市井旧影（1900）」（1900，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1900 shows a German naval mail postcard showing Union Church in Hong Kong. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1900的照片、版画或明信片记录了德国军舰邮政明信片中的香港联合教堂。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hongkong, Union Church (gelaufen 1900 nach Darmstadt von-nach Kaiserlich Deutsche Marine Schiffspost Nr....",
-        "香港教堂街道市井旧影（1900）"
+        "Union Church, Hong Kong (postcard II, 1900)",
+        "香港联合教堂明信片（二）（1900）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-hk-palace-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Union_Church_%28gelaufen_1900_nach_Darmstadt_von-nach_Kaiserlich_Deutsche_Marine_Schiffspost_Nr._04%29_02.jpg",
@@ -1386,16 +1550,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Union_Church_%28gelaufen_1900_nach_Darmstadt_von-nach_Kaiserlich_Deutsche_Marine_Schiffspost_Nr._04%29_02.jpg",
       "text": [
-        "Public-domain historical record depicting Hongkong, Union Church (gelaufen 1900 nach Darmstadt von-nach Kaiserlich Deutsche Marine Schiffspost Nr.... (1900, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港教堂街道市井旧影（1900）」（1900，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1900 shows another view of Union Church from the same postcard series. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1900的照片、版画或明信片记录了同一明信片系列中的联合教堂。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Hongkong, Union Church (gelaufen 1900 nach Darmstadt von-nach Kaiserlich Deutsche Marine Schiffspost Nr....",
-        "香港教堂街道市井旧影（1900）"
+        "Union Church, Hong Kong (postcard III, 1900)",
+        "香港联合教堂明信片（三）（1900）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-hk-palace-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Union_Church_%28gelaufen_1900_nach_Darmstadt_von-nach_Kaiserlich_Deutsche_Marine_Schiffspost_Nr._04%29_03.jpg",
@@ -1403,16 +1567,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hongkong%2C_Union_Church_%28gelaufen_1900_nach_Darmstadt_von-nach_Kaiserlich_Deutsche_Marine_Schiffspost_Nr._04%29_03.jpg",
       "text": [
-        "Public-domain historical record depicting Hongkong, Union Church (gelaufen 1900 nach Darmstadt von-nach Kaiserlich Deutsche Marine Schiffspost Nr.... (1900, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港教堂街道市井旧影（1900）」（1900，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1900 shows a third postcard view of Union Church and its surroundings. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1900的照片、版画或明信片记录了联合教堂及周边环境的第三幅明信片。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Kowloon - Hong Kong harbour in 1910 (ChinaZeug.de)",
-        "香港海港明信片旧影（1910）"
+        "Kowloon and Hong Kong Harbour (1910)",
+        "九龙与香港海港（1910）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-hk-palace-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kowloon_-_Hong_Kong_harbour_in_1910_%28ChinaZeug.de%29.jpg",
@@ -1420,8 +1584,8 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kowloon_-_Hong_Kong_harbour_in_1910_%28ChinaZeug.de%29.jpg",
       "text": [
-        "Public-domain historical record depicting Kowloon - Hong Kong harbour in 1910 (ChinaZeug.de) (1910, Unlisted author.). Selected independently as visual heritage context for 香港 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「香港海港明信片旧影（1910）」（1910，Unlisted author.）。本展厅为独立策展的香港历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or postcard from 1910 shows the Kowloon waterfront and Hong Kong harbour seen in 1910. Look closely at the buildings, waterfront and daily life recorded in the frame.",
+        "这张出自1910的照片、版画或明信片记录了1910年九龙岸边与香港海港。仔细观察画面中的建筑、水岸与日常生活细节。"
       ]
     }
   ],

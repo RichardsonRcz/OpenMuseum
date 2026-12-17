@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Junks on the Pearl River", "珠江帆船"],
+      "title": [
+        "Junks on the Pearl River",
+        "珠江帆船"
+      ],
       "creator": "Chinese School, early 19th century",
       "date": "early 19th century",
       "image": "pd-guangdong-museum.jpg",
@@ -19,7 +22,10 @@
       ]
     },
     {
-      "title": ["Kaiyuan Temple Teochew 2", "廣東省潮州市開元寺大雄寶殿背面"],
+      "title": [
+        "Rear of the Main Hall, Kaiyuan Temple, Chaozhou (1939)",
+        "潮州开元寺大雄宝殿背面（1939）"
+      ],
       "creator": "関野貞",
       "date": "1939",
       "image": "pd-guangdong-museum-002.webp",
@@ -28,14 +34,14 @@
       "attribution": "関野貞 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_Teochew_2.jpg",
       "text": [
-        "Public-domain historical record depicting Kaiyuan Temple Teochew 2 (1939, 関野貞). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣東省潮州市開元寺大雄寶殿背面」（1939，関野貞）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the rear elevation of the main hall of Kaiyuan Temple in Chaozhou. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了潮州开元寺大雄宝殿背面结构与屋顶。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Kaiyuan Temple Teochew 3",
-        "廣東省潮州市開元寺內的大殿前右方、左方陀羅尼幢"
+        "Dharani Pillars before the Main Hall, Kaiyuan Temple (1939)",
+        "开元寺大殿前的陀罗尼幢（1939）"
       ],
       "creator": "関野貞",
       "date": "1939",
@@ -45,12 +51,15 @@
       "attribution": "関野貞 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_Teochew_3.jpg",
       "text": [
-        "Public-domain historical record depicting Kaiyuan Temple Teochew 3 (1939, 関野貞). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣東省潮州市開元寺內的大殿前右方、左方陀羅尼幢」（1939，関野貞）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the two carved Dharani sutra pillars standing before the main hall. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了开元寺殿前左右两座石刻陀罗尼幢。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Kaiyuan Temple Teochew", "廣東省潮州市開元寺大雄寶殿"],
+      "title": [
+        "Main Hall of Kaiyuan Temple, Chaozhou (1939)",
+        "潮州开元寺大雄宝殿（1939）"
+      ],
       "creator": "関野貞",
       "date": "1939",
       "image": "pd-guangdong-museum-004.webp",
@@ -59,8 +68,8 @@
       "attribution": "関野貞 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kaiyuan_Temple_Teochew.jpg",
       "text": [
-        "Public-domain historical record depicting Kaiyuan Temple Teochew (1939, 関野貞). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣東省潮州市開元寺大雄寶殿」（1939，関野貞）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the main hall of Kaiyuan Temple with its broad tiled roof and columns. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了开元寺大雄宝殿的宽阔瓦顶与立柱。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
@@ -78,10 +87,14 @@
       "text": [
         "Public-domain historical record depicting Tcitp d842 woo shu governor of chao chow (1908, Arnold Wright). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Tcitp d843 view of chao chow fu", "广东历史风光旧影（1908）"],
+      "title": [
+        "View of Chaozhou Fu (1908)",
+        "潮州府城景观（1908）"
+      ],
       "creator": "Arnold Wright",
       "date": "1908",
       "image": "pd-guangdong-museum-006.webp",
@@ -90,12 +103,15 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d843_view_of_chao_chow_fu.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d843 view of chao chow fu (1908, Arnold Wright). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1908 shows a general view of Chaozhou Fu with walls, roofs and surrounding hills. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1908的照片、版画或地图记录了潮州府城的城墙、屋顶与远山。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["1832-15-Tiger Island", "广东历史风光旧影（1832）"],
+      "title": [
+        "Tiger Island (1832)",
+        "虎门虎岛（1832）"
+      ],
       "creator": "Edward Goodall",
       "date": "1835",
       "image": "pd-guangdong-museum-007.webp",
@@ -104,12 +120,15 @@
       "attribution": "Edward Goodall · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1832-15-Tiger_Island.png",
       "text": [
-        "Public-domain historical record depicting 1832-15-Tiger Island (1835, Edward Goodall). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1832）」（1835，Edward Goodall）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1835 shows an engraved view of Tiger Island in the Pearl River estuary. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1835的照片、版画或地图记录了珠江口虎岛的版画景观。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Alceste at Bogue", "广东历史风光旧影（1816）"],
+      "title": [
+        "Alceste at Bogue",
+        "广东历史风光旧影（1816）"
+      ],
       "creator": "Dubourg (engraver)(1838), McLeod (artist)(1820)",
       "date": "1816",
       "image": "pd-guangdong-museum-008.webp",
@@ -120,10 +139,14 @@
       "text": [
         "Public-domain historical record depicting Alceste at Bogue (1816, Dubourg (engraver)(1838), McLeod (artist)(1820)). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1816）」（1816，Dubourg (engraver)(1838), McLeod (artist)(1820)）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Bataille de Fatshan Creek", "广东历史风光旧影（1857）"],
+      "title": [
+        "Bataille de Fatshan Creek",
+        "广东历史风光旧影（1857）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1857",
       "image": "pd-guangdong-museum-009.webp",
@@ -134,11 +157,15 @@
       "text": [
         "Public-domain historical record depicting Bataille de Fatshan Creek (1857, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1857）」（1857，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Bocca Tigris c. 1810", "广东江河旧影（1810）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Bocca Tigris c. 1810",
+        "虎门口（约1810）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1810",
       "image": "pd-guangdong-museum-010.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bocca_Tigris_c._1810.jpg",
@@ -146,13 +173,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bocca_Tigris_c._1810.jpg",
       "text": [
-        "Public-domain historical record depicting Bocca Tigris c. 1810 (1810, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东江河旧影（1810）」（1810，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1810 shows an early view of the Bocca Tigris, the narrow entrance to the Pearl River. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1810的照片、版画或地图记录了珠江入口虎门口的早期景观。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Bocca Tigris c. 1850", "广东江河海关建筑旧影（1850）"],
-      "creator": "Creator:Chinese School",
+      "title": [
+        "Bocca Tigris with Custom House (c. 1850)",
+        "虎门口与海关建筑（约1850）"
+      ],
+      "creator": "Chinese School",
       "date": "1850",
       "image": "pd-guangdong-museum-011.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bocca_Tigris_c._1850.jpg",
@@ -160,12 +190,15 @@
       "attribution": "Creator:Chinese School · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bocca_Tigris_c._1850.jpg",
       "text": [
-        "Public-domain historical record depicting Bocca Tigris c. 1850 (1850, Creator:Chinese School). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东江河海关建筑旧影（1850）」（1850，Creator:Chinese School）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1850 shows a Chinese painting of the Bocca Tigris with the custom house nearby. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1850的照片、版画或地图记录了中国画师笔下的虎门口与海关建筑。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Bocca Tigris on the Pearl River", "广东江河旧影（1850）"],
+      "title": [
+        "Bocca Tigris on the Pearl River (1850)",
+        "珠江虎门口（1850）"
+      ],
       "creator": "Chinese School",
       "date": "1850",
       "image": "pd-guangdong-museum-012.webp",
@@ -174,13 +207,16 @@
       "attribution": "Chinese School · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bocca_Tigris_on_the_Pearl_River.jpg",
       "text": [
-        "Public-domain historical record depicting Bocca Tigris on the Pearl River (1850, Chinese School). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东江河旧影（1850）」（1850，Chinese School）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1850 shows a Chinese School view of the river passage at the Bocca Tigris. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1850的照片、版画或地图记录了中国画派描绘的珠江虎门水道。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Bocca Tigris", "广东历史风光旧影（1847）"],
-      "creator": "From page iii: B. Clayton (artist), Evans (engraver)",
+      "title": [
+        "Bocca Tigris (1847)",
+        "虎门口（1847）"
+      ],
+      "creator": "B. Clayton; Evans",
       "date": "1847",
       "image": "pd-guangdong-museum-013.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bocca_Tigris.jpg",
@@ -188,12 +224,15 @@
       "attribution": "From page iii: B. Clayton (artist), Evans (engraver) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bocca_Tigris.jpg",
       "text": [
-        "Public-domain historical record depicting Bocca Tigris (1847, From page iii: B. Clayton (artist), Evans (engraver)). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1847）」（1847，From page iii: B. Clayton (artist), Evans (engraver)）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1847 shows an engraved view of the Bocca Tigris from a nineteenth-century account. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1847的照片、版画或地图记录了19世纪游记版画中的虎门口。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Bogue forts", "广东历史风光旧影（1844）"],
+      "title": [
+        "Bogue forts",
+        "广东历史风光旧影（1844）"
+      ],
       "creator": "\"Drawn on wood by E. T. Wigan\", p. xviii",
       "date": "1844",
       "image": "pd-guangdong-museum-014.webp",
@@ -204,10 +243,14 @@
       "text": [
         "Public-domain historical record depicting Bogue forts (1844, \"Drawn on wood by E. T. Wigan\", p. xviii). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1844）」（1844，\"Drawn on wood by E. T. Wigan\", p. xviii）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Destruction of opium in 1839", "广东历史风光旧影（1839）"],
+      "title": [
+        "Destruction of opium in 1839",
+        "广东历史风光旧影（1839）"
+      ],
       "creator": "Chinese artist",
       "date": "1850",
       "image": "pd-guangdong-museum-015.webp",
@@ -218,11 +261,15 @@
       "text": [
         "Public-domain historical record depicting Destruction of opium in 1839 (1850, Chinese artist). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1839）」（1850，Chinese artist）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Entrance of Bocca Tigris", "广州历史风光旧影（1790）"],
-      "creator": "L. Perry and J. Sanders [2]",
+      "title": [
+        "Entrance of Bocca Tigris (1790)",
+        "虎门口入口（1790）"
+      ],
+      "creator": "L. Perry; J. Sanders",
       "date": "1790",
       "image": "pd-guangdong-museum-016.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Bocca_Tigris.jpg",
@@ -230,8 +277,8 @@
       "attribution": "L. Perry and J. Sanders [2] · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Entrance_of_Bocca_Tigris.jpg",
       "text": [
-        "Public-domain historical record depicting Entrance of Bocca Tigris (1790, L. Perry and J. Sanders [2]). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1790）」（1790，L. Perry and J. Sanders [2]）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1790 shows an engraved view of the entrance to the Bocca Tigris with ships passing. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1790的照片、版画或地图记录了1790年版画中船只经过的虎门口。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
@@ -249,7 +296,8 @@
       "text": [
         "Public-domain historical record depicting Forcing the passage of the Bocca Tigris in China on the 7th and 9th Sept.r, 1834, by H.M.S. Imogene and... (1830, After William Skinner, R.N.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1834）」（1830，After William Skinner, R.N.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -266,10 +314,14 @@
       "text": [
         "Public-domain historical record depicting Forcing the passage of the Bocca Tigris (1850, William Skinner, R.N.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1850）」（1850，William Skinner, R.N.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Fort Chuenpee 1858", "广东帆船旧影（1858）"],
+      "title": [
+        "Fort Chuenpee 1858",
+        "广东帆船旧影（1858）"
+      ],
       "creator": "Harry Edmund Edgell",
       "date": "1858",
       "image": "pd-guangdong-museum-019.webp",
@@ -280,11 +332,15 @@
       "text": [
         "Public-domain historical record depicting Fort Chuenpee 1858 (1858, Harry Edmund Edgell). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东帆船旧影（1858）」（1858，Harry Edmund Edgell）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Hea Hills", "广东历史风光旧影（1843）"],
-      "creator": "Drawn by Thomas Allom, engraved by E. Brandard",
+      "title": [
+        "Hea Hills, Guangdong (1843)",
+        "广东赫亚山景（1843）"
+      ],
+      "creator": "Thomas Allom; E. Brandard",
       "date": "1843",
       "image": "pd-guangdong-museum-020.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hea_Hills.jpg",
@@ -292,13 +348,16 @@
       "attribution": "Drawn by Thomas Allom, engraved by E. Brandard · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hea_Hills.jpg",
       "text": [
-        "Public-domain historical record depicting Hea Hills (1843, Drawn by Thomas Allom, engraved by E. Brandard). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1843）」（1843，Drawn by Thomas Allom, engraved by E. Brandard）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1843 shows an engraved landscape of hills in Guangdong from Thomas Allom's China illustrations. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1843的照片、版画或地图记录了托马斯·阿洛姆笔下的广东山峦版画。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Houchung in the Broadway River", "广东街景江河旧影（1844）"],
-      "creator": "S. Bull (engraver)",
+      "title": [
+        "Houchung on the Broadway River (1844)",
+        "珠江上的Houchung景观（1844）"
+      ],
+      "creator": "S. Bull",
       "date": "1844",
       "image": "pd-guangdong-museum-021.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Houchung_in_the_Broadway_River.jpg",
@@ -306,12 +365,15 @@
       "attribution": "S. Bull (engraver) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Houchung_in_the_Broadway_River.jpg",
       "text": [
-        "Public-domain historical record depicting Houchung in the Broadway River (1844, S. Bull (engraver)). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东街景江河旧影（1844）」（1844，S. Bull (engraver)）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1844 shows an engraved river scene with boats and low buildings along the bank. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1844的照片、版画或地图记录了河道上的舟船与岸边低矮建筑版画。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Imogene & Andromache", "广东历史风光旧影（1843）"],
+      "title": [
+        "Imogene & Andromache",
+        "广东历史风光旧影（1843）"
+      ],
       "creator": "Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E",
       "date": "1843",
       "image": "pd-guangdong-museum-022.webp",
@@ -322,10 +384,14 @@
       "text": [
         "Public-domain historical record depicting Imogene & Andromache (1843, Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1843）」（1843，Drawn by Thomas Allom, from a sketch by Lieut. White, Royal Marines. E）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Macao Fort, 1857", "澳门历史风光旧影（1857）"],
+      "title": [
+        "Macao Fort, 1857",
+        "澳门历史风光旧影（1857）"
+      ],
       "creator": "Harry Edmund Edgell",
       "date": "1857",
       "image": "pd-guangdong-museum-023.webp",
@@ -336,10 +402,14 @@
       "text": [
         "Public-domain historical record depicting Macao Fort, 1857 (1857, Harry Edmund Edgell). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「澳门历史风光旧影（1857）」（1857，Harry Edmund Edgell）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Macao Fort, Canton River", "广州江河旧影（1858）"],
+      "title": [
+        "Macao Fort, Canton River",
+        "广州江河旧影（1858）"
+      ],
       "creator": "Harry Edmund Edgell",
       "date": "1858",
       "image": "pd-guangdong-museum-024.webp",
@@ -350,10 +420,14 @@
       "text": [
         "Public-domain historical record depicting Macao Fort, Canton River (1858, Harry Edmund Edgell). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广州江河旧影（1858）」（1858，Harry Edmund Edgell）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Macao Fort", "广州江河旧影（1860）"],
+      "title": [
+        "Macao Fort",
+        "广州江河旧影（1860）"
+      ],
       "creator": "Not identified",
       "date": "1860",
       "image": "pd-guangdong-museum-025.webp",
@@ -364,7 +438,8 @@
       "text": [
         "Public-domain historical record depicting Macao Fort (1860, Not identified). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广州江河旧影（1860）」（1860，Not identified）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -381,10 +456,14 @@
       "text": [
         "Public-domain historical record depicting Macao from the Forts of Heang-shan (1842, Drawn by Auguste Borget, lithograph by Eugene Ciceri). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「澳门历史风光旧影（1842）」（1842，Drawn by Auguste Borget, lithograph by Eugene Ciceri）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Macao Passage", "广州江河旧影（1847）"],
+      "title": [
+        "Macao Passage",
+        "广州江河旧影（1847）"
+      ],
       "creator": "G. R. West",
       "date": "1847",
       "image": "pd-guangdong-museum-027.webp",
@@ -395,12 +474,13 @@
       "text": [
         "Public-domain historical record depicting Macao Passage (1847, G. R. West). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广州江河旧影（1847）」（1847，G. R. West）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Nieuhof-Ambassade-vers-la-Chine-1665 0755",
-        "广东古塔城门旧影（1665）"
+        "Nieuhoff Embassy to China: Pagoda and Gate (1665)",
+        "尼霍夫使团所见宝塔与城门（1665）"
       ],
       "creator": "Jacob van Meurs",
       "date": "1665",
@@ -410,8 +490,8 @@
       "attribution": "Jacob van Meurs · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Nieuhof-Ambassade-vers-la-Chine-1665_0755.tif",
       "text": [
-        "Public-domain historical record depicting Nieuhof-Ambassade-vers-la-Chine-1665 0755 (1665, Jacob van Meurs). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东古塔城门旧影（1665）」（1665，Jacob van Meurs）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1665 shows a seventeenth-century Dutch engraving of a pagoda and gate in Guangdong. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1665的照片、版画或地图记录了17世纪荷兰版画中的广东宝塔与城门。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
@@ -429,12 +509,13 @@
       "text": [
         "Public-domain historical record depicting Tcitp d077 british warships passing the batteries of the bocca tigris (1908, Arnold Wright). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tcitp d080 views of canton and vicinity",
-        "广州历史风光旧影（1908）"
+        "Views of Canton and Vicinity (1908)",
+        "广州及周边景观（1908）"
       ],
       "creator": "Arnold Wright",
       "date": "1908",
@@ -444,12 +525,15 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d080_views_of_canton_and_vicinity.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d080 views of canton and vicinity (1908, Arnold Wright). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1908 shows postcard views of Canton and its surroundings from a 1908 publication. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1908的照片、版画或地图记录了1908年出版物中的广州及周边明信片景观。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["The Fort of Chuenpee", "广东历史风光旧影（1850）"],
+      "title": [
+        "The Fort of Chuenpee",
+        "广东历史风光旧影（1850）"
+      ],
       "creator": "Harry Edmund Edgell",
       "date": "1850",
       "image": "pd-guangdong-museum-031.webp",
@@ -460,10 +544,14 @@
       "text": [
         "Public-domain historical record depicting The Fort of Chuenpee (1850, Harry Edmund Edgell). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1850）」（1850，Harry Edmund Edgell）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["The Ou ma too five horse heads", "广东江河山川旧影（1843）"],
+      "title": [
+        "Five Horse Heads on the Ou Ma Too (1843)",
+        "五马头山形（1843）"
+      ],
       "creator": "Thomas Allom",
       "date": "1843",
       "image": "pd-guangdong-museum-032.webp",
@@ -472,12 +560,15 @@
       "attribution": "Thomas Allom · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Ou_ma_too_five_horse_heads.jpg",
       "text": [
-        "Public-domain historical record depicting The Ou ma too five horse heads (1843, Thomas Allom). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东江河山川旧影（1843）」（1843，Thomas Allom）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1843 shows an engraved mountain formation resembling five horse heads in Guangdong. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1843的照片、版画或地图记录了形似五个马头的广东山岩版画。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["The Ou Ma Too", "广东江河旧影（1843）"],
+      "title": [
+        "The Ou Ma Too, Guangdong (1843)",
+        "五马头山景观（1843）"
+      ],
       "creator": "Thomas Allom",
       "date": "1843",
       "image": "pd-guangdong-museum-033.webp",
@@ -486,12 +577,15 @@
       "attribution": "Thomas Allom · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Ou_Ma_Too.jpg",
       "text": [
-        "Public-domain historical record depicting The Ou Ma Too (1843, Thomas Allom). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东江河旧影（1843）」（1843，Thomas Allom）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1843 shows a landscape engraving of the Ou Ma Too by Thomas Allom. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1843的照片、版画或地图记录了阿洛姆绘制的五马头山景版画。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Tiger Island from Chuenpee", "广东历史风光旧影（1857）"],
+      "title": [
+        "Tiger Island from Chuenpee (1857)",
+        "自穿鼻望虎岛（1857）"
+      ],
       "creator": "Harry Edmund Edgell",
       "date": "1857",
       "image": "pd-guangdong-museum-034.webp",
@@ -500,13 +594,16 @@
       "attribution": "Harry Edmund Edgell · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tiger_Island_from_Chuenpee.jpg",
       "text": [
-        "Public-domain historical record depicting Tiger Island from Chuenpee (1857, Harry Edmund Edgell). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1857）」（1857，Harry Edmund Edgell）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1857 shows the view of Tiger Island across the water from Chuenpee. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1857的照片、版画或地图记录了自穿鼻隔水望见的虎门岛屿。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Tiger Island S-l1600", "广东历史风光旧影（1835）"],
-      "creator": "Edward Goodall / After Clarkson Frederick Stanfield",
+      "title": [
+        "Tiger Island (1835)",
+        "虎岛景观（1835）"
+      ],
+      "creator": "Edward Goodall; Clarkson Stanfield",
       "date": "1835",
       "image": "pd-guangdong-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tiger_Island_S-l1600.jpg",
@@ -514,13 +611,16 @@
       "attribution": "Edward Goodall / After Clarkson Frederick Stanfield · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tiger_Island_S-l1600.jpg",
       "text": [
-        "Public-domain historical record depicting Tiger Island S-l1600 (1835, Edward Goodall / After Clarkson Frederick Stanfield). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1835）」（1835，Edward Goodall / After Clarkson Frederick Stanfield）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1835 shows a romantic engraved view of Tiger Island in the estuary. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1835的照片、版画或地图记录了海口虎岛的浪漫主义版画景观。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Tiger Island", "广州江河旧影（1844）"],
-      "creator": "Edward Goodall / After Clarkson Frederick Stanfield",
+      "title": [
+        "Tiger Island (1844)",
+        "虎岛（1844）"
+      ],
+      "creator": "Edward Goodall; Clarkson Stanfield",
       "date": "1844",
       "image": "pd-guangdong-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tiger_Island%2C_Canton_River%2C_China_-_I2319.jpg",
@@ -528,12 +628,15 @@
       "attribution": "Edward Goodall / After Clarkson Frederick Stanfield · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tiger_Island%2C_Canton_River%2C_China_-_I2319.jpg",
       "text": [
-        "Public-domain historical record depicting Tiger Island (1844, Edward Goodall / After Clarkson Frederick Stanfield). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州江河旧影（1844）」（1844，Edward Goodall / After Clarkson Frederick Stanfield）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1844 shows an engraving of Tiger Island with boats and distant hills. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1844的照片、版画或地图记录了虎岛与远处山丘、江面舟船的版画。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Tribune's galley off Chuenpee", "广州江河旧影（1858）"],
+      "title": [
+        "Tribune's galley off Chuenpee",
+        "广州江河旧影（1858）"
+      ],
       "creator": "Harry Edmund Edgell",
       "date": "1858",
       "image": "pd-guangdong-museum-037.webp",
@@ -544,14 +647,15 @@
       "text": [
         "Public-domain historical record depicting Tribune's galley off Chuenpee (1858, Harry Edmund Edgell). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广州江河旧影（1858）」（1858，Harry Edmund Edgell）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "View looking up the Tigris to the 2nd Bar Pagoda RMG PU0048",
-        "广州古塔港口旧影（1814）"
+        "View up the Tigris toward the Second Bar Pagoda (1814, I)",
+        "溯珠江望第二道 barred 塔（一）（1814）"
       ],
-      "creator": "Black, Parry and Co (publishers); I. Clark (engraver); James Wathen (a",
+      "creator": "James Wathen; I. Clark",
       "date": "1814",
       "image": "pd-guangdong-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_looking_up_the_Tigris_to_the_2nd_Bar_Pagoda_RMG_PU0048.tiff",
@@ -559,14 +663,14 @@
       "attribution": "Black, Parry and Co (publishers); I. Clark (engraver); James Wathen (a · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_looking_up_the_Tigris_to_the_2nd_Bar_Pagoda_RMG_PU0048.tiff",
       "text": [
-        "Public-domain historical record depicting View looking up the Tigris to the 2nd Bar Pagoda RMG PU0048 (1814, Black, Parry and Co (publishers); I. Clark (engraver); James Wathen (a). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州古塔港口旧影（1814）」（1814，Black, Parry and Co (publishers); I. Clark (engraver); James Wathen (a）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1814 shows a view up the river toward the Second Bar pagoda with shipping and banks. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1814的照片、版画或地图记录了沿江远望第二道关卡宝塔与江上船只。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "View looking up the Tigris to the 2nd Bar Pagoda",
-        "广东古塔旧影（1814）"
+        "View up the Tigris toward the Second Bar Pagoda (1814, II)",
+        "溯珠江望第二道 barred 塔（二）（1814）"
       ],
       "creator": "James Wathen; I. Clark",
       "date": "1814",
@@ -576,8 +680,8 @@
       "attribution": "James Wathen; I. Clark · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_looking_up_the_Tigris_to_the_2nd_Bar_Pagoda.jpg",
       "text": [
-        "Public-domain historical record depicting View looking up the Tigris to the 2nd Bar Pagoda (1814, James Wathen; I. Clark). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东古塔旧影（1814）」（1814，James Wathen; I. Clark）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1814 shows a second view of the pagoda and the river approach. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1814的照片、版画或地图记录了另一角度的江中宝塔与河口景观。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
@@ -595,31 +699,32 @@
       "text": [
         "Public-domain historical record depicting The opium ships at Lintin, China, 1824 (1824, William John Huggins). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东历史风光旧影（1824）」（1824，William John Huggins）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "廣東省城圖 Alternative title: Guang dong shen chen tu",
-        "廣東省城圖"
+        "Map of the Provincial Capital of Guangdong (early 20th century)",
+        "广东省城图（20世纪初）"
       ],
       "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-guangdong-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E6%9D%B1%E7%9C%81%E5%9F%8E%E5%9C%96_-_btv1b53109927z.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%BB%A3%E6%9D%B1%E7%9C%81%E5%9F%8E%E5%9C%96_-_btv1b53109927z.jpg",
       "text": [
-        "Public-domain historical record depicting 廣東省城圖 Alternative title: Guang dong shen chen tu (Early 20th century, Historical Archive). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣東省城圖」（Early 20th century，Historical Archive）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from early 20th century shows an old map of the provincial capital of Guangdong with walls, streets and waterways. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自early 20th century的照片、版画或地图记录了广东省城城墙、街道与水道的旧地图。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "广东历史风光旧影（1928）"
+        "China Postcard Album: Guangdong (I) (1928)",
+        "中国明信片相册中的广东（一）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-guangdong-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28095_of_220%29.jpg",
@@ -627,16 +732,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28095_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1928 shows a Guangdong view from a 1928 album of Chinese postcards. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1928的照片、版画或地图记录了1928年明信片相册中的一幅广东影像。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928",
-        "广东历史风光旧影（1928）"
+        "China Postcard Album: Guangdong (II) (1928)",
+        "中国明信片相册中的广东（二）（1928）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Collin de Plancy",
       "date": "1928",
       "image": "pd-guangdong-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28096_of_220%29.jpg",
@@ -644,16 +749,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:207_cartes_postales_%28214_photos%29_de_Chine%2C_don_Collin_de_Plancy_en_1928_-_btv1b53206951r_%28096_of_220%29.jpg",
       "text": [
-        "Public-domain historical record depicting 207 cartes postales (214 photos) de Chine, don Collin de Plancy en 1928 (1928, Historical Archive). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1928 shows a second Guangdong scene from the same postcard album. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1928的照片、版画或地图记录了同一相册中的另一幅广东影像。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Canton Chinese Pagoda in 1900 (ChinaZeug.de)",
-        "广州古塔明信片旧影（1900）"
+        "Chinese Pagoda in Canton (postcard, c. 1900)",
+        "广州古塔明信片（约1900）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author",
       "date": "1912",
       "image": "pd-guangdong-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canton_Chinese_Pagoda_in_1900_%28ChinaZeug.de%29.jpg",
@@ -661,16 +766,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton_Chinese_Pagoda_in_1900_%28ChinaZeug.de%29.jpg",
       "text": [
-        "Public-domain historical record depicting Canton Chinese Pagoda in 1900 (ChinaZeug.de) (1912, Unlisted author.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州古塔明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1912 shows a postcard view of a tall pagoda in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1912的照片、版画或地图记录了明信片中广州高耸的古塔。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Canton, 500 Genii Temple. Wa Lum. (1900)",
-        "广州寺庙明信片旧影（1900）"
+        "Temple of the Five Hundred Genii, Canton (c. 1900)",
+        "广州五百罗汉堂（约1900）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author",
       "date": "1912",
       "image": "pd-guangdong-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canton%2C_500_Genii_Temple._Wa_Lum._%281900%29.jpg",
@@ -678,16 +783,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton%2C_500_Genii_Temple._Wa_Lum._%281900%29.jpg",
       "text": [
-        "Public-domain historical record depicting Canton, 500 Genii Temple. Wa Lum. (1900) (1912, Unlisted author.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州寺庙明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1912 shows the temple hall of the Five Hundred Genii in Canton with its elaborate roof. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1912的照片、版画或地图记录了广州五百罗汉堂的殿宇与繁复屋顶。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Canton, Chairs on the new Bund (1905)",
-        "广州明信片旧影（1905）"
+        "Sedan Chairs on the New Bund, Canton (1905)",
+        "广州新堤的轿子（1905）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author",
       "date": "1912",
       "image": "pd-guangdong-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canton%2C_Chairs_on_the_new_Bund_%281905%29.jpg",
@@ -695,16 +800,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton%2C_Chairs_on_the_new_Bund_%281905%29.jpg",
       "text": [
-        "Public-domain historical record depicting Canton, Chairs on the new Bund (1905) (1912, Unlisted author.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州明信片旧影（1905）」（1912，Unlisted author.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1912 shows sedan chairs lined up on the new riverside bund in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1912的照片、版画或地图记录了广州新堤岸边排列的轿子。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Canton, Chinese Wedding-Procession (1900)",
-        "广州明信片旧影（1900）"
+        "Chinese Wedding Procession, Canton (c. 1900)",
+        "广州中式婚队（约1900）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author",
       "date": "1912",
       "image": "pd-guangdong-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canton%2C_Chinese_Wedding-Procession_%281900%29.jpg",
@@ -712,13 +817,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton%2C_Chinese_Wedding-Procession_%281900%29.jpg",
       "text": [
-        "Public-domain historical record depicting Canton, Chinese Wedding-Procession (1900) (1912, Unlisted author.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1912 shows a traditional Chinese wedding procession in the streets of Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1912的照片、版画或地图记录了广州街头的中式婚礼队伍。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Canton-Samshui-Rly1", "广州铁路列车旧影（1903）"],
-      "creator": "Graco &amp; Co. Hongkong, China 1903",
+      "title": [
+        "Canton–Samshui Railway (1903)",
+        "广三铁路列车（1903）"
+      ],
+      "creator": "Graco & Co.",
       "date": "1903",
       "image": "pd-guangdong-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canton-Samshui-Rly1.jpg",
@@ -726,12 +834,15 @@
       "attribution": "Graco &amp; Co. Hongkong, China 1903 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton-Samshui-Rly1.jpg",
       "text": [
-        "Public-domain historical record depicting Canton-Samshui-Rly1 (1903, Graco &amp; Co. Hongkong, China 1903). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州铁路列车旧影（1903）」（1903，Graco &amp; Co. Hongkong, China 1903）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1903 shows an early train on the Canton–Samshui railway line. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1903的照片、版画或地图记录了1903年广三铁路上的列车。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Kwangchowan. Fort Bayard", "广东明信片旧影（1910）"],
+      "title": [
+        "Kwangchowan. Fort Bayard",
+        "广东明信片旧影（1910）"
+      ],
       "creator": "Pierre Dieulefils",
       "date": "1910",
       "image": "pd-guangdong-museum-049.webp",
@@ -742,10 +853,14 @@
       "text": [
         "Public-domain historical record depicting Kwangchowan. Fort Bayard (1910, Pierre Dieulefils). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广东明信片旧影（1910）」（1910，Pierre Dieulefils）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Paifangs in Canton 1938", "廣州市舊貨市場"],
+      "title": [
+        "Paifang Archways in Canton (1938)",
+        "广州牌坊（1938）"
+      ],
       "creator": "Peng Ruilin",
       "date": "1938",
       "image": "pd-guangdong-museum-050.webp",
@@ -754,14 +869,14 @@
       "attribution": "Peng Ruilin · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Paifangs_in_Canton_1938.jpg",
       "text": [
-        "Public-domain historical record depicting Paifangs in Canton 1938 (1938, Peng Ruilin). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市舊貨市場」（1938，Peng Ruilin）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1938 shows traditional memorial archways in the streets of Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1938的照片、版画或地图记录了广州街头的传统牌坊。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Pearl River Tai Ping RD",
-        "右方（西）分別是廣東郵務管理局、塔影樓及粵海關大樓"
+        "Taiping Road, Pearl River, Canton (1938)",
+        "珠江太平路（1938）"
       ],
       "creator": "Matsumura Co.",
       "date": "1938",
@@ -771,13 +886,16 @@
       "attribution": "Matsumura Co. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pearl_River_Tai_Ping_RD.jpg",
       "text": [
-        "Public-domain historical record depicting Pearl River Tai Ping RD (1938, Matsumura Co.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「右方（西）分別是廣東郵務管理局、塔影樓及粵海關大樓」（1938，Matsumura Co.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1938 shows the post office, tower and customs buildings along Taiping Road by the Pearl River. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1938的照片、版画或地图记录了太平路旁的邮务管理局、塔影楼与粤海关大楼。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Shakee Canton", "廣東省城（廣州）沙基"],
-      "creator": "M. Sternberg Hong Kong",
+      "title": [
+        "Shakee, Canton (1900)",
+        "广州沙基（1900）"
+      ],
+      "creator": "M. Sternberg",
       "date": "1900",
       "image": "pd-guangdong-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shakee_Canton.jpg",
@@ -785,13 +903,16 @@
       "attribution": "M. Sternberg Hong Kong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shakee_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting Shakee Canton (1900, M. Sternberg Hong Kong). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣東省城（廣州）沙基」（1900，M. Sternberg Hong Kong）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1900 shows the Shakee district beside the river in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1900的照片、版画或地图记录了广州沿江的沙基街区。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Shameen Bridge JP", "廣州市沙面島岸邊"],
-      "creator": "廣東河村洋行發行",
+      "title": [
+        "Shamian Bund, Canton (1939)",
+        "广州沙面岛岸边（1939）"
+      ],
+      "creator": "広東河村洋行",
       "date": "1939",
       "image": "pd-guangdong-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shameen_Bridge_JP.jpg",
@@ -799,13 +920,16 @@
       "attribution": "廣東河村洋行發行 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shameen_Bridge_JP.jpg",
       "text": [
-        "Public-domain historical record depicting Shameen Bridge JP (1939, 廣東河村洋行發行). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市沙面島岸邊」（1939，廣東河村洋行發行）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the tree-lined waterfront of Shamian Island in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了沙面岛绿树成荫的江岸。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Shameen Bund JP", "廣州市沙面島西橋"],
-      "creator": "廣東河村洋行發行",
+      "title": [
+        "West Bridge of Shamian, Canton (1939)",
+        "广州沙面岛西桥（1939）"
+      ],
+      "creator": "広東河村洋行",
       "date": "1939",
       "image": "pd-guangdong-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shameen_Bund_JP.jpg",
@@ -813,13 +937,16 @@
       "attribution": "廣東河村洋行發行 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shameen_Bund_JP.jpg",
       "text": [
-        "Public-domain historical record depicting Shameen Bund JP (1939, 廣東河村洋行發行). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市沙面島西橋」（1939，廣東河村洋行發行）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the western bridge connecting Shamian Island with the city. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了连接沙面与城区的西桥。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Shops in Canton, Qing China", "晚晴的广州街市"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Shops in Qing-China Canton (1911)",
+        "晚清广州街市（1911）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-guangdong-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shops_in_Canton%2C_Qing_China.jpg",
@@ -827,13 +954,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shops_in_Canton%2C_Qing_China.jpg",
       "text": [
-        "Public-domain historical record depicting Shops in Canton, Qing China (1911, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「晚晴的广州街市」（1911，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1911 shows a street market in Canton lined with small shops and signs. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1911的照片、版画或地图记录了广州沿街小店铺与招牌构成的街市。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Six Banyan Temple Flowery Pagoda", "廣州市六榕寺花塔"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Flowery Pagoda of Six Banyan Temple, Canton (1933)",
+        "广州六榕寺花塔（1933）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1933",
       "image": "pd-guangdong-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Six_Banyan_Temple_Flowery_Pagoda.jpg",
@@ -841,16 +971,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Six_Banyan_Temple_Flowery_Pagoda.jpg",
       "text": [
-        "Public-domain historical record depicting Six Banyan Temple Flowery Pagoda (1933, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市六榕寺花塔」（1933，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1933 shows the tall Flowery Pagoda of the Six Banyan Temple. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1933的照片、版画或地图记录了六榕寺高耸的花塔塔身。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Street In Guangzhou, Guangdong circa 1900 (ChinaZeug.de)",
-        "广州街道市井明信片旧影（1900）"
+        "Street in Guangzhou (c. 1900)",
+        "广州街道（约1900）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author",
       "date": "1912",
       "image": "pd-guangdong-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Street_In_Guangzhou%2C_Guangdong_circa_1900_%28ChinaZeug.de%29.jpg",
@@ -858,13 +988,16 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Street_In_Guangzhou%2C_Guangdong_circa_1900_%28ChinaZeug.de%29.jpg",
       "text": [
-        "Public-domain historical record depicting Street In Guangzhou, Guangdong circa 1900 (ChinaZeug.de) (1912, Unlisted author.). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州街道市井明信片旧影（1900）」（1912，Unlisted author.）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1912 shows a street scene in Guangzhou with shops, signs and pedestrians. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1912的照片、版画或地图记录了广州街头店铺、招牌与行人。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["The Bund Canton", "圖中箭嘴所指為海珠公園（海珠石"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "The Bund, Canton (1930)",
+        "广州沿江堤岸（1930）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1930",
       "image": "pd-guangdong-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Bund_Canton.jpg",
@@ -872,13 +1005,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Bund_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting The Bund Canton (1930, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「圖中箭嘴所指為海珠公園（海珠石」（1930，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1930 shows the Canton bund with Haizhu Park and buildings along the Pearl River. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1930的照片、版画或地图记录了珠江沿岸的广州堤岸与海珠公园。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["中華路四牌樓", "中華路四牌樓"],
-      "creator": "廣東河村洋行發行",
+      "title": [
+        "Four Archways on Zhonghua Road, Canton (1939)",
+        "广州中华路四牌楼（1939）"
+      ],
+      "creator": "広東河村洋行",
       "date": "1939",
       "image": "pd-guangdong-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E8%B7%AF%E5%9B%9B%E7%89%8C%E6%A8%93.jpg",
@@ -886,16 +1022,16 @@
       "attribution": "廣東河村洋行發行 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E8%8F%AF%E8%B7%AF%E5%9B%9B%E7%89%8C%E6%A8%93.jpg",
       "text": [
-        "Public-domain historical record depicting 中華路四牌樓 (1939, 廣東河村洋行發行). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「中華路四牌樓」（1939，廣東河村洋行發行）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows a row of four traditional archways on Zhonghua Road in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了广州中华路连续排列的四座牌楼。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Archivo General de la Nación Argentina 1899 viaje inaugural fragata Sarmiento, Cantón, tejedoras de seda",
-        "广州城门旧影（1899）"
+        "Silk Weavers in Canton (1899)",
+        "广州丝织女工（1899）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1899",
       "image": "pd-guangdong-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Archivo_General_de_la_Naci%C3%B3n_Argentina_1899_viaje_inaugural_fragata_Sarmiento%2C_Cant%C3%B3n%2C_tejedoras_de_seda.jpg",
@@ -903,8 +1039,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Archivo_General_de_la_Naci%C3%B3n_Argentina_1899_viaje_inaugural_fragata_Sarmiento%2C_Cant%C3%B3n%2C_tejedoras_de_seda.jpg",
       "text": [
-        "Public-domain historical record depicting Archivo General de la Nación Argentina 1899 viaje inaugural fragata Sarmiento, Cantón, tejedoras de seda (1899, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州城门旧影（1899）」（1899，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1899 shows an Argentine naval voyage album shows silk weaving workers in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1899的照片、版画或地图记录了阿根廷海军访问相册中的广州丝织工人。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
@@ -922,10 +1058,14 @@
       "text": [
         "Public-domain historical record depicting Canton (?) - court in front of the Yamen of the Tartar general (1895, William Henry Jackson). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广州港口旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Canton (?) harbor", "广州海港港口旧影（1895）"],
+      "title": [
+        "Harbour of Canton (1895)",
+        "广州港口（1895）"
+      ],
       "creator": "William Henry Jackson",
       "date": "1895",
       "image": "pd-guangdong-museum-062.webp",
@@ -934,14 +1074,14 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton_%28%3F%29_harbor_LCCN2004707484.jpg",
       "text": [
-        "Public-domain historical record depicting Canton (?) harbor (1895, William Henry Jackson). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州海港港口旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1895 shows the harbour and waterfront of Canton with boats and low buildings. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1895的照片、版画或地图记录了广州港口的舟船与沿岸房屋。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Chinese Bridge, Kwangtung Province, China",
-        "广东桥梁旧影（1898）"
+        "Chinese Bridge in Guangdong (1898)",
+        "广东石桥（1898）"
       ],
       "creator": "John Thomson",
       "date": "1898",
@@ -951,29 +1091,32 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chinese_Bridge%2C_Kwangtung_Province%2C_China.jpg",
       "text": [
-        "Public-domain historical record depicting Chinese Bridge, Kwangtung Province, China (1898, John Thomson). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东桥梁旧影（1898）」（1898，John Thomson）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1898 shows a traditional stone bridge over a river or canal in Guangdong. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1898的照片、版画或地图记录了广东河道上的传统石桥。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "KITLV - 110103 - Marble Hill at Shiuhing, China - circa 1871",
-        "广东江河旧影（1871）"
+        "Marble Hill at Shiuhing (c. 1871)",
+        "肇庆大理石山景（约1871）"
       ],
-      "creator": "Unknown author Unknown author",
-      "date": "1871",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1871",
       "image": "pd-guangdong-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KITLV_-_110103_-_Marble_Hill_at_Shiuhing%2C_China_-_circa_1871.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KITLV_-_110103_-_Marble_Hill_at_Shiuhing%2C_China_-_circa_1871.tif",
       "text": [
-        "Public-domain historical record depicting KITLV - 110103 - Marble Hill at Shiuhing, China - circa 1871 (1871, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东江河旧影（1871）」（1871，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from c. 1871 shows a river view of Marble Hill near Shiuhing (Zhaoqing) with cliffs and water. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自c. 1871的照片、版画或地图记录了肇庆江边大理石山岩与水面。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Steamer Kin Shan in Guangdong", "广东历史风光旧影（1870）"],
+      "title": [
+        "Steamer Kin Shan in Guangdong (1870)",
+        "广东金山号轮船（1870）"
+      ],
       "creator": "Lai Afong",
       "date": "1870",
       "image": "pd-guangdong-museum-065.webp",
@@ -982,16 +1125,16 @@
       "attribution": "Lai Afong · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Lai_Afong%2C_steamer_Kin-Shan_in_Guangdong%2C_1870s.jpg",
       "text": [
-        "Public-domain historical record depicting Steamer Kin Shan in Guangdong (1870, Lai Afong). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1870）」（1870，Lai Afong）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1870 shows the steamer Kin Shan photographed on the Pearl River by Lai Afong. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1870的照片、版画或地图记录了黎芳拍摄的珠江金山号轮船。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Leuchtturm Im Cantonfluss (c1891) C. R. Hager (RESTORED) (4126530099)",
-        "广州江河舟楫旧影（1891）"
+        "Lighthouse in the Canton River (c. 1891)",
+        "珠江灯塔（约1891）"
       ],
-      "creator": "C.R. Hager",
+      "creator": "C. R. Hager",
       "date": "1891",
       "image": "pd-guangdong-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Leuchtturm_Im_Cantonfluss_%28c1891%29_C._R._Hager_%28RESTORED%29_%284126530099%29.jpg",
@@ -999,16 +1142,16 @@
       "attribution": "C.R. Hager · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Leuchtturm_Im_Cantonfluss_%28c1891%29_C._R._Hager_%28RESTORED%29_%284126530099%29.jpg",
       "text": [
-        "Public-domain historical record depicting Leuchtturm Im Cantonfluss (c1891) C. R. Hager (RESTORED) (4126530099) (1891, C.R. Hager). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州江河舟楫旧影（1891）」（1891，C.R. Hager）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1891 shows a lighthouse standing by the Canton River with boats nearby. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1891的照片、版画或地图记录了珠江边指示航道的灯塔。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Sheung-mun-tai street in Canton, A. Chan, 1870",
-        "广州街道市井旧影（1870）"
+        "Sheung-mun-tai Street, Canton (1870)",
+        "广州上环台街（1870）"
       ],
-      "creator": "A Chan (YA Zhen) was a Chinese photographer with a studio in Canton (G",
+      "creator": "A. Chan",
       "date": "1870",
       "image": "pd-guangdong-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Sheung-mun-tai_street_in_Canton%2C_A._Chan%2C_1870.jpg",
@@ -1016,14 +1159,14 @@
       "attribution": "A Chan (YA Zhen) was a Chinese photographer with a studio in Canton (G · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Sheung-mun-tai_street_in_Canton%2C_A._Chan%2C_1870.jpg",
       "text": [
-        "Public-domain historical record depicting Sheung-mun-tai street in Canton, A. Chan, 1870 (1870, A Chan (YA Zhen) was a Chinese photographer with a studio in Canton (G). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州街道市井旧影（1870）」（1870，A Chan (YA Zhen) was a Chinese photographer with a studio in Canton (G）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1870 shows a street in Canton photographed by the Chinese photographer A. Chan. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1870的照片、版画或地图记录了华人摄影师亚珍拍摄的广州街道。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "The figures in the hall of the 500 Buddhas at Guangzhou - DPLA - 9d3f97f33d55383caeba71c9a495ecd7",
-        "广州历史风光旧影（1880）"
+        "Figures in the Hall of Five Hundred Buddhas, Canton (1880)",
+        "广州五百佛堂人物（1880）"
       ],
       "creator": "Historical Archive",
       "date": "1880",
@@ -1033,13 +1176,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_figures_in_the_hall_of_the_500_Buddhas_at_Guangzhou_-_DPLA_-_9d3f97f33d55383caeba71c9a495ecd7.jpg",
       "text": [
-        "Public-domain historical record depicting The figures in the hall of the 500 Buddhas at Guangzhou - DPLA - 9d3f97f33d55383caeba71c9a495ecd7 (1880, Historical Archive). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1880）」（1880，Historical Archive）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1880 shows the interior hall with rows of Buddhist figures in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1880的照片、版画或地图记录了广州佛寺五百佛像堂内景。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Bo Wah Road", "广州街景旧影（1926）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Bo Wah Road, Canton (1926)",
+        "广州宝华路（1926）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1926",
       "image": "pd-guangdong-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bo_Wah_Road.jpg",
@@ -1047,12 +1193,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bo_Wah_Road.jpg",
       "text": [
-        "Public-domain historical record depicting Bo Wah Road (1926, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州街景旧影（1926）」（1926，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1926 shows Bo Wah Road in Canton with shops and urban buildings. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1926的照片、版画或地图记录了广州宝华路的店铺与街景。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Boat Life from Bund Canton", "從廣州市沿江路看珠江江面上的船"],
+      "title": [
+        "Boat Life on the Pearl River from the Bund (1917)",
+        "从沿江路看珠江船户（1917）"
+      ],
       "creator": "Historical Archive",
       "date": "1917",
       "image": "pd-guangdong-museum-070.webp",
@@ -1061,8 +1210,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Boat_Life_from_Bund_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting Boat Life from Bund Canton (1917, Historical Archive). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「從廣州市沿江路看珠江江面上的船」（1917，Historical Archive）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1917 shows densely moored boats and sampans seen from the Canton bund. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1917的照片、版画或地图记录了从广州沿江路所见的密集船户与舢板。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
@@ -1080,11 +1229,15 @@
       "text": [
         "Public-domain historical record depicting Canton Government (1930, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「位於廣東省財政廳西側的中華民國廣州市政府」（1930，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Canton Interior of a Coffin shop", "广州历史风光旧影（1910）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Interior of a Coffin Shop, Canton (1910)",
+        "广州棺木店内部（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-guangdong-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canton_Interior_of_a_Coffin_shop.jpg",
@@ -1092,14 +1245,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton_Interior_of_a_Coffin_shop.jpg",
       "text": [
-        "Public-domain historical record depicting Canton Interior of a Coffin shop (1910, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州历史风光旧影（1910）」（1910，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1910 shows the inside of a traditional coffin shop in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1910的照片、版画或地图记录了广州传统棺木铺的内部陈设。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Canton seawall and harbor crowded with sampans",
-        "广州城墙海港旧影（1895）"
+        "Canton Seawall and Harbour Crowded with Sampans (1895)",
+        "广州海堤与拥挤的舢板（1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -1109,13 +1262,16 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton_seawall_and_harbor_crowded_with_sampans_LCCN2004707905.tif",
       "text": [
-        "Public-domain historical record depicting Canton seawall and harbor crowded with sampans (1895, William Henry Jackson). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州城墙海港旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1895 shows the stone seawall of Canton with a harbour full of small boats. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1895的照片、版画或地图记录了广州石砌海堤与停满小船的港口。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Canton Tai Ping Koon", "广州街景旧影（1927）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Tai Ping Koon Restaurant, Canton (1927)",
+        "广州太平馆（1927）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1927",
       "image": "pd-guangdong-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Canton_Tai_Ping_Koon.jpg",
@@ -1123,12 +1279,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton_Tai_Ping_Koon.jpg",
       "text": [
-        "Public-domain historical record depicting Canton Tai Ping Koon (1927, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州街景旧影（1927）」（1927，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1927 shows the Tai Ping Koon restaurant building on a Canton street. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1927的照片、版画或地图记录了广州太平馆西餐厅建筑。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Canton Temple 2", "廣州文廟（廣府學宮）內的元碑及香爐"],
+      "title": [
+        "Yuan Steles and Incense Burner, Confucius Temple, Canton (1939)",
+        "广州文庙元碑与香炉（1939）"
+      ],
       "creator": "関野貞",
       "date": "1939",
       "image": "pd-guangdong-museum-075.webp",
@@ -1137,12 +1296,15 @@
       "attribution": "関野貞 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton_Temple_2.jpg",
       "text": [
-        "Public-domain historical record depicting Canton Temple 2 (1939, 関野貞). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州文廟（廣府學宮）內的元碑及香爐」（1939，関野貞）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows Yuan-dynasty steles and a large incense burner inside the Confucius Temple. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了广州府学宫内的元代石碑与香炉。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Canton Temple", "廣州文廟（廣府學宮）的大門及合照"],
+      "title": [
+        "Gate of Confucius Temple, Canton (1939)",
+        "广州文庙大门与合影（1939）"
+      ],
       "creator": "関野貞",
       "date": "1939",
       "image": "pd-guangdong-museum-076.webp",
@@ -1151,8 +1313,8 @@
       "attribution": "関野貞 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Canton_Temple.jpg",
       "text": [
-        "Public-domain historical record depicting Canton Temple (1939, 関野貞). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州文廟（廣府學宮）的大門及合照」（1939，関野貞）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the entrance gate of the Confucius Temple in Canton with a group posed before it. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了广州文庙大门与门前合影。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
@@ -1170,7 +1332,8 @@
       "text": [
         "Public-domain historical record depicting Canton. Portraits of Pey Kwei, the Governor of Canton, Mandarin of the Red Button, or of the First Class,... (1858–1859, Pierre Joseph Rossier). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广州港口人物肖像旧影（1858）」（1858–1859，Pierre Joseph Rossier）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1187,10 +1350,14 @@
       "text": [
         "Public-domain historical record depicting Canton. Portraits of Pey Kwei, the Governor of Canton, Mandarin of the Red Button, or of the First Class,... (1858–1859, Pierre Joseph Rossier). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「广州港口人物肖像旧影（1858）」（1858–1859，Pierre Joseph Rossier）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Ccc1900", "格致书院1900年全体学生合照"],
+      "title": [
+        "Christian College Students, Canton (1900)",
+        "广州格致书院学生合影（1900）"
+      ],
       "creator": "Lingnan Foundation",
       "date": "1900",
       "image": "pd-guangdong-museum-079.webp",
@@ -1199,13 +1366,16 @@
       "attribution": "Lingnan Foundation · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ccc1900.jpg",
       "text": [
-        "Public-domain historical record depicting Ccc1900 (1900, Lingnan Foundation). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「格致书院1900年全体学生合照」（1900，Lingnan Foundation）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1900 shows a group portrait of students at the Christian college in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1900的照片、版画或地图记录了广州格致书院全体学生合影。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Cement Factory Canton", "广州老建筑旧影（1909）"],
-      "creator": "Purnell, Arthur William",
+      "title": [
+        "Cement Factory, Canton (1909)",
+        "广州水泥厂（1909）"
+      ],
+      "creator": "Arthur William Purnell",
       "date": "1909",
       "image": "pd-guangdong-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Cement_Factory_Canton.jpeg",
@@ -1213,13 +1383,16 @@
       "attribution": "Purnell, Arthur William · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Cement_Factory_Canton.jpeg",
       "text": [
-        "Public-domain historical record depicting Cement Factory Canton (1909, Purnell, Arthur William). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州老建筑旧影（1909）」（1909，Purnell, Arthur William）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1909 shows the cement works with its industrial buildings and chimneys. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1909的照片、版画或地图记录了广州水泥厂厂房与烟囱。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Central Park Canton JP", "廣州市中央公園前"],
-      "creator": "廣東河村洋行發行",
+      "title": [
+        "Central Park, Canton (1939)",
+        "广州市中央公园（1939）"
+      ],
+      "creator": "広東河村洋行",
       "date": "1939",
       "image": "pd-guangdong-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Central_Park_Canton_JP.jpg",
@@ -1227,13 +1400,16 @@
       "attribution": "廣東河村洋行發行 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Central_Park_Canton_JP.jpg",
       "text": [
-        "Public-domain historical record depicting Central Park Canton JP (1939, 廣東河村洋行發行). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市中央公園前」（1939，廣東河村洋行發行）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the entrance and grounds of Central Park in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了广州市中央公园门前与园内绿地。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Chit Sang Hall, Lingnan University", "年岭南大学哲生堂"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Chit Sang Hall, Lingnan University (1931)",
+        "岭南大学哲生堂（1931）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-guangdong-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chit_Sang_Hall%2C_Lingnan_University.jpg",
@@ -1241,13 +1417,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chit_Sang_Hall%2C_Lingnan_University.jpg",
       "text": [
-        "Public-domain historical record depicting Chit Sang Hall, Lingnan University (1931, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「年岭南大学哲生堂」（1931，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1931 shows the Chit Sang Hall building on the Lingnan University campus. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1931的照片、版画或地图记录了岭南大学哲生堂校舍。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Downtown Canton JP", "遠處可見石室聖心大教堂"],
-      "creator": "廣東河村洋行發行",
+      "title": [
+        "Downtown Canton with Sacred Heart Cathedral (1939)",
+        "广州市区远望石室圣心大教堂（1939）"
+      ],
+      "creator": "広東河村洋行",
       "date": "1939",
       "image": "pd-guangdong-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Downtown_Canton_JP.jpg",
@@ -1255,12 +1434,15 @@
       "attribution": "廣東河村洋行發行 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Downtown_Canton_JP.jpg",
       "text": [
-        "Public-domain historical record depicting Downtown Canton JP (1939, 廣東河村洋行發行). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「遠處可見石室聖心大教堂」（1939，廣東河村洋行發行）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows the city centre with twin towers of the Sacred Heart Cathedral in the distance. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了广州市区与远处石室圣心大教堂双塔。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Downtown Canton", "日本侵華時期的廣州市區"],
+      "title": [
+        "Downtown Canton",
+        "日本侵華時期的廣州市區"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1940",
       "image": "pd-guangdong-museum-084.webp",
@@ -1271,10 +1453,14 @@
       "text": [
         "Public-domain historical record depicting Downtown Canton (1940, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「日本侵華時期的廣州市區」（1940，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Ducks of Canton", "廣州市粵海關前馬路（現沿江西路）的鴨子"],
+      "title": [
+        "Ducks on the Road before the Customs House, Canton (1917)",
+        "粤海关前马路上的鸭子（1917）"
+      ],
       "creator": "Sidney D. Gamble",
       "date": "1917",
       "image": "pd-guangdong-museum-085.webp",
@@ -1283,13 +1469,16 @@
       "attribution": "Sidney D. Gamble · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ducks_of_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting Ducks of Canton (1917, Sidney D. Gamble). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市粵海關前馬路（現沿江西路）的鴨子」（1917，Sidney D. Gamble）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1917 shows a lively street scene with ducks walking near the Canton customs house. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1917的照片、版画或地图记录了粤海关前马路上行走的鸭群。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["East Bund Canton", "廣州市東堤"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "East Bund, Canton (1920)",
+        "广州东堤（1920）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1920",
       "image": "pd-guangdong-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:East_Bund_Canton.jpg",
@@ -1297,13 +1486,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:East_Bund_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting East Bund Canton (1920, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市東堤」（1920，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1920 shows the eastern riverside embankment of Canton with houses and boats. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1920的照片、版画或地图记录了广州东堤沿岸房屋与船只。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Exam Cells Canton", "广州城门旧影（1902）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Examination Cells, Canton (1902)",
+        "广州贡院号舍（1902）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-guangdong-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Exam_Cells_Canton.jpg",
@@ -1311,13 +1503,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Exam_Cells_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting Exam Cells Canton (1902, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广州城门旧影（1902）」（1902，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1902 shows the rows of examination cells at the Canton examination hall. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1902的照片、版画或地图记录了广州贡院成排的考试号舍。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Exam cells-large", "广东历史风光旧影（1873）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Examination Cells, Canton (1873)",
+        "广州贡院号舍（1873）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1873",
       "image": "pd-guangdong-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Exam_cells-large.jpg",
@@ -1325,13 +1520,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Exam_cells-large.jpg",
       "text": [
-        "Public-domain historical record depicting Exam cells-large (1873, Unknown author Unknown author). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「广东历史风光旧影（1873）」（1873，Unknown author Unknown author）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1873 shows an earlier photograph of the examination cells in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1873的照片、版画或地图记录了1873年广州贡院的号舍景象。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Ferry Canton JP", "廣州市的渡船"],
-      "creator": "廣東河村洋行發行",
+      "title": [
+        "Ferry in Canton (1939)",
+        "广州渡船（1939）"
+      ],
+      "creator": "広東河村洋行",
       "date": "1939",
       "image": "pd-guangdong-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Ferry_Canton_JP.jpg",
@@ -1339,12 +1537,15 @@
       "attribution": "廣東河村洋行發行 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Ferry_Canton_JP.jpg",
       "text": [
-        "Public-domain historical record depicting Ferry Canton JP (1939, 廣東河村洋行發行). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市的渡船」（1939，廣東河村洋行發行）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1939 shows a passenger ferry on the Pearl River at Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1939的照片、版画或地图记录了广州珠江上的渡船。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["First Class Gambling Hall Canton", "廣州市一處高級賭場"],
+      "title": [
+        "First-Class Gambling Hall, Canton (1917)",
+        "广州高级赌场（1917）"
+      ],
       "creator": "Historical Archive",
       "date": "1917",
       "image": "pd-guangdong-museum-090.webp",
@@ -1353,16 +1554,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:First_Class_Gambling_Hall_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting First Class Gambling Hall Canton (1917, Historical Archive). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市一處高級賭場」（1917，Historical Archive）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1917 shows a large gambling hall building in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1917的照片、版画或地图记录了广州一处高级赌场的建筑外观。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
       "title": [
-        "First Graduates SYS College Lingnan U.",
-        "私立嶺南大學孫逸仙博士醫學院首屆畢業生合影"
+        "First Graduates of Sun Yat-sen Medical College, Lingnan University (1937)",
+        "岭南大学孙逸仙博士医学院首届毕业生（1937）"
       ],
-      "creator": "Dr. Sun Yat-sen Medical College of Lingnan University",
+      "creator": "Sun Yat-sen Medical College",
       "date": "1937",
       "image": "pd-guangdong-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:First_Graduates_SYS_College_Lingnan_U..jpg",
@@ -1370,12 +1571,15 @@
       "attribution": "Dr. Sun Yat-sen Medical College of Lingnan University · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:First_Graduates_SYS_College_Lingnan_U..jpg",
       "text": [
-        "Public-domain historical record depicting First Graduates SYS College Lingnan U. (1937, Dr. Sun Yat-sen Medical College of Lingnan University). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「私立嶺南大學孫逸仙博士醫學院首屆畢業生合影」（1937，Dr. Sun Yat-sen Medical College of Lingnan University）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1937 shows a group portrait of the first graduating class of the medical college at Lingnan University. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1937的照片、版画或地图记录了岭南大学孙逸仙博士医学院首届毕业生合影。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     },
     {
-      "title": ["Funeral Chair Canton", "廣州市一處售賣葬禮用品的店鋪"],
+      "title": [
+        "Shop Selling Funeral Goods, Canton (1917)",
+        "广州售卖葬礼用品的店铺（1917）"
+      ],
       "creator": "Historical Archive",
       "date": "1917",
       "image": "pd-guangdong-museum-092.webp",
@@ -1384,8 +1588,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Funeral_Chair_Canton.jpg",
       "text": [
-        "Public-domain historical record depicting Funeral Chair Canton (1917, Historical Archive). Selected independently as visual heritage context for 广东 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「廣州市一處售賣葬禮用品的店鋪」（1917，Historical Archive）。本展厅为独立策展的广东历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph, print or map from 1917 shows a shopfront displaying funeral chairs and ceremonial goods in Canton. Look closely at the architecture, riverfront and daily life recorded in the frame.",
+        "这张出自1917的照片、版画或地图记录了广州丧葬用品店门前陈设的礼仪用品。仔细观察画面中的建筑、河岸景观与日常生活细节。"
       ]
     }
   ],

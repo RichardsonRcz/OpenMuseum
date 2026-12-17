@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["The Wuchang Tower", "武昌城楼"],
+      "title": [
+        "The Wuchang Tower",
+        "武昌城楼"
+      ],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-hubei-provincial-museum.jpg",
@@ -19,7 +22,10 @@
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1921）"],
+      "title": [
+        "Missionary Women in a Church Courtyard, Hubei (1921)",
+        "湖北教堂院中的中外妇女（1921）"
+      ],
       "creator": "Albert Emanuel Wandel",
       "date": "1921",
       "image": "pd-hubei-provincial-museum-002.webp",
@@ -28,8 +34,8 @@
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0770.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1921, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1921）」（1921，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows two women in light dresses standing in a church courtyard with brick walls and potted plants. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1921的照片记录了教堂院内身着浅色衣裙的两位女子与砖墙盆栽。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
@@ -47,7 +53,8 @@
       "text": [
         "Public-domain historical record depicting Burning of native City - Hankow (1911) (1911, Unlisted author.). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口明信片旧影（1911）」（1911，Unlisted author.）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -64,11 +71,15 @@
       "text": [
         "Public-domain historical record depicting The March of the Revolutionalies Covalries at Hankow (1911) (1911, Unlisted author.). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口明信片旧影（1911）」（1911，Unlisted author.）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["0964.a", "汉口历史风光旧影（1911）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "River and Streets of Wuchang (1911)",
+        "武昌江岸与街市（1911）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1911",
       "image": "pd-hubei-provincial-museum-005.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0419.tif",
@@ -76,125 +87,152 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0419.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1911, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影（1911）」（1911，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1911 shows small boats on the river below the walls and roofs of Wuchang. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1911的照片记录了武昌城墙屋舍下的江面小舟。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "武昌火车站旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Wuchang Railway Station (early 20th century)",
+        "武昌火车站（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-006.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0551.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0551.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「武昌火车站旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the station building and platforms of Wuchang railway station. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了武昌火车站站房与月台。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "汉口历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Street Scene in Hankou (early 20th century)",
+        "汉口街景（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-007.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0567.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0567.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows an early twentieth-century street in Hankou with shops and pedestrians. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了汉口街头店铺与行人。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Western Women and Children outside a Church (early 20th century)",
+        "教堂外的西方妇女与儿童（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-008.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0680.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0680.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows Western women and children standing beside a brick church wall. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了砖砌教堂墙旁站立的外国妇女与儿童。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Roofline of a Mission Compound (early 20th century)",
+        "教会建筑群屋顶（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-009.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0714.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0714.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a long row of tiled roofs belonging to a mission compound. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了教会院落绵延的瓦顶建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "汉口教堂旧影（1931）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1931",
+      "title": [
+        "Tented Market or Mission Gathering (early 20th century)",
+        "帐篷下的集市与聚会（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-010.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0730.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0730.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1931, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口教堂旧影（1931）」（1931，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows white canvas tents with a crowd gathered among shops and stalls. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了白色帐篷下聚集的人群与摊位。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Street Junction with Rails, Hankou (early 20th century)",
+        "汉口街口的轨道与建筑（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-011.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0859.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0859.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a busy junction with rails, shopfronts and large buildings. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了有轨街道交叉口、店铺与高大建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Missionaries and Local Women Outdoors (early 20th century)",
+        "传教士与中国妇女户外合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-012.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0900.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0900.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a group of missionary women and Chinese women standing among trees. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了树丛下传教士与中国妇女的合影。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Missionary Family Group Outdoors (early 20th century)",
+        "传教士家庭合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-013.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0901.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0901.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a family and companions posed in a garden in Western and Chinese dress. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了庭院中身着中西服装的传教士家庭。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1919）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Church Courtyard Gathering (1919)",
+        "教堂院落合影（1919）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1919",
       "image": "pd-hubei-provincial-museum-014.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0902.tif",
@@ -202,13 +240,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0902.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1919, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1919）」（1919，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1919 shows a large group seated in rows before the white wall of a church. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1919的照片记录了白色教堂墙前成排就坐的合影人群。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1914）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Schoolchildren before a Mission Hall (1914)",
+        "教会堂前学生合影（1914）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1914",
       "image": "pd-hubei-provincial-museum-015.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0903.tif",
@@ -216,292 +257,355 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0903.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1914, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1914）」（1914，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1914 shows schoolchildren and teachers posed in front of a two-storey mission building. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1914的照片记录了两层教会建筑前的师生合影。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Schoolchildren before a Mission Hall (II) (1914)",
+        "教会堂前学生合影（二）（1914）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1914",
       "image": "pd-hubei-provincial-museum-016.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0931.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0931.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1914 shows another view of the children and teachers before the mission hall. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1914的照片记录了教会堂前师生的另一幅合影。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church with Twin Towers (early 20th century)",
+        "双塔教堂（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-017.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0947.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0947.jpg",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a grand church facade with arched windows, twin towers and tall conifers. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了带拱窗、双塔与高大松树的教堂立面。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Four Men Seated Outdoors (early 20th century)",
+        "四位男士户外合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-018.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0956.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0956.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows four men in dark robes seated in chairs with plants and foliage behind them. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了四位深色长袍男子坐于椅上，身后草木环绕。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Women and Children before a Church (early 20th century)",
+        "教堂前妇女儿童合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-019.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0957.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0957.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows rows of women and children in light clothing photographed in front of a church. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了教堂前身着浅色服装的妇女儿童行列。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Street Vendors and Pedestrians in Hubei (early 20th century)",
+        "湖北街头摊贩与行人（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-020.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0960.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0960.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows vendors, rickshaws and pedestrians filling a narrow Hubei street. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了狭窄街道上聚集的摊贩、人力车与行人。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "武汉教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Riverbank Mission Compound (early 20th century)",
+        "江边教会建筑群（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-021.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1292.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1292.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「武汉教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows large buildings and trees along a riverbank with boats below. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了江边大片教会建筑、树木与水面舟船。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a.1376 kopia", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Interior of a Mission Hall with Altar (early 20th century)",
+        "礼拜堂内祭坛（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-022.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1376_kopia.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1376_kopia.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a.1376 kopia (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows an altar with red drapery, hanging lamps and an ornate interior. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了悬挂宫灯、铺红幔的礼拜堂祭坛内景。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Interior of a Church with Pulpit (early 20th century)",
+        "教堂讲坛内景（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-023.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1376.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1376.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a church interior with white pillars, a central pulpit and an altar cloth. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了白色立柱、中央讲坛与铺布的教堂内部。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Hillside and Town View in Hubei (early 20th century)",
+        "湖北山地与城镇（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-024.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1391.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1391.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows bare trees and rooftops spread across a hillside town. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了落叶树木与层叠屋顶构成的山城景象。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Wooden Houses along a Lane (early 20th century)",
+        "巷道木屋（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-025.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1471.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1471.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows timber houses and narrow lanes in an old Chinese town. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了旧城中木构房屋与狭窄巷道。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "European-style Buildings by the River (early 20th century)",
+        "江边西式建筑（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-026.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1473.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1473.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows waterfront buildings with towers and domes reflected in the river. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了江边带塔楼与穹顶的西式建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1664）"],
+      "title": [
+        "River View with Small Boats, Hubei (early 20th century)",
+        "湖北江景与舟船（20世纪初）"
+      ],
       "creator": "Albert Emanuel Wandel",
-      "date": "1664",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-027.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1664.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1664.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1664, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1664）」（1664，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows small wooden boats crossing a broad river below distant banks. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了宽阔江面上往来小木舟与远岸。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1673）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1935",
+      "title": [
+        "Steam Vessels on the River (early 20th century)",
+        "江上轮船（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1673.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1673.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1935, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1673）」（1935，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows steamships with masts and smoke anchors in a Hubei river port. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了湖北江港内停泊的蒸汽轮船与桅杆。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1675）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1675",
+      "title": [
+        "Church with Arched Cloisters (early 20th century)",
+        "拱廊教堂（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1675.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1675.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1675, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1675）」（1675，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a long arcaded church facade framed by tall evergreen trees. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了高耸松树间带拱廊的教堂长立面。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1757）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1757",
+      "title": [
+        "Crowd on a Riverside Street (early 20th century)",
+        "江边街道人群（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1757.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1757.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1757, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1757）」（1757，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows people walking along a wide riverside street with buildings behind. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了江边宽街上行走的人群与后方建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Rocks and Garden beside a Building (early 20th century)",
+        "建筑旁石景与庭园（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2155.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2155.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a tall weathered rock standing in a garden beside a mission building. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了教会建筑旁庭园中的高耸奇石。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Three Chinese Men in Long Gowns (early 20th century)",
+        "三位长袍男子合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2156.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2156.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows three Chinese men in dark long gowns seated side by side. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了三位身着深色长袍的男子并排而坐。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Albert Emanuel Wandel",
-      "date": "Early 20th century",
+      "title": [
+        "Veranda of a Mission House (early 20th century)",
+        "教会住宅外廊（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2164.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2164.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a wide veranda with wicker chairs, plants and a shaded doorway. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了摆有藤椅与盆栽的宽外廊。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "汉口教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Corner of a Multi-storey Building (early 20th century)",
+        "多层楼房街角（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2166.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2166.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a rounded corner of a multi-storey building with awnings and street below. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了带遮阳棚的多层建筑圆角与街面。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1921）"],
+      "title": [
+        "Large Institutional Building (early 20th century)",
+        "大型机构建筑（20世纪初）"
+      ],
       "creator": "Albert Emanuel Wandel",
-      "date": "1921",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2167.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2167.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1921, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1921）」（1921，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a broad institutional building with regular rows of windows and a central entrance. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了窗列整齐、中央设门的大型机构建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "汉口教堂驻防旧影旧影"],
+      "title": [
+        "0964.a",
+        "汉口教堂驻防旧影旧影"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "Early 20th century",
       "image": "pd-hubei-provincial-museum-036.webp",
@@ -512,123 +616,151 @@
       "text": [
         "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口教堂驻防旧影旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
+      "title": [
+        "Bridge over a Floodplain (early 20th century)",
+        "水乡桥梁（20世纪初）"
+      ],
       "creator": "Albert Emanuel Wandel",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2174.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2174.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a long bridge crossing flooded fields with low hills beyond. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了横跨水淹田地的长桥与远处低丘。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a.2313 kopia", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Open Square with a Long Building (early 20th century)",
+        "开阔广场与长建筑（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2313_kopia.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2313_kopia.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a.2313 kopia (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a broad open lawn before a long low institutional building. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了长条建筑前开阔的草坪广场。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Narrow Lane between Brick Walls (early 20th century)",
+        "砖墙间小巷（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2438.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2438.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows pedestrians passing through a narrow lane between tall old brick walls. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了高墙夹道中的行人。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church with Arched Windows (early 20th century)",
+        "拱窗教堂（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2588.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2588.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a yellow brick church with tall arched windows and a side veranda. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了黄色砖砌拱窗教堂与侧廊。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Wooden Two-storey House (early 20th century)",
+        "两层木屋（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2596.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2596.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a two-storey wooden house with a balcony surrounded by trees. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了林木环绕的两层木屋与阳台。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Riverside Town with Low Buildings (early 20th century)",
+        "临江城镇（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2598.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2598.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a row of low riverside buildings beneath open skies. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了江边排列的低矮房屋与天空。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Group Portrait before a Church (early 20th century)",
+        "教堂前合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2675.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2675.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a large group of women and children posed before a church building. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了教堂前成排的妇女儿童合影。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "River View with Boats (early 20th century)",
+        "江上舟船（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2700.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2700.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows small boats moving across a wide river with low banks. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了江面小舟与平缓河岸。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1892）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Group of Men and Children Outdoors (1892)",
+        "男子与儿童户外合影（1892）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1892",
       "image": "pd-hubei-provincial-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2717.tif",
@@ -636,13 +768,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2717.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1892, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1892）」（1892，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1892 shows a group of adults and children in dark formal clothes posed outdoors. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1892的照片记录了身着深色礼服的成人与儿童合影。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1892）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Children outside a Mission School (1892)",
+        "教会学校儿童（1892）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1892",
       "image": "pd-hubei-provincial-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2727.tif",
@@ -650,50 +785,59 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2727.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1892, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1892）」（1892，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1892 shows children posed in two rows before a brick building with barred windows. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1892的照片记录了砖房前分两排就坐的儿童。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1890）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1890-1891",
+      "title": [
+        "Interior of a Shop with a Display Case (early 20th century)",
+        "店铺柜台内景（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2734.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2734.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1890-1891, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1890）」（1890-1891，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a glass display counter with people standing inside a shop. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了店内玻璃柜台与站立的人。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Corner Building with Shops (early 20th century)",
+        "街角商铺建筑（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2957.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2957.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a rounded corner building with awnings and shopfronts at street level. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了街角弧形楼层与底层店铺。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Harbour with a Launch and Buildings (early 20th century)",
+        "江边码头与小轮船（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.3191.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.3191.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a small launch at a riverside wharf with warehouses and houses behind. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了码头旁小轮船与后方仓房民居。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
@@ -711,7 +855,8 @@
       "text": [
         "Public-domain historical record depicting 1912 Sun Yat-sen in Wuchang with Li Yuanhong and others (1912, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「民国元年孙中山访鄂时在武昌与黎元洪等人合影」（1912，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -728,11 +873,15 @@
       "text": [
         "Public-domain historical record depicting 1912年4月9日鄂军都督黎元洪在都督府欢迎孙中山 (1912, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「年4月9日鄂军都督黎元洪在都督府欢迎孙中山」（1912，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["19780728-南湖机场旧影像", "南湖机场旧影像"],
-      "creator": "CIA/NRO/USGS",
+      "title": [
+        "Nanhu Airport Aerial Image (1978)",
+        "南湖机场航拍（1978）"
+      ],
+      "creator": "CIA / NRO / USGS",
       "date": "1978",
       "image": "pd-hubei-provincial-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:19780728-%E5%8D%97%E6%B9%96%E6%9C%BA%E5%9C%BA%E6%97%A7%E5%BD%B1%E5%83%8F.png",
@@ -740,12 +889,15 @@
       "attribution": "CIA/NRO/USGS · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:19780728-%E5%8D%97%E6%B9%96%E6%9C%BA%E5%9C%BA%E6%97%A7%E5%BD%B1%E5%83%8F.png",
       "text": [
-        "Public-domain historical record depicting 19780728-南湖机场旧影像 (1978, CIA/NRO/USGS). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南湖机场旧影像」（1978，CIA/NRO/USGS）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1978 shows an aerial view of Nanhu airport with runways, fields and surrounding roads. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1978的照片记录了南湖机场跑道、农田与道路的航拍影像。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["20101107Hankow09", "汉口明信片旧影（1927）"],
+      "title": [
+        "20101107Hankow09",
+        "汉口明信片旧影（1927）"
+      ],
       "creator": "Military Post of Japanese Invading Army",
       "date": "1927",
       "image": "pd-hubei-provincial-museum-053.webp",
@@ -756,10 +908,14 @@
       "text": [
         "Public-domain historical record depicting 20101107Hankow09 (1927, Military Post of Japanese Invading Army). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口明信片旧影（1927）」（1927，Military Post of Japanese Invading Army）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["9. HankowBund", "汉口明信片旧影（1927）"],
+      "title": [
+        "9. HankowBund",
+        "汉口明信片旧影（1927）"
+      ],
       "creator": "Military Post of Japanese Invading Army",
       "date": "1927",
       "image": "pd-hubei-provincial-museum-054.webp",
@@ -770,7 +926,8 @@
       "text": [
         "Public-domain historical record depicting 9. HankowBund (1927, Military Post of Japanese Invading Army). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口明信片旧影（1927）」（1927，Military Post of Japanese Invading Army）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -787,10 +944,14 @@
       "text": [
         "Public-domain historical record depicting A Postcard of Hankow Station from 1927 (1927, Military Post of Japanese Invading Army). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口火车站明信片旧影（1927）」（1927，Military Post of Japanese Invading Army）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["A Postcard of Wuhan Bund from 1931", "武汉明信片旧影（1931）"],
+      "title": [
+        "A Postcard of Wuhan Bund from 1931",
+        "武汉明信片旧影（1931）"
+      ],
       "creator": "Military Post of Japanese Invading Army",
       "date": "1931",
       "image": "pd-hubei-provincial-museum-056.webp",
@@ -801,14 +962,15 @@
       "text": [
         "Public-domain historical record depicting A Postcard of Wuhan Bund from 1931 (1931, Military Post of Japanese Invading Army). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「武汉明信片旧影（1931）」（1931，Military Post of Japanese Invading Army）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Aoliaolou Hall, and the part view of Wuchang city",
-        "湖北武昌奥略楼"
+        "Aoliolou Hall and Wuchang City (1945)",
+        "武昌奥略楼与城景（1945）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-hubei-provincial-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Aoliaolou_Hall%2C_and_the_part_view_of_Wuchang_city.jpg",
@@ -816,14 +978,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Aoliaolou_Hall%2C_and_the_part_view_of_Wuchang_city.jpg",
       "text": [
-        "Public-domain historical record depicting Aoliaolou Hall, and the part view of Wuchang city (1945, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北武昌奥略楼」（1945，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows the Aoliolou pavilion on the hill above the roofs of Wuchang. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1945的照片记录了山丘上的奥略楼与下方武昌城屋顶。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
       "title": [
-        "Barber on the Street Shaving Male Customer. Hankou, Hubei Province, China, 1874",
-        "西安街道市井集市旧影（1874）"
+        "Street Barber Shaving a Customer, Hankou (1874)",
+        "汉口街头理发（1874）"
       ],
       "creator": "Adolf Nikolay Boyarsky",
       "date": "1874",
@@ -833,29 +995,32 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Barber_on_the_Street_Shaving_Male_Customer._Hankou%2C_Hubei_Province%2C_China%2C_1874_WDL1944.png",
       "text": [
-        "Public-domain historical record depicting Barber on the Street Shaving Male Customer. Hankou, Hubei Province, China, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安街道市井集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a street barber shaving a seated customer while onlookers gather. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1874的照片记录了街头理发匠为顾客剃须，旁人围观。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
       "title": [
-        "China - Hankow. American warehouse at Hankow",
-        "汉口历史风光旧影"
+        "American Warehouse in Hankow (early 20th century)",
+        "汉口美国货栈（20世纪初）"
       ],
       "creator": "George Grantham Bain Collection",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China_-_Hankow._American_warehouse_at_Hankow_LCCN2005683681.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "George Grantham Bain Collection · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China_-_Hankow._American_warehouse_at_Hankow_LCCN2005683681.jpg",
       "text": [
-        "Public-domain historical record depicting China - Hankow. American warehouse at Hankow (Early 20th century, George Grantham Bain Collection). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影」（Early 20th century，George Grantham Bain Collection）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a large American warehouse building on the Hankow waterfront. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了汉口江岸美国货栈建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Countermand concession", "汉口军旅旧影（1926）"],
+      "title": [
+        "Countermand concession",
+        "汉口军旅旧影（1926）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1926",
       "image": "pd-hubei-provincial-museum-060.webp",
@@ -866,10 +1031,14 @@
       "text": [
         "Public-domain historical record depicting Countermand concession (1926, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口军旅旧影（1926）」（1926，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["FOREIGN SETTLEMENT, HANKOW 1", "汉口历史风光旧影（1898）"],
+      "title": [
+        "Foreign Settlement in Hankow (I) (1898)",
+        "汉口租界（一）（1898）"
+      ],
       "creator": "John Thomson",
       "date": "1898",
       "image": "pd-hubei-provincial-museum-061.webp",
@@ -878,12 +1047,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:FOREIGN_SETTLEMENT%2C_HANKOW_1.jpg",
       "text": [
-        "Public-domain historical record depicting FOREIGN SETTLEMENT, HANKOW 1 (1898, John Thomson). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1898 shows the foreign settlement in Hankow seen from the river with its buildings and road. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1898的照片记录了自江上望汉口租界建筑与道路。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["FOREIGN SETTLEMENT, HANKOW 2", "汉口历史风光旧影（1898）"],
+      "title": [
+        "Foreign Settlement in Hankow (II) (1898)",
+        "汉口租界（二）（1898）"
+      ],
       "creator": "John Thomson",
       "date": "1898",
       "image": "pd-hubei-provincial-museum-062.webp",
@@ -892,12 +1064,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:FOREIGN_SETTLEMENT%2C_HANKOW_2.jpg",
       "text": [
-        "Public-domain historical record depicting FOREIGN SETTLEMENT, HANKOW 2 (1898, John Thomson). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影（1898）」（1898，John Thomson）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1898 shows another view of the foreign settlement at Hankow. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1898的照片记录了汉口租界的另一幅影像。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Hankou 1946", "汉口历史风光旧影（1946）"],
+      "title": [
+        "Hankou 1946",
+        "汉口历史风光旧影（1946）"
+      ],
       "creator": "Historical Record of Political Consultation Conference",
       "date": "1946",
       "image": "pd-hubei-provincial-museum-063.webp",
@@ -908,11 +1083,15 @@
       "text": [
         "Public-domain historical record depicting Hankou 1946 (1946, Historical Record of Political Consultation Conference). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口历史风光旧影（1946）」（1946，Historical Record of Political Consultation Conference）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Hankow 1888", "西安历史风光旧影（1888）"],
-      "creator": "Oliver G. Ready, Life and Sports in China, Chapman &amp; Hall, London,",
+      "title": [
+        "Hankow City View (1888)",
+        "汉口城景（1888）"
+      ],
+      "creator": "Oliver G. Ready",
       "date": "1888",
       "image": "pd-hubei-provincial-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hankow_1888.jpg",
@@ -920,54 +1099,66 @@
       "attribution": "Oliver G. Ready, Life and Sports in China, Chapman &amp; Hall, London, · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hankow_1888.jpg",
       "text": [
-        "Public-domain historical record depicting Hankow 1888 (1888, Oliver G. Ready, Life and Sports in China, Chapman &amp; Hall, London,). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安历史风光旧影（1888）」（1888，Oliver G. Ready, Life and Sports in China, Chapman &amp; Hall, London,）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1888 shows an illustrated view of Hankow from a late nineteenth-century book. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1888的照片记录了19世纪末书籍插图中的汉口城景。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Hankow Taiping Road 1908", "汉口街景明信片旧影（1908）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1900",
+      "title": [
+        "Taiping Road, Hankou (1908 postcard)",
+        "汉口太平路（1908年明信片）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1908",
       "image": "pd-hubei-provincial-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hankow_Taiping_Road_1908.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hankow_Taiping_Road_1908.jpg",
       "text": [
-        "Public-domain historical record depicting Hankow Taiping Road 1908 (1900, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口街景明信片旧影（1908）」（1900，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the shops and street traffic of Taiping Road in Hankou. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1908的照片记录了汉口太平路店铺与街面交通。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Hankow The Bund 1909", "汉口历史风光旧影（1909）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1900",
+      "title": [
+        "The Bund, Hankow (1909)",
+        "汉口沿江大道（1909）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1909",
       "image": "pd-hubei-provincial-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hankow_The_Bund_1909.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hankow_The_Bund_1909.jpg",
       "text": [
-        "Public-domain historical record depicting Hankow The Bund 1909 (1900, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影（1909）」（1900，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1909 shows the tree-lined bund and buildings along the Yangtze in Hankou. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1909的照片记录了汉口临江大道与江边建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Hankow waterside", "汉口历史风光旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Hankou Waterside (early 20th century)",
+        "汉口江岸（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hankow_waterside.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hankow_waterside.jpg",
       "text": [
-        "Public-domain historical record depicting Hankow waterside (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows boats, wharves and warehouses along the Hankou waterfront. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了汉口沿岸舟船、码头与仓库。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Hanyang Arsenal", "汉阳历史风光旧影"],
+      "title": [
+        "Hanyang Arsenal",
+        "汉阳历史风光旧影"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "Early 20th century",
       "image": "pd-hubei-provincial-museum-068.webp",
@@ -978,24 +1169,31 @@
       "text": [
         "Public-domain historical record depicting Hanyang Arsenal (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉阳历史风光旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["HuangHe Tower", "湖北历史风光旧影"],
-      "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "title": [
+        "City Wall and Gate of Wuchang (early 20th century)",
+        "武昌城墙与城门（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HuangHe_Tower.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HuangHe_Tower.jpg",
       "text": [
-        "Public-domain historical record depicting HuangHe Tower (Early 20th century, Historical Archive). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a section of the old Wuchang city wall with its gate and towers. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了武昌旧城墙、城门与门楼。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["HuangHe Tower2", "湖北历史风光旧影（1871）"],
+      "title": [
+        "Huanghe Tower, Wuchang (1871)",
+        "武昌黄鹤楼（1871）"
+      ],
       "creator": "John Thomson",
       "date": "1871",
       "image": "pd-hubei-provincial-museum-070.webp",
@@ -1004,36 +1202,42 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HuangHe_Tower2.jpg",
       "text": [
-        "Public-domain historical record depicting HuangHe Tower2 (1871, John Thomson). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影（1871）」（1871，John Thomson）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1871 shows the old Huanghe (Yellow Crane) Tower above the Yangtze at Wuchang. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1871的照片记录了武昌长江边古黄鹤楼。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["HuangHeLou1880s", "湖北历史风光旧影（1880）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1880",
+      "title": [
+        "Huanghe Lou (1880s)",
+        "黄鹤楼（1880年代）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1880s",
       "image": "pd-hubei-provincial-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HuangHeLou1880s.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HuangHeLou1880s.png",
       "text": [
-        "Public-domain historical record depicting HuangHeLou1880s (1880, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影（1880）」（1880，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1880s shows the famous tower and its surrounding roofs in the 1880s. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1880s的照片记录了1880年代黄鹤楼与周边屋舍。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["HuangHeLou1883", "湖北历史风光旧影（1880）"],
-      "creator": "Piassetsky, P",
-      "date": "1880",
+      "title": [
+        "Huanghe Lou (1883)",
+        "黄鹤楼（1883）"
+      ],
+      "creator": "Piassetsky",
+      "date": "1883",
       "image": "pd-hubei-provincial-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:HuangHeLou1883.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Piassetsky, P · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:HuangHeLou1883.png",
       "text": [
-        "Public-domain historical record depicting HuangHeLou1883 (1880, Piassetsky, P). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影（1880）」（1880，Piassetsky, P）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1883 shows a late nineteenth-century view of the Yellow Crane Tower. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1883的照片记录了19世纪末所见的黄鹤楼。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
@@ -1051,10 +1255,14 @@
       "text": [
         "Public-domain historical record depicting Japanese consulate in wuhan in 1927 (1927, Military Post of Japanese Invading Army). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「武汉领馆建筑旧影（1927）」（1927，Military Post of Japanese Invading Army）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Japanese Post Office in Hankou, China", "漢口郵便局"],
+      "title": [
+        "Japanese Post Office in Hankou (1917)",
+        "汉口日本邮便局（1917）"
+      ],
       "creator": "嶋津長次郎",
       "date": "1917",
       "image": "pd-hubei-provincial-museum-074.webp",
@@ -1063,43 +1271,49 @@
       "attribution": "嶋津長次郎 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Japanese_Post_Office_in_Hankou%2C_China.jpg",
       "text": [
-        "Public-domain historical record depicting Japanese Post Office in Hankou, China (1917, 嶋津長次郎). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「漢口郵便局」（1917，嶋津長次郎）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1917 shows the Japanese post office building in Hankou with its entrance and sign. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1917的照片记录了汉口日本邮便局建筑与入口。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
       "title": [
-        "Muslim meat shop halal sign, Hankow China, 1935",
-        "汉口历史风光旧影（1935）"
+        "Halal Meat Shop in Hankou (1935)",
+        "汉口清真肉店（1935）"
       ],
-      "creator": "Pickens Jr., Rev. Claude L. (1900-1985), United States, photographer",
-      "date": "1934",
+      "creator": "Claude L. Pickens Jr.",
+      "date": "1935",
       "image": "pd-hubei-provincial-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Muslim_meat_shop_halal_sign%2C_Hankow_China%2C_1935.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Pickens Jr., Rev. Claude L. (1900-1985), United States, photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Muslim_meat_shop_halal_sign%2C_Hankow_China%2C_1935.jpg",
       "text": [
-        "Public-domain historical record depicting Muslim meat shop halal sign, Hankow China, 1935 (1934, Pickens Jr., Rev. Claude L. (1900-1985), United States, photographer). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影（1935）」（1934，Pickens Jr., Rev. Claude L. (1900-1985), United States, photographer）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1935 shows a Muslim meat shop in Hankou with a halal sign above the entrance. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1935的照片记录了门楣悬挂清真标识的汉口肉店。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Pfeifenverleiher Hankow 1908", "汉口明信片旧影（1908）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1900",
+      "title": [
+        "Pipe Seller in Hankou (c. 1900)",
+        "汉口卖烟斗者（约1900）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1900",
       "image": "pd-hubei-provincial-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Pfeifenverleiher_Hankow_1908.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pfeifenverleiher_Hankow_1908.jpg",
       "text": [
-        "Public-domain historical record depicting Pfeifenverleiher Hankow 1908 (1900, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口明信片旧影（1908）」（1900，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from c. 1900 shows a street vendor displaying smoking pipes in Hankou. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于c. 1900的照片记录了汉口街头摆卖烟斗的摊贩。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["PLA troops enter to Hankou", "汉口军旅旧影（1949）"],
+      "title": [
+        "PLA troops enter to Hankou",
+        "汉口军旅旧影（1949）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1949",
       "image": "pd-hubei-provincial-museum-077.webp",
@@ -1110,11 +1324,15 @@
       "text": [
         "Public-domain historical record depicting PLA troops enter to Hankou (1949, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「汉口军旅旧影（1949）」（1949，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Russian Bank, Hankow", "西安明信片旧影（1902）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Russian Bank in Hankow (1902)",
+        "汉口俄华道胜银行（1902）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1902",
       "image": "pd-hubei-provincial-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Russian_Bank%2C_Hankow.jpg",
@@ -1122,14 +1340,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Russian_Bank%2C_Hankow.jpg",
       "text": [
-        "Public-domain historical record depicting Russian Bank, Hankow (1902, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安明信片旧影（1902）」（1902，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1902 shows the Russo-Chinese Bank building in Hankow with its facade. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1902的照片记录了汉口俄华道胜银行建筑立面。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
       "title": [
-        "Tcitp d731 hangyang iron and steel works in hankow",
-        "汉口历史风光旧影（1908）"
+        "Hanyang Iron and Steel Works (1908)",
+        "汉阳铁厂（1908）"
       ],
       "creator": "Arnold Wright",
       "date": "1908",
@@ -1139,14 +1357,14 @@
       "attribution": "Arnold Wright · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tcitp_d731_hangyang_iron_and_steel_works_in_hankow.jpg",
       "text": [
-        "Public-domain historical record depicting Tcitp d731 hangyang iron and steel works in hankow (1908, Arnold Wright). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「汉口历史风光旧影（1908）」（1908，Arnold Wright）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows the blast furnaces and factory buildings of the Hanyang iron and steel works. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1908的照片记录了汉阳铁厂厂房与炼铁设施。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
       "title": [
-        "Three-Story Tower in the Wanshou Gong Merchant Guild Showing Characteristics of Southern Architecture....",
-        "西安集市港口旧影（1874）"
+        "Three-storey Tower of the Wanshou Gong Guild Hall (1874)",
+        "万寿宫三层楼阁（1874）"
       ],
       "creator": "Adolf Nikolay Boyarsky",
       "date": "1874",
@@ -1156,14 +1374,14 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Three-Story_Tower_in_the_Wanshou_Gong_Merchant_Guild_Showing_Characteristics_of_Southern_Architecture._Hankou%2C_Hubei_Province%2C_China%2C_1874_WDL2105.png",
       "text": [
-        "Public-domain historical record depicting Three-Story Tower in the Wanshou Gong Merchant Guild Showing Characteristics of Southern Architecture.... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a three-storey tower of a merchant guild hall with southern Chinese architectural details. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1874的照片记录了万寿宫三层楼阁与南方建筑细部。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
       "title": [
-        "Town of Wuhan on the Bank of the Yangzi River, with View of the Huanghe Tower, Buildings, and Boats. Hubei...",
-        "西安集市港口旧影（1874）"
+        "Wuhan on the Yangtze with Huanghe Tower (1874)",
+        "长江畔武汉城与黄鹤楼（1874）"
       ],
       "creator": "Adolf Nikolay Boyarsky",
       "date": "1874",
@@ -1173,12 +1391,15 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Town_of_Wuhan_on_the_Bank_of_the_Yangzi_River%2C_with_View_of_the_Huanghe_Tower%2C_Buildings%2C_and_Boats._Hubei_Province%2C_China%2C_1874_WDL2103.png",
       "text": [
-        "Public-domain historical record depicting Town of Wuhan on the Bank of the Yangzi River, with View of the Huanghe Tower, Buildings, and Boats. Hubei... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows the city of Wuhan beside the Yangtze with the Yellow Crane Tower and boats. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1874的照片记录了长江畔武汉城、黄鹤楼与江上舟船。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["Whampoa-Wuhan", "武汉中央军事政治学校开学盛况"],
+      "title": [
+        "Whampoa-Wuhan",
+        "武汉中央军事政治学校开学盛况"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1927",
       "image": "pd-hubei-provincial-museum-082.webp",
@@ -1189,146 +1410,177 @@
       "text": [
         "Public-domain historical record depicting Whampoa-Wuhan (1927, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「武汉中央军事政治学校开学盛况」（1927，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["0964.a", "湖北历史风光旧影"],
+      "title": [
+        "Hillside City Wall and Path (early 20th century)",
+        "山坡城墙与小径（20世纪初）"
+      ],
       "creator": "Albert Emanuel Wandel",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0363.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0363.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影」（Early 20th century，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows an old city wall climbing a hillside beside a winding path. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了蜿蜒山径旁依山而筑的旧城墙。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北历史风光旧影"],
+      "title": [
+        "Institutional Building in a Compound (early 20th century)",
+        "院落中的机构建筑（20世纪初）"
+      ],
       "creator": "Albert Emanuel Wandel",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0372.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0372.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影」（Early 20th century，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a long gabled building set within a walled compound. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了院墙内长条坡顶建筑。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北城墙旧影"],
+      "title": [
+        "Flooded Riverbank and Road (early 20th century)",
+        "江岸水淹道路（20世纪初）"
+      ],
       "creator": "Albert Emanuel Wandel",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0564.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0564.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北城墙旧影」（Early 20th century，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows floodwater covering a riverside road and low wall. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了江水漫过滨河道路与矮墙。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北历史风光旧影（1921）"],
-      "creator": "Albert Emanuel Wandel",
-      "date": "1921",
+      "title": [
+        "Canoe with Passengers on the River (early 20th century)",
+        "江上载人小舟（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0566.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Albert Emanuel Wandel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0566.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1921, Albert Emanuel Wandel). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影（1921）」（1921，Albert Emanuel Wandel）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a narrow boat carrying several passengers across the river. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了载人小舟横渡江面。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北历史风光旧影"],
-      "creator": "Unkwonwn",
-      "date": "Early 20th century",
+      "title": [
+        "Group Portrait in a Church Hall (early 20th century)",
+        "教堂内集体合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0595.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unkwonwn · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0595.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unkwonwn). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北历史风光旧影」（Early 20th century，Unkwonwn）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows clergy and a large congregation posed in rows inside a church hall. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了教堂内成排的教职人员与会众。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Women and Children before a Church (1936)",
+        "教堂前妇女儿童（1936）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1936",
       "image": "pd-hubei-provincial-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.0763.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.0763.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1936 shows a group of women and children photographed before an arched church doorway. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1936的照片记录了拱形教堂门前合影的妇女儿童。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church Group Outdoors (1934)",
+        "教会团体户外合影（1934）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "1934",
       "image": "pd-hubei-provincial-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1426.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1426.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1934 shows a group posed in rows beneath a Chinese-character banner in a church compound. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于1934的照片记录了中文横幅下成排合影的教会团体。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1936）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1936",
+      "title": [
+        "Seated Group at a Mission Meeting (early 20th century)",
+        "教会会议座席（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1495.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1495.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1936, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1936）」（1936，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows members of a church gathering seated in rows inside a hall. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了会堂中成排就坐的教会成员。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影（1934）"],
-      "creator": "Unknown author Unknown author",
-      "date": "1934",
+      "title": [
+        "Children and Teachers in a Church Hall (early 20th century)",
+        "教堂内师生合影（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.1934.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.1934.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (1934, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影（1934）」（1934，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a large group of children and teachers in front of a church stage. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了教堂讲台前聚集的儿童与教师。仔细观察画面中的建筑、人物与自然细节。"
       ]
     },
     {
-      "title": ["0964.a", "湖北教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Man Standing among Rocks (early 20th century)",
+        "岩石旁站立的男子（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-hubei-provincial-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2134.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2134.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 湖北 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「湖北教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的湖北历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a man in a long gown standing upright among large rocks and foliage. Look closely at the architecture, people and landscape recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了长袍男子立于岩石与草木之间。仔细观察画面中的建筑、人物与自然细节。"
       ]
     }
   ],

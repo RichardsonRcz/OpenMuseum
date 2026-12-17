@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Bird's-eye View of the Mukden Palace", "盛京宫殿鸟瞰图"],
+      "title": [
+        "Bird's-eye View of the Mukden Palace",
+        "盛京宫殿鸟瞰图"
+      ],
       "creator": "G. V. Yudin Collection, Library of Congress",
       "date": "1860",
       "image": "pd-liaoning-provincial-museum.jpg",
@@ -33,7 +36,8 @@
       "text": [
         "Public-domain historical record depicting Robbers being beheaded at Tiehling 1 (1909, Unknown photographer, Japanese souvenir postcard). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「辽宁历史风光旧影（1909）」（1909，Unknown photographer, Japanese souvenir postcard）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -50,7 +54,8 @@
       "text": [
         "Public-domain historical record depicting Robbers being beheaded at Tiehling 2 (1909, Unknown photographer, Japanese souvenir postcard). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「辽宁历史风光旧影（1909）」（1909，Unknown photographer, Japanese souvenir postcard）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -67,11 +72,15 @@
       "text": [
         "Public-domain historical record depicting Robbers being beheaded at Tiehling 3 (1909, Unknown photographer, Japanese souvenir postcard). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「辽宁历史风光旧影（1909）」（1909，Unknown photographer, Japanese souvenir postcard）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["The Autumn, The actual view in Manchuria", "熊岳帽儿岩"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Ma'eryan Rock at Xiong'yue, Manchuria (1931)",
+        "熊岳帽儿岩（1931）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-liaoning-provincial-museum-005.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_Autumn%2C_The_actual_view_in_Manchuria.jpg",
@@ -79,8 +88,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_Autumn%2C_The_actual_view_in_Manchuria.jpg",
       "text": [
-        "Public-domain historical record depicting The Autumn, The actual view in Manchuria (1931, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「熊岳帽儿岩」（1931，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows the wooded rocky hill at Xiong'yue in Manchuria. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了满洲熊岳林木覆盖的岩丘。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
@@ -98,10 +107,14 @@
       "text": [
         "Public-domain historical record depicting The Churei Monument dedicated to the heros died at war (1931, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「日占时期修建的忠灵塔」（1931，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["兜山麓に庶民崇敬を集むる本渓湖神社", "本渓湖神社"],
+      "title": [
+        "兜山麓に庶民崇敬を集むる本渓湖神社",
+        "本渓湖神社"
+      ],
       "creator": "Old Japanese postcard (大正写真工芸所)",
       "date": "1913",
       "image": "pd-liaoning-provincial-museum-007.webp",
@@ -112,12 +125,13 @@
       "text": [
         "Public-domain historical record depicting 兜山麓に庶民崇敬を集むる本渓湖神社 (1913, Old Japanese postcard (大正写真工芸所)). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「本渓湖神社」（1913，Old Japanese postcard (大正写真工芸所)）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "文化的新設備を誇る南満州唯一の熊岳河の砂湯-南満州熊岳城温泉名勝",
-        "南満州熊岳城温泉名勝"
+        "Hot Springs at Xiong'yue Castle (1905)",
+        "南满熊岳城温泉（1905）"
       ],
       "creator": "Old Japanese postcard",
       "date": "1905",
@@ -127,12 +141,15 @@
       "attribution": "Old Japanese postcard · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E5%8C%96%E7%9A%84%E6%96%B0%E8%A8%AD%E5%82%99%E3%82%92%E8%AA%87%E3%82%8B%E5%8D%97%E6%BA%80%E5%B7%9E%E5%94%AF%E4%B8%80%E3%81%AE%E7%86%8A%E5%B2%B3%E6%B2%B3%E3%81%AE%E7%A0%82%E6%B9%AF-%E5%8D%97%E6%BA%80%E5%B7%9E%E7%86%8A%E5%B2%B3%E5%9F%8E%E6%B8%A9%E6%B3%89%E5%90%8D%E5%8B%9D.jpg",
       "text": [
-        "Public-domain historical record depicting 文化的新設備を誇る南満州唯一の熊岳河の砂湯-南満州熊岳城温泉名勝 (1905, Old Japanese postcard). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南満州熊岳城温泉名勝」（1905，Old Japanese postcard）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1905 shows the hot-spring pools and bathing facilities at Xiong'yue. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1905的照片记录了熊岳温泉浴池与设施。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["远望熊岳城", "远望熊岳城"],
+      "title": [
+        "View of Xiong'yue Castle from Afar (1905)",
+        "远望熊岳城（1905）"
+      ],
       "creator": "Old Japanese postcard",
       "date": "1905",
       "image": "pd-liaoning-provincial-museum-009.webp",
@@ -141,16 +158,16 @@
       "attribution": "Old Japanese postcard · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%BF%9C%E6%9C%9B%E7%86%8A%E5%B2%B3%E5%9F%8E.tif",
       "text": [
-        "Public-domain historical record depicting 远望熊岳城 (1905, Old Japanese postcard). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「远望熊岳城」（1905，Old Japanese postcard）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1905 shows the walled town of Xiong'yue seen from a distance among hills. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1905的照片记录了远山间熊岳城的城墙与屋舍。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A street in Harbin 1 (from a book Published in 1932)",
-        "市街（1932年発行"
+        "Street in Harbin (I) (1932)",
+        "哈尔滨街道（一）（1932）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-liaoning-provincial-museum-010.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_street_in_Harbin_1_%28from_a_book_Published_in_1932%29.png",
@@ -158,16 +175,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_street_in_Harbin_1_%28from_a_book_Published_in_1932%29.png",
       "text": [
-        "Public-domain historical record depicting A street in Harbin 1 (from a book Published in 1932) (1932, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「市街（1932年発行」（1932，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1932 shows a street in Harbin shown in a 1932 publication. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1932的照片记录了1932年出版物中的哈尔滨街道。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A street in Harbin 2 (from a book Published in 1932)",
-        "市街（1932年発行"
+        "Street in Harbin (II) (1932)",
+        "哈尔滨街道（二）（1932）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-liaoning-provincial-museum-011.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_street_in_Harbin_2_%28from_a_book_Published_in_1932%29.png",
@@ -175,14 +192,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_street_in_Harbin_2_%28from_a_book_Published_in_1932%29.png",
       "text": [
-        "Public-domain historical record depicting A street in Harbin 2 (from a book Published in 1932) (1932, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「市街（1932年発行」（1932，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1932 shows another Harbin street view from the same 1932 publication. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1932的照片记录了同一出版物中的另一条哈尔滨街道。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A view of a part of tairen (dalny) from the second storey of the communications bureau",
-        "从通信所二层望到的大连市街景"
+        "View of Dairen from the Communications Bureau (1945)",
+        "从通信所二层望大连市区（1945）"
       ],
       "creator": "陆地测量部",
       "date": "1945",
@@ -192,14 +209,14 @@
       "attribution": "陆地测量部 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_view_of_a_part_of_tairen_%28dalny%29_from_the_second_storey_of_the_communications_bureau.jpg",
       "text": [
-        "Public-domain historical record depicting A view of a part of tairen (dalny) from the second storey of the communications bureau (1945, 陆地测量部). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「从通信所二层望到的大连市街景」（1945，陆地测量部）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows a view over part of Dairen from the second storey of the communications bureau. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1945的照片记录了从通信所二楼俯瞰大连市区。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "American consulate at Dairen, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 62",
-        "大理领馆建筑旧影（1921）"
+        "American Consulate at Dairen (1921)",
+        "大连美国领事馆（1921）"
       ],
       "creator": "The Trans-Pacific / The Japan Advertiser",
       "date": "1921",
@@ -209,8 +226,8 @@
       "attribution": "The Trans-Pacific / The Japan Advertiser · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:American_consulate_at_Dairen%2C_The_Trans-Pacific_Vol_4_Issue_6_-_Jun_1921_pg_62.jpg",
       "text": [
-        "Public-domain historical record depicting American consulate at Dairen, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 62 (1921, The Trans-Pacific / The Japan Advertiser). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理领馆建筑旧影（1921）」（1921，The Trans-Pacific / The Japan Advertiser）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows the American consulate building in Dairen and its street. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了大连美国领事馆建筑与门前街道。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
@@ -228,10 +245,14 @@
       "text": [
         "Public-domain historical record depicting Artillerie van het Japanse leger valt Chinchow aan The field artillery of the first provincial division... (1894, Rijksmuseum). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「辽宁历史风光旧影（1894）」（1894，Rijksmuseum）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Canon at Jinzhou castle 1895", "金州城"],
+      "title": [
+        "Canon at Jinzhou castle 1895",
+        "金州城"
+      ],
       "creator": "亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-015.webp",
@@ -242,10 +263,14 @@
       "text": [
         "Public-domain historical record depicting Canon at Jinzhou castle 1895 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「金州城」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Captive soldier in Jinzhou, Dalian 1894 no.2", "捕虜（1894年"],
+      "title": [
+        "Captive soldier in Jinzhou, Dalian 1894 no.2",
+        "捕虜（1894年"
+      ],
       "creator": "Kamei Koreaki",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-016.webp",
@@ -256,10 +281,14 @@
       "text": [
         "Public-domain historical record depicting Captive soldier in Jinzhou, Dalian 1894 no.2 (1894, Kamei Koreaki). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「捕虜（1894年」（1894，Kamei Koreaki）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Captive soldier in Jinzhou, Dalian 1894", "捕虜（1894年"],
+      "title": [
+        "Captive soldier in Jinzhou, Dalian 1894",
+        "捕虜（1894年"
+      ],
       "creator": "Kamei Koreaki",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-017.webp",
@@ -270,11 +299,15 @@
       "text": [
         "Public-domain historical record depicting Captive soldier in Jinzhou, Dalian 1894 (1894, Kamei Koreaki). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「捕虜（1894年」（1894，Kamei Koreaki）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Central Park from Yamato Hotel, Dairen", "大连中山广场旧照"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Central Park from Yamato Hotel, Dairen (1931)",
+        "自大和旅馆望大连中央公园（1931）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-liaoning-provincial-museum-018.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Central_Park_from_Yamato_Hotel%2C_Dairen.jpg",
@@ -282,8 +315,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Central_Park_from_Yamato_Hotel%2C_Dairen.jpg",
       "text": [
-        "Public-domain historical record depicting Central Park from Yamato Hotel, Dairen (1931, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大连中山广场旧照」（1931，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows the central park and open circle seen from the Yamato Hotel. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了自大和旅馆望去的中央公园与广场。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
@@ -301,7 +334,8 @@
       "text": [
         "Public-domain historical record depicting Ceremony for the war dead near east gate of Jinzhou castle, Dalian 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「戦没者慰霊式（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -318,7 +352,8 @@
       "text": [
         "Public-domain historical record depicting Chinese People gathered for work in front of Japanese army service station, Dalian 1895 No.2 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「柳樹屯兵站部門前」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -335,11 +370,15 @@
       "text": [
         "Public-domain historical record depicting Chinese People gathered for work in front of Japanese army service station, Dalian 1895 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「柳樹屯兵站部門前」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Climb the west corner of Jinzhou castle 1894", "金州城西角"],
-      "creator": "Kamei Koreaki",
+      "title": [
+        "West Corner of Jinzhou Castle (1894)",
+        "金州城西北角（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-022.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Climb_the_west_corner_of_Jinzhou_castle_1894.png",
@@ -347,14 +386,14 @@
       "attribution": "Kamei Koreaki · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Climb_the_west_corner_of_Jinzhou_castle_1894.png",
       "text": [
-        "Public-domain historical record depicting Climb the west corner of Jinzhou castle 1894 (1894, Kamei Koreaki). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州城西角」（1894，Kamei Koreaki）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the west corner of the Jinzhou city wall with its masonry and vegetation. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城西北角城墙、砖石与草木。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Dairen center circle view, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 67",
-        "大理历史风光旧影（1921）"
+        "Dairen Central Circle (I) (1921)",
+        "大连中心广场（一）（1921）"
       ],
       "creator": "The Trans-Pacific / The Japan Advertiser",
       "date": "1921",
@@ -364,14 +403,14 @@
       "attribution": "The Trans-Pacific / The Japan Advertiser · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dairen_center_circle_view%2C_The_Trans-Pacific_Vol_4_Issue_6_-_Jun_1921_pg_67.jpg",
       "text": [
-        "Public-domain historical record depicting Dairen center circle view, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 67 (1921, The Trans-Pacific / The Japan Advertiser). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理历史风光旧影（1921）」（1921，The Trans-Pacific / The Japan Advertiser）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows the circular plaza at the centre of Dairen with buildings around it. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了大连市中心环形广场与周边建筑。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Dairen center circle, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 66",
-        "大理历史风光旧影（1921）"
+        "Dairen Central Circle (II) (1921)",
+        "大连中心广场（二）（1921）"
       ],
       "creator": "The Trans-Pacific / The Japan Advertiser",
       "date": "1921",
@@ -381,28 +420,31 @@
       "attribution": "The Trans-Pacific / The Japan Advertiser · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dairen_center_circle%2C_The_Trans-Pacific_Vol_4_Issue_6_-_Jun_1921_pg_66.jpg",
       "text": [
-        "Public-domain historical record depicting Dairen center circle, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 66 (1921, The Trans-Pacific / The Japan Advertiser). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理历史风光旧影（1921）」（1921，The Trans-Pacific / The Japan Advertiser）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows another view of the central circle in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了大连中心广场的另一视角。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Dairen Oohiroba", "大理历史风光旧影"],
-      "creator": "南満洲鉄道株式会社",
-      "date": "Early 20th century",
+      "title": [
+        "Dairen Oohiroba (early 20th century)",
+        "大连大广场（20世纪初）"
+      ],
+      "creator": "South Manchuria Railway Co.",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-025.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Dairen_Oohiroba.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "南満洲鉄道株式会社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dairen_Oohiroba.jpg",
       "text": [
-        "Public-domain historical record depicting Dairen Oohiroba (Early 20th century, 南満洲鉄道株式会社). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理历史风光旧影」（Early 20th century，南満洲鉄道株式会社）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the broad open square of Dairen with surrounding buildings. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连大广场的开阔场地与周边建筑。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Dairen Port, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 59",
-        "大理港口旧影（1921）"
+        "Dairen Port (I) (1921)",
+        "大连港（一）（1921）"
       ],
       "creator": "The Trans-Pacific / The Japan Advertiser",
       "date": "1921",
@@ -412,14 +454,14 @@
       "attribution": "The Trans-Pacific / The Japan Advertiser · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dairen_Port%2C_The_Trans-Pacific_Vol_4_Issue_6_-_Jun_1921_pg_59.jpg",
       "text": [
-        "Public-domain historical record depicting Dairen Port, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 59 (1921, The Trans-Pacific / The Japan Advertiser). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理港口旧影（1921）」（1921，The Trans-Pacific / The Japan Advertiser）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows the harbour of Dairen with ships and waterfront structures. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了大连港内的船舶与港口设施。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Dairen port, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 67",
-        "大理港口旧影（1921）"
+        "Dairen Port (II) (1921)",
+        "大连港（二）（1921）"
       ],
       "creator": "The Trans-Pacific / The Japan Advertiser",
       "date": "1921",
@@ -429,16 +471,16 @@
       "attribution": "The Trans-Pacific / The Japan Advertiser · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dairen_port%2C_The_Trans-Pacific_Vol_4_Issue_6_-_Jun_1921_pg_67.jpg",
       "text": [
-        "Public-domain historical record depicting Dairen port, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 67 (1921, The Trans-Pacific / The Japan Advertiser). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理港口旧影（1921）」（1921，The Trans-Pacific / The Japan Advertiser）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows a second view of Dairen harbour and its shipping. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了大连港口与航运景象的另一幅。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Dalian Wharf (from a book Published in 1932)",
-        "埠頭（1932年発行"
+        "Dalian Wharf (1932)",
+        "大连码头（1932）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-liaoning-provincial-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Dalian_Wharf_%28from_a_book_Published_in_1932%29.png",
@@ -446,12 +488,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dalian_Wharf_%28from_a_book_Published_in_1932%29.png",
       "text": [
-        "Public-domain historical record depicting Dalian Wharf (from a book Published in 1932) (1932, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「埠頭（1932年発行」（1932，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1932 shows the wharf, warehouses and ships at Dalian in 1932. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1932的照片记录了1932年大连码头、仓库与船舶。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Dalian Zhonghua Gongxuehui", "大连中华工学会"],
+      "title": [
+        "Dalian Zhonghua Gongxuehui",
+        "大连中华工学会"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1925",
       "image": "pd-liaoning-provincial-museum-029.webp",
@@ -462,11 +507,15 @@
       "text": [
         "Public-domain historical record depicting Dalian Zhonghua Gongxuehui (1925, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大连中华工学会」（1925，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["East gate of Fuzhoucheng castle 1895", "金州城東門上"],
-      "creator": "亀井玆明",
+      "title": [
+        "East Gate of Jinzhou Castle (1895)",
+        "金州城东门（1895）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:East_gate_of_Fuzhoucheng_castle_1895.png",
@@ -474,13 +523,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:East_gate_of_Fuzhoucheng_castle_1895.png",
       "text": [
-        "Public-domain historical record depicting East gate of Fuzhoucheng castle 1895 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州城東門上」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows the east gate tower and wall of Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了金州城东门城楼与城墙。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["East Town in Jinzhou castle, Dalian 1894", "東大街（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "East Town in Jinzhou Castle (1894)",
+        "金州城东大街（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:East_Town_in_Jinzhou_castle%2C_Dalian_1894.png",
@@ -488,13 +540,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:East_Town_in_Jinzhou_castle%2C_Dalian_1894.png",
       "text": [
-        "Public-domain historical record depicting East Town in Jinzhou castle, Dalian 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「東大街（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the eastern street inside Jinzhou castle with low shops and walls. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城内东大街的店铺与院墙。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Engineers' Avenue, Dalny (1904)", "辽宁街道市井旧影（1904）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Engineers' Avenue, Dalny (1904)",
+        "大连工程师街（1904）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1904",
       "image": "pd-liaoning-provincial-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Engineers%27_Avenue%2C_Dalny_%281904%29.jpg",
@@ -502,13 +557,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Engineers%27_Avenue%2C_Dalny_%281904%29.jpg",
       "text": [
-        "Public-domain historical record depicting Engineers' Avenue, Dalny (1904) (1904, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「辽宁街道市井旧影（1904）」（1904，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1904 shows a tree-lined residential avenue in Dalny with European houses. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1904的照片记录了大连绿树成荫的洋房街道。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Female statue at Dalian 1895 No.1", "大連、柳樹屯天后宮"],
-      "creator": "亀井玆明",
+      "title": [
+        "Tianhou Temple at Liushutun, Dalian (1895)",
+        "大连柳树屯天后宫（1895）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Female_statue_at_Dalian_1895_No.1.png",
@@ -516,8 +574,8 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Female_statue_at_Dalian_1895_No.1.png",
       "text": [
-        "Public-domain historical record depicting Female statue at Dalian 1895 No.1 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連、柳樹屯天后宮」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows the Tianhou temple at Liushutun with its gate and curved roofs. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了柳树屯天后宫的山门与飞檐。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
@@ -535,14 +593,15 @@
       "text": [
         "Public-domain historical record depicting Field hospital healing captive soldier in Jinzhou, Dalian 1894 no.2 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「捕虜（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "First gutters installed at town in Jinzhou castle 1895 No.1",
-        "金州城内大通"
+        "Main Street inside Jinzhou Castle (I) (1895)",
+        "金州城内大通（一）（1895）"
       ],
-      "creator": "亀井玆明",
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:First_gutters_installed_at_town_in_Jinzhou_castle_1895_No.1.png",
@@ -550,16 +609,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:First_gutters_installed_at_town_in_Jinzhou_castle_1895_No.1.png",
       "text": [
-        "Public-domain historical record depicting First gutters installed at town in Jinzhou castle 1895 No.1 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州城内大通」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows the newly laid-out main street inside Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了金州城内新修的主街与排水沟。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "First gutters installed at town in Jinzhou castle 1895 No.2",
-        "金州城内大通"
+        "Main Street inside Jinzhou Castle (II) (1895)",
+        "金州城内大通（二）（1895）"
       ],
-      "creator": "亀井玆明",
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:First_gutters_installed_at_town_in_Jinzhou_castle_1895_No.2.png",
@@ -567,13 +626,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:First_gutters_installed_at_town_in_Jinzhou_castle_1895_No.2.png",
       "text": [
-        "Public-domain historical record depicting First gutters installed at town in Jinzhou castle 1895 No.2 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州城内大通」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows another view down the main street inside Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了金州城内主街的另一视角。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Front View of Yamato Hotel, Dairen", "大连大和旅馆旧照"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Front View of Yamato Hotel, Dairen (1931)",
+        "大连大和旅馆正面（1931）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-liaoning-provincial-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Front_View_of_Yamato_Hotel%2C_Dairen.jpg",
@@ -581,13 +643,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Front_View_of_Yamato_Hotel%2C_Dairen.jpg",
       "text": [
-        "Public-domain historical record depicting Front View of Yamato Hotel, Dairen (1931, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大连大和旅馆旧照」（1931，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows the facade and entrance of the Yamato Hotel in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了大连大和旅馆的正立面与入口。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Iced Jinzhou Bay, Dalian 1894", "金州湾（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "Iced Jinzhou Bay (1894)",
+        "金州湾冰景（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Iced_Jinzhou_Bay%2C_Dalian_1894.png",
@@ -595,12 +660,15 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Iced_Jinzhou_Bay%2C_Dalian_1894.png",
       "text": [
-        "Public-domain historical record depicting Iced Jinzhou Bay, Dalian 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州湾（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the frozen surface of Jinzhou Bay with ice and distant shore. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了冰封的金州湾与远处海岸。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Interior of the Talien-wan fort", "大理历史风光旧影（1898）"],
+      "title": [
+        "Interior of the Talien-wan fort",
+        "大理历史风光旧影（1898）"
+      ],
       "creator": "George Montbard",
       "date": "1898",
       "image": "pd-liaoning-provincial-museum-039.webp",
@@ -611,11 +679,15 @@
       "text": [
         "Public-domain historical record depicting Interior of the Talien-wan fort (1898, George Montbard). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大理历史风光旧影（1898）」（1898，George Montbard）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Jinzhou castle North gate 1894", "金州城北門（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "North Gate of Jinzhou Castle (1894)",
+        "金州城北门（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jinzhou_castle_North_gate_1894.png",
@@ -623,13 +695,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jinzhou_castle_North_gate_1894.png",
       "text": [
-        "Public-domain historical record depicting Jinzhou castle North gate 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州城北門（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the north gate and wall of Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城北门与城墙。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Jinzhou people, Dalian 1894 no.1", "人（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "Residents of Jinzhou (I) (1894)",
+        "金州居民（一）（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jinzhou_people%2C_Dalian_1894_no.1.png",
@@ -637,13 +712,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jinzhou_people%2C_Dalian_1894_no.1.png",
       "text": [
-        "Public-domain historical record depicting Jinzhou people, Dalian 1894 no.1 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「人（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows a local resident of Jinzhou photographed in period dress. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了身着时代服装的金州居民肖像。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Jinzhou people, Dalian 1894 no.2", "主人（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "Residents of Jinzhou (II) (1894)",
+        "金州居民（二）（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jinzhou_people%2C_Dalian_1894_no.2.png",
@@ -651,13 +729,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jinzhou_people%2C_Dalian_1894_no.2.png",
       "text": [
-        "Public-domain historical record depicting Jinzhou people, Dalian 1894 no.2 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「主人（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows an elderly resident of Jinzhou photographed by Kamei. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州长者居民的肖像。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Jinzhou people, Dalian 1894 no.3", "商人（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "Merchant of Jinzhou (1894)",
+        "金州商人（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jinzhou_people%2C_Dalian_1894_no.3.png",
@@ -665,14 +746,14 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jinzhou_people%2C_Dalian_1894_no.3.png",
       "text": [
-        "Public-domain historical record depicting Jinzhou people, Dalian 1894 no.3 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「商人（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows a merchant of Jinzhou in traditional long gown photographed in 1894. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了身着长袍的金州商人肖像。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Loading ships of S. Manchuria R.R. at Dalny",
-        "辽宁历史风光旧影（1908）"
+        "Loading Ships of the South Manchuria Railway at Dalny (I) (1908)",
+        "南满铁路在大连装船（一）（1908）"
       ],
       "creator": "George Grantham Bain Collection",
       "date": "1908",
@@ -682,14 +763,14 @@
       "attribution": "George Grantham Bain Collection · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Loading_ships_of_S._Manchuria_R.R._at_Dalny_LCCN2005688530.jpg",
       "text": [
-        "Public-domain historical record depicting Loading ships of S. Manchuria R.R. at Dalny (1908, George Grantham Bain Collection). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「辽宁历史风光旧影（1908）」（1908，George Grantham Bain Collection）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows coal or cargo being loaded onto ships at Dalny by the South Manchuria Railway. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了南满铁路在大连港装船的货物与码头设施。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Loading ships of S. Manchuria R.R. at Dalny",
-        "辽宁历史风光旧影（1908）"
+        "Loading Ships of the South Manchuria Railway at Dalny (II) (1908)",
+        "南满铁路在大连装船（二）（1908）"
       ],
       "creator": "George Grantham Bain Collection",
       "date": "1908",
@@ -699,16 +780,16 @@
       "attribution": "George Grantham Bain Collection · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Loading_ships_of_S._Manchuria_R.R._at_Dalny_LCCN2005688530.tif",
       "text": [
-        "Public-domain historical record depicting Loading ships of S. Manchuria R.R. at Dalny (1908, George Grantham Bain Collection). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「辽宁历史风光旧影（1908）」（1908，George Grantham Bain Collection）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1908 shows another view of cargo loading at the Dalny docks. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1908的照片记录了大连码头装船作业的另一景。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Man-mo-shigen-kan, The Museum of Products in Manchurian and Mongolia, Dalian",
-        "大连满蒙资源馆"
+        "Museum of Products of Manchuria and Mongolia, Dalian (1945)",
+        "大连满蒙资源馆（1945）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-liaoning-provincial-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Man-mo-shigen-kan%2C_The_Museum_of_Products_in_Manchurian_and_Mongolia%2C_Dalian.jpg",
@@ -716,22 +797,25 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Man-mo-shigen-kan%2C_The_Museum_of_Products_in_Manchurian_and_Mongolia%2C_Dalian.jpg",
       "text": [
-        "Public-domain historical record depicting Man-mo-shigen-kan, The Museum of Products in Manchurian and Mongolia, Dalian (1945, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大连满蒙资源馆」（1945，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows the museum building and exhibits of Manchurian and Mongolian products in Dalian. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1945的照片记录了大连满蒙资源馆建筑与陈列。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Mantetsu Honsha", "辽宁铁路旧影"],
-      "creator": "南満洲鉄道株式会社",
-      "date": "Early 20th century",
+      "title": [
+        "Headquarters of the South Manchuria Railway (early 20th century)",
+        "南满洲铁道株式会社本社（20世纪初）"
+      ],
+      "creator": "South Manchuria Railway Co.",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Mantetsu_Honsha.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "南満洲鉄道株式会社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Mantetsu_Honsha.jpg",
       "text": [
-        "Public-domain historical record depicting Mantetsu Honsha (Early 20th century, 南満洲鉄道株式会社). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「辽宁铁路旧影」（Early 20th century，南満洲鉄道株式会社）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the office building of the South Manchuria Railway headquarters. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了满铁本社办公楼。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
@@ -749,11 +833,15 @@
       "text": [
         "Public-domain historical record depicting Map of Military troops in Jinzhou castle, Dalian 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「金州城（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Mausoleum in Jinzhou castle 1894", "聖帝廟本殿（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "Shengdi Temple inside Jinzhou Castle (1894)",
+        "金州城内圣帝庙（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_in_Jinzhou_castle_1894.png",
@@ -761,16 +849,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Mausoleum_in_Jinzhou_castle_1894.png",
       "text": [
-        "Public-domain historical record depicting Mausoleum in Jinzhou castle 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「聖帝廟本殿（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the main hall of the Shengdi temple inside Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城内圣帝庙大殿。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Mausoleum outside the North gate in Jinzhou 1894",
-        "大連、金州城北門近"
+        "Shrine near the North Gate of Jinzhou (1894)",
+        "金州北门外庙宇（1894）"
       ],
-      "creator": "亀井玆明",
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Mausoleum_outside_the_North_gate_in_Jinzhou_1894.png",
@@ -778,16 +866,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Mausoleum_outside_the_North_gate_in_Jinzhou_1894.png",
       "text": [
-        "Public-domain historical record depicting Mausoleum outside the North gate in Jinzhou 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連、金州城北門近」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows a small shrine outside the north gate of Jinzhou. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州北门外的小型庙宇。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Medical School of Dalian University",
-        "大连医学院1949年并入大连大学成为大连大学医学院"
+        "Medical School of Dalian University (1949)",
+        "大连大学医学院（1949）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1949",
       "image": "pd-liaoning-provincial-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Medical_School_of_Dalian_University.jpg",
@@ -795,26 +883,32 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Medical_School_of_Dalian_University.jpg",
       "text": [
-        "Public-domain historical record depicting Medical School of Dalian University (1949, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大连医学院1949年并入大连大学成为大连大学医学院」（1949，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1949 shows the buildings of the medical school of Dalian University in 1949. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1949的照片记录了1949年大连大学医学院校舍。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Misakiyama2013", "辽宁历史风光旧影"],
+      "title": [
+        "Misakiyama (early 20th century)",
+        "三崎山（20世纪初）"
+      ],
       "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Misakiyama2013.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Misakiyama2013.jpg",
       "text": [
-        "Public-domain historical record depicting Misakiyama2013 (Early 20th century, Historical Archive). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「辽宁历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a view of the coastal hill known as Misakiyama near Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连附近临海的三崎山景象。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Monument to Patriots, Dairen", "大连表忠塔"],
+      "title": [
+        "Monument to Patriots, Dairen",
+        "大连表忠塔"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1905",
       "image": "pd-liaoning-provincial-museum-053.webp",
@@ -825,14 +919,15 @@
       "text": [
         "Public-domain historical record depicting Monument to Patriots, Dairen (1905, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大连表忠塔」（1905，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Music Hall in Electronic Prak in Dairen",
-        "大连电气游园音乐堂"
+        "Music Hall in the Electric Park, Dairen (1931)",
+        "大连电气游园音乐堂（1931）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-liaoning-provincial-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Music_Hall_in_Electronic_Prak_in_Dairen.jpg",
@@ -840,14 +935,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Music_Hall_in_Electronic_Prak_in_Dairen.jpg",
       "text": [
-        "Public-domain historical record depicting Music Hall in Electronic Prak in Dairen (1931, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大连电气游园音乐堂」（1931，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows the music pavilion in the Electric Park at Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了大连电气游园内的音乐堂。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "New Building of Post Office, Dairen",
-        "大连老建筑旧影（1928）"
+        "New Post Office Building, Dairen (1928)",
+        "大连新邮局大楼（1928）"
       ],
       "creator": "Historical Archive",
       "date": "1928",
@@ -857,13 +952,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:New_Building_of_Post_Office%2C_Dairen.png",
       "text": [
-        "Public-domain historical record depicting New Building of Post Office, Dairen (1928, Historical Archive). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大连老建筑旧影（1928）」（1928，Historical Archive）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1928 shows the facade and entrance of the new post office building in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1928的照片记录了大连新邮局大楼立面与入口。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["North Town in Jinzhou castle, Dalian 1894", "北大街（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "North Town in Jinzhou Castle (1894)",
+        "金州城北大街（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:North_Town_in_Jinzhou_castle%2C_Dalian_1894.png",
@@ -871,16 +969,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:North_Town_in_Jinzhou_castle%2C_Dalian_1894.png",
       "text": [
-        "Public-domain historical record depicting North Town in Jinzhou castle, Dalian 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北大街（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the northern street inside Jinzhou castle with low houses. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城内北大街与低矮民居。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Headquarters of South Manchuria Railway, Dalian (NYPL Hades-2359312-4043668)",
-        "大理铁路旧影（1907）"
+        "South Manchuria Railway Headquarters, Dairen (I) (1907)",
+        "大连满铁本社（一）（1907）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1907",
       "image": "pd-liaoning-provincial-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Headquarters_of_South_Manchuria_Railway%2C_Dalian_%28NYPL_Hades-2359312-4043668%29.jpg",
@@ -888,16 +986,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Headquarters_of_South_Manchuria_Railway%2C_Dalian_%28NYPL_Hades-2359312-4043668%29.jpg",
       "text": [
-        "Public-domain historical record depicting Headquarters of South Manchuria Railway, Dalian (NYPL Hades-2359312-4043668) (1907, Scan by NYPL). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理铁路旧影（1907）」（1907，Scan by NYPL）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1907 shows the headquarters building of the South Manchuria Railway in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1907的照片记录了1907年大连满铁本社建筑。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Headquarters of South Manchuria Railway, Dalian (NYPL Hades-2359312-4043668)",
-        "大理铁路旧影（1907）"
+        "South Manchuria Railway Headquarters, Dairen (II) (1907)",
+        "大连满铁本社（二）（1907）"
       ],
-      "creator": "Scan by NYPL",
+      "creator": "NYPL",
       "date": "1907",
       "image": "pd-liaoning-provincial-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Headquarters_of_South_Manchuria_Railway%2C_Dalian_%28NYPL_Hades-2359312-4043668%29.tiff",
@@ -905,16 +1003,16 @@
       "attribution": "Scan by NYPL · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Headquarters_of_South_Manchuria_Railway%2C_Dalian_%28NYPL_Hades-2359312-4043668%29.tiff",
       "text": [
-        "Public-domain historical record depicting Headquarters of South Manchuria Railway, Dalian (NYPL Hades-2359312-4043668) (1907, Scan by NYPL). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理铁路旧影（1907）」（1907，Scan by NYPL）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1907 shows a second view of the South Manchuria Railway headquarters. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1907的照片记录了大连满铁本社的另一视角。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Russian Port of \"Dalny\" Near Port Arthur",
-        "西安港口旧影（1898）"
+        "Russian Port of Dalny near Port Arthur (1898)",
+        "旅顺附近俄国大连港（1898）"
       ],
-      "creator": "Forms part of John Barrett Collection",
+      "creator": "John Barrett Collection",
       "date": "1898",
       "image": "pd-liaoning-provincial-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Russian_Port_of_%22Dalny%22_Near_Port_Arthur_LCCN2007662373.tif",
@@ -922,13 +1020,16 @@
       "attribution": "Forms part of John Barrett Collection · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Russian_Port_of_%22Dalny%22_Near_Port_Arthur_LCCN2007662373.tif",
       "text": [
-        "Public-domain historical record depicting Russian Port of \"Dalny\" Near Port Arthur (1898, Forms part of John Barrett Collection). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安港口旧影（1898）」（1898，Forms part of John Barrett Collection）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1898 shows the Russian port of Dalny near Port Arthur with ships and shore installations. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1898的照片记录了俄国经营的大连港及其码头设施。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Seimongai of Kinshujyo", "金州城西门外"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "West Gate Area of Jinzhou (1910)",
+        "金州城西门外（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-liaoning-provincial-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Seimongai_of_Kinshujyo.jpg",
@@ -936,14 +1037,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Seimongai_of_Kinshujyo.jpg",
       "text": [
-        "Public-domain historical record depicting Seimongai of Kinshujyo (1910, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州城西门外」（1910，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows the area outside the west gate of Jinzhou with its road and houses. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了金州西门外的道路与民居。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "SMR headquarters in Dairen, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 68",
-        "大理铁路旧影（1921）"
+        "South Manchuria Railway Headquarters in Dairen (1921)",
+        "大连满铁本社（1921）"
       ],
       "creator": "The Trans-Pacific / The Japan Advertiser",
       "date": "1921",
@@ -953,13 +1054,16 @@
       "attribution": "The Trans-Pacific / The Japan Advertiser · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:SMR_headquarters_in_Dairen%2C_The_Trans-Pacific_Vol_4_Issue_6_-_Jun_1921_pg_68.jpg",
       "text": [
-        "Public-domain historical record depicting SMR headquarters in Dairen, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 68 (1921, The Trans-Pacific / The Japan Advertiser). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理铁路旧影（1921）」（1921，The Trans-Pacific / The Japan Advertiser）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows the South Manchuria Railway headquarters building in 1921. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了1921年的满铁本社大楼。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["South east corner of Jinzhou castle 1894", "一角（1894年"],
-      "creator": "亀井玆明",
+      "title": [
+        "Southeast Corner of Jinzhou Castle (1894)",
+        "金州城东南角（1894）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:South_east_corner_of_Jinzhou_castle_1894.png",
@@ -967,13 +1071,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:South_east_corner_of_Jinzhou_castle_1894.png",
       "text": [
-        "Public-domain historical record depicting South east corner of Jinzhou castle 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「一角（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the southeast wall and corner of Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城东南角墙体。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["South gate of Fuzhoucheng castle 1895", "金州城南門上"],
-      "creator": "亀井玆明",
+      "title": [
+        "South Gate of Jinzhou Castle (1895)",
+        "金州城南门（1895）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:South_gate_of_Fuzhoucheng_castle_1895.png",
@@ -981,16 +1088,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:South_gate_of_Fuzhoucheng_castle_1895.png",
       "text": [
-        "Public-domain historical record depicting South gate of Fuzhoucheng castle 1895 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「金州城南門上」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows the south gate of Jinzhou castle with its arched entrance. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了金州城南门与门洞。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "South Town in Jinzhou castle, Dalian 1894 No.1",
-        "南大街（1894年"
+        "South Town in Jinzhou Castle (I) (1894)",
+        "金州城南大街（一）（1894）"
       ],
-      "creator": "亀井玆明",
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:South_Town_in_Jinzhou_castle%2C_Dalian_1894_No.1.png",
@@ -998,16 +1105,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:South_Town_in_Jinzhou_castle%2C_Dalian_1894_No.1.png",
       "text": [
-        "Public-domain historical record depicting South Town in Jinzhou castle, Dalian 1894 No.1 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南大街（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows a street in the southern part of Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城南大街的屋舍与街面。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "South Town in Jinzhou castle, Dalian 1894 No.2",
-        "南大街（1894年"
+        "South Town in Jinzhou Castle (II) (1894)",
+        "金州城南大街（二）（1894）"
       ],
-      "creator": "亀井玆明",
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:South_Town_in_Jinzhou_castle%2C_Dalian_1894_No.2.png",
@@ -1015,16 +1122,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:South_Town_in_Jinzhou_castle%2C_Dalian_1894_No.2.png",
       "text": [
-        "Public-domain historical record depicting South Town in Jinzhou castle, Dalian 1894 No.2 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南大街（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows another view of the street in southern Jinzhou. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城南大街的另一景。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Street in front of Mausoleum in Jinzhou castle 1894",
-        "大連、金州城内"
+        "Street before the Shrine in Jinzhou Castle (1894)",
+        "金州城内庙前街道（1894）"
       ],
-      "creator": "亀井玆明",
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Street_in_front_of_Mausoleum_in_Jinzhou_castle_1894.png",
@@ -1032,13 +1139,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Street_in_front_of_Mausoleum_in_Jinzhou_castle_1894.png",
       "text": [
-        "Public-domain historical record depicting Street in front of Mausoleum in Jinzhou castle 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連、金州城内」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the street leading to a shrine inside Jinzhou castle. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州城内通向庙宇的街道。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Temple at Dalian 1895 No.1", "大連、柳樹屯天后宮"],
-      "creator": "亀井玆明",
+      "title": [
+        "Temple at Liushutun, Dalian (I) (1895)",
+        "大连柳树屯寺庙（一）（1895）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Temple_at_Dalian_1895_No.1.png",
@@ -1046,13 +1156,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Temple_at_Dalian_1895_No.1.png",
       "text": [
-        "Public-domain historical record depicting Temple at Dalian 1895 No.1 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連、柳樹屯天后宮」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows the first view of the temple at Liushutun, Dalian. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了柳树屯寺庙的山门与院落。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Temple at Dalian 1895 No.2", "大連、柳樹屯天后宮"],
-      "creator": "亀井玆明",
+      "title": [
+        "Temple at Liushutun, Dalian (II) (1895)",
+        "大连柳树屯寺庙（二）（1895）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Temple_at_Dalian_1895_No.2.png",
@@ -1060,13 +1173,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Temple_at_Dalian_1895_No.2.png",
       "text": [
-        "Public-domain historical record depicting Temple at Dalian 1895 No.2 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連、柳樹屯天后宮」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows a second view of the temple buildings at Liushutun. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了柳树屯寺庙殿宇的另一视角。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Temple at Dalian 1895 No.3", "大連、柳樹屯天后宮"],
-      "creator": "亀井玆明",
+      "title": [
+        "Temple at Liushutun, Dalian (III) (1895)",
+        "大连柳树屯寺庙（三）（1895）"
+      ],
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1895",
       "image": "pd-liaoning-provincial-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Temple_at_Dalian_1895_No.3.png",
@@ -1074,12 +1190,15 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Temple_at_Dalian_1895_No.3.png",
       "text": [
-        "Public-domain historical record depicting Temple at Dalian 1895 No.3 (1895, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連、柳樹屯天后宮」（1895，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows a third view of the Liushutun temple compound. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了柳树屯寺庙的第三幅影像。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["The Fall of Chinchow Fort", "辽宁历史风光旧影（1894）"],
+      "title": [
+        "The Fall of Chinchow Fort",
+        "辽宁历史风光旧影（1894）"
+      ],
       "creator": "Kobayashi Kiyochika (Japan, 1847-1915)",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-070.webp",
@@ -1090,10 +1209,14 @@
       "text": [
         "Public-domain historical record depicting The Fall of Chinchow Fort (1894, Kobayashi Kiyochika (Japan, 1847-1915)). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「辽宁历史风光旧影（1894）」（1894，Kobayashi Kiyochika (Japan, 1847-1915)）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["The fort on Talien-wan Bay", "大理历史风光旧影（1898）"],
+      "title": [
+        "The fort on Talien-wan Bay",
+        "大理历史风光旧影（1898）"
+      ],
       "creator": "George Montbard",
       "date": "1898",
       "image": "pd-liaoning-provincial-museum-071.webp",
@@ -1104,11 +1227,15 @@
       "text": [
         "Public-domain historical record depicting The fort on Talien-wan Bay (1898, George Montbard). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「大理历史风光旧影（1898）」（1898，George Montbard）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["The south Manchuria Railway Co., Dalny", "南满铁道株式会社"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "South Manchuria Railway Company, Dalny (1945)",
+        "大连南满铁道株式会社（1945）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-liaoning-provincial-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_south_Manchuria_Railway_Co.%2C_Dalny.jpg",
@@ -1116,13 +1243,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_south_Manchuria_Railway_Co.%2C_Dalny.jpg",
       "text": [
-        "Public-domain historical record depicting The south Manchuria Railway Co., Dalny (1945, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「南满铁道株式会社」（1945，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows the company building of the South Manchuria Railway in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1945的照片记录了大连南满铁道株式会社建筑。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["The South Manchuria Railway Co", "辽宁铁路旧影（1945）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "South Manchuria Railway Company Building (1945)",
+        "满铁办公楼（1945）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1945",
       "image": "pd-liaoning-provincial-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_South_Manchuria_Railway_Co.jpg",
@@ -1130,16 +1260,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_South_Manchuria_Railway_Co.jpg",
       "text": [
-        "Public-domain historical record depicting The South Manchuria Railway Co (1945, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「辽宁铁路旧影（1945）」（1945，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1945 shows another view of the South Manchuria Railway office building. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1945的照片记录了满铁办公楼的另一视角。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "View around Mausoleum in Jinzhou, Dalian 1894",
-        "聖廟周辺（1894年"
+        "Around the Shrine in Jinzhou (1894)",
+        "金州庙宇周边（1894）"
       ],
-      "creator": "亀井玆明",
+      "creator": "Kamei Koreaki / 亀井玆明",
       "date": "1894",
       "image": "pd-liaoning-provincial-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:View_around_Mausoleum_in_Jinzhou%2C_Dalian_1894.png",
@@ -1147,13 +1277,16 @@
       "attribution": "亀井玆明 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:View_around_Mausoleum_in_Jinzhou%2C_Dalian_1894.png",
       "text": [
-        "Public-domain historical record depicting View around Mausoleum in Jinzhou, Dalian 1894 (1894, 亀井玆明). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「聖廟周辺（1894年」（1894，亀井玆明）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1894 shows the grounds and walls around a shrine in Jinzhou. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1894的照片记录了金州庙宇周围的院墙与空地。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["Yamato Hotel, Dairen, No. 1", "大连大和旅馆"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Yamato Hotel, Dairen (I) (1931)",
+        "大连大和旅馆（一）（1931）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1931",
       "image": "pd-liaoning-provincial-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yamato_Hotel%2C_Dairen%2C_No._1.jpg",
@@ -1161,14 +1294,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yamato_Hotel%2C_Dairen%2C_No._1.jpg",
       "text": [
-        "Public-domain historical record depicting Yamato Hotel, Dairen, No. 1 (1931, Unknown author Unknown author). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大连大和旅馆」（1931，Unknown author Unknown author）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1931 shows a view of the Yamato Hotel with its garden and facade. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1931的照片记录了大连大和旅馆的庭园与立面。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Yokohama Specie Bank branch in Dairen, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 63",
-        "大理历史风光旧影（1921）"
+        "Yokohama Specie Bank Branch in Dairen (1921)",
+        "大连横滨正金银行分行（1921）"
       ],
       "creator": "The Trans-Pacific / The Japan Advertiser",
       "date": "1921",
@@ -1178,169 +1311,202 @@
       "attribution": "The Trans-Pacific / The Japan Advertiser · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yokohama_Specie_Bank_branch_in_Dairen%2C_The_Trans-Pacific_Vol_4_Issue_6_-_Jun_1921_pg_63.jpg",
       "text": [
-        "Public-domain historical record depicting Yokohama Specie Bank branch in Dairen, The Trans-Pacific Vol 4 Issue 6 - Jun 1921 pg 63 (1921, The Trans-Pacific / The Japan Advertiser). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大理历史风光旧影（1921）」（1921，The Trans-Pacific / The Japan Advertiser）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows the Yokohama Specie Bank branch building in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了大连横滨正金银行分行建筑。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 004 \"大連港口（大連）\"", "大連港口（大連"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Dalian Port (from Toa Eiga)",
+        "大连港口（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_004_%22%E5%A4%A7%E9%80%A3%E6%B8%AF%E5%8F%A3%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_004_%22%E5%A4%A7%E9%80%A3%E6%B8%AF%E5%8F%A3%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 004 \"大連港口（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連港口（大連」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a view of Dalian port with junks and steamers. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连港口的帆船与汽船。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 005 \"定期船々客上陸（大連）\"", "客上陸（大連"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Passengers Landing at Dairen (from Toa Eiga)",
+        "大连定期船乘客登岸（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_005_%22%E5%AE%9A%E6%9C%9F%E8%88%B9%E3%80%85%E5%AE%A2%E4%B8%8A%E9%99%B8%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_005_%22%E5%AE%9A%E6%9C%9F%E8%88%B9%E3%80%85%E5%AE%A2%E4%B8%8A%E9%99%B8%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 005 \"定期船々客上陸（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「客上陸（大連」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows passengers stepping ashore from a steamer at Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了乘客自定期轮船上岸的景象。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 064 \"大連市役所（大連）\"", "大連市役所（大連"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Dairen Municipal Office (from Toa Eiga)",
+        "大连市政厅（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_064_%22%E5%A4%A7%E9%80%A3%E5%B8%82%E5%BD%B9%E6%89%80%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_064_%22%E5%A4%A7%E9%80%A3%E5%B8%82%E5%BD%B9%E6%89%80%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 064 \"大連市役所（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連市役所（大連」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the municipal office building and forecourt in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连市政厅建筑与门前广场。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 065 \"大連小崗子（大連）\"", "大連小崗子（大連"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Xiaogangzi, Dairen (from Toa Eiga)",
+        "大连小岗子（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_065_%22%E5%A4%A7%E9%80%A3%E5%B0%8F%E5%B4%97%E5%AD%90%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_065_%22%E5%A4%A7%E9%80%A3%E5%B0%8F%E5%B4%97%E5%AD%90%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 065 \"大連小崗子（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連小崗子（大連」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the street and houses of Xiaogangzi in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连小岗子的街巷与民居。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 066 \"大廣場の夏（大連）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Summer at the Great Square, Dairen (from Toa Eiga)",
+        "大连大广场之夏（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_066_%22%E5%A4%A7%E5%BB%A3%E5%A0%B4%E3%81%AE%E5%A4%8F%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_066_%22%E5%A4%A7%E5%BB%A3%E5%A0%B4%E3%81%AE%E5%A4%8F%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 066 \"大廣場の夏（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows people and trees in the Great Square of Dairen during summer. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了夏日大连大广场的树木与游人。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 067 \"大連浪速町通り（大連）\"", "大連浪速町通"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Naniwa-dori Street, Dairen (from Toa Eiga)",
+        "大连浪速町通（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_067_%22%E5%A4%A7%E9%80%A3%E6%B5%AA%E9%80%9F%E7%94%BA%E9%80%9A%E3%82%8A%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_067_%22%E5%A4%A7%E9%80%A3%E6%B5%AA%E9%80%9F%E7%94%BA%E9%80%9A%E3%82%8A%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 067 \"大連浪速町通り（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「大連浪速町通」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the shops and facades along Naniwa-dori in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连浪速町通的店铺与沿街立面。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 068 \"大廣場の朝（大連）\"", "亜東印画輯"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Morning at the Great Square, Dairen (from Toa Eiga)",
+        "大连大广场之晨（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_068_%22%E5%A4%A7%E5%BB%A3%E5%A0%B4%E3%81%AE%E6%9C%9D%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_068_%22%E5%A4%A7%E5%BB%A3%E5%A0%B4%E3%81%AE%E6%9C%9D%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 068 \"大廣場の朝（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜東印画輯」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the Great Square of Dairen in the soft morning light. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了晨光中的大连大广场。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜東印画輯 01 069 \"戎克（大連）\"", "戎克（大連"],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "title": [
+        "Junks at Dairen (from Toa Eiga)",
+        "大连帆船（《亚东印画辑》）"
+      ],
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_069_%22%E6%88%8E%E5%85%8B%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_069_%22%E6%88%8E%E5%85%8B%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 069 \"戎克（大連）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「戎克（大連」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows Chinese junks moored in the harbour at Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了停泊在大连港的中国帆船。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "亜東印画輯 01 135 \"天齊廟（大連西崗子）\"",
-        "天齊廟（大連西崗子"
+        "Tianqi Temple, Xigangzi, Dairen (from Toa Eiga)",
+        "大连西岗子天齐庙（《亚东印画辑》）"
       ],
-      "creator": "亜東印画協会",
-      "date": "Early 20th century",
+      "creator": "亜東印画協会 / Toa Picture Association",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_135_%22%E5%A4%A9%E9%BD%8A%E5%BB%9F%EF%BC%88%E5%A4%A7%E9%80%A3%E8%A5%BF%E5%B4%97%E5%AD%90%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_01_135_%22%E5%A4%A9%E9%BD%8A%E5%BB%9F%EF%BC%88%E5%A4%A7%E9%80%A3%E8%A5%BF%E5%B4%97%E5%AD%90%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜東印画輯 01 135 \"天齊廟（大連西崗子）\" (Early 20th century, 亜東印画協会). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「天齊廟（大連西崗子」（Early 20th century，亜東印画協会）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the Tianqi temple buildings in Xigangzi, Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连西岗子天齐庙建筑。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 01 004 \"正金銀行支店 （大連）\"", "正金銀行支店"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Yokohama Specie Bank Branch, Dairen (from Ajia Taikan)",
+        "大连正金银行支店（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_004_%22%E6%AD%A3%E9%87%91%E9%8A%80%E8%A1%8C%E6%94%AF%E5%BA%97_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_004_%22%E6%AD%A3%E9%87%91%E9%8A%80%E8%A1%8C%E6%94%AF%E5%BA%97_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 01 004 \"正金銀行支店 （大連）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「正金銀行支店」（Early 20th century，Black Dragon Society）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the Yokohama Specie Bank branch shown in a Japanese pictorial series. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了日本图文集中的大连正金银行支店。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 01 005 \"朝鮮銀行支店 （大連）\"", "朝鮮銀行支店"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Chosen Bank Branch, Dairen (from Ajia Taikan)",
+        "大连朝鲜银行支店（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_005_%22%E6%9C%9D%E9%AE%AE%E9%8A%80%E8%A1%8C%E6%94%AF%E5%BA%97_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_005_%22%E6%9C%9D%E9%AE%AE%E9%8A%80%E8%A1%8C%E6%94%AF%E5%BA%97_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 01 005 \"朝鮮銀行支店 （大連）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「朝鮮銀行支店」（Early 20th century，Black Dragon Society）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the Chosen Bank branch building in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连朝鲜银行支店建筑。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 01 006 \"警察署 （大連）\"", "亜細亜大観"],
+      "title": [
+        "亜細亜大観 01 006 \"警察署 （大連）\"",
+        "亜細亜大観"
+      ],
       "creator": "Black Dragon Society",
       "date": "Early 20th century",
       "image": "pd-liaoning-provincial-museum-088.webp",
@@ -1351,65 +1517,75 @@
       "text": [
         "Public-domain historical record depicting 亜細亜大観 01 006 \"警察署 （大連）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["亜細亜大観 01 010 \"埠頭待合所 （大連）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Ferry Waiting Room at the Wharf, Dairen (from Ajia Taikan)",
+        "大连码头候船室（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_010_%22%E5%9F%A0%E9%A0%AD%E5%BE%85%E5%90%88%E6%89%80_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_010_%22%E5%9F%A0%E9%A0%AD%E5%BE%85%E5%90%88%E6%89%80_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 01 010 \"埠頭待合所 （大連）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the waiting room and travellers at the Dairen wharf. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连码头候船室与旅客。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 01 011 \"ヤマトホテル （大連）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Yamato Hotel, Dairen (from Ajia Taikan)",
+        "大连大和旅馆（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_011_%22%E3%83%A4%E3%83%9E%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_011_%22%E3%83%A4%E3%83%9E%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 01 011 \"ヤマトホテル （大連）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the Yamato Hotel as shown in a Japanese pictorial series. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了日本图文集中的大连大和旅馆。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
       "title": [
-        "亜細亜大観 01 012 \"星ヶ浦ヤマトホテル （大連）\"",
-        "亜細亜大観"
+        "Yamato Hotel at Hoshigaura, Dairen (from Ajia Taikan)",
+        "大连星之浦大和旅馆（《亚洲大观》）"
       ],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_012_%22%E6%98%9F%E3%83%B6%E6%B5%A6%E3%83%A4%E3%83%9E%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_012_%22%E6%98%9F%E3%83%B6%E6%B5%A6%E3%83%A4%E3%83%9E%E3%83%88%E3%83%9B%E3%83%86%E3%83%AB_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 01 012 \"星ヶ浦ヤマトホテル （大連）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the seaside Yamato Hotel at Hoshigaura in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连星之浦海边的大和旅馆。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     },
     {
-      "title": ["亜細亜大観 01 013 \"電氣遊園 （大連）\"", "亜細亜大観"],
-      "creator": "Black Dragon Society",
-      "date": "Early 20th century",
+      "title": [
+        "Electric Park, Dairen (from Ajia Taikan)",
+        "大连电气游园（《亚洲大观》）"
+      ],
+      "creator": "Black Dragon Society (Ajia Taikan)",
+      "date": "early 20th century",
       "image": "pd-liaoning-provincial-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_013_%22%E9%9B%BB%E6%B0%A3%E9%81%8A%E5%9C%92_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_01_013_%22%E9%9B%BB%E6%B0%A3%E9%81%8A%E5%9C%92_%EF%BC%88%E5%A4%A7%E9%80%A3%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 01 013 \"電氣遊園 （大連）\" (Early 20th century, Black Dragon Society). Selected independently as visual heritage context for 辽宁 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「亜細亜大観」（Early 20th century，Black Dragon Society）。本展厅为独立策展的辽宁历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows the amusement park and its illuminated structures in Dairen. Look closely at the architecture, vessels and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了大连电气游园的娱乐设施。仔细观察画面中的建筑、船只与日常生活细节。"
       ]
     }
   ],

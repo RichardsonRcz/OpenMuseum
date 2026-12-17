@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["South Gate of Tainan", "台南大南门"],
+      "title": [
+        "South Gate of Tainan",
+        "台南大南门"
+      ],
       "creator": "Unknown author",
       "date": "before 1945",
       "image": "pd-national-palace-museum.jpg",
@@ -19,25 +22,28 @@
       ]
     },
     {
-      "title": ["Postcard Kōza factory", "台湾明信片旧影（1945）"],
-      "creator": "as shown",
-      "date": "1945",
+      "title": [
+        "Handwritten Leaf from the Tanaut Album",
+        "塔诺明信片相册手写页"
+      ],
+      "creator": "Tanaut postcard album / Historical Archive",
+      "date": "1907",
       "image": "pd-national-palace-museum-002.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Postcard_K%C5%8Dza_factory.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "as shown · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Postcard_K%C5%8Dza_factory.jpg",
       "text": [
-        "Public-domain historical record depicting Postcard Kōza factory (1945, as shown). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾明信片旧影（1945）」（1945，as shown）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a page of handwritten Chinese characters with a red seal from the postcard album. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了相册中的中文手书页与红色印章。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Panorama of Taipei (I)",
+        "台北全景（一）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-003.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28001_of_167%29.jpg",
@@ -45,16 +51,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28001_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a wide view over Taipei with long roads, rooftops and open ground. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了台北城开阔道路、屋顶与远景。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Panorama of Taipei (II)",
+        "台北全景（二）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-004.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28002_of_167%29.jpg",
@@ -62,16 +68,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28002_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows another sweeping view over the city and its outskirts. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了台北城郊另一幅鸟瞰景象。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "City View with a Domed Building",
+        "圆顶建筑与城景"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-005.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28003_of_167%29.jpg",
@@ -79,16 +85,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28003_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows the city seen toward a large domed building among low houses. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了低矮房屋间带圆顶的大型建筑。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Road through the Outskirts",
+        "城郊道路"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-006.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28004_of_167%29.jpg",
@@ -96,16 +102,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28004_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a long road leading past scattered houses toward wooded hills. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了通向林木山丘的城郊长路。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "City and Official Compounds",
+        "城区与官署院落"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-007.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28005_of_167%29.jpg",
@@ -113,16 +119,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28005_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a dense cluster of rooftops and walled government compounds. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了密集屋顶与围墙内的官署建筑。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Taipei Guest House",
+        "台北宾馆"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-008.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28006_of_167%29.jpg",
@@ -130,16 +136,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28006_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a red-brick colonial mansion with arches, awnings and carriages outside. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了红砖西式洋楼、拱廊与门前车辆。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Governor-General's Office, Taipei",
+        "台湾总督府"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-009.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28007_of_167%29.jpg",
@@ -147,16 +153,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28007_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows the colonial government building with its central tower and broad forecourt. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了带中央塔楼的殖民地官署建筑。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Governor-General's Residence",
+        "总督官邸"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-010.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28008_of_167%29.jpg",
@@ -164,16 +170,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28008_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a large European-style residence with a clock tower and mature trees. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了带钟楼和树木的西式官邸。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Railway Hotel in Taipei",
+        "台北铁道饭店"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-011.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28009_of_167%29.jpg",
@@ -181,16 +187,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28009_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a red-brick hotel building standing among trees near the railway. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了林木间红砖饭店建筑。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Suburban Villa with a Garden",
+        "郊外别墅与庭园"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-012.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28010_of_167%29.jpg",
@@ -198,16 +204,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28010_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a villa in a lawned garden with a small group of visitors. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了草坪庭园中的别墅与游人。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Gazebo in a Taipei Park",
+        "台北公园凉亭"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-013.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28011_of_167%29.jpg",
@@ -215,16 +221,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28011_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows an open domed pavilion with visitors gathered around it. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了圆顶凉亭与周围游园者。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Official Building among Trees",
+        "林木中的官署"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-014.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28012_of_167%29.jpg",
@@ -232,16 +238,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28012_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a European-style building partly hidden by trees and a pond. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了树丛与水塘掩映的西式建筑。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Entrance to a Government Compound",
+        "官署入口林荫道"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-015.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28013_of_167%29.jpg",
@@ -249,16 +255,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28013_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a tree-lined approach leading to a gated official compound. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了通向官署大门的林荫路。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Wide View over Taipei",
+        "台北城远景"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-016.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28014_of_167%29.jpg",
@@ -266,16 +272,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28014_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows the city, river and surrounding plain seen from a distance. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了远处眺望台北城、河流与平原。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Red-brick Government Building",
+        "红砖办公楼"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-017.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28015_of_167%29.jpg",
@@ -283,16 +289,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28015_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a symmetrical red-brick building with many windows and a central entrance. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了窗列整齐、中央入口的红砖大楼。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Residence with a Broad Lawn",
+        "草坪洋房"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-018.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28016_of_167%29.jpg",
@@ -300,16 +306,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28016_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a European-style house set behind an open lawn. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了开阔草坪后的西式住宅。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Ornate Stone Mansion",
+        "雕饰石砌洋房"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-019.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28017_of_167%29.jpg",
@@ -317,16 +323,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28017_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a European mansion with a decorated stone facade and tall windows. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了石砌立面繁复、窗户高大的洋房。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Tree-lined Street in Taipei",
+        "台北林荫街道"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-020.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28018_of_167%29.jpg",
@@ -334,16 +340,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28018_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a broad street lined with trees, poles and pedestrians. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了绿树、电线杆与行人构成的街道。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "White Colonial Building with a Dome",
+        "白色圆顶洋楼"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-021.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28019_of_167%29.jpg",
@@ -351,16 +357,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28019_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a white colonial building with a central dome and an open approach. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了中央设圆顶的白色洋楼与前庭。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Corner Mansion",
+        "街角洋楼"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-022.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28020_of_167%29.jpg",
@@ -368,16 +374,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28020_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a three-storey corner building with arched windows and shopfronts below. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了拱窗三层转角建筑与底层店铺。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Main Street of Taipei",
+        "台北大街"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-023.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28021_of_167%29.jpg",
@@ -385,16 +391,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28021_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a busy main street with trams, shops and people. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了电车往来、店铺林立的台北大街。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Commercial Street (I)",
+        "商业街（一）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-024.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28022_of_167%29.jpg",
@@ -402,16 +408,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28022_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a long commercial street lined with multistorey shopfronts. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了多层店铺夹峙的商业街。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Commercial Street (II)",
+        "商业街（二）"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-025.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28023_of_167%29.jpg",
@@ -419,16 +425,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28023_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows another busy street with red-brick shopfronts and people. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了红砖店铺与行人往来的街道。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Street of Red-brick Shops",
+        "红砖店铺街"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-026.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28024_of_167%29.jpg",
@@ -436,16 +442,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28024_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a row of red-brick shopfronts with awnings and pedestrians. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了连排红砖店面、遮阳棚与路人。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Two-storey Shopfronts",
+        "两层店铺街景"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-027.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28025_of_167%29.jpg",
@@ -453,16 +459,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28025_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows two-storey shopfronts with ornate parapets lining a narrow street. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了女儿墙雕饰的两层店铺街。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Arcaded Shopping Street",
+        "骑楼商业街"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-028.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28026_of_167%29.jpg",
@@ -470,16 +476,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28026_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows covered arcades and shaded walkways along a shopping street. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了骑楼遮蔽的商业街道。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Broad Avenue with Tram",
+        "有轨电车大道"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-029.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28027_of_167%29.jpg",
@@ -487,16 +493,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28027_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a wide avenue with a tram line and people walking in the distance. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了铺设电车轨道的宽阔大道。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "European Quarter",
+        "西式街区"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-030.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28028_of_167%29.jpg",
@@ -504,16 +510,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28028_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a street of white villas and gardens in the colonial quarter. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了西式别墅与花园构成的街区。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Warehouse by the Harbour",
+        "港边仓库"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28029_of_167%29.jpg",
@@ -521,16 +527,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28029_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a large warehouse standing close to the waterfront. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了临近水边的大型仓库。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Traditional Temple Street",
+        "庙宇街景"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28030_of_167%29.jpg",
@@ -538,16 +544,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28030_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a red temple facade with upturned eaves facing a busy street. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了飞檐红墙的庙宇与街道。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "City Gate of Taipei",
+        "台北城门"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28031_of_167%29.jpg",
@@ -555,16 +561,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28031_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a traditional city gate with upturned eaves beside Western-style houses. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了传统城门与旁侧西式屋舍。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Suburban Houses",
+        "郊外民居"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28032_of_167%29.jpg",
@@ -572,16 +578,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28032_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows detached houses with gardens on the edge of the city. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了城郊带庭园的独立住宅。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Street with Tram Tracks",
+        "有轨电车街道"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28033_of_167%29.jpg",
@@ -589,16 +595,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28033_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows tram tracks and poles running through a town street. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了穿过市街的电车轨道与电杆。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Low Colonial Residence",
+        "低层殖民住宅"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28034_of_167%29.jpg",
@@ -606,16 +612,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28034_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a low tiled house with a deep veranda and garden. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了深廊瓦顶的低层住宅与庭园。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Row of European Villas",
+        "成排西式别墅"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28035_of_167%29.jpg",
@@ -623,8 +629,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28035_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a line of white villas with gardens along a quiet street. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了安静街道旁成排白色别墅。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
@@ -642,14 +648,15 @@
       "text": [
         "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Chinese Temple Pavilion",
+        "中式庙亭"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28037_of_167%29.jpg",
@@ -657,16 +664,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28037_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a pavilion with a yellow glazed roof standing among trees. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了林木间黄琉璃屋顶的庙亭。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "School Building",
+        "学校建筑"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28038_of_167%29.jpg",
@@ -674,16 +681,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28038_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a long two-storey school building with many regularly spaced windows. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了窗列整齐的两层校舍。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Rice Fields outside Taipei",
+        "台北郊外稻田"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28039_of_167%29.jpg",
@@ -691,16 +698,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28039_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows broad rice fields stretching toward low hills. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了延伸至低丘的开阔稻田。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Theatre Building",
+        "剧场建筑"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28040_of_167%29.jpg",
@@ -708,16 +715,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28040_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a red facade with arched windows and decorated entrances. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了拱窗与装饰入口构成的红色剧场。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Ornate Hall Interior",
+        "华丽厅堂"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28041_of_167%29.jpg",
@@ -725,16 +732,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28041_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a richly decorated hall with painted beams and lanterns. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了彩绘梁架与灯笼装饰的厅堂。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "River and Ferry",
+        "河流与渡船"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28042_of_167%29.jpg",
@@ -742,16 +749,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28042_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a broad river with a ferry and flat shores. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了宽阔河面、渡船与平缓河岸。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Residential Street with Palms",
+        "棕榈住宅街道"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28043_of_167%29.jpg",
@@ -759,16 +766,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28043_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a quiet street with white fences, palms and villas. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了白篱、棕榈与洋房构成的住宅街。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Institutional Building and Gate",
+        "机构建筑与大门"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28044_of_167%29.jpg",
@@ -776,16 +783,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28044_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a substantial institutional building behind a gated entrance. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了大门内的大型机构建筑。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Temporary Exhibition Hall",
+        "临时展馆"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28045_of_167%29.jpg",
@@ -793,16 +800,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28045_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a large hall set beside a road with open space around it. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了道路旁带开阔场地的展馆。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Railway through Fields",
+        "田野铁路"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28046_of_167%29.jpg",
@@ -810,16 +817,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28046_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a railway line and bridge crossing cultivated land. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了跨越农田的铁路桥与轨道。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Temple Courtyard",
+        "庙宇庭院"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28047_of_167%29.jpg",
@@ -827,16 +834,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28047_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows an ornate temple with gilded roofs and visitors in its courtyard. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了金顶庙宇与院内游人。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Railway Station, Taipei",
+        "台北火车站"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28048_of_167%29.jpg",
@@ -844,16 +851,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28048_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows the red station building with people waiting on the platform. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了红色站房与站台候车者。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Cemetery with Paths",
+        "墓地与步道"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28049_of_167%29.jpg",
@@ -861,16 +868,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28049_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows rows of graves arranged along paths in a hillside cemetery. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了山坡墓地中沿步道排列的坟墓。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Iron Railway Bridge",
+        "钢梁铁路桥"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28050_of_167%29.jpg",
@@ -878,16 +885,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28050_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a red steel truss bridge spanning a river or ravine. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了跨越河谷的红色钢桁架桥。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Riverbank and Small Boat",
+        "河岸与小船"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28051_of_167%29.jpg",
@@ -895,16 +902,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28051_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a small boat beside a broad, shallow riverbank. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了水浅河宽处的岸边小船。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Villa with Balcony",
+        "带阳台的别墅"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28052_of_167%29.jpg",
@@ -912,16 +919,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28052_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a villa with a shaded balcony and garden steps. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了带荫凉阳台与庭园台阶的别墅。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Tree-lined Boulevard",
+        "林荫大道"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28053_of_167%29.jpg",
@@ -929,16 +936,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28053_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a broad avenue with evenly planted trees on both sides. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了两侧树木整齐排列的林荫大道。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Narrow Urban Lane",
+        "城市窄巷"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28054_of_167%29.jpg",
@@ -946,16 +953,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28054_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a narrow lane between houses with people passing through. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了屋舍夹峙、行人穿过的窄巷。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Arcaded Commercial Street",
+        "骑楼商业街"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28055_of_167%29.jpg",
@@ -963,16 +970,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28055_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a busy street with arcaded shopfronts and pedestrians. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了骑楼店铺与行人往来的街市。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "School Group in Courtyard",
+        "校园合影"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28056_of_167%29.jpg",
@@ -980,16 +987,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28056_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a large group of pupils and teachers posed in the school courtyard. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了校园中成排的师生合影。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Market Gateway",
+        "市场门楼"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28057_of_167%29.jpg",
@@ -997,16 +1004,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28057_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows an ornate gate leading into a crowded market. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了通往拥挤市场的雕饰门楼。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Open-air Market",
+        "露天市场"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28058_of_167%29.jpg",
@@ -1014,16 +1021,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28058_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows stalls with awnings and shoppers gathered in an open square. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了遮阳棚摊位与露天广场人群。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Japanese-style Hall",
+        "日式会堂"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28059_of_167%29.jpg",
@@ -1031,16 +1038,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28059_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a hall with a curved Japanese-style roof and wide forecourt. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了曲线屋顶的日式会堂与广场。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Torii Gate in a Park",
+        "公园鸟居"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28060_of_167%29.jpg",
@@ -1048,16 +1055,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28060_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a red torii gate framing a mountain view. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了山景前的红色鸟居。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Pavilion by the Lake",
+        "湖畔亭阁"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28061_of_167%29.jpg",
@@ -1065,16 +1072,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28061_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a pavilion standing at the water's edge with its reflection below. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了临水亭阁与湖面倒影。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Temple Complex",
+        "寺庙建筑群"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28062_of_167%29.jpg",
@@ -1082,16 +1089,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28062_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows several temple halls with overlapping gabled roofs among trees. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了林木间层叠的寺庙殿宇。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Temple Gate",
+        "寺庙山门"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28063_of_167%29.jpg",
@@ -1099,16 +1106,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28063_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a temple gate with dramatically upturned eaves. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了飞檐高翘的庙宇山门。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Stone Memorial Archway",
+        "石牌坊"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28064_of_167%29.jpg",
@@ -1116,16 +1123,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28064_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a tall stone paifang with carved lintels and columns. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了雕饰横梁与石柱的高大牌坊。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Harbour View",
+        "港口景观"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28065_of_167%29.jpg",
@@ -1133,16 +1140,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28065_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a coastal bay with boats and hills along the shore. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了海湾舟船与沿岸山丘。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Lake with Boats",
+        "湖上泛舟"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28066_of_167%29.jpg",
@@ -1150,16 +1157,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28066_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows small boats on a lake surrounded by wooded hills. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了林木山丘环抱的湖面小舟。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Mountain Hot Spring",
+        "山中温泉"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28067_of_167%29.jpg",
@@ -1167,16 +1174,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28067_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a valley with streams, trees and buildings of a hot-spring resort. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了溪流林木与温泉旅馆的山谷。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Garden Villa",
+        "庭园洋房"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-070.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28068_of_167%29.jpg",
@@ -1184,16 +1191,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28068_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a red-roofed villa in a landscaped garden with visitors walking. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了庭园中红顶洋房与游园者。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Mountain Lodge",
+        "山中旅馆"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28069_of_167%29.jpg",
@@ -1201,16 +1208,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28069_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a lodge and garden against steep green hills. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了青山坡下的旅馆与庭园。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Mountain Range",
+        "山脉"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28070_of_167%29.jpg",
@@ -1218,16 +1225,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28070_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows layered mountain ridges fading into the distance. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了层层山脊伸向远方。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Rocky Mountains",
+        "岩山"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28071_of_167%29.jpg",
@@ -1235,16 +1242,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28071_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows steep jagged rocks rising above a valley. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了谷地上陡峭嶙峋的岩峰。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Sailboat on the Water",
+        "水上帆船"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28072_of_167%29.jpg",
@@ -1252,16 +1259,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28072_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a large sailboat with a tall sail and crew on board. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了高帆大船与船上水手。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Bamboo Rafts",
+        "竹筏"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-075.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28073_of_167%29.jpg",
@@ -1269,16 +1276,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28073_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows rows of bamboo rafts moored along a narrow waterway. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了水道上并排停泊的竹筏。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Circular Pond in a Park",
+        "公园圆形水池"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-076.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28074_of_167%29.jpg",
@@ -1286,16 +1293,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28074_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a circular pond and paths in a landscaped park. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了园林中的环形水池与小径。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Waterfall in a Ravine",
+        "峡谷瀑布"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-077.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28075_of_167%29.jpg",
@@ -1303,16 +1310,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28075_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a slender waterfall dropping between steep rocky walls. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了峭壁之间落下的细长瀑布。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Deep Gorge",
+        "深谷"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-078.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28076_of_167%29.jpg",
@@ -1320,16 +1327,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28076_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a narrow ravine with vertical rock walls. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了岩壁陡直的深峡谷。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "River and Hills",
+        "河山"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-079.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28077_of_167%29.jpg",
@@ -1337,16 +1344,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28077_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a river bending around low hills and fields. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了河水绕过低丘与田野。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Temple above the Shore",
+        "岸边寺庙"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28078_of_167%29.jpg",
@@ -1354,16 +1361,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28078_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a temple complex on a slope above the water. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了水岸山坡上的寺庙建筑。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Railway Bridge in the Hills",
+        "山间铁路桥"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28079_of_167%29.jpg",
@@ -1371,16 +1378,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28079_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a steel bridge carrying the railway across a valley. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了跨越山谷的钢梁铁路桥。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Port with Junks",
+        "港口帆船"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28080_of_167%29.jpg",
@@ -1388,16 +1395,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28080_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows many small junks anchored in a harbour with a steamer beyond. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了港内密集帆船与远方汽船。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Steamer at the Wharf",
+        "码头轮船"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28081_of_167%29.jpg",
@@ -1405,8 +1412,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28081_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a steamship berthed beside a wharf with a crane. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了码头旁停靠的轮船与吊机。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
@@ -1424,7 +1431,8 @@
       "text": [
         "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1441,14 +1449,15 @@
       "text": [
         "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Man in a Formal Long Gown",
+        "长袍男子全身像"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28084_of_167%29.jpg",
@@ -1456,16 +1465,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28084_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a man standing in a dark formal gown holding a fan. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了身着深色长袍、手持折扇的男子。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Man in a Straw Rain Cape",
+        "蓑衣男子"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28085_of_167%29.jpg",
@@ -1473,16 +1482,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28085_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a man wearing a woven rain cape and broad hat in the fields. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了田间身披蓑衣、头戴斗笠的男子。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Three Indigenous Men with Tools",
+        "三位原住民男子"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28086_of_167%29.jpg",
@@ -1490,16 +1499,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28086_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows three men in headbands holding tools and standing together. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了三位缠头巾、持工具的男子。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Indigenous Group by a Hut",
+        "原住民与茅屋"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28087_of_167%29.jpg",
@@ -1507,16 +1516,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28087_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a group gathered in front of a thatched hut. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了茅屋前聚集的人群。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Group of Men before a House",
+        "屋前男子群像"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-090.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28088_of_167%29.jpg",
@@ -1524,16 +1533,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28088_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows a group of men standing before a wooden house. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了木屋前并立的男子群像。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Children before a School",
+        "校门前儿童"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-091.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28089_of_167%29.jpg",
@@ -1541,16 +1550,16 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28089_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows rows of children photographed in front of a school entrance. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了校门前成排站立的儿童。仔细观察画面中的建筑、街景与人物细节。"
       ]
     },
     {
       "title": [
-        "167 cartes postales de Formose, don Tanaut en 1907 (?)",
-        "台湾历史风光旧影（1907）"
+        "Group Portrait Collage",
+        "人物合影拼贴"
       ],
-      "creator": "Historical Archive",
+      "creator": "Tanaut postcard album / Historical Archive",
       "date": "1907",
       "image": "pd-national-palace-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28090_of_167%29.jpg",
@@ -1558,8 +1567,8 @@
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:167_cartes_postales_de_Formose%2C_don_Tanaut_en_1907_-_btv1b53194856f_%28090_of_167%29.jpg",
       "text": [
-        "Public-domain historical record depicting 167 cartes postales de Formose, don Tanaut en 1907 (?) (1907, Historical Archive). Selected independently as visual heritage context for 台湾 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「台湾历史风光旧影（1907）」（1907，Historical Archive）。本展厅为独立策展的台湾历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This postcard from the 1907 Formosa album shows several group photographs arranged together on a single postcard. Look closely at the buildings, street life and people recorded in the frame.",
+        "这张1907年台湾明信片记录了同一明信片上拼合的多幅群体合影。仔细观察画面中的建筑、街景与人物细节。"
       ]
     }
   ],

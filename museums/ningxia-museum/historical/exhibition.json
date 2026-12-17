@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Gatehouse of a Sino-Arabic School", "中阿学校门楼"],
+      "title": [
+        "Gatehouse of a Sino-Arabic School",
+        "中阿学校门楼"
+      ],
       "creator": "Unknown photographer",
       "date": "1912–1949",
       "image": "pd-ningxia-museum.jpg",
@@ -20,8 +23,8 @@
     },
     {
       "title": [
-        "亚新地学社1936年《袖珍中华全图》--26宁夏省",
-        "亚新地学社1936年《袖珍中华全图》--26宁夏省"
+        "Ningxia in the 1936 Pocket Atlas of China",
+        "《袖珍中华全图》宁夏省图（1936）"
       ],
       "creator": "武昌亚新地学社",
       "date": "1936",
@@ -31,16 +34,16 @@
       "attribution": "武昌亚新地学社 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9A%E6%96%B0%E5%9C%B0%E5%AD%A6%E7%A4%BE1936%E5%B9%B4%E3%80%8A%E8%A2%96%E7%8F%8D%E4%B8%AD%E5%8D%8E%E5%85%A8%E5%9B%BE%E3%80%8B--26%E5%AE%81%E5%A4%8F%E7%9C%81.jpg",
       "text": [
-        "This historical image, dated 1936, shows 亚新地学社1936年《袖珍中华全图》--26宁夏省. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了亚新地学社1936年《袖珍中华全图》--26宁夏省（1936）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1936 shows a 1936 map of Ningxia province with roads, rivers and county seats. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1936的文献或影像记录了1936年宁夏省图，标出道路、河流与县治。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Da qing di guo quan tu - btv1b531099163 (22 of 37)",
-        "宁夏历史影像"
+        "Ningxia in the 1906 Da Qing Atlas",
+        "《大清帝国全图》宁夏分幅（1906）"
       ],
-      "creator": "Chang Wou Yin Chou Kouán (Shanghai, Chine). Fonction indéterminée",
+      "creator": "Chang Wou Yin Chou Kouán",
       "date": "1906",
       "image": "pd-ningxia-museum-03.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Da_qing_di_guo_quan_tu_-_btv1b531099163_%2822_of_37%29.jpg",
@@ -48,26 +51,32 @@
       "attribution": "Chang Wou Yin Chou Kouán (Shanghai, Chine). Fonction indéterminée · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Da_qing_di_guo_quan_tu_-_btv1b531099163_%2822_of_37%29.jpg",
       "text": [
-        "This historical image, dated 1906, shows Da qing di guo quan tu - btv1b531099163 (22 of 37). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1906）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1906 shows a Qing atlas sheet of Ningxia with coloured administrative areas and place names. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1906的文献或影像记录了清末宁夏分幅地图与彩色行政区。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Yinchuan 106.27246E 38.46797N", "宁夏历史影像"],
-      "creator": "Unknown",
-      "date": "Date unknown",
+      "title": [
+        "Satellite View of Yinchuan (date unknown)",
+        "银川卫星影像（年代不详）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "unknown",
       "image": "pd-ningxia-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yinchuan_106.27246E_38.46797N.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yinchuan_106.27246E_38.46797N.jpg",
       "text": [
-        "This historical image, dated Date unknown, shows Yinchuan 106.27246E 38.46797N. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（Date unknown）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from unknown shows a satellite view of Yinchuan and its surrounding plains and mountains. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自unknown的文献或影像记录了银川及其周边平原山地的卫星影像。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Missions catholiques au Ningsia", "宁夏历史影像"],
+      "title": [
+        "Catholic Missions in Ningxia (1936)",
+        "宁夏天主教传教图（1936）"
+      ],
       "creator": "John Baptist Prud'homme",
       "date": "1936",
       "image": "pd-ningxia-museum-05.webp",
@@ -76,13 +85,16 @@
       "attribution": "John Baptist Prud'homme · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Missions_catholiques_au_Ningsia.png",
       "text": [
-        "This historical image, dated 1936, shows Missions catholiques au Ningsia. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1936）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1936 shows a 1936 record of Catholic mission stations in Ningxia with their locations. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1936的文献或影像记录了1936年宁夏天主教传教站分布图。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Da Ming yu di tu LOC 2002626776-9", "宁夏历史影像"],
-      "creator": "Omitted",
+      "title": [
+        "Ningxia in the 1547 Da Ming Yu Di Tu",
+        "《大明舆地图》宁夏图（1547）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1547",
       "image": "pd-ningxia-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Da_Ming_yu_di_tu_LOC_2002626776-9.jpg",
@@ -90,27 +102,33 @@
       "attribution": "Omitted · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Da_Ming_yu_di_tu_LOC_2002626776-9.jpg",
       "text": [
-        "This historical image, dated 1547, shows Da Ming yu di tu LOC 2002626776-9. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1547）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1547 shows a woodblock map of the Ningxia region from the Da Ming yu di tu. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1547的文献或影像记录了1547年《大明舆地图》中的宁夏地区图。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Txu-oclc-6654394-nj-48-3rd-ed", "宁夏历史影像"],
-      "creator": "Defense Mapping Agency Topographic Center, US Federal Government",
-      "date": "Compiled: 1975 Printed: January 1978 Scanned: 20",
+      "title": [
+        "Topographic Sheet of Ningxia (1975/1978)",
+        "宁夏地形图分幅（1975年编，1978年印）"
+      ],
+      "creator": "Defense Mapping Agency Topographic Center",
+      "date": "1975/1978",
       "image": "pd-ningxia-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Txu-oclc-6654394-nj-48-3rd-ed.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Defense Mapping Agency Topographic Center, US Federal Government · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Txu-oclc-6654394-nj-48-3rd-ed.jpg",
       "text": [
-        "This historical image, dated Compiled: 1975 Printed: January 1978 Scanned: 20, shows Txu-oclc-6654394-nj-48-3rd-ed. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（Compiled: 1975 Printed: January 1978 Scanned: 20）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1975/1978 shows a topographic sheet covering part of Ningxia with contours, grid lines and place names. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1975/1978的文献或影像记录了标有等高线、方括号与地名的宁夏地形图分幅。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang yu tu - er juan LOC 2008623187-17", "宁夏历史影像"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "title": [
+        "Map Page from the Guang Yu Tu: Ningxia (I) (1558)",
+        "《广舆图》宁夏图页（一）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
       "date": "1558",
       "image": "pd-ningxia-museum-08.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-17.jpg",
@@ -118,13 +136,16 @@
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-17.jpg",
       "text": [
-        "This historical image, dated 1558, shows Guang yu tu - er juan LOC 2008623187-17. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1558）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1558 shows the first woodblock map page covering Ningxia in the 1558 Guang Yu Tu. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》宁夏图页之一。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang yu tu - er juan LOC 2008623187-18", "宁夏历史影像"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "title": [
+        "Map Page from the Guang Yu Tu: Ningxia (II) (1558)",
+        "《广舆图》宁夏图页（二）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
       "date": "1558",
       "image": "pd-ningxia-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-18.jpg",
@@ -132,96 +153,117 @@
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-18.jpg",
       "text": [
-        "This historical image, dated 1558, shows Guang yu tu - er juan LOC 2008623187-18. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1558）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1558 shows a companion page from the Ningxia section of the 1558 Guang Yu Tu. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》宁夏部分的另一页。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["ISS066-E-83124 - View of Earth", "宁夏历史影像"],
-      "creator": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
-      "date": "2021-11-25 08:14:32",
+      "title": [
+        "Earth View from the ISS, Ningxia Region (2021, I)",
+        "国际空间站拍摄的宁夏地区（一）（2021）"
+      ],
+      "creator": "ISS Earth Science and Remote Sensing Unit",
+      "date": "2021-11-25",
       "image": "pd-ningxia-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:ISS066-E-83124_-_View_of_Earth.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:ISS066-E-83124_-_View_of_Earth.jpg",
       "text": [
-        "This public-domain photograph, dated 2021-11-25 08:14:32, shows ISS066-E-83124 - View of Earth. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（2021-11-25 08:14:32）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2021-11-25 shows an Earth-observation view of the Ningxia region from the International Space Station. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2021-11-25的文献或影像记录了国际空间站俯拍宁夏区域地表。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["ISS066-E-83125 - View of Earth", "宁夏历史影像"],
-      "creator": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center",
-      "date": "2021-11-25 08:14:41",
+      "title": [
+        "Earth View from the ISS, Ningxia Region (2021, II)",
+        "国际空间站拍摄的宁夏地区（二）（2021）"
+      ],
+      "creator": "ISS Earth Science and Remote Sensing Unit",
+      "date": "2021-11-25",
       "image": "pd-ningxia-museum-11.webp",
       "source": "https://commons.wikimedia.org/wiki/File:ISS066-E-83125_-_View_of_Earth.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Earth Science and Remote Sensing Unit , Lyndon B. Johnson Space Center · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:ISS066-E-83125_-_View_of_Earth.jpg",
       "text": [
-        "This public-domain photograph, dated 2021-11-25 08:14:41, shows ISS066-E-83125 - View of Earth. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（2021-11-25 08:14:41）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2021-11-25 shows a second orbital view of the Ningxia area and the Yellow River plain. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2021-11-25的文献或影像记录了国际空间站拍摄宁夏与黄河平原的第二幅影像。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["The helan mountain peaks", "宁夏历史影像"],
+      "title": [
+        "Helan Mountain Peaks (2004)",
+        "贺兰山山峰（2004）"
+      ],
       "creator": "Caaat",
-      "date": "13 August 2004 (according to Exif data)",
+      "date": "2004",
       "image": "pd-ningxia-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:The_helan_mountain_peaks.JPG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Caaat · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:The_helan_mountain_peaks.JPG",
       "text": [
-        "This public-domain photograph, dated 13 August 2004 (according to Exif data), shows The helan mountain peaks. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（13 August 2004 (according to Exif data)）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2004 shows rocky peaks and ridges of the Helan Mountains photographed in 2004. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2004的文献或影像记录了2004年贺兰山裸岩山峰与山脊。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Yinchuan square", "宁夏历史影像"],
-      "creator": "Mrspaceman at English Wikipedia",
-      "date": "7 July 2006 (original upload date)",
+      "title": [
+        "Yinchuan Square (2006)",
+        "银川广场（2006）"
+      ],
+      "creator": "Mrspaceman",
+      "date": "2006",
       "image": "pd-ningxia-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yinchuan_square.JPG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mrspaceman at English Wikipedia · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yinchuan_square.JPG",
       "text": [
-        "This public-domain photograph, dated 7 July 2006 (original upload date), shows Yinchuan square. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（7 July 2006 (original upload date)）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2006 shows an open city square in Yinchuan with paving and surrounding buildings. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2006的文献或影像记录了银川开阔的城市广场与周边建筑。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["YinChuan airport", "宁夏历史影像"],
+      "title": [
+        "Yinchuan Airport (2009)",
+        "银川机场（2009）"
+      ],
       "creator": "Caaat",
-      "date": "2009-12-30 16:23",
+      "date": "2009-12-30",
       "image": "pd-ningxia-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:YinChuan_airport.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Caaat · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:YinChuan_airport.jpg",
       "text": [
-        "This public-domain photograph, dated 2009-12-30 16:23, shows YinChuan airport. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（2009-12-30 16:23）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2009-12-30 shows the airport buildings and approach roads at Yinchuan in 2009. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2009-12-30的文献或影像记录了2009年银川机场建筑与进场道路。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Yinchuan fountain", "宁夏历史影像"],
-      "creator": "Mrspaceman at English Wikipedia",
-      "date": "7 July 2006 (original upload date)",
+      "title": [
+        "Yinchuan Fountain (2006)",
+        "银川喷泉（2006）"
+      ],
+      "creator": "Mrspaceman",
+      "date": "2006",
       "image": "pd-ningxia-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yinchuan_fountain.JPG",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Mrspaceman at English Wikipedia · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yinchuan_fountain.JPG",
       "text": [
-        "This public-domain photograph, dated 7 July 2006 (original upload date), shows Yinchuan fountain. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（7 July 2006 (original upload date)）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2006 shows a public fountain in Yinchuan with jets of water and open space around it. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2006的文献或影像记录了银川公共喷泉与周围开阔场地。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["贺兰山 大水沟", "贺兰山 大水沟"],
+      "title": [
+        "Dashuigou in the Helan Mountains (2004)",
+        "贺兰山大水沟（2004）"
+      ],
       "creator": "Caaat",
       "date": "2004-06-24",
       "image": "pd-ningxia-museum-16.webp",
@@ -230,12 +272,15 @@
       "attribution": "Caaat · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%B4%BA%E5%85%B0%E5%B1%B1_%E5%A4%A7%E6%B0%B4%E6%B2%9F.JPG",
       "text": [
-        "This public-domain photograph, dated 2004-06-24, shows 贺兰山 大水沟. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了贺兰山 大水沟（2004-06-24）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2004-06-24 shows a rocky gorge in the Helan Mountains near Yinchuan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2004-06-24的文献或影像记录了银川附近贺兰山中的岩石沟谷。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["贺兰山 山丹丹", "贺兰山 山丹丹"],
+      "title": [
+        "Mountain Flowers in the Helan Mountains (2004)",
+        "贺兰山山丹丹（2004）"
+      ],
       "creator": "Caaat",
       "date": "2004-06-26",
       "image": "pd-ningxia-museum-17.webp",
@@ -244,28 +289,31 @@
       "attribution": "Caaat · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%B4%BA%E5%85%B0%E5%B1%B1_%E5%B1%B1%E4%B8%B9%E4%B8%B9.JPG",
       "text": [
-        "This public-domain photograph, dated 2004-06-26, shows 贺兰山 山丹丹. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了贺兰山 山丹丹（2004-06-26）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2004-06-26 shows red mountain flowers growing among the rocks of the Helan Mountains. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2004-06-26的文献或影像记录了贺兰山岩缝间盛开的红色山丹丹花。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Yinchuan in China", "宁夏历史影像"],
-      "creator": "No machine-readable author provided. Immanuel Giel assumed (based on copyright claims).",
-      "date": "16 December 2005 (original upload date)",
+      "title": [
+        "View of Yinchuan (2005)",
+        "银川城景（2005）"
+      ],
+      "creator": "Immanuel Giel",
+      "date": "2005",
       "image": "pd-ningxia-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yinchuan_in_China.png",
       "license": "PUBLIC-DOMAIN",
       "attribution": "No machine-readable author provided. Immanuel Giel assumed (based on copyright claims). · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yinchuan_in_China.png",
       "text": [
-        "This public-domain photograph, dated 16 December 2005 (original upload date), shows Yinchuan in China. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（16 December 2005 (original upload date)）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2005 shows a general view of the city of Yinchuan with low buildings and distant mountains. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2005的文献或影像记录了银川城区低矮建筑与远处山峦。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "宁夏银川市第二中学图书馆及中心广场",
-        "宁夏银川市第二中学图书馆及中心广场"
+        "Library and Central Square of Yinchuan No.2 Middle School (2009)",
+        "银川二中图书馆及中心广场（2009）"
       ],
       "creator": "USY WIKI",
       "date": "2009-09-23",
@@ -275,43 +323,49 @@
       "attribution": "USY WIKI · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%AE%81%E5%A4%8F%E9%93%B6%E5%B7%9D%E5%B8%82%E7%AC%AC%E4%BA%8C%E4%B8%AD%E5%AD%A6%E5%9B%BE%E4%B9%A6%E9%A6%86%E5%8F%8A%E4%B8%AD%E5%BF%83%E5%B9%BF%E5%9C%BA.jpg",
       "text": [
-        "This public-domain photograph, dated 2009-09-23, shows 宁夏银川市第二中学图书馆及中心广场. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏银川市第二中学图书馆及中心广场（2009-09-23）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2009-09-23 shows the library building and central square of Yinchuan No.2 Middle School. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2009-09-23的文献或影像记录了银川二中图书馆与校园中心广场。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Folio from the Auspicious Tantra of All-Reaching Union",
-        "宁夏历史影像"
+        "Folio from the Auspicious Tantra of All-Reaching Union (12th century)",
+        "《吉祥遍至口和本续》写页（12世纪下半叶）"
       ],
-      "creator": "Folio of a wooden typeset book in Tangut printed during the second half of the 12th centur",
-      "date": "2011-09-26",
+      "creator": "Tangut wooden type edition",
+      "date": "second half of the 12th century",
       "image": "pd-ningxia-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Folio_from_the_Auspicious_Tantra_of_All-Reaching_Union.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Folio of a wooden typeset book in Tangut printed during the second half of the 12th centur · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Folio_from_the_Auspicious_Tantra_of_All-Reaching_Union.jpg",
       "text": [
-        "This public-domain photograph, dated 2011-09-26, shows Folio from the Auspicious Tantra of All-Reaching Union. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（2011-09-26）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from second half of the 12th century shows a Tangut-language Buddhist folio printed from wooden type in the Western Xia period. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自second half of the 12th century的文献或影像记录了西夏时期木活字印制的西夏文佛经残页。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Txu-oclc-6654394-nk-48-1st-ed", "宁夏历史影像"],
-      "creator": "US Federal Government",
-      "date": "2007-06-18 07:34:44",
+      "title": [
+        "Topographic Sheet of Ningxia (I) (1978/2007 scan)",
+        "宁夏地形图分幅（一）（1978年图，2007年扫描）"
+      ],
+      "creator": "Defense Mapping Agency",
+      "date": "1978/2007",
       "image": "pd-ningxia-museum-21.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Txu-oclc-6654394-nk-48-1st-ed.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "US Federal Government · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Txu-oclc-6654394-nk-48-1st-ed.jpg",
       "text": [
-        "This public-domain photograph, dated 2007-06-18 07:34:44, shows Txu-oclc-6654394-nk-48-1st-ed. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（2007-06-18 07:34:44）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 1978/2007 shows a scanned topographic sheet of the Ningxia region with contours and roads. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1978/2007的文献或影像记录了2007年扫描的宁夏地区地形图。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Yin chuan-map", "宁夏历史影像"],
+      "title": [
+        "Map of Yinchuan (2009)",
+        "银川地图（2009）"
+      ],
       "creator": "장길산",
       "date": "2009-08-19",
       "image": "pd-ningxia-museum-22.webp",
@@ -320,13 +374,16 @@
       "attribution": "장길산 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yin_chuan-map.png",
       "text": [
-        "This public-domain photograph, dated 2009-08-19, shows Yin chuan-map. Look closely at the scene and compare it with the historical images in the gallery.",
-        "这张公有领域照片记录了宁夏历史影像（2009-08-19）。仔细观察画面细节，并与展出的历史影像相互对照。"
+        "This document or image from 2009-08-19 shows a 2009 street map of Yinchuan showing the city layout. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自2009-08-19的文献或影像记录了2009年银川城市街道图。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Yongning Xian he tu. LOC gm71005162", "宁夏历史影像"],
-      "creator": "Hummel, Arthur W. (Arthur William)",
+      "title": [
+        "Map of Yongning County (1734)",
+        "永宁县河图（1734）"
+      ],
+      "creator": "Arthur W. Hummel",
       "date": "1734",
       "image": "pd-ningxia-museum-23.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Yongning_Xian_he_tu._LOC_gm71005162.jpg",
@@ -334,13 +391,16 @@
       "attribution": "Hummel, Arthur W. (Arthur William) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Yongning_Xian_he_tu._LOC_gm71005162.jpg",
       "text": [
-        "This historical image, dated 1734, shows Yongning Xian he tu. LOC gm71005162. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1734）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1734 shows an eighteenth-century map of Yongning county and its waterways. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1734的文献或影像记录了永宁县河道与地物的早期地图。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang yu tu - er juan LOC 2008623187-34", "宁夏历史影像"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "title": [
+        "Map Page from the Guang Yu Tu: Ningxia (III) (1558)",
+        "《广舆图》宁夏图页（三）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
       "date": "1558",
       "image": "pd-ningxia-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-34.jpg",
@@ -348,13 +408,16 @@
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-34.jpg",
       "text": [
-        "This historical image, dated 1558, shows Guang yu tu - er juan LOC 2008623187-34. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1558）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1558 shows a third woodblock map page from the Ningxia section of the 1558 Guang Yu Tu. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》宁夏图页之三。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Modern Northwestern China -- Political", "宁夏历史影像"],
-      "creator": "Albert Herrmann &amp; Georg Westermann",
+      "title": [
+        "Map of Modern Northwestern China (1935)",
+        "中国西北现代地图（1935）"
+      ],
+      "creator": "Albert Herrmann; Georg Westermann",
       "date": "1935",
       "image": "pd-ningxia-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Modern_Northwestern_China_--_Political.jpg",
@@ -362,16 +425,16 @@
       "attribution": "Albert Herrmann &amp; Georg Westermann · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Modern_Northwestern_China_--_Political.jpg",
       "text": [
-        "This historical image, dated 1935, shows Modern Northwestern China -- Political. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1935）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1935 shows a 1935 atlas map of northwestern China showing provinces, ranges and routes. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1935的文献或影像记录了1935年中国西北政区、山脉与路线图。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "China, administrative divisions LOC 80691717-10",
-        "宁夏历史影像"
+        "Administrative Divisions of China (1969)",
+        "中国行政区划图（1969）"
       ],
-      "creator": "United States. Central Intelligence Agency",
+      "creator": "Central Intelligence Agency",
       "date": "1969",
       "image": "pd-ningxia-museum-26.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China%2C_administrative_divisions_LOC_80691717-10.jpg",
@@ -379,13 +442,16 @@
       "attribution": "United States. Central Intelligence Agency · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China%2C_administrative_divisions_LOC_80691717-10.jpg",
       "text": [
-        "This historical image, dated 1969, shows China, administrative divisions LOC 80691717-10. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1969）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1969 shows a 1969 map of China's administrative divisions with Ningxia marked. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1969的文献或影像记录了标出宁夏的中国行政区划图（1969）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang yu tu - er juan LOC 2008623187-16", "宁夏历史影像"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "title": [
+        "Map Page from the Guang Yu Tu: Ningxia (IV) (1558)",
+        "《广舆图》宁夏图页（四）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
       "date": "1558",
       "image": "pd-ningxia-museum-27.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-16.jpg",
@@ -393,13 +459,16 @@
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-16.jpg",
       "text": [
-        "This historical image, dated 1558, shows Guang yu tu - er juan LOC 2008623187-16. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1558）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1558 shows a fourth page from the Ningxia maps of the 1558 Guang Yu Tu. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》宁夏图页之四。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang Yutu 1558 Vol 1 Pg 19 Shaanxi 1", "宁夏历史影像"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "title": [
+        "Map Page from the Guang Yu Tu: Shaanxi (I) (1558)",
+        "《广舆图》陕西图页（一）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
       "date": "1558",
       "image": "pd-ningxia-museum-28.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_19_Shaanxi_1.jpg",
@@ -407,13 +476,16 @@
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_19_Shaanxi_1.jpg",
       "text": [
-        "This historical image, dated 1558, shows Guang Yutu 1558 Vol 1 Pg 19 Shaanxi 1. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1558）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1558 shows the first map page of the Shaanxi section in the 1558 Guang Yu Tu. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》陕西图页之一。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang Yutu 1558 Vol 1 Pg 20 Shaanxi 2", "宁夏历史影像"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "title": [
+        "Map Page from the Guang Yu Tu: Shaanxi (II) (1558)",
+        "《广舆图》陕西图页（二）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
       "date": "1558",
       "image": "pd-ningxia-museum-29.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_20_Shaanxi_2.jpg",
@@ -421,13 +493,16 @@
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_20_Shaanxi_2.jpg",
       "text": [
-        "This historical image, dated 1558, shows Guang Yutu 1558 Vol 1 Pg 20 Shaanxi 2. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1558）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1558 shows a second map page of the Shaanxi section. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》陕西图页之二。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang Yutu 1558 Vol 1 Pg 21 Shaanxi 3", "宁夏历史影像"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
+      "title": [
+        "Map Page from the Guang Yu Tu: Shaanxi (III) (1558)",
+        "《广舆图》陕西图页（三）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
       "date": "1558",
       "image": "pd-ningxia-museum-30.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_21_Shaanxi_3.jpg",
@@ -435,44 +510,50 @@
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_Yutu_1558_Vol_1_Pg_21_Shaanxi_3.jpg",
       "text": [
-        "This historical image, dated 1558, shows Guang Yutu 1558 Vol 1 Pg 21 Shaanxi 3. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了宁夏历史影像（1558）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This document or image from 1558 shows a third map page of the Shaanxi section. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》陕西图页之三。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang yu tu - er juan LOC 2008623187-17", "兰州历史舆图旧影"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "title": [
+        "Map Page from the Guang Yu Tu: Lanzhou Region (I) (1558)",
+        "《广舆图》兰州相关图页（一）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-ningxia-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-17.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-17.tif",
       "text": [
-        "Public-domain historical record depicting Guang yu tu - er juan LOC 2008623187-17 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州历史舆图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1558 shows a map page covering the region around Lanzhou in the 1558 Guang Yu Tu. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》兰州地区图页之一。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Guang yu tu - er juan LOC 2008623187-18", "兰州历史舆图旧影"],
-      "creator": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song",
-      "date": "Early 20th century",
+      "title": [
+        "Map Page from the Guang Yu Tu: Lanzhou Region (II) (1558)",
+        "《广舆图》兰州相关图页（二）（1558）"
+      ],
+      "creator": "Zhu Siben; Luo Hongxian; Hu Song (1558 edition)",
+      "date": "1558",
       "image": "pd-ningxia-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-18.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Guang_yu_tu_-_er_juan_LOC_2008623187-18.tif",
       "text": [
-        "Public-domain historical record depicting Guang yu tu - er juan LOC 2008623187-18 (Early 20th century, Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「兰州历史舆图旧影」（Early 20th century，Zhu Siben, redrafted and revised by Luo Hongxian, edited by Hu Song）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1558 shows a companion page covering the Lanzhou region. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1558的文献或影像记录了1558年《广舆图》兰州地区图页之二。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (1) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第1页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2803_of_95%29.jpg",
@@ -480,16 +561,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2803_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 1. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第1页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (2) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第2页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2808_of_95%29.jpg",
@@ -497,16 +578,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2808_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 2. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第2页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (3) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第3页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2809_of_95%29.jpg",
@@ -514,16 +595,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2809_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a handwritten signature page from Bonin's report. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁考察报告中的手写签名页。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (4) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第4页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2811_of_95%29.jpg",
@@ -531,16 +612,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2811_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 4. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第4页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (5) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第5页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-037.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2817_of_95%29.jpg",
@@ -548,16 +629,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2817_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 5. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第5页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (6) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第6页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-038.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2819_of_95%29.jpg",
@@ -565,16 +646,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2819_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 6. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第6页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (7) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第7页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2821_of_95%29.jpg",
@@ -582,16 +663,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2821_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 7. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第7页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (8) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第8页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-040.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2823_of_95%29.jpg",
@@ -599,16 +680,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2823_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 8. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第8页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (9) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第9页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2825_of_95%29.jpg",
@@ -616,16 +697,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2825_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 9. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第9页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (10) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第10页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2832_of_95%29.jpg",
@@ -633,16 +714,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2832_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 10. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第10页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (11) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第11页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-043.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2835_of_95%29.jpg",
@@ -650,16 +731,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2835_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a handwritten signature page from Bonin's report. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁考察报告中的手写签名页。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (12) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第12页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-044.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2836_of_95%29.jpg",
@@ -667,16 +748,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2836_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 12. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第12页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (13) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第13页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-045.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2837_of_95%29.jpg",
@@ -684,16 +765,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2837_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 13. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第13页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (14) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第14页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-046.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2841_of_95%29.jpg",
@@ -701,16 +782,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2841_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 14. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第14页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (15) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第15页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-047.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2843_of_95%29.jpg",
@@ -718,16 +799,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2843_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 15. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第15页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (16) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第16页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-048.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2847_of_95%29.jpg",
@@ -735,16 +816,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2847_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 16. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第16页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (17) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第17页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-049.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2848_of_95%29.jpg",
@@ -752,16 +833,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2848_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 17. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第17页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (18) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第18页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-050.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2849_of_95%29.jpg",
@@ -769,16 +850,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2849_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 18. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第18页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (19) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第19页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-051.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2850_of_95%29.jpg",
@@ -786,16 +867,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2850_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 19. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第19页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (20) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第20页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2851_of_95%29.jpg",
@@ -803,16 +884,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2851_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 20. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第20页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (21) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第21页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-053.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2858_of_95%29.jpg",
@@ -820,16 +901,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2858_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 21. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第21页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (22) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第22页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-054.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2860_of_95%29.jpg",
@@ -837,16 +918,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2860_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 22. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第22页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (23) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第23页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2869_of_95%29.jpg",
@@ -854,16 +935,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2869_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 23. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第23页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (24) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第24页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2870_of_95%29.jpg",
@@ -871,16 +952,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2870_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a handwritten signature page from Bonin's report. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁考察报告中的手写签名页。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (25) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第25页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2871_of_95%29.jpg",
@@ -888,16 +969,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2871_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a handwritten signature page from Bonin's report. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁考察报告中的手写签名页。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (26) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第26页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2873_of_95%29.jpg",
@@ -905,16 +986,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2873_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 26. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第26页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (27) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第27页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2874_of_95%29.jpg",
@@ -922,16 +1003,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2874_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 27. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第27页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (28) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第28页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2879_of_95%29.jpg",
@@ -939,16 +1020,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2879_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 28. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第28页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (29) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第29页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2890_of_95%29.jpg",
@@ -956,16 +1037,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2890_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 29. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第29页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (30) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第30页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2892_of_95%29.jpg",
@@ -973,16 +1054,16 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2892_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 30. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第30页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899...",
-        "宁夏港口旧影（1899）"
+        "Report Page from Bonin's Journey from Beijing to the Yellow River (31) (1899)",
+        "博宁《从北京到黄河》考察报告书页（第31页）（1899）"
       ],
-      "creator": "Bonin, Charles Eudes (1865-1929). Auteur du texte",
+      "creator": "Charles-Eudes Bonin",
       "date": "1899",
       "image": "pd-ningxia-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2894_of_95%29.jpg",
@@ -990,26 +1071,32 @@
       "attribution": "Bonin, Charles Eudes (1865-1929). Auteur du texte · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Charles_Eudes_Bonin._Rapports_sur_sa_mission_en_Chine_-_%22De_P%C3%A9kin_au_Fleuve_Jaune%22%2C_Palakai%2C_20_mai_1899_%287_f._dactylographi%C3%A9es%29%2C_%22Du_Fleuve_Jaune_%C3%A0_l%27Alashan%22%2C_Ning-hsia%2C_20_juillet_1899_-_btv1b108744735_%2894_of_95%29.jpg",
       "text": [
-        "Public-domain historical record depicting Charles Eudes Bonin. Rapports sur sa mission en Chine - \"De Pékin au Fleuve Jaune\", Palakai, 20 mai 1899... (1899, Bonin, Charles Eudes (1865-1929). Auteur du texte). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏港口旧影（1899）」（1899，Bonin, Charles Eudes (1865-1929). Auteur du texte）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1899 shows a printed page of Bonin's French travel report, page 31. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1899的文献或影像记录了博宁法文考察报告正文页（第31页）。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Helan går", "贺兰山历史风光旧影"],
-      "creator": "traditional from Sweden",
-      "date": "Early 20th century",
+      "title": [
+        "Sheet Music for Helan går (early 20th century)",
+        "《Helan går》歌页（20世纪初）"
+      ],
+      "creator": "Traditional Swedish",
+      "date": "early 20th century",
       "image": "pd-ningxia-museum-064.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Helan_g%C3%A5r.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "traditional from Sweden · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Helan_g%C3%A5r.jpg",
       "text": [
-        "Public-domain historical record depicting Helan går (Early 20th century, traditional from Sweden). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贺兰山历史风光旧影」（Early 20th century，traditional from Sweden）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from early 20th century shows a printed sheet of the Swedish song Helan går, unrelated to the Helan Mountains. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自early 20th century的文献或影像记录了瑞典歌曲《Helan går》的歌谱页面。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Helan och Halvan", "贺兰山历史风光旧影（1929）"],
+      "title": [
+        "Helan och Halvan, Swedish Comic (1929)",
+        "瑞典漫画《Helan och Halvan》（1929）"
+      ],
       "creator": "Stockholmstidningen",
       "date": "1929",
       "image": "pd-ningxia-museum-065.webp",
@@ -1018,14 +1105,14 @@
       "attribution": "Stockholmstidningen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Helan_och_Halvan.jpg",
       "text": [
-        "Public-domain historical record depicting Helan och Halvan (1929, Stockholmstidningen). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贺兰山历史风光旧影（1929）」（1929，Stockholmstidningen）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1929 shows a 1929 Swedish comic strip titled Helan och Halvan, not a view of Ningxia. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1929的文献或影像记录了1929年瑞典报纸漫画《Helan och Halvan》。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Texaco Co. Sullivan & Helan Staler",
-        "贺兰山历史风光旧影（1910）"
+        "Texaco Co. and Helan Staler (I) (1910)",
+        "德士古公司与Helan Staler（一）（1910）"
       ],
       "creator": "National Photo Company Collection",
       "date": "1910",
@@ -1035,14 +1122,14 @@
       "attribution": "National Photo Company Collection · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Texaco_Co._Sullivan_%26_Helan_Staler_LCCN2016825655.jpg",
       "text": [
-        "Public-domain historical record depicting Texaco Co. Sullivan & Helan Staler (1910, National Photo Company Collection). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贺兰山历史风光旧影（1910）」（1910，National Photo Company Collection）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1910 shows an archival photograph from the National Photo Company collection with people and company signage. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1910的文献或影像记录了国家照片公司收藏中与德士古公司相关的影像。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Texaco Co. Sullivan & Helan Staler",
-        "贺兰山历史风光旧影（1910）"
+        "Texaco Co. and Helan Staler (II) (1910)",
+        "德士古公司与Helan Staler（二）（1910）"
       ],
       "creator": "National Photo Company Collection",
       "date": "1910",
@@ -1052,12 +1139,15 @@
       "attribution": "National Photo Company Collection · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Texaco_Co._Sullivan_%26_Helan_Staler_LCCN2016825655.tif",
       "text": [
-        "Public-domain historical record depicting Texaco Co. Sullivan & Helan Staler (1910, National Photo Company Collection). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「贺兰山历史风光旧影（1910）」（1910，National Photo Company Collection）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1910 shows a second archival photograph of the same company scene. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1910的文献或影像记录了同一公司场景的另一幅影像。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["乾隆皇帝半身冬裝像", "乾隆皇帝半身冬裝像"],
+      "title": [
+        "乾隆皇帝半身冬裝像",
+        "乾隆皇帝半身冬裝像"
+      ],
       "creator": "Giuseppe Castiglione",
       "date": "1757",
       "image": "pd-ningxia-museum-068.webp",
@@ -1068,14 +1158,15 @@
       "text": [
         "Public-domain historical record depicting 乾隆皇帝半身冬裝像 (1757, Giuseppe Castiglione). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「乾隆皇帝半身冬裝像」（1757，Giuseppe Castiglione）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Album representantů všech oborů veřejného života československého - 1927 - František Holan",
-        "宁夏历史风光旧影（1927）"
+        "Czechoslovak Public Life Album: František Holan (1927)",
+        "捷克斯洛伐克公共人物图册·弗朗齐歇克·霍兰（1927）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1927",
       "image": "pd-ningxia-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Album_representant%C5%AF_v%C5%A1ech_obor%C5%AF_ve%C5%99ejn%C3%A9ho_%C5%BEivota_%C4%8Deskoslovensk%C3%A9ho_-_1927_-_Franti%C5%A1ek_Holan.png",
@@ -1083,12 +1174,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Album_representant%C5%AF_v%C5%A1ech_obor%C5%AF_ve%C5%99ejn%C3%A9ho_%C5%BEivota_%C4%8Deskoslovensk%C3%A9ho_-_1927_-_Franti%C5%A1ek_Holan.png",
       "text": [
-        "Public-domain historical record depicting Album representantů všech oborů veřejného života československého - 1927 - František Holan (1927, Unknown author Unknown author). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1927）」（1927，Unknown author Unknown author）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1927 shows a page from a 1927 Czechoslovak album of public figures showing František Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1927的文献或影像记录了1927年捷克斯洛伐克公共人物图册中的霍兰。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["František Holan, signatura", "宁夏历史风光旧影（1929）"],
+      "title": [
+        "František Holan, Signature (1929)",
+        "弗朗齐歇克·霍兰签名照（1929）"
+      ],
       "creator": "František Holan",
       "date": "1929",
       "image": "pd-ningxia-museum-070.webp",
@@ -1097,12 +1191,15 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan%2C_signatura.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan, signatura (1929, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1929）」（1929，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1929 shows a portrait photograph bearing the signature of František Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1929的文献或影像记录了带有弗朗齐歇克·霍兰签名的肖像照。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["František Holan, signatura 1", "宁夏历史风光旧影（1928）"],
+      "title": [
+        "František Holan, Signature I (1928)",
+        "弗朗齐歇克·霍兰签名照（一）（1928）"
+      ],
       "creator": "František Holan",
       "date": "1928",
       "image": "pd-ningxia-museum-071.webp",
@@ -1111,14 +1208,14 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan%2C_signatura_1.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan, signatura 1 (1928, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1928）」（1928，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1928 shows a signed portrait photograph by František Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1928的文献或影像记录了霍兰签名的肖像照片。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "František Holan - Na statku ve Vladyčíně",
-        "宁夏历史风光旧影（1949）"
+        "František Holan at Vladyčín Estate (1949)",
+        "霍兰在弗拉迪钦庄园（1949）"
       ],
       "creator": "František Holan",
       "date": "1949",
@@ -1128,14 +1225,14 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_-_Na_statku_ve_Vlady%C4%8D%C3%ADn%C4%9B.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan - Na statku ve Vladyčíně (1949, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1949）」（1949，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1949 shows a rural estate scene at Vladyčín photographed by František Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1949的文献或影像记录了弗拉迪钦庄园的乡间景象。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "František Holan – Bechyňský zámek",
-        "宁夏历史风光旧影（1949）"
+        "Bechyně Castle (1949)",
+        "贝希涅城堡（1949）"
       ],
       "creator": "František Holan",
       "date": "1949",
@@ -1145,12 +1242,15 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_Bechy%C5%88sk%C3%BD_z%C3%A1mek.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – Bechyňský zámek (1949, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1949）」（1949，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1949 shows the old castle at Bechyně in Czechoslovakia seen in 1949. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1949的文献或影像记录了1949年捷克斯洛伐克贝希涅城堡。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["František Holan – Hradčany", "宁夏历史风光旧影（1949）"],
+      "title": [
+        "Hradčany, Prague (1949)",
+        "布拉格城堡区（1949）"
+      ],
       "creator": "František Holan",
       "date": "1949",
       "image": "pd-ningxia-museum-074.webp",
@@ -1159,14 +1259,14 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_Hrad%C4%8Dany.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – Hradčany (1949, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1949）」（1949，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1949 shows the Hradčany district of Prague with its castle roofs and towers. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1949的文献或影像记录了布拉格城堡区屋顶与塔楼。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "František Holan – Krajina s potokem (1926)",
-        "宁夏历史风光旧影（1926）"
+        "Landscape with a Stream (1926)",
+        "溪流风景（1926）"
       ],
       "creator": "František Holan",
       "date": "1926",
@@ -1176,14 +1276,14 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_Krajina_s_potokem_%281926%29.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – Krajina s potokem (1926) (1926, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1926）」（1926，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1926 shows a landscape photograph of a stream running through fields and trees. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1926的文献或影像记录了田野树木间流淌的小溪。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "František Holan – Malostranské střechy (1926)",
-        "宁夏历史风光旧影（1926）"
+        "Roofs of Malá Strana (1926)",
+        "布拉格小城区屋顶（1926）"
       ],
       "creator": "František Holan",
       "date": "1926",
@@ -1193,14 +1293,14 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_Malostransk%C3%A9_st%C5%99echy_%281926%29.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – Malostranské střechy (1926) (1926, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1926）」（1926，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1926 shows the tiled rooftops of Prague's Malá Strana seen from above. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1926的文献或影像记录了俯瞰布拉格小城区成片瓦顶。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "František Holan – Na potoce (1947)",
-        "宁夏历史风光旧影（1947）"
+        "By the Stream (1947)",
+        "溪边（1947）"
       ],
       "creator": "František Holan",
       "date": "1947",
@@ -1210,12 +1310,15 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_Na_potoce_%281947%29.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – Na potoce (1947) (1947, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1947）」（1947，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1947 shows trees and a quiet stream photographed in 1947. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1947的文献或影像记录了1947年树影下的溪流。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["František Holan – Obleva (1940)", "宁夏历史风光旧影（1940）"],
+      "title": [
+        "Obleva (1940)",
+        "奥布莱瓦（1940）"
+      ],
       "creator": "František Holan",
       "date": "1940",
       "image": "pd-ningxia-museum-078.webp",
@@ -1224,14 +1327,14 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_Obleva_%281940%29.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – Obleva (1940) (1940, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1940）」（1940，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1940 shows a village or landscape photograph titled Obleva from Czechoslovakia. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1940的文献或影像记录了捷克斯洛伐克乡村景观《奥布莱瓦》。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "František Holan – U zimního potoka",
-        "宁夏历史风光旧影（1949）"
+        "Winter Stream (1949)",
+        "冬日溪流（1949）"
       ],
       "creator": "František Holan",
       "date": "1949",
@@ -1241,12 +1344,15 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_U_zimn%C3%ADho_potoka.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – U zimního potoka (1949, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1949）」（1949，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1949 shows a winter scene with a partially frozen stream and bare trees. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1949的文献或影像记录了冬季溪流与落叶树木。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["František Holan – V Leči", "宁夏历史风光旧影（1949）"],
+      "title": [
+        "In the Thicket (1949)",
+        "林中灌木（1949）"
+      ],
       "creator": "František Holan",
       "date": "1949",
       "image": "pd-ningxia-museum-080.webp",
@@ -1255,13 +1361,16 @@
       "attribution": "František Holan · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Franti%C5%A1ek_Holan_%E2%80%93_V_Le%C4%8Di.jpg",
       "text": [
-        "Public-domain historical record depicting František Holan – V Leči (1949, František Holan). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1949）」（1949，František Holan）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1949 shows a wooded thicket photographed in 1949. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1949的文献或影像记录了1949年茂密的林木灌丛。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Jan Arnošt Holan", "宁夏历史风光旧影（1921）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Jan Arnošt Holan (1921)",
+        "扬·阿尔诺什特·霍兰（1921）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1921",
       "image": "pd-ningxia-museum-081.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jan_Arno%C5%A1t_Holan.png",
@@ -1269,84 +1378,84 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jan_Arno%C5%A1t_Holan.png",
       "text": [
-        "Public-domain historical record depicting Jan Arnošt Holan (1921, Unknown author Unknown author). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1921）」（1921，Unknown author Unknown author）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1921 shows a portrait of Jan Arnošt Holan from a Czechoslovak family album. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1921的文献或影像记录了扬·阿尔诺什特·霍兰肖像。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Kříž na rozcestí jižně od Holan (Q80437709) 01",
-        "宁夏历史风光旧影"
+        "Wayside Cross South of Holan (I)",
+        "霍兰以南路口十字架（一）"
       ],
       "creator": "Barocco",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-ningxia-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_na_rozcest%C3%AD_ji%C5%BEn%C4%9B_od_Holan_%28Q80437709%29_01.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Barocco · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_na_rozcest%C3%AD_ji%C5%BEn%C4%9B_od_Holan_%28Q80437709%29_01.jpg",
       "text": [
-        "Public-domain historical record depicting Kříž na rozcestí jižně od Holan (Q80437709) 01 (Early 20th century, Barocco). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影」（Early 20th century，Barocco）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from early 20th century shows a stone wayside cross at a crossroads south of Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自early 20th century的文献或影像记录了霍兰以南路口的石质十字架。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Kříž na rozcestí jižně od Holan (Q80437709) 02",
-        "宁夏历史风光旧影"
+        "Wayside Cross South of Holan (II)",
+        "霍兰以南路口十字架（二）"
       ],
       "creator": "Barocco",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-ningxia-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_na_rozcest%C3%AD_ji%C5%BEn%C4%9B_od_Holan_%28Q80437709%29_02.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Barocco · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_na_rozcest%C3%AD_ji%C5%BEn%C4%9B_od_Holan_%28Q80437709%29_02.jpg",
       "text": [
-        "Public-domain historical record depicting Kříž na rozcestí jižně od Holan (Q80437709) 02 (Early 20th century, Barocco). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影」（Early 20th century，Barocco）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from early 20th century shows another view of the wayside cross south of Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自early 20th century的文献或影像记录了同一路口十字架的另一视角。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Kříž na rozcestí jižně od Holan (Q80437709) 03",
-        "宁夏历史风光旧影"
+        "Wayside Cross South of Holan (III)",
+        "霍兰以南路口十字架（三）"
       ],
       "creator": "Barocco",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-ningxia-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_na_rozcest%C3%AD_ji%C5%BEn%C4%9B_od_Holan_%28Q80437709%29_03.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Barocco · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_na_rozcest%C3%AD_ji%C5%BEn%C4%9B_od_Holan_%28Q80437709%29_03.jpg",
       "text": [
-        "Public-domain historical record depicting Kříž na rozcestí jižně od Holan (Q80437709) 03 (Early 20th century, Barocco). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影」（Early 20th century，Barocco）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from early 20th century shows a third view of the cross near Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自early 20th century的文献或影像记录了霍兰路口十字架的第三幅影像。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Kříž u silnice východně od Holan (Q80437714)",
-        "宁夏历史风光旧影"
+        "Wayside Cross East of Holan",
+        "霍兰以东路边十字架"
       ],
       "creator": "Barocco",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-ningxia-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_u_silnice_v%C3%BDchodn%C4%9B_od_Holan_%28Q80437714%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Barocco · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:K%C5%99%C3%AD%C5%BE_u_silnice_v%C3%BDchodn%C4%9B_od_Holan_%28Q80437714%29.jpg",
       "text": [
-        "Public-domain historical record depicting Kříž u silnice východně od Holan (Q80437714) (Early 20th century, Barocco). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影」（Early 20th century，Barocco）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from early 20th century shows a wayside stone cross standing east of Holan. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自early 20th century的文献或影像记录了霍兰以东路边石十字架。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Loyalty oath of Frank Holan of Missouri, County of St. Louis",
-        "宁夏历史风光旧影（1866）"
+        "Loyalty Oath of Frank Holan, Missouri (1866)",
+        "密苏里州法兰克·霍兰忠诚宣誓书（1866）"
       ],
-      "creator": "Holan, F.",
+      "creator": "F. Holan",
       "date": "1866",
       "image": "pd-ningxia-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Loyalty_oath_of_Frank_Holan_of_Missouri%2C_County_of_St._Louis.jpg",
@@ -1354,47 +1463,50 @@
       "attribution": "Holan, F. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Loyalty_oath_of_Frank_Holan_of_Missouri%2C_County_of_St._Louis.jpg",
       "text": [
-        "Public-domain historical record depicting Loyalty oath of Frank Holan of Missouri, County of St. Louis (1866, Holan, F.). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1866）」（1866，Holan, F.）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1866 shows an American loyalty oath document signed by Frank Holan of St. Louis County. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1866的文献或影像记录了美国密苏里州圣路易斯县的忠诚宣誓文件。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Loyalty oath of Frank Holan of Missouri, County of St. Louis",
-        "宁夏历史风光旧影"
+        "Loyalty Oath of Frank Holan, Missouri (later copy)",
+        "密苏里州法兰克·霍兰忠诚宣誓书（后续副本）"
       ],
-      "creator": "Holan, Frank",
-      "date": "Early 20th century",
+      "creator": "Frank Holan",
+      "date": "early 20th century",
       "image": "pd-ningxia-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Loyalty_oath_of_Frank_Holan_of_Missouri%2C_County_of_St._Louis_-_DPLA_-_997b3501bfe2b9d9c597d47f20e1b8ec_%28page_1%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Holan, Frank · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Loyalty_oath_of_Frank_Holan_of_Missouri%2C_County_of_St._Louis_-_DPLA_-_997b3501bfe2b9d9c597d47f20e1b8ec_%28page_1%29.jpg",
       "text": [
-        "Public-domain historical record depicting Loyalty oath of Frank Holan of Missouri, County of St. Louis (Early 20th century, Holan, Frank). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影」（Early 20th century，Holan, Frank）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from early 20th century shows a later copy or photographic reproduction of Frank Holan's loyalty oath. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自early 20th century的文献或影像记录了霍兰忠诚宣誓文件的后续复制件。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
       "title": [
-        "Loyalty oath of Frank Holan of Missouri, County of St. Louis",
-        "宁夏历史风光旧影"
+        "Loyalty Oath of Frank Holan, Missouri (copy II)",
+        "密苏里州法兰克·霍兰忠诚宣誓书（副本二）"
       ],
-      "creator": "Holan, Frank",
-      "date": "Early 20th century",
+      "creator": "Frank Holan",
+      "date": "early 20th century",
       "image": "pd-ningxia-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Loyalty_oath_of_Frank_Holan_of_Missouri%2C_County_of_St._Louis_-_DPLA_-_997b3501bfe2b9d9c597d47f20e1b8ec_%28page_2%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Holan, Frank · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Loyalty_oath_of_Frank_Holan_of_Missouri%2C_County_of_St._Louis_-_DPLA_-_997b3501bfe2b9d9c597d47f20e1b8ec_%28page_2%29.jpg",
       "text": [
-        "Public-domain historical record depicting Loyalty oath of Frank Holan of Missouri, County of St. Louis (Early 20th century, Holan, Frank). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影」（Early 20th century，Holan, Frank）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from early 20th century shows a second reproduction of the same loyalty oath document. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自early 20th century的文献或影像记录了同一宣誓文件的另一副本。仔细观察页面文字、版式与可能的批注细节。"
       ]
     },
     {
-      "title": ["Vladimír Holan (Orbis, 1968)", "宁夏历史风光旧影（1968）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Vladimír Holan (1968)",
+        "弗拉基米尔·霍兰（1968）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1968",
       "image": "pd-ningxia-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Vladim%C3%ADr_Holan_%28Orbis%2C_1968%29.png",
@@ -1402,8 +1514,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Vladim%C3%ADr_Holan_%28Orbis%2C_1968%29.png",
       "text": [
-        "Public-domain historical record depicting Vladimír Holan (Orbis, 1968) (1968, Unknown author Unknown author). Selected independently as visual heritage context for 宁夏 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「宁夏历史风光旧影（1968）」（1968，Unknown author Unknown author）。本展厅为独立策展的宁夏历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This document or image from 1968 shows a portrait of the Czech poet Vladimír Holan from 1968. Look closely at the text, page layout and any annotated details in the frame.",
+        "这份出自1968的文献或影像记录了1968年捷克诗人弗拉基米尔·霍兰肖像。仔细观察页面文字、版式与可能的批注细节。"
       ]
     }
   ],

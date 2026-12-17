@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Prayer Wheels at Bailingmiao", "百灵庙经轮"],
+      "title": [
+        "Prayer Wheels at Bailingmiao",
+        "百灵庙经轮"
+      ],
       "creator": "Pressephoto",
       "date": "1934",
       "image": "pd-inner-mongolia-museum.jpg",
@@ -19,8 +22,11 @@
       ]
     },
     {
-      "title": ["A young Buriat woman", "内蒙古历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "A Young Buryat Woman (1900s)",
+        "布里亚特青年女子（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1900s",
       "image": "pd-inner-mongolia-museum-02.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_young_Buriat_woman.jpg",
@@ -28,12 +34,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_young_Buriat_woman.jpg",
       "text": [
-        "This historical image, dated 1900s, shows A young Buriat woman. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1900s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1900s shows a portrait of a young Buryat woman in traditional dress and ornaments. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1900s的影像或版画记录了身着传统服饰与头饰的布里亚特青年女子肖像。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Empress Gobele Wan-Rong (04)", "内蒙古历史影像"],
+      "title": [
+        "Empress Gobele Wan-Rong (04)",
+        "内蒙古历史影像"
+      ],
       "creator": "Court photogrpher",
       "date": "after 1934",
       "image": "pd-inner-mongolia-museum-03.webp",
@@ -44,7 +53,8 @@
       "text": [
         "This historical image, dated after 1934, shows Empress Gobele Wan-Rong (04). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了内蒙古历史影像（after 1934）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -61,7 +71,8 @@
       "text": [
         "This historical image, dated 1939-07, shows Japanese light tanks moving forward the front of the Khalkha River. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了内蒙古历史影像（1939-07）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -78,14 +89,15 @@
       "text": [
         "This historical image, dated 1930-06, shows Mongolian Affairs Conference Closing Ceremony. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了内蒙古历史影像（1930-06）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Гедін Свен. Крізь пустинї Азиї. IV. Найвисша гірска країна на Землї. 1907 - p43 - page 43 plate",
-        "内蒙古历史影像"
+        "Highland Plate from Through the Deserts of Asia (1898)",
+        "《穿越亚洲荒漠》高原图版（1898）"
       ],
-      "creator": "Lennart Nyblom (credited «L. Nyblom» in the picture and in the List of Illustrations of th",
+      "creator": "Sven Hedin; Lennart Nyblom",
       "date": "1898",
       "image": "pd-inner-mongolia-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%B4%D1%96%D0%BD_%D0%A1%D0%B2%D0%B5%D0%BD._%D0%9A%D1%80%D1%96%D0%B7%D1%8C_%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BD%D1%97_%D0%90%D0%B7%D0%B8%D1%97._IV._%D0%9D%D0%B0%D0%B9%D0%B2%D0%B8%D1%81%D1%88%D0%B0_%D0%B3%D1%96%D1%80%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0_%D0%BD%D0%B0_%D0%97%D0%B5%D0%BC%D0%BB%D1%97._1907_-_p43_-_page_43_plate.png",
@@ -93,16 +105,16 @@
       "attribution": "Lennart Nyblom (credited «L. Nyblom» in the picture and in the List of Illustrations of th · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%B4%D1%96%D0%BD_%D0%A1%D0%B2%D0%B5%D0%BD._%D0%9A%D1%80%D1%96%D0%B7%D1%8C_%D0%BF%D1%83%D1%81%D1%82%D0%B8%D0%BD%D1%97_%D0%90%D0%B7%D0%B8%D1%97._IV._%D0%9D%D0%B0%D0%B9%D0%B2%D0%B8%D1%81%D1%88%D0%B0_%D0%B3%D1%96%D1%80%D1%81%D0%BA%D0%B0_%D0%BA%D1%80%D0%B0%D1%97%D0%BD%D0%B0_%D0%BD%D0%B0_%D0%97%D0%B5%D0%BC%D0%BB%D1%97._1907_-_p43_-_page_43_plate.png",
       "text": [
-        "This historical image, dated 1898, shows Гедін Свен. Крізь пустинї Азиї. IV. Найвисша гірска країна на Землї. 1907 - p43 - page 43 plate. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1898 shows an engraved plate of a high mountain plateau from Sven Hedin's Asian travels. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1898的影像或版画记录了斯文·赫定中亚考察记中的高原山地版画。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
       "title": [
-        "A Mongolian lady sits for her portrait before a Chinese photographer",
-        "内蒙古历史影像"
+        "Mongolian Lady Sitting for a Portrait (1921)",
+        "蒙古女子肖像（1921）"
       ],
-      "creator": "Photograph from Luther Anderson (original photographer unnamed/unknown)",
+      "creator": "Luther Anderson",
       "date": "1921-06-01",
       "image": "pd-inner-mongolia-museum-07.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Mongolian_lady_sits_for_her_portrait_before_a_Chinese_photographer.png",
@@ -110,12 +122,15 @@
       "attribution": "Photograph from Luther Anderson (original photographer unnamed/unknown) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Mongolian_lady_sits_for_her_portrait_before_a_Chinese_photographer.png",
       "text": [
-        "This historical image, dated 1921-06-01, shows A Mongolian lady sits for her portrait before a Chinese photographer. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1921-06-01）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1921-06-01 shows a Mongolian lady seated before the camera in a Chinese photographer's studio. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1921-06-01的影像或版画记录了在中国照相馆中端坐拍摄的蒙古女子。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Annushka by I.Argunov (1767, Kuskovo)", "内蒙古历史影像"],
+      "title": [
+        "Annushka, Painted by Ivan Argunov (1767)",
+        "阿尔古诺夫绘《安娜》（1767）"
+      ],
       "creator": "Ivan Argunov",
       "date": "1767",
       "image": "pd-inner-mongolia-museum-08.webp",
@@ -124,16 +139,16 @@
       "attribution": "Ivan Argunov · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Annushka_by_I.Argunov_%281767%2C_Kuskovo%29.jpg",
       "text": [
-        "This historical image, dated 1767, shows Annushka by I.Argunov (1767, Kuskovo). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1767）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1767 shows a formal eighteenth-century portrait of a young woman in an elegant dress. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1767的影像或版画记录了18世纪身着华服的年轻女子正式肖像。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
       "title": [
-        "Bukar', Michail - Ehepaar aus dem Volksstamm der Kalmyken in ihrer Nationaltracht (Zeno Fotografie)",
-        "内蒙古历史影像"
+        "Kalmyk Couple in National Dress (1872)",
+        "卡尔梅克夫妇民族服饰（1872）"
       ],
-      "creator": "Bukar', Michail",
+      "creator": "Michail Bukar",
       "date": "1872",
       "image": "pd-inner-mongolia-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bukar%27%2C_Michail_-_Ehepaar_aus_dem_Volksstamm_der_Kalmyken_in_ihrer_Nationaltracht_%28Zeno_Fotografie%29.jpg",
@@ -141,16 +156,16 @@
       "attribution": "Bukar', Michail · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bukar%27%2C_Michail_-_Ehepaar_aus_dem_Volksstamm_der_Kalmyken_in_ihrer_Nationaltracht_%28Zeno_Fotografie%29.jpg",
       "text": [
-        "This historical image, dated 1872, shows Bukar', Michail - Ehepaar aus dem Volksstamm der Kalmyken in ihrer Nationaltracht (Zeno Fotografie). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1872 shows a Kalmyk husband and wife photographed in their national costumes. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1872的影像或版画记录了身着民族服饰的卡尔梅克夫妇合影。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
       "title": [
-        "Buriat Man, from Peoples of Russia series Figure, 1907–19 (CH 18650955)",
-        "内蒙古历史影像"
+        "Buryat Man Figurine, Peoples of Russia (1907–1919)",
+        "俄罗斯民族志布里亚特男子瓷偶（1907–1919）"
       ],
-      "creator": "Made by Imperial Porcelain Manufactory",
+      "creator": "Imperial Porcelain Manufactory",
       "date": "1907–19",
       "image": "pd-inner-mongolia-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Buriat_Man%2C_from_Peoples_of_Russia_series_Figure%2C_1907%E2%80%9319_%28CH_18650955%29.jpg",
@@ -158,12 +173,15 @@
       "attribution": "Made by Imperial Porcelain Manufactory · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Buriat_Man%2C_from_Peoples_of_Russia_series_Figure%2C_1907%E2%80%9319_%28CH_18650955%29.jpg",
       "text": [
-        "This historical image, dated 1907–19, shows Buriat Man, from Peoples of Russia series Figure, 1907–19 (CH 18650955). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1907–19）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1907–19 shows a porcelain figurine of a Buryat man in national dress from the Peoples of Russia series. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1907–19的影像或版画记录了俄罗斯民族系列中身着民族服装的布里亚特男子瓷偶。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Hambo Lama", "内蒙古历史影像"],
+      "title": [
+        "Hambo Lama (1886)",
+        "汗波喇嘛（1886）"
+      ],
       "creator": "National Library of Russia",
       "date": "1886",
       "image": "pd-inner-mongolia-museum-11.webp",
@@ -172,13 +190,16 @@
       "attribution": "National Library of Russia · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hambo_Lama.jpg",
       "text": [
-        "This historical image, dated 1886, shows Hambo Lama. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1886）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1886 shows a portrait of a Buddhist lama in ceremonial robes and headwear. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1886的影像或版画记录了身着法衣与法帽的佛教喇嘛肖像。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Hedin in Tibet", "内蒙古历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Sven Hedin in Tibet (c. 1900)",
+        "斯文·赫定在西藏（约1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "c. 1900",
       "image": "pd-inner-mongolia-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Hedin_in_Tibet.jpg",
@@ -186,13 +207,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Hedin_in_Tibet.jpg",
       "text": [
-        "This historical image, dated c. 1900, shows Hedin in Tibet. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from c. 1900 shows the explorer Sven Hedin in travel costume photographed around 1900. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自c. 1900的影像或版画记录了约1900年身穿旅行装束的探险家斯文·赫定。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Kalmyk Wrestle", "内蒙古历史影像"],
-      "creator": "Корнеев, Емельян Михайлович (1780-1839)",
+      "title": [
+        "Kalmyk Wrestling (1803)",
+        "卡尔梅克摔跤（1803）"
+      ],
+      "creator": "Yemelyan Kornee",
       "date": "1803",
       "image": "pd-inner-mongolia-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kalmyk_Wrestle.jpg",
@@ -200,27 +224,33 @@
       "attribution": "Корнеев, Емельян Михайлович (1780-1839) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kalmyk_Wrestle.jpg",
       "text": [
-        "This historical image, dated 1803, shows Kalmyk Wrestle. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1803）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1803 shows an engraving of Kalmyk wrestlers grappling before spectators. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1803的影像或版画记录了卡尔梅克摔跤手当众角力的版画。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Kalmyk princes Tyumenevy (by K. Hampeln)", "内蒙古历史影像"],
+      "title": [
+        "Kalmyk Princes Tyumenev (1820s)",
+        "卡尔梅克王公丘梅涅夫兄弟（1820年代）"
+      ],
       "creator": "Karl Hampeln",
-      "date": "first part of 1820-s",
+      "date": "first part of 1820s",
       "image": "pd-inner-mongolia-museum-14.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Kalmyk_princes_Tyumenevy_%28by_K._Hampeln%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Karl Hampeln · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Kalmyk_princes_Tyumenevy_%28by_K._Hampeln%29.jpg",
       "text": [
-        "This historical image, dated first part of 1820-s, shows Kalmyk princes Tyumenevy (by K. Hampeln). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（first part of 1820-s）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from first part of 1820s shows a double portrait of the Kalmyk princes Tyumenev in period dress. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自first part of 1820s的影像或版画记录了身着时代服饰的卡尔梅克王公兄弟双人肖像。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Modern Manchuria and Mongolia -- Economic", "内蒙古历史影像"],
-      "creator": "Albert Herrmann &amp; Georg Westermann",
+      "title": [
+        "Economic Map of Manchuria and Mongolia (1935)",
+        "满蒙经济地图（1935）"
+      ],
+      "creator": "Albert Herrmann; Georg Westermann",
       "date": "1935",
       "image": "pd-inner-mongolia-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Modern_Manchuria_and_Mongolia_--_Economic.jpg",
@@ -228,13 +258,16 @@
       "attribution": "Albert Herrmann &amp; Georg Westermann · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Modern_Manchuria_and_Mongolia_--_Economic.jpg",
       "text": [
-        "This historical image, dated 1935, shows Modern Manchuria and Mongolia -- Economic. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1935）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1935 shows a 1935 atlas map of Manchuria and Mongolia showing economic regions and railroads. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1935的影像或版画记录了1935年标出经济区与铁路的满蒙地图。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["TTTC Vol I 050 Interior of Tartar Tent", "内蒙古历史影像"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Interior of a Tatar Yurt (1851)",
+        "鞑靼帐篷内景（1851）"
+      ],
+      "creator": "Anonymous",
       "date": "1851",
       "image": "pd-inner-mongolia-museum-16.webp",
       "source": "https://commons.wikimedia.org/wiki/File:TTTC_Vol_I_050_Interior_of_Tartar_Tent.png",
@@ -242,13 +275,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:TTTC_Vol_I_050_Interior_of_Tartar_Tent.png",
       "text": [
-        "This historical image, dated 1851, shows TTTC Vol I 050 Interior of Tartar Tent. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1851）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1851 shows the interior of a felt yurt with furnishings and occupants. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1851的影像或版画记录了毡包内的陈设与居住者。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["TTTC Vol I 079 Lamasery of the 5 Towers", "内蒙古历史影像"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Lamassery of the Five Towers (1851)",
+        "五塔喇嘛庙（1851）"
+      ],
+      "creator": "Anonymous",
       "date": "1851",
       "image": "pd-inner-mongolia-museum-17.webp",
       "source": "https://commons.wikimedia.org/wiki/File:TTTC_Vol_I_079_Lamasery_of_the_5_Towers.png",
@@ -256,13 +292,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:TTTC_Vol_I_079_Lamasery_of_the_5_Towers.png",
       "text": [
-        "This historical image, dated 1851, shows TTTC Vol I 079 Lamasery of the 5 Towers. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1851）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1851 shows a monastery compound whose main building carries five small towers. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1851的影像或版画记录了主殿上立有五座小塔的喇嘛庙。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["TTTC Vol I 121 Camel Market", "内蒙古历史影像"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Camel Market (1851)",
+        "骆驼市场（1851）"
+      ],
+      "creator": "Anonymous",
       "date": "1851",
       "image": "pd-inner-mongolia-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:TTTC_Vol_I_121_Camel_Market.png",
@@ -270,13 +309,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:TTTC_Vol_I_121_Camel_Market.png",
       "text": [
-        "This historical image, dated 1851, shows TTTC Vol I 121 Camel Market. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1851）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1851 shows a market scene with camels, handlers and traders on the steppe. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1851的影像或版画记录了草原上牵着骆驼交易的市场场景。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Tchagan-Kouren", "内蒙古历史影像"],
-      "creator": "Anonymous Unknown author",
+      "title": [
+        "Tchagan-Kouren (1851)",
+        "察干库伦聚落（1851）"
+      ],
+      "creator": "Anonymous",
       "date": "1851",
       "image": "pd-inner-mongolia-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tchagan-Kouren.png",
@@ -284,13 +326,16 @@
       "attribution": "Anonymous Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tchagan-Kouren.png",
       "text": [
-        "This historical image, dated 1851, shows Tchagan-Kouren. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1851）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1851 shows a view of the settlement and monastic buildings at Tchagan-Kouren. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1851的影像或版画记录了察干库伦的聚落与寺庙建筑。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Torghut women of Xinjiang", "内蒙古历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Torghut Women of Xinjiang (1929)",
+        "新疆土尔扈特妇女（1929）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1929",
       "image": "pd-inner-mongolia-museum-20.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Torghut_women_of_Xinjiang.jpg",
@@ -298,12 +343,15 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Torghut_women_of_Xinjiang.jpg",
       "text": [
-        "This historical image, dated 1929, shows Torghut women of Xinjiang. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1929）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1929 shows Torghut women photographed in Xinjiang with traditional clothing and jewellery. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1929的影像或版画记录了新疆土尔扈特妇女的传统服装与饰品。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Women of southern mogolia", "内蒙古历史影像"],
+      "title": [
+        "Women of Southern Mongolia (c. 1920)",
+        "南蒙古妇女（约1920）"
+      ],
       "creator": "Yvette Borup Andrews",
       "date": "c. 1920",
       "image": "pd-inner-mongolia-museum-21.webp",
@@ -312,8 +360,8 @@
       "attribution": "Yvette Borup Andrews · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Women_of_southern_mogolia.jpg",
       "text": [
-        "This historical image, dated c. 1920, shows Women of southern mogolia. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（c. 1920）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from c. 1920 shows women of southern Mongolia photographed in their everyday dress and headwear. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自c. 1920的影像或版画记录了身着日常衣饰的南蒙古妇女。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -331,7 +379,8 @@
       "text": [
         "This historical image, dated 1939, shows Полковник А. Гусев на командном пункте советских ВВС на горе Хамар-Даба. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了内蒙古历史影像（1939）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -348,7 +397,8 @@
       "text": [
         "This historical image, dated 1939-08, shows Советские артиллеристы у 122-мм гаубицы на Халхин-Голе. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了内蒙古历史影像（1939-08）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -365,10 +415,14 @@
       "text": [
         "This historical image, dated 1920, shows 民國九年八月蒙藏院招待外蒙王公全體攝影. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了民國九年八月蒙藏院招待外蒙王公全體攝影（1920）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["満州麦酒第二工場 (cropped)", "満州麦酒第二工場 (cropped)"],
+      "title": [
+        "Second Manchuria Brewery (c. 1936–1945)",
+        "满洲麦酒第二工厂（约1936–1945）"
+      ],
       "creator": "Old Japanese postcard",
       "date": "between 1936 and 1945",
       "image": "pd-inner-mongolia-museum-25.webp",
@@ -377,8 +431,8 @@
       "attribution": "Old Japanese postcard · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%BA%80%E5%B7%9E%E9%BA%A6%E9%85%92%E7%AC%AC%E4%BA%8C%E5%B7%A5%E5%A0%B4_%28cropped%29.jpg",
       "text": [
-        "This historical image, dated between 1936 and 1945, shows 満州麦酒第二工場 (cropped). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了満州麦酒第二工場 (cropped)（between 1936 and 1945）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from between 1936 and 1945 shows the buildings and grounds of the Second Manchuria Brewery in a period postcard. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自between 1936 and 1945的影像或版画记录了明信片中的满洲麦酒第二工厂建筑与厂区。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -396,10 +450,14 @@
       "text": [
         "This historical image, dated 1436-12-31, shows Contemporary portrait of Shah Rukh, painted in his lifetime in 1435-36, by commission of his son Ibrahim Sultan. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了内蒙古历史影像（1436-12-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["German illustration of the Dzungars", "内蒙古历史影像"],
+      "title": [
+        "German Illustration of the Dzungars (1810)",
+        "德文版画中的准噶尔人（1810）"
+      ],
       "creator": "Karl Hainzman",
       "date": "1810",
       "image": "pd-inner-mongolia-museum-27.webp",
@@ -408,13 +466,16 @@
       "attribution": "Karl Hainzman · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:German_illustration_of_the_Dzungars.jpg",
       "text": [
-        "This historical image, dated 1810, shows German illustration of the Dzungars. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（1810）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from 1810 shows a German illustration of Dzungar people, clothing and camp life. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1810的影像或版画记录了1810年德国读者所见的准噶尔人服饰与营地。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["Old Manzhouli Station 02", "内蒙古历史影像"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Old Manzhouli Station (II) (before 1945)",
+        "老满洲里车站（二）（1945年前）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "before 1945",
       "image": "pd-inner-mongolia-museum-28.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Old_Manzhouli_Station_02.jpg",
@@ -422,8 +483,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Old_Manzhouli_Station_02.jpg",
       "text": [
-        "This historical image, dated before 1945, shows Old Manzhouli Station 02. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了内蒙古历史影像（before 1945）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from before 1945 shows the station building and platforms of old Manzhouli. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自before 1945的影像或版画记录了老满洲里车站的站房与月台。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -441,14 +502,15 @@
       "text": [
         "This historical image, dated 1940-10-31, shows “Mongolian Self-determination” lecture, Waseda University, October 1940. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了内蒙古历史影像（1940-10-31）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "亜東印画輯 06 144 \"白塔子［パイターツ］（熱河省）\"",
-        "亜東印画輯 06 144 \"白塔子［パイターツ］（熱河省）\""
+        "White Pagoda at Baitazi, Rehe Province (1933)",
+        "热河省白塔子（《亚东印画辑》，1933）"
       ],
-      "creator": "亜東印画協会",
+      "creator": "亜東印画協会 / Toa Picture Association",
       "date": "March 1933",
       "image": "pd-inner-mongolia-museum-30.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_06_144_%22%E7%99%BD%E5%A1%94%E5%AD%90%EF%BC%BB%E3%83%91%E3%82%A4%E3%82%BF%E3%83%BC%E3%83%84%EF%BC%BD%EF%BC%88%E7%86%B1%E6%B2%B3%E7%9C%81%EF%BC%89%22.jpg",
@@ -456,13 +518,16 @@
       "attribution": "亜東印画協会 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_06_144_%22%E7%99%BD%E5%A1%94%E5%AD%90%EF%BC%BB%E3%83%91%E3%82%A4%E3%82%BF%E3%83%BC%E3%83%84%EF%BC%BD%EF%BC%88%E7%86%B1%E6%B2%B3%E7%9C%81%EF%BC%89%22.jpg",
       "text": [
-        "This historical image, dated March 1933, shows 亜東印画輯 06 144 \"白塔子［パイターツ］（熱河省）\". Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了亜東印画輯 06 144 \"白塔子［パイターツ］（熱河省）\"（March 1933）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph or print from March 1933 shows a white pagoda rising above the settlement at Baitazi in Rehe province. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自March 1933的影像或版画记录了热河白塔子聚落上耸立的白塔。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["1912 Inner Mongolia", "内蒙古历史风光旧影（1912）"],
-      "creator": "Stéphane Passet (1875-1942)",
+      "title": [
+        "Inner Mongolia in 1912",
+        "内蒙古旧影（1912）"
+      ],
+      "creator": "Stéphane Passet",
       "date": "1912",
       "image": "pd-inner-mongolia-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:1912_Inner_Mongolia.jpg",
@@ -470,8 +535,8 @@
       "attribution": "Stéphane Passet (1875-1942) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:1912_Inner_Mongolia.jpg",
       "text": [
-        "Public-domain historical record depicting 1912 Inner Mongolia (1912, Stéphane Passet (1875-1942)). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1912）」（1912，Stéphane Passet (1875-1942)）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1912 shows a landscape or camp scene in Inner Mongolia photographed by Stéphane Passet. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1912的影像或版画记录了帕塞镜头下的内蒙古草原或营地景象。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -489,14 +554,15 @@
       "text": [
         "Public-domain historical record depicting China 10th Anniversary Parade in Hohhot (1959, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「呼和浩特历史风光旧影（1959）」（1959，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "China, nach Kalgan. Nomadenlager, drei Maenner und ein Junge vor einer Jurte",
-        "张家口历史风光旧影（1912）"
+        "Nomad Camp near Kalgan (1912)",
+        "张家口附近游牧营地（1912）"
       ],
-      "creator": "Stéphane Passet (d. 1942)",
+      "creator": "Stéphane Passet",
       "date": "1912",
       "image": "pd-inner-mongolia-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:China%2C_nach_Kalgan._Nomadenlager%2C_drei_Maenner_und_ein_Junge_vor_einer_Jurte.jpg",
@@ -504,16 +570,16 @@
       "attribution": "Stéphane Passet (d. 1942) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China%2C_nach_Kalgan._Nomadenlager%2C_drei_Maenner_und_ein_Junge_vor_einer_Jurte.jpg",
       "text": [
-        "Public-domain historical record depicting China, nach Kalgan. Nomadenlager, drei Maenner und ein Junge vor einer Jurte (1912, Stéphane Passet (d. 1942)). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「张家口历史风光旧影（1912）」（1912，Stéphane Passet (d. 1942)）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1912 shows three men and a boy posed before a yurt in a nomad camp near Kalgan. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1912的影像或版画记录了张家口附近营地毡包前的三名男子与男孩。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
       "title": [
-        "Inner Mongolia Museum, Night, in 1950s",
-        "内蒙古历史风光旧影（1957）"
+        "Inner Mongolia Museum at Night (1957)",
+        "内蒙古博物馆夜景（1957）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1957",
       "image": "pd-inner-mongolia-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Inner_Mongolia_Museum%2C_Night%2C_in_1950s.jpg",
@@ -521,16 +587,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Inner_Mongolia_Museum%2C_Night%2C_in_1950s.jpg",
       "text": [
-        "Public-domain historical record depicting Inner Mongolia Museum, Night, in 1950s (1957, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1957）」（1957，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1957 shows the museum building lit up at night in 1957. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1957的影像或版画记录了1957年内蒙古博物馆建筑的夜间照明景象。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
       "title": [
-        "A street in Hailar District (from a book Published in 1932)",
-        "年発行"
+        "A Street in Hailar District (1932)",
+        "海拉尔街区（1932）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1932",
       "image": "pd-inner-mongolia-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_street_in_Hailar_District_%28from_a_book_Published_in_1932%29.png",
@@ -538,16 +604,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_street_in_Hailar_District_%28from_a_book_Published_in_1932%29.png",
       "text": [
-        "Public-domain historical record depicting A street in Hailar District (from a book Published in 1932) (1932, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「年発行」（1932，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1932 shows a street in the Hailar district shown in a 1932 publication. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1932的影像或版画记录了1932年出版物中的海拉尔街区。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
       "title": [
-        "亜細亜大観 08 095 \"町に出た蒙古人 （內蒙古海拉兒）\"",
-        "內蒙古海拉兒"
+        "Mongolians in Town, Hailar (1930)",
+        "海拉尔街头蒙古人（《亚洲大观》，1930）"
       ],
-      "creator": "Black Dragon Society",
+      "creator": "Black Dragon Society (Ajia Taikan)",
       "date": "1930",
       "image": "pd-inner-mongolia-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_095_%22%E7%94%BA%E3%81%AB%E5%87%BA%E3%81%9F%E8%92%99%E5%8F%A4%E4%BA%BA_%EF%BC%88%E5%85%A7%E8%92%99%E5%8F%A4%E6%B5%B7%E6%8B%89%E5%85%92%EF%BC%89%22.jpg",
@@ -555,12 +621,15 @@
       "attribution": "Black Dragon Society · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E7%B4%B0%E4%BA%9C%E5%A4%A7%E8%A6%B3_08_095_%22%E7%94%BA%E3%81%AB%E5%87%BA%E3%81%9F%E8%92%99%E5%8F%A4%E4%BA%BA_%EF%BC%88%E5%85%A7%E8%92%99%E5%8F%A4%E6%B5%B7%E6%8B%89%E5%85%92%EF%BC%89%22.jpg",
       "text": [
-        "Public-domain historical record depicting 亜細亜大観 08 095 \"町に出た蒙古人 （內蒙古海拉兒）\" (1930, Black Dragon Society). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「內蒙古海拉兒」（1930，Black Dragon Society）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1930 shows Mongolians walking through the streets of Hailar in 1930. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1930的影像或版画记录了1930年海拉尔街头的蒙古族行人。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["PaiLingMiao 百灵庙 Jurts 1934", "百灵庙"],
+      "title": [
+        "Yurts at Bailingmiao (1934)",
+        "百灵庙蒙古包（1934）"
+      ],
       "creator": "Pressephoto",
       "date": "1934",
       "image": "pd-inner-mongolia-museum-037.webp",
@@ -569,12 +638,15 @@
       "attribution": "Pressephoto · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:PaiLingMiao_%E7%99%BE%E7%81%B5%E5%BA%99_Jurts_1934.jpg",
       "text": [
-        "Public-domain historical record depicting PaiLingMiao 百灵庙 Jurts 1934 (1934, Pressephoto). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「百灵庙」（1934，Pressephoto）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1934 shows a cluster of yurts near the monastery at Bailingmiao. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1934的影像或版画记录了百灵庙附近的成片蒙古包。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["蒙古地方自治政务委员会", "蒙古地方自治政务委员会"],
+      "title": [
+        "蒙古地方自治政务委员会",
+        "蒙古地方自治政务委员会"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1934",
       "image": "pd-inner-mongolia-museum-038.webp",
@@ -585,11 +657,15 @@
       "text": [
         "Public-domain historical record depicting 蒙古地方自治政务委员会 (1934, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「蒙古地方自治政务委员会」（1934，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Wanbu-Huayanjing-Pagoda, Hohhot", "呼和浩特古塔旧影（1942）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Wanbu Huayanjing Pagoda, Hohhot (1942)",
+        "呼和浩特万部华严经塔（1942）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1942",
       "image": "pd-inner-mongolia-museum-039.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Wanbu-Huayanjing-Pagoda%2C_Hohhot.jpg",
@@ -597,8 +673,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Wanbu-Huayanjing-Pagoda%2C_Hohhot.jpg",
       "text": [
-        "Public-domain historical record depicting Wanbu-Huayanjing-Pagoda, Hohhot (1942, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「呼和浩特古塔旧影（1942）」（1942，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1942 shows the tall brick Wanbu Huayanjing pagoda near Hohhot. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1942的影像或版画记录了呼和浩特近郊高耸的万部华严经塔。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -616,7 +692,8 @@
       "text": [
         "Public-domain historical record depicting Chinese artillery at Bailingmiao 1936 (1936, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「绥远历史风光旧影（1936）」（1936，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -633,12 +710,13 @@
       "text": [
         "Public-domain historical record depicting Great Wall Battle of West Suiyuan (1940, Unknown, photographed and published over 50 years ago in the Republic ). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「绥远城墙军旅旧影（1940）」（1940，Unknown, photographed and published over 50 years ago in the Republic ）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Alashan Mongols in Everyday Dress. Inner Mongolia, China, 1874",
-        "西安集市港口旧影（1874）"
+        "Alashan Mongols in Everyday Dress (1874)",
+        "日常服饰的阿拉善蒙古人（1874）"
       ],
       "creator": "Adolf Nikolay Boyarsky",
       "date": "1874",
@@ -648,8 +726,8 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Alashan_Mongols_in_Everyday_Dress._Inner_Mongolia%2C_China%2C_1874_WDL1925.png",
       "text": [
-        "Public-domain historical record depicting Alashan Mongols in Everyday Dress. Inner Mongolia, China, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1874 shows Alashan Mongols photographed in ordinary clothing by the Boyarsky expedition. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1874的影像或版画记录了博亚尔斯基考察队拍摄的日常衣着阿拉善蒙古人。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -667,7 +745,8 @@
       "text": [
         "Public-domain historical record depicting Delegates at Inner Mongolia People's Congress (1947, Photographer(s) from Xinhua News Agency). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「代表们讨论决议案（1947年4月23日摄」（1947，Photographer(s) from Xinhua News Agency）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -684,7 +763,8 @@
       "text": [
         "Public-domain historical record depicting Delegates of Inner Mongolia People's Congress shouting slogans (1947, Photographer(s) from Xinhua News Agency). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古人民代表会议通过成立内蒙古自治政府的决议」（1947，Photographer(s) from Xinhua News Agency）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -701,10 +781,14 @@
       "text": [
         "Public-domain historical record depicting Gate, Inner Mongolia People's Congress (1947, Xinhua News Agency). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古人民代表会议会场大门」（1947，Xinhua News Agency）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Gegen-miao circa 1940", "内蒙古历史风光旧影（1940）"],
+      "title": [
+        "Gegen-miao (c. 1940)",
+        "葛根庙（约1940）"
+      ],
       "creator": "Ihei Kimura",
       "date": "1940",
       "image": "pd-inner-mongolia-museum-046.webp",
@@ -713,8 +797,8 @@
       "attribution": "Ihei Kimura · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Gegen-miao_circa_1940.JPG",
       "text": [
-        "Public-domain historical record depicting Gegen-miao circa 1940 (1940, Ihei Kimura). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1940）」（1940，Ihei Kimura）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1940 shows the temple compound and buildings of Gegen-miao around 1940. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1940的影像或版画记录了约1940年葛根庙的院落与建筑。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -732,7 +816,8 @@
       "text": [
         "Public-domain historical record depicting Inner Mongolia Autonomous Government Officials Taking the Oath (1947, Photographer(s) from Xinhua News Agency). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「当选的内蒙古自治政府主席、副主席、委员在大会上宣誓」（1947，Photographer(s) from Xinhua News Agency）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -749,7 +834,8 @@
       "text": [
         "Public-domain historical record depicting Inner Mongolia People's Congress, 1947 (1947, Photographer(s) from Xinhua News Agency). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古人民代表会议的主席台（1947年4月23日摄」（1947，Photographer(s) from Xinhua News Agency）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -766,10 +852,14 @@
       "text": [
         "Public-domain historical record depicting Ulanhu and the delegates of Inner Mongolia People's Congress (1947, Photographer(s) from Xinhua News Agency). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「乌兰夫（右一）与参加会议的牧民代表交谈（1947年」（1947，Photographer(s) from Xinhua News Agency）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["五塔寺 (3806-039913-0)", "五塔寺"],
+      "title": [
+        "Five-Pagoda Temple, Hohhot (1941)",
+        "呼和浩特五塔寺（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-050.webp",
@@ -778,12 +868,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E5%A1%94%E5%AF%BA_%283806-039913-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 五塔寺 (3806-039913-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「五塔寺」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows the Five-Pagoda Temple with its row of small stone towers. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了五塔寺基座上排列的五座小塔。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["北支型の両屋根と煙突 (3805-039896-0)", "北支型"],
+      "title": [
+        "Northern-Style Twin Roofs and Chimneys (1941)",
+        "北方式双坡屋顶与烟囱（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-051.webp",
@@ -792,12 +885,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%94%AF%E5%9E%8B%E3%81%AE%E4%B8%A1%E5%B1%8B%E6%A0%B9%E3%81%A8%E7%85%99%E7%AA%81_%283805-039896-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 北支型の両屋根と煙突 (3805-039896-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北支型」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows local houses with twin-pitched roofs and chimneys in a northern Chinese town. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了北方城镇民居的双坡屋顶与烟囱。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["屋根と軒下 (3806-039901-0)", "撮影年月"],
+      "title": [
+        "Roof and Eaves (1941)",
+        "屋顶与檐下（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-052.webp",
@@ -806,12 +902,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%B1%8B%E6%A0%B9%E3%81%A8%E8%BB%92%E4%B8%8B_%283806-039901-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 屋根と軒下 (3806-039901-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「撮影年月」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows a study of tiled roof slopes and the shadows beneath the eaves. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了瓦顶坡面与檐下阴影的细节。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["市街俯瞰 (3805-039893-0)", "市街俯瞰"],
+      "title": [
+        "Town Panorama from Above (1941)",
+        "市街俯瞰（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-053.webp",
@@ -820,12 +919,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E5%B8%82%E8%A1%97%E4%BF%AF%E7%9E%B0_%283805-039893-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 市街俯瞰 (3805-039893-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「市街俯瞰」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows an elevated view over the roofs and streets of a town in Inner Mongolia. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了从高处俯瞰内蒙古城镇屋顶与街道。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["旧城 崇福寺前 (3806-039906-0)", "崇福寺前"],
+      "title": [
+        "In Front of Chongfu Temple in the Old City (1941)",
+        "旧城崇福寺前（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-054.webp",
@@ -834,12 +936,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E5%9F%8E_%E5%B4%87%E7%A6%8F%E5%AF%BA%E5%89%8D_%283806-039906-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 旧城 崇福寺前 (3806-039906-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「崇福寺前」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows the gate and street in front of Chongfu Temple in the old city. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了旧城崇福寺山门与门前街道。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["旧城所見 (3805-039894-0)", "旧城所見"],
+      "title": [
+        "View of the Old City (1941)",
+        "旧城所见（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-055.webp",
@@ -848,12 +953,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E5%9F%8E%E6%89%80%E8%A6%8B_%283805-039894-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 旧城所見 (3805-039894-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「旧城所見」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows the lanes and walls of the old city photographed in 1941. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了1941年旧城街巷与院墙。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["旧正支那料理屋の祭壇 厚和 (3804-036073-0)", "旧正支那料理屋"],
+      "title": [
+        "Altar of an Old Chinese Restaurant, Hohhot (I) (1941)",
+        "厚和旧式中国饭馆祭坛（一）（1941）"
+      ],
       "creator": "豊田",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-056.webp",
@@ -862,12 +970,15 @@
       "attribution": "豊田 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E6%AD%A3%E6%94%AF%E9%82%A3%E6%96%99%E7%90%86%E5%B1%8B%E3%81%AE%E7%A5%AD%E5%A3%87_%E5%8E%9A%E5%92%8C_%283804-036073-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 旧正支那料理屋の祭壇 厚和 (3804-036073-0) (1941, 豊田). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「旧正支那料理屋」（1941，豊田）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows a small altar inside an old Chinese restaurant in Hohhot. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了厚和一家旧式中国饭馆内的神龛。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["旧正支那料理屋の祭壇 厚和 (3804-036074-0)", "旧正支那料理屋"],
+      "title": [
+        "Altar of an Old Chinese Restaurant, Hohhot (II) (1941)",
+        "厚和旧式中国饭馆祭坛（二）（1941）"
+      ],
       "creator": "豊田",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-057.webp",
@@ -876,12 +987,15 @@
       "attribution": "豊田 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E6%AD%A3%E6%94%AF%E9%82%A3%E6%96%99%E7%90%86%E5%B1%8B%E3%81%AE%E7%A5%AD%E5%A3%87_%E5%8E%9A%E5%92%8C_%283804-036074-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 旧正支那料理屋の祭壇 厚和 (3804-036074-0) (1941, 豊田). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「旧正支那料理屋」（1941，豊田）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows another view of the restaurant altar and its offerings. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了饭馆祭坛与供品的另一视角。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["旧正月の祭壇に供へられた羊頭 厚和 (3804-036047-0)", "旧正月"],
+      "title": [
+        "Sheep Head Offered at a New Year Altar (1941)",
+        "年祭供品羊头（1941）"
+      ],
       "creator": "豊田",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-058.webp",
@@ -890,12 +1004,15 @@
       "attribution": "豊田 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E6%AD%A3%E6%9C%88%E3%81%AE%E7%A5%AD%E5%A3%87%E3%81%AB%E4%BE%9B%E3%81%B8%E3%82%89%E3%82%8C%E3%81%9F%E7%BE%8A%E9%A0%AD_%E5%8E%9A%E5%92%8C_%283804-036047-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 旧正月の祭壇に供へられた羊頭 厚和 (3804-036047-0) (1941, 豊田). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「旧正月」（1941，豊田）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows a sheep's head placed on an altar for the New Year festival. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了新年祭坛上供奉的羊头。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["旧正月支那の祭壇 厚和 (3804-036078-0)", "旧正月支那"],
+      "title": [
+        "New Year Chinese Altar, Hohhot (1941)",
+        "厚和新年祭坛（1941）"
+      ],
       "creator": "豊田",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-059.webp",
@@ -904,12 +1021,15 @@
       "attribution": "豊田 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E6%AD%A3%E6%9C%88%E6%94%AF%E9%82%A3%E3%81%AE%E7%A5%AD%E5%A3%87_%E5%8E%9A%E5%92%8C_%283804-036078-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 旧正月支那の祭壇 厚和 (3804-036078-0) (1941, 豊田). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「旧正月支那」（1941，豊田）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows a New Year altar in a Chinese household or shop in Hohhot. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了厚和民居或商号的新年年祭祭坛。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["旧正貿易商の祭壇 厚和 (3804-036075-0)", "旧正貿易商"],
+      "title": [
+        "New Year Altar of a Trading House (1941)",
+        "贸易商号新年祭坛（1941）"
+      ],
       "creator": "豊田",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-060.webp",
@@ -918,12 +1038,15 @@
       "attribution": "豊田 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E6%97%A7%E6%AD%A3%E8%B2%BF%E6%98%93%E5%95%86%E3%81%AE%E7%A5%AD%E5%A3%87_%E5%8E%9A%E5%92%8C_%283804-036075-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 旧正貿易商の祭壇 厚和 (3804-036075-0) (1941, 豊田). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「旧正貿易商」（1941，豊田）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows the ceremonial altar of a trading house during the New Year season. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了商号在新年期间陈设的祭坛。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["無量寺 (3805-039899-0)", "無量寺"],
+      "title": [
+        "Wuliang Temple (1941)",
+        "无量寺（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-061.webp",
@@ -932,12 +1055,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%84%A1%E9%87%8F%E5%AF%BA_%283805-039899-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 無量寺 (3805-039899-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「無量寺」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows the main buildings of Wuliang Temple in Hohhot. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了呼和浩特无量寺的主要殿宇。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["無量寺の白塔 (3806-039904-0)", "無量寺"],
+      "title": [
+        "White Pagoda of Wuliang Temple (1941)",
+        "无量寺白塔（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-062.webp",
@@ -946,12 +1072,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E7%84%A1%E9%87%8F%E5%AF%BA%E3%81%AE%E7%99%BD%E5%A1%94_%283806-039904-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 無量寺の白塔 (3806-039904-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「無量寺」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows the white pagoda standing beside Wuliang Temple. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了无量寺旁的白塔。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["路傍の苦力相手の茶店 昭君墓にて (3806-039922-0)", "苦力相手"],
+      "title": [
+        "Tea Stall for Laborers near Zhaojun Tomb (1941)",
+        "昭君墓旁苦力茶摊（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-063.webp",
@@ -960,12 +1089,15 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E8%B7%AF%E5%82%8D%E3%81%AE%E8%8B%A6%E5%8A%9B%E7%9B%B8%E6%89%8B%E3%81%AE%E8%8C%B6%E5%BA%97_%E6%98%AD%E5%90%9B%E5%A2%93%E3%81%AB%E3%81%A6_%283806-039922-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 路傍の苦力相手の茶店 昭君墓にて (3806-039922-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「苦力相手」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows a tea stall serving laborers near the Tomb of Wang Zhaojun. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了昭君墓附近为苦力提供茶水的摊棚。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["門敷虎と石獅子 (3805-039900-0)", "門敷虎"],
+      "title": [
+        "Tiger Stone and Stone Lions at a Gate (1941)",
+        "门枕虎与石狮子（1941）"
+      ],
       "creator": "田中",
       "date": "1941",
       "image": "pd-inner-mongolia-museum-064.webp",
@@ -974,8 +1106,8 @@
       "attribution": "田中 · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:%E9%96%80%E6%95%B7%E8%99%8E%E3%81%A8%E7%9F%B3%E7%8D%85%E5%AD%90_%283805-039900-0%29.jpg",
       "text": [
-        "Public-domain historical record depicting 門敷虎と石獅子 (3805-039900-0) (1941, 田中). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「門敷虎」（1941，田中）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1941 shows a carved tiger stone at the doorstep and guardian lions beside the gate. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1941的影像或版画记录了门旁的虎形石雕与守门石狮。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
@@ -993,7 +1125,8 @@
       "text": [
         "Public-domain historical record depicting Battle of Khalkhin Gol-Captured Type 95 scout car (1939, NA). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，NA）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1010,7 +1143,8 @@
       "text": [
         "Public-domain historical record depicting Battle of Khalkhin Gol-Japanese soldiers and captured Soviet AFVs (1939, NA). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古驻防旧影旧影（1939）」（1939，NA）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1027,7 +1161,8 @@
       "text": [
         "Public-domain historical record depicting Battle of Khalkhin Gol-Japanese Type 89 Chi-Ro midium tank (1939, Dōmei Tsushin). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，Dōmei Tsushin）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1044,7 +1179,8 @@
       "text": [
         "Public-domain historical record depicting Battle of Khalkhin Gol-Mongolian cavalry (1939, NA). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，NA）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1061,7 +1197,8 @@
       "text": [
         "Public-domain historical record depicting Battle of Khalkhin Gol-Soviet tank surrendered (1939, NA). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，NA）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1078,10 +1215,14 @@
       "text": [
         "Public-domain historical record depicting Battles of Khalkhin Gol-Anti Aircraft Cannons-JapaneseArmy-1939-06-30 (1939, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「高射砲陣地」（1939，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Ha-Go Khalkin-Gol", "内蒙古军旅旧影（1939）"],
+      "title": [
+        "Ha-Go Khalkin-Gol",
+        "内蒙古军旅旧影（1939）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1939",
       "image": "pd-inner-mongolia-museum-071.webp",
@@ -1092,7 +1233,8 @@
       "text": [
         "Public-domain historical record depicting Ha-Go Khalkin-Gol (1939, Unknown author Unknown author). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古军旅旧影（1939）」（1939，Unknown author Unknown author）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1109,7 +1251,8 @@
       "text": [
         "Public-domain historical record depicting Japanese soldiers battling with the united army of USSR and Mongolia in the Nomonhan Incident - 1939 (1939, Mainichi Shinbun). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「外蒙古連合軍」（1939，Mainichi Shinbun）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1126,7 +1269,8 @@
       "text": [
         "Public-domain historical record depicting Japanese soldiers creeping in front of wrecked Soviet tanks (1939, Dōmei Tsushin). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古驻防旧影旧影（1939）」（1939，Dōmei Tsushin）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1143,7 +1287,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol Befor offensive 1939 (1939, soviet reporter). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，soviet reporter）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1160,7 +1305,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol Captured Japanese soldiers 1939 (1939, Виктор Антонович Тёмин). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古驻防旧影旧影（1939）」（1939，Виктор Антонович Тёмин）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1177,7 +1323,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol Destroyed Japanese plane 1939 (1939, soviet reporter). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，soviet reporter）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1194,7 +1341,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol Destroyed Soviet plane 1939 (1939, soviet reporter). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，soviet reporter）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1211,7 +1359,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol George Zhukov and Khorloogiin Choibalsan 1939 - 2 (1939, soviet reporter). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，soviet reporter）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1228,7 +1377,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol George Zhukov and Khorloogiin Choibalsan 1939 (1939, soviet reporter). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，soviet reporter）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1245,7 +1395,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol Japanese pilots 1939 (1939, captured japanese photo). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，captured japanese photo）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1262,10 +1413,14 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol Soviet pilots august 1939 (1939, soviet reporter). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，soviet reporter）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Khalkhin Gol Soviet tanks 1939", "内蒙古历史风光旧影（1939）"],
+      "title": [
+        "Khalkhin Gol Soviet tanks 1939",
+        "内蒙古历史风光旧影（1939）"
+      ],
       "creator": "soviet reporter",
       "date": "1939",
       "image": "pd-inner-mongolia-museum-082.webp",
@@ -1276,7 +1431,8 @@
       "text": [
         "Public-domain historical record depicting Khalkhin Gol Soviet tanks 1939 (1939, soviet reporter). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，soviet reporter）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1293,10 +1449,14 @@
       "text": [
         "Public-domain historical record depicting Marshal Khorloogiin Choibalsan with Mongolian and Soviet officers in Khalkhin Gol, 1939 (1939, Посольство Российской Федерации в Монголии). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古江河旧影（1939）」（1939，Посольство Российской Федерации в Монголии）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["MNRA soldiers 1939", "内蒙古驻防旧影旧影（1939）"],
+      "title": [
+        "MNRA soldiers 1939",
+        "内蒙古驻防旧影旧影（1939）"
+      ],
       "creator": "Viktor Antonovich Temin",
       "date": "1939",
       "image": "pd-inner-mongolia-museum-084.webp",
@@ -1307,7 +1467,8 @@
       "text": [
         "Public-domain historical record depicting MNRA soldiers 1939 (1939, Viktor Antonovich Temin). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古驻防旧影旧影（1939）」（1939，Viktor Antonovich Temin）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -1324,10 +1485,14 @@
       "text": [
         "Public-domain historical record depicting Nakajima Ki-27 and Japanese personnel (1939, NA, Rinpei Tanaka ?). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，NA, Rinpei Tanaka ?）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Nakajima Ki-27 at Nomonhan", "内蒙古历史风光旧影（1939）"],
+      "title": [
+        "Nakajima Ki-27 at Nomonhan",
+        "内蒙古历史风光旧影（1939）"
+      ],
       "creator": "NA",
       "date": "1939",
       "image": "pd-inner-mongolia-museum-086.webp",
@@ -1338,14 +1503,15 @@
       "text": [
         "Public-domain historical record depicting Nakajima Ki-27 at Nomonhan (1939, NA). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「内蒙古历史风光旧影（1939）」（1939，NA）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Leather (& Furs) in Manchuria & Inner Mongolia (1919), book cover",
-        "内蒙古港口铁路旧影（1919）"
+        "Leather and Furs in Manchuria & Inner Mongolia (1919), Cover",
+        "《满蒙皮革与毛皮》书封（1919）"
       ],
-      "creator": "Minami Manshu Detsudo Co.?",
+      "creator": "Minami Manshu Tetsudo Co.?",
       "date": "1919",
       "image": "pd-inner-mongolia-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Leather_%28%26_Furs%29_in_Manchuria_%26_Inner_Mongolia_%281919%29%2C_book_cover.jpg",
@@ -1353,36 +1519,42 @@
       "attribution": "Minami Manshu Detsudo Co.? · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Leather_%28%26_Furs%29_in_Manchuria_%26_Inner_Mongolia_%281919%29%2C_book_cover.jpg",
       "text": [
-        "Public-domain historical record depicting Leather (& Furs) in Manchuria & Inner Mongolia (1919), book cover (1919, Minami Manshu Detsudo Co.?). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「内蒙古港口铁路旧影（1919）」（1919，Minami Manshu Detsudo Co.?）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from 1919 shows the cover of a 1919 survey of leather and fur production in Manchuria and Inner Mongolia. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自1919的影像或版画记录了1919年满蒙皮革与毛皮调查报告的书封。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["KalganRiver2", "张家口江河旧影"],
+      "title": [
+        "Kalgan River (I) (early 20th century)",
+        "张家口河流（一）（20世纪初）"
+      ],
       "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-inner-mongolia-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KalganRiver2.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KalganRiver2.jpg",
       "text": [
-        "Public-domain historical record depicting KalganRiver2 (Early 20th century, Historical Archive). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「张家口江河旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from early 20th century shows a view of the river valley and waterway near Kalgan. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自early 20th century的影像或版画记录了张家口附近河谷与水道的景象。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     },
     {
-      "title": ["KalganRiver4", "张家口江河旧影"],
+      "title": [
+        "Kalgan River (II) (early 20th century)",
+        "张家口河流（二）（20世纪初）"
+      ],
       "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-inner-mongolia-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:KalganRiver4.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:KalganRiver4.jpg",
       "text": [
-        "Public-domain historical record depicting KalganRiver4 (Early 20th century, Historical Archive). Selected independently as visual heritage context for 内蒙古 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「张家口江河旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的内蒙古历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph or print from early 20th century shows another view of the river and banks near Kalgan. Look closely at the setting, costume and architectural details in the frame.",
+        "这张出自early 20th century的影像或版画记录了张家口附近河流与岸边的另一景象。仔细观察画面中的环境、服饰与建筑细节。"
       ]
     }
   ],

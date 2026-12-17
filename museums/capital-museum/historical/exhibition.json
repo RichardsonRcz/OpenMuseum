@@ -5,7 +5,10 @@
   ],
   "items": [
     {
-      "title": ["Temple of Confucius, Peking", "北京孔庙"],
+      "title": [
+        "Temple of Confucius, Peking",
+        "北京孔庙"
+      ],
       "creator": "Thomas Child (1841–1898)",
       "date": "1870–1890",
       "image": "pd-capital-museum.jpg",
@@ -20,8 +23,8 @@
     },
     {
       "title": [
-        "VIEW OF THE CENTRAL STREET IN THE CHINESE QUARTER OF PEKING",
-        "北京历史影像"
+        "Central Street in the Chinese Quarter of Peking (before 1898)",
+        "北京华人区中央大街（1898年前）"
       ],
       "creator": "John Thomson",
       "date": "before 1898",
@@ -31,8 +34,8 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:VIEW_OF_THE_CENTRAL_STREET_IN_THE_CHINESE_QUARTER_OF_PEKING.jpg",
       "text": [
-        "This historical image, dated before 1898, shows VIEW OF THE CENTRAL STREET IN THE CHINESE QUARTER OF PEKING. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1898 shows a busy central street in the Chinese quarter of Beijing with shops, signs and pedestrians. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于before 1898的照片记录了北京华人区中央大街的店铺、招牌与行人。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -50,14 +53,15 @@
       "text": [
         "This historical image, dated c. 1900, shows Breach in a city wall, with rickshaws and Sikh trooper, Beijing, ca.1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了北京历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Thomas Child - Gate tower of Qianmen and city walls, Peking NA01-65",
-        "北京历史影像"
+        "Gate Tower of Qianmen and City Walls (1875)",
+        "前门城楼与城墙（1875）"
       ],
-      "creator": "Thomas Child (1841-1898)",
+      "creator": "Thomas Child",
       "date": "1875",
       "image": "pd-capital-museum-04.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Thomas_Child_-_Gate_tower_of_Qianmen_and_city_walls%2C_Peking_NA01-65.jpg",
@@ -65,16 +69,16 @@
       "attribution": "Thomas Child (1841-1898) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Thomas_Child_-_Gate_tower_of_Qianmen_and_city_walls%2C_Peking_NA01-65.jpg",
       "text": [
-        "This historical image, dated 1875, shows Thomas Child - Gate tower of Qianmen and city walls, Peking NA01-65. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1875）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1875 shows the Qianmen gate tower rising above the wall and street traffic. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1875的照片记录了前门城楼高踞城墙之上，门洞内外车马往来。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Thomas Child - Market by Dongsi Pailou, Peking NA01-73",
-        "北京历史影像"
+        "Market by Dongsi Pailou (1870–1890)",
+        "东四牌楼附近集市（1870–1890）"
       ],
-      "creator": "Thomas Child (1841-1898)",
+      "creator": "Thomas Child",
       "date": "between 1870 and 1890",
       "image": "pd-capital-museum-05.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Thomas_Child_-_Market_by_Dongsi_Pailou%2C_Peking_NA01-73.jpg",
@@ -82,13 +86,16 @@
       "attribution": "Thomas Child (1841-1898) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Thomas_Child_-_Market_by_Dongsi_Pailou%2C_Peking_NA01-73.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1890, shows Thomas Child - Market by Dongsi Pailou, Peking NA01-73. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（between 1870 and 1890）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from between 1870 and 1890 shows a market around the Dongsi archway with stalls and people gathered beneath the gateway. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于between 1870 and 1890的照片记录了东四牌楼下的集市摊位与聚集的人群。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Thomas Child, Stone Junk, Summer Palace", "北京历史影像"],
-      "creator": "Thomas Child (1841-1898)",
+      "title": [
+        "Stone Junk at the Summer Palace (1870–1889)",
+        "颐和园石舫（1870–1889）"
+      ],
+      "creator": "Thomas Child",
       "date": "between 1870 and 1889",
       "image": "pd-capital-museum-06.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Thomas_Child%2C_Stone_Junk%2C_Summer_Palace.jpg",
@@ -96,14 +103,14 @@
       "attribution": "Thomas Child (1841-1898) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Thomas_Child%2C_Stone_Junk%2C_Summer_Palace.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1889, shows Thomas Child, Stone Junk, Summer Palace. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（between 1870 and 1889）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from between 1870 and 1889 shows the marble stone junk beside the lake at the Summer Palace. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于between 1870 and 1889的照片记录了颐和园湖畔大理石雕成的石舫。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Peking - inside view of gateway leading toward the Emperor's Palace LCCN2004707501",
-        "北京历史影像"
+        "Gateway toward the Emperor's Palace, Peking (1895)",
+        "通往皇宫的门道（1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -113,14 +120,14 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking_-_inside_view_of_gateway_leading_toward_the_Emperor%27s_Palace_LCCN2004707501.jpg",
       "text": [
-        "This historical image, dated 1895, shows Peking - inside view of gateway leading toward the Emperor's Palace LCCN2004707501. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1895）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1895 shows a tall gateway leading toward the imperial palace with roofs and walls beyond. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了通向皇宫的高大宫门与后方殿宇宫墙。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "ANCIENT BUDDHIST ARCH AT KEW-YUNG-KWAN, NANKOW PASS",
-        "北京历史影像"
+        "Ancient Buddhist Arch at Nankou Pass (before 1898)",
+        "居庸关云台古佛券门（1898年前）"
       ],
       "creator": "John Thomson",
       "date": "before 1898",
@@ -130,46 +137,49 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:ANCIENT_BUDDHIST_ARCH_AT_KEW-YUNG-KWAN%2C_NANKOW_PASS.jpg",
       "text": [
-        "This historical image, dated before 1898, shows ANCIENT BUDDHIST ARCH AT KEW-YUNG-KWAN, NANKOW PASS. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1898 shows the carved Buddhist archway of the Yun Tai at Nankou Pass. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于before 1898的照片记录了居庸关云台上雕满佛教图像的券门。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Belvedere of the God of Literature, Summer Palace, Beijing, 6–18 October, 1860 (cropped)",
-        "北京历史影像"
+        "Belvedere of the God of Literature, Summer Palace (1860, cropped)",
+        "文昌阁远眺（《避暑山庄图》，1860，局部）"
       ],
       "creator": "Felice Beato",
-      "date": "Between 6 and 18 October 1860.",
+      "date": "Between 6 and 18 October 1860",
       "image": "pd-capital-museum-09.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Belvedere_of_the_God_of_Literature%2C_Summer_Palace%2C_Beijing%2C_6%E2%80%9318_October%2C_1860_%28cropped%29.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Felice Beato · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Belvedere_of_the_God_of_Literature%2C_Summer_Palace%2C_Beijing%2C_6%E2%80%9318_October%2C_1860_%28cropped%29.jpg",
       "text": [
-        "This historical image, dated Between 6 and 18 October 1860., shows Belvedere of the God of Literature, Summer Palace, Beijing, 6–18 October, 1860 (cropped). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（Between 6 and 18 October 1860.）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from Between 6 and 18 October 1860 shows Beato's cropped view of the pavilion and surrounding hills at the Summer Palace in 1860. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于Between 6 and 18 October 1860的照片记录了贝托1860年拍摄的颐和园文昌阁与远山（裁剪版）。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Belvedere of the God of Literature, Summer Palace, Beijing, 6–18 October, 1860",
-        "北京历史影像"
+        "Belvedere of the God of Literature, Summer Palace (1860)",
+        "文昌阁远眺（1860）"
       ],
       "creator": "Felice Beato",
-      "date": "Between 6 and 18 October 1860.",
+      "date": "Between 6 and 18 October 1860",
       "image": "pd-capital-museum-10.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Belvedere_of_the_God_of_Literature%2C_Summer_Palace%2C_Beijing%2C_6%E2%80%9318_October%2C_1860.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Felice Beato · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Belvedere_of_the_God_of_Literature%2C_Summer_Palace%2C_Beijing%2C_6%E2%80%9318_October%2C_1860.jpg",
       "text": [
-        "This historical image, dated Between 6 and 18 October 1860., shows Belvedere of the God of Literature, Summer Palace, Beijing, 6–18 October, 1860. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（Between 6 and 18 October 1860.）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from Between 6 and 18 October 1860 shows Beato's view of the pavilion, lake and hills at the Summer Palace in 1860. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于Between 6 and 18 October 1860的照片记录了贝托1860年拍摄的文昌阁、湖面与远山。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["737 Peking scenes, ca 1900 (CHANDLESS 4)", "北京历史影像"],
+      "title": [
+        "Peking Scenes (c. 1900)",
+        "北京街景（约1900）"
+      ],
       "creator": "Robert Henry Chandless",
       "date": "c. 1900",
       "image": "pd-capital-museum-11.webp",
@@ -178,13 +188,16 @@
       "attribution": "Robert Henry Chandless · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:737_Peking_scenes%2C_ca_1900_%28CHANDLESS_4%29.jpeg",
       "text": [
-        "This historical image, dated c. 1900, shows 737 Peking scenes, ca 1900 (CHANDLESS 4). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（c. 1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1900 shows a Beijing street scene with rickshaws, shopfronts and pedestrians around 1900. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1900的照片记录了约1900年北京的黄包车、店铺与行人。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Thomas Child, Pe-Yun-Tze, Azure Cloud Temple", "北京历史影像"],
-      "creator": "Thomas Child (1841-1898)",
+      "title": [
+        "Azure Cloud Temple (Pe-Yun-Tze), Beijing (1870–1889)",
+        "北京碧云寺（1870–1889）"
+      ],
+      "creator": "Thomas Child",
       "date": "between 1870 and 1889",
       "image": "pd-capital-museum-12.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Thomas_Child%2C_Pe-Yun-Tze%2C_Azure_Cloud_Temple.jpg",
@@ -192,16 +205,16 @@
       "attribution": "Thomas Child (1841-1898) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Thomas_Child%2C_Pe-Yun-Tze%2C_Azure_Cloud_Temple.jpg",
       "text": [
-        "This historical image, dated between 1870 and 1889, shows Thomas Child, Pe-Yun-Tze, Azure Cloud Temple. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（between 1870 and 1889）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from between 1870 and 1889 shows the halls and pagoda of the Azure Cloud Temple in the western hills of Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于between 1870 and 1889的照片记录了北京西山碧云寺的殿宇与宝塔。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Bird's-eye view of the residential compound of a nobleman in Beijing; includes Chinese language characters identifying f",
-        "北京历史影像"
+        "Bird's-Eye View of a Nobleman's Compound, Beijing (1860)",
+        "北京贵族府第鸟瞰图（1860）"
       ],
-      "creator": "I︠U︡din, G. V. (Gennadiĭ Vasilʹevich), 1840-1912, collector; Yudin Collection (Library of ",
+      "creator": "Yudin Collection",
       "date": "1860",
       "image": "pd-capital-museum-13.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_view_of_the_residential_compound_of_a_nobleman_in_Beijing%3B_includes_Chinese_language_characters_identifying_features_of_the_residence_LCCN2011660682.jpg",
@@ -209,8 +222,8 @@
       "attribution": "I︠U︡din, G. V. (Gennadiĭ Vasilʹevich), 1840-1912, collector; Yudin Collection (Library of  · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_view_of_the_residential_compound_of_a_nobleman_in_Beijing%3B_includes_Chinese_language_characters_identifying_features_of_the_residence_LCCN2011660682.jpg",
       "text": [
-        "This historical image, dated 1860, shows Bird's-eye view of the residential compound of a nobleman in Beijing; includes Chinese language characters identifying f. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1860）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1860 shows a bird's-eye drawing of a nobleman's residential compound with labeled courtyards and gates. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1860的照片记录了贵族府第院落、门楼与中文标注的鸟瞰图。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -228,24 +241,31 @@
       "text": [
         "This historical image, dated before or in 1902, shows Deutsche Parade anlässlich des Geburtstages Sr. Majestät 1901 1. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了北京历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
-      "title": ["Top of the Wall from Anting Gate, Peking", "北京历史影像"],
+      "title": [
+        "Top of the Wall from Anding Gate (1860)",
+        "自安定门望城墙（1860）"
+      ],
       "creator": "Felice Beato",
-      "date": "1860-10-21 [ 1 ]",
+      "date": "1860-10-21",
       "image": "pd-capital-museum-15.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Top_of_the_Wall_from_Anting_Gate%2C_Peking.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Felice Beato · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Top_of_the_Wall_from_Anting_Gate%2C_Peking.jpg",
       "text": [
-        "This historical image, dated 1860-10-21 [ 1 ], shows Top of the Wall from Anting Gate, Peking. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1860-10-21 [ 1 ]）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1860-10-21 shows the view from the top of Beijing's city wall near Anding Gate. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1860-10-21的照片记录了自安定门附近城墙高处远望城内与城外。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Meridian Gate Beijing Pre 1900", "北京历史影像"],
+      "title": [
+        "Meridian Gate, Beijing (1899)",
+        "北京午门（1899）"
+      ],
       "creator": "Unaccredited",
       "date": "1899-01-01",
       "image": "pd-capital-museum-16.webp",
@@ -254,8 +274,8 @@
       "attribution": "Unaccredited · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Meridian_Gate_Beijing_Pre_1900.jpg",
       "text": [
-        "This historical image, dated 1899-01-01, shows Meridian Gate Beijing Pre 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1899-01-01）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1899-01-01 shows the Meridian Gate of the Forbidden City with its five pavilions and broad wall. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1899-01-01的照片记录了故宫午门五座亭阁与宽阔城台。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -273,14 +293,15 @@
       "text": [
         "This historical image, dated before or in 1902, shows Die Kaiserstadt in den Händen der Verbündeten. Trauergottesdienst anlässlich des Todes der Königin Victoria von England . Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了北京历史影像（before or in 1902）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "River View with Seventeen Arch Bridge, Yuan Ming Yuan, Peking LACMA M.83.302.34",
-        "北京历史影像"
+        "Seventeen-Arch Bridge, Yuan Ming Yuan (1860)",
+        "圆明园十七孔桥（1860）"
       ],
-      "creator": "Attributed to Felice A. Beato (Italy, 1825-1908)",
+      "creator": "Attributed to Felice A. Beato",
       "date": "1860",
       "image": "pd-capital-museum-18.webp",
       "source": "https://commons.wikimedia.org/wiki/File:River_View_with_Seventeen_Arch_Bridge%2C_Yuan_Ming_Yuan%2C_Peking_LACMA_M.83.302.34.jpg",
@@ -288,16 +309,16 @@
       "attribution": "Attributed to Felice A. Beato (Italy, 1825-1908) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:River_View_with_Seventeen_Arch_Bridge%2C_Yuan_Ming_Yuan%2C_Peking_LACMA_M.83.302.34.jpg",
       "text": [
-        "This historical image, dated 1860, shows River View with Seventeen Arch Bridge, Yuan Ming Yuan, Peking LACMA M.83.302.34. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1860）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1860 shows the long seventeen-arch bridge crossing the lake at the Old Summer Palace. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1860的照片记录了圆明园湖上长长的十七孔桥。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Pagoda at Old Summer Palace, Yu-chuan Shan, Jade Spring Hill LACMA M.83.302.36",
-        "北京历史影像"
+        "Pagoda at Yuquan Shan, Jade Spring Hill (1860)",
+        "玉泉山塔（1860）"
       ],
-      "creator": "Attributed to Felice A. Beato (Italy, 1825-1908)",
+      "creator": "Attributed to Felice A. Beato",
       "date": "1860",
       "image": "pd-capital-museum-19.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Pagoda_at_Old_Summer_Palace%2C_Yu-chuan_Shan%2C_Jade_Spring_Hill_LACMA_M.83.302.36.jpg",
@@ -305,12 +326,15 @@
       "attribution": "Attributed to Felice A. Beato (Italy, 1825-1908) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Pagoda_at_Old_Summer_Palace%2C_Yu-chuan_Shan%2C_Jade_Spring_Hill_LACMA_M.83.302.36.jpg",
       "text": [
-        "This historical image, dated 1860, shows Pagoda at Old Summer Palace, Yu-chuan Shan, Jade Spring Hill LACMA M.83.302.36. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1860）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1860 shows a tall pagoda rising above wooded Jade Spring Hill near Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1860的照片记录了北京玉泉山林木间高耸的宝塔。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Literary agent", "北京历史影像"],
+      "title": [
+        "Literary Agent (before 1898)",
+        "代笔文人（1898年前）"
+      ],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-capital-museum-20.webp",
@@ -319,12 +343,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Literary_agent.jpg",
       "text": [
-        "This historical image, dated before 1898, shows Literary agent. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1898 shows a portrait of a Chinese literary man or letter-writer in traditional dress. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于before 1898的照片记录了身着传统长袍的中国文人或代笔先生肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Wo-foh-sze Monastery, Yuen Ming Yuen", "北京历史影像"],
+      "title": [
+        "Wo-foh-sze Monastery, Yuan Ming Yuan (1871–1872)",
+        "圆明园卧佛寺（1871–1872）"
+      ],
       "creator": "John Thomson",
       "date": "between 1871 and 1872",
       "image": "pd-capital-museum-21.webp",
@@ -333,12 +360,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Wo-foh-sze_Monastery%2C_Yuen_Ming_Yuen.jpg",
       "text": [
-        "This historical image, dated between 1871 and 1872, shows Wo-foh-sze Monastery, Yuen Ming Yuen. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（between 1871 and 1872）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from between 1871 and 1872 shows the monastery buildings of Wo-foh-sze near the Old Summer Palace. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于between 1871 and 1872的照片记录了圆明园附近卧佛寺的庙宇建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Old Wang", "北京历史影像"],
+      "title": [
+        "Old Wang (before 1898)",
+        "老王（1898年前）"
+      ],
       "creator": "John Thomson",
       "date": "before 1898",
       "image": "pd-capital-museum-22.webp",
@@ -347,8 +377,8 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Old_Wang.jpg",
       "text": [
-        "This historical image, dated before 1898, shows Old Wang. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1898 shows a portrait of an older Chinese man named Wang, photographed by John Thomson. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于before 1898的照片记录了约翰·汤姆逊拍摄的老王肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -366,28 +396,32 @@
       "text": [
         "This historical image, dated c. 1900-1920, shows Yuan Shih-Kai, from Portraits of unidentified Asians, ca. 1900-1920 (cropped). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了北京历史影像（c. 1900-1920）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Tsenyi Khempo, Tibetan Buddhist monk, c. 1900",
-        "北京历史影像"
+        "Tibetan Buddhist Monk, Tsenyi Khempo (c. 1900)",
+        "藏传佛教僧人（约1900）"
       ],
-      "creator": "unknown",
-      "date": "c.1900",
+      "creator": "Unknown author / 佚名",
+      "date": "c. 1900",
       "image": "pd-capital-museum-24.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Tsenyi_Khempo%2C_Tibetan_Buddhist_monk%2C_c._1900.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "unknown · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Tsenyi_Khempo%2C_Tibetan_Buddhist_monk%2C_c._1900.jpg",
       "text": [
-        "This historical image, dated c.1900, shows Tsenyi Khempo, Tibetan Buddhist monk, c. 1900. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（c.1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from c. 1900 shows a Tibetan Buddhist monk in ceremonial robes photographed around 1900. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1900的照片记录了身着法衣的藏传佛教僧人肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Peking, gate of Lama temple LCCN2006689694", "北京历史影像"],
-      "creator": "Yamamoto, S., photographer",
+      "title": [
+        "Gate of the Lama Temple, Peking (1900)",
+        "北京喇嘛庙门（1900）"
+      ],
+      "creator": "S. Yamamoto",
       "date": "1900",
       "image": "pd-capital-museum-25.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Peking%2C_gate_of_Lama_temple_LCCN2006689694.jpg",
@@ -395,8 +429,8 @@
       "attribution": "Yamamoto, S., photographer · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking%2C_gate_of_Lama_temple_LCCN2006689694.jpg",
       "text": [
-        "This historical image, dated 1900, shows Peking, gate of Lama temple LCCN2006689694. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1900 shows the entrance gate of the Lama Temple in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1900的照片记录了北京喇嘛庙的山门与门前街道。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -414,12 +448,13 @@
       "text": [
         "This historical image, dated c. 1900-1920, shows Yuan Shih-Kai, from Portraits of unidentified Asians, ca. 1900-1920. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了北京历史影像（c. 1900-1920）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "CENOTAPH ERECTED TO THE BANJIN LAMA OF THIBET",
-        "北京历史影像"
+        "Cenotaph for the Banjin Lama (before 1898)",
+        "班禅喇嘛纪念碑（1898年前）"
       ],
       "creator": "John Thomson",
       "date": "before 1898",
@@ -429,12 +464,15 @@
       "attribution": "John Thomson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:CENOTAPH_ERECTED_TO_THE_BANJIN_LAMA_OF_THIBET.jpg",
       "text": [
-        "This historical image, dated before 1898, shows CENOTAPH ERECTED TO THE BANJIN LAMA OF THIBET. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（before 1898）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from before 1898 shows a stone cenotaph or stupa raised for the Banjin Lama near Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于before 1898的照片记录了北京附近为班禅喇嘛修建的石质纪念塔。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Foot binding- wealthy Chinese women", "北京历史影像"],
+      "title": [
+        "Foot Binding: Wealthy Chinese Women (1900)",
+        "缠足的富裕中国妇女（1900）"
+      ],
       "creator": "James Ricalton",
       "date": "1900",
       "image": "pd-capital-museum-28.webp",
@@ -443,8 +481,8 @@
       "attribution": "James Ricalton · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Foot_binding-_wealthy_Chinese_women.jpg",
       "text": [
-        "This historical image, dated 1900, shows Foot binding- wealthy Chinese women. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1900）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1900 shows a studio study of wealthy Chinese women with bound feet in the early twentieth century. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1900的照片记录了20世纪初富裕中国妇女缠足的影像记录。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -462,14 +500,15 @@
       "text": [
         "This historical image, dated 1907, shows Dalai Lama, Calcutta, 1910 from the George Ernest Morrison collection - photograph by Johnston and Hoffmann, Calcutta (4. Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
         "这张历史图像记录了北京历史影像（1907）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "PÉKIN. Scène de rue - PEKING Street Life - 1905 (ChinaZeug.de)",
-        "北京历史影像"
+        "Street Life in Peking (1905)",
+        "北京街头生活（1905）"
       ],
-      "creator": "Unlisted author.",
+      "creator": "Unlisted author",
       "date": "1905",
       "image": "pd-capital-museum-30.webp",
       "source": "https://commons.wikimedia.org/wiki/File:P%C3%89KIN._Sc%C3%A8ne_de_rue_-_PEKING_Street_Life_-_1905_%28ChinaZeug.de%29.jpg",
@@ -477,27 +516,33 @@
       "attribution": "Unlisted author. · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:P%C3%89KIN._Sc%C3%A8ne_de_rue_-_PEKING_Street_Life_-_1905_%28ChinaZeug.de%29.jpg",
       "text": [
-        "This historical image, dated 1905, shows PÉKIN. Scène de rue - PEKING Street Life - 1905 (ChinaZeug.de). Look closely at the buildings, people and landscape, and compare how the scene has changed over time.",
-        "这张历史图像记录了北京历史影像（1905）。仔细观察画面中的建筑、人物与自然细节，想想今天的景象发生了哪些变化。"
+        "This photograph from 1905 shows a Beijing street with people shopping, walking and working among shops and carts. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1905的照片记录了北京街头购物、行走与劳作的人群及店铺板车。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["0964.a", "北京教堂旧影"],
-      "creator": "Unknown author Unknown author",
-      "date": "Early 20th century",
+      "title": [
+        "Church Building in Beijing (early 20th century)",
+        "北京教堂建筑（20世纪初）"
+      ],
+      "creator": "Unknown author / 佚名",
+      "date": "early 20th century",
       "image": "pd-capital-museum-031.webp",
       "source": "https://commons.wikimedia.org/wiki/File:0964.a.2601.tif",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:0964.a.2601.tif",
       "text": [
-        "Public-domain historical record depicting 0964.a (Early 20th century, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京教堂旧影」（Early 20th century，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a church building in Beijing with its facade, roof and surrounding courtyard. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了北京一座教堂的立面、屋顶与院落。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["52. Palais d'Ete, Pekin", "颐和园"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Summer Palace, Peking (1910)",
+        "颐和园（1910）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-capital-museum-032.webp",
       "source": "https://commons.wikimedia.org/wiki/File:52._Palais_d%27Ete%2C_Pekin.jpg",
@@ -505,16 +550,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:52._Palais_d%27Ete%2C_Pekin.jpg",
       "text": [
-        "Public-domain historical record depicting 52. Palais d'Ete, Pekin (1910, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「颐和园」（1910，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows a view of the Summer Palace with lake, pavilions and long corridors. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了颐和园湖面、亭阁与长廊的景象。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A Group of Beggars. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Group of Beggars, Beijing (1874)",
+        "北京乞丐群像（1874）"
       ],
-      "creator": "Boiarskii, Adolf-Nikolay Erazmovich",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-033.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Group_of_Beggars._Beijing%2C_1874_WDL2048.png",
@@ -522,16 +567,16 @@
       "attribution": "Boiarskii, Adolf-Nikolay Erazmovich · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Group_of_Beggars._Beijing%2C_1874_WDL2048.png",
       "text": [
-        "Public-domain historical record depicting A Group of Beggars. Beijing, 1874 (1874, Boiarskii, Adolf-Nikolay Erazmovich). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Boiarskii, Adolf-Nikolay Erazmovich）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a group of beggars photographed in Beijing by the Boyarsky expedition. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了博亚尔斯基考察队在北京拍摄的乞丐群像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "A Notable Woman with Her Servant. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Notable Woman with Her Servant, Beijing (1874)",
+        "北京贵妇与侍女（1874）"
       ],
-      "creator": "Boiarskii, Adolf-Nikolay Erazmovich",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-034.webp",
       "source": "https://commons.wikimedia.org/wiki/File:A_Notable_Woman_with_Her_Servant._Beijing%2C_1874_WDL1917.png",
@@ -539,16 +584,16 @@
       "attribution": "Boiarskii, Adolf-Nikolay Erazmovich · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:A_Notable_Woman_with_Her_Servant._Beijing%2C_1874_WDL1917.png",
       "text": [
-        "Public-domain historical record depicting A Notable Woman with Her Servant. Beijing, 1874 (1874, Boiarskii, Adolf-Nikolay Erazmovich). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Boiarskii, Adolf-Nikolay Erazmovich）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a well-dressed woman with her servant, posed before the camera in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了衣着讲究的女子与侍女在北京的合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Actors of the Chinese Theater in Costume. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Actors of the Chinese Theater in Costume (I) (1874)",
+        "中国戏装演员（一）（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-035.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Actors_of_the_Chinese_Theater_in_Costume._Beijing%2C_1874_WDL1932.png",
@@ -556,16 +601,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Actors_of_the_Chinese_Theater_in_Costume._Beijing%2C_1874_WDL1932.png",
       "text": [
-        "Public-domain historical record depicting Actors of the Chinese Theater in Costume. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows Chinese theatre actors in full costume posing for the Boyarsky expedition. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了身着戏服的中国戏曲演员合影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Actors of the Chinese Theater in Costume. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Actors of the Chinese Theater in Costume (II) (1874)",
+        "中国戏装演员（二）（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-036.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Actors_of_the_Chinese_Theater_in_Costume._Beijing%2C_1874_WDL1933.png",
@@ -573,8 +618,8 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Actors_of_the_Chinese_Theater_in_Costume._Beijing%2C_1874_WDL1933.png",
       "text": [
-        "Public-domain historical record depicting Actors of the Chinese Theater in Costume. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows another portrait of Chinese theatre actors in costume in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京戏曲演员戏装肖像的另一幅。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -592,7 +637,8 @@
       "text": [
         "Public-domain historical record depicting Albazin Child. Albazin Prisoners of War Professed the Orthodox Religion but Adopted Chinese Language and... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1685）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
@@ -609,12 +655,13 @@
       "text": [
         "Public-domain historical record depicting Albazin Youth. Albazin Prisoners of War Professed the Orthodox Religion but Adopted Chinese Language and... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「西安集市港口旧影（1685）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Altaar des Hemels te Peking, RP-F-2005-21-64",
-        "北京历史风光旧影（1915）"
+        "Altar of Heaven, Peking (I) (1915)",
+        "北京天坛祭坛（一）（1915）"
       ],
       "creator": "Rijksmuseum",
       "date": "1915",
@@ -624,14 +671,14 @@
       "attribution": "Rijksmuseum · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Altaar_des_Hemels_te_Peking%2C_RP-F-2005-21-64.jpg",
       "text": [
-        "Public-domain historical record depicting Altaar des Hemels te Peking, RP-F-2005-21-64 (1915, Rijksmuseum). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1915）」（1915，Rijksmuseum）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1915 shows the circular terraces and marble stairways of the Temple of Heaven altar. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1915的照片记录了天坛圜丘层层圆台与汉白玉石阶。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Altaar des Hemels te Peking, RP-F-2005-21-8",
-        "北京历史风光旧影（1915）"
+        "Altar of Heaven, Peking (II) (1915)",
+        "北京天坛祭坛（二）（1915）"
       ],
       "creator": "Rijksmuseum",
       "date": "1915",
@@ -641,16 +688,16 @@
       "attribution": "Rijksmuseum · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Altaar_des_Hemels_te_Peking%2C_RP-F-2005-21-8.jpg",
       "text": [
-        "Public-domain historical record depicting Altaar des Hemels te Peking, RP-F-2005-21-8 (1915, Rijksmuseum). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1915）」（1915，Rijksmuseum）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1915 shows a second study of the Temple of Heaven with its stone balustrades and open sky. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1915的照片记录了天坛石栏与开阔天空下的祭坛。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Beggar Who Informed Passers-by of News, Current Events, and Town Gossip in Lyrical Form, for a Living....",
-        "西安集市港口旧影（1874）"
+        "Beggar Who Sang the News, Beijing (1874)",
+        "以唱词报新闻的乞者（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-041.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Beggar_Who_Informed_Passers-by_of_News%2C_Current_Events%2C_and_Town_Gossip_in_Lyrical_Form%2C_for_a_Living._Beijing%2C_1874_WDL2043.png",
@@ -658,16 +705,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Beggar_Who_Informed_Passers-by_of_News%2C_Current_Events%2C_and_Town_Gossip_in_Lyrical_Form%2C_for_a_Living._Beijing%2C_1874_WDL2043.png",
       "text": [
-        "Public-domain historical record depicting Beggar Who Informed Passers-by of News, Current Events, and Town Gossip in Lyrical Form, for a Living.... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a beggar who sang news and gossip for a living, photographed in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了以唱新闻和街谈为生的北京乞者。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Beijing Neichengjiaolou Dongbei",
-        "北京内城东南角箭楼（即外城东北角附近"
+        "Northeast Corner Tower of the Beijing Inner City (1921)",
+        "北京内城东北角箭楼（1921）"
       ],
-      "creator": "喜仁龙（瑞典）",
+      "creator": "Osvald Sirén",
       "date": "1921",
       "image": "pd-capital-museum-042.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Beijing_Neichengjiaolou_Dongbei.jpg",
@@ -675,12 +722,15 @@
       "attribution": "喜仁龙（瑞典） · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Beijing_Neichengjiaolou_Dongbei.jpg",
       "text": [
-        "Public-domain historical record depicting Beijing Neichengjiaolou Dongbei (1921, 喜仁龙（瑞典）). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京内城东南角箭楼（即外城东北角附近」（1921，喜仁龙（瑞典））。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1921 shows the corner watchtower of the inner city wall of Beijing, seen from near Antingmen. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1921的照片记录了北京内城东北角箭楼与城墙。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Beijing Zhengyangmen Chenglou", "衡阳城门旧影（1906）"],
+      "title": [
+        "Zhengyangmen Gate Tower, Beijing (I) (1906)",
+        "正阳门城楼（一）（1906）"
+      ],
       "creator": "Mary Hooker",
       "date": "1906",
       "image": "pd-capital-museum-043.webp",
@@ -689,12 +739,15 @@
       "attribution": "Mary Hooker · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Beijing_Zhengyangmen_Chenglou.png",
       "text": [
-        "Public-domain historical record depicting Beijing Zhengyangmen Chenglou (1906, Mary Hooker). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「衡阳城门旧影（1906）」（1906，Mary Hooker）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1906 shows the Zhengyangmen gate tower viewed from the street with its arched passage. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1906的照片记录了正阳门城楼与下方门洞街景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Beijing Zhengyangmen ChenglouSide", "衡阳城门旧影（1906）"],
+      "title": [
+        "Zhengyangmen Gate Tower, Beijing (II) (1906)",
+        "正阳门城楼（二）（1906）"
+      ],
       "creator": "Henri Borel and Carel Thieme",
       "date": "1906",
       "image": "pd-capital-museum-044.webp",
@@ -703,14 +756,14 @@
       "attribution": "Henri Borel and Carel Thieme · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Beijing_Zhengyangmen_ChenglouSide.png",
       "text": [
-        "Public-domain historical record depicting Beijing Zhengyangmen ChenglouSide (1906, Henri Borel and Carel Thieme). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「衡阳城门旧影（1906）」（1906，Henri Borel and Carel Thieme）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1906 shows another view of the Zhengyangmen gate tower and wall. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1906的照片记录了正阳门城楼的另一视角。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Blick vom Hauptgebäude nach den Westlichen Bergen 1",
-        "北京历史风光旧影（1902）"
+        "View from the Main Building toward the Western Hills (1902)",
+        "自主楼远望西山（1902）"
       ],
       "creator": "Alfons von Mumm",
       "date": "1902",
@@ -720,14 +773,14 @@
       "attribution": "Alfons von Mumm · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Blick_vom_Hauptgeb%C3%A4ude_nach_den_Westlichen_Bergen_1.jpg",
       "text": [
-        "Public-domain historical record depicting Blick vom Hauptgebäude nach den Westlichen Bergen 1 (1902, Alfons von Mumm). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1902）」（1902，Alfons von Mumm）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1902 shows the view from a palace building toward Beijing's Western Hills. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1902的照片记录了自宫殿主楼远望北京西山层叠的山影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Bronze incense burner, F-2257(nitrat)",
-        "北京寺庙街道市井旧影（1924）"
+        "Bronze Incense Burner (1924)",
+        "青铜香炉（1924）"
       ],
       "creator": "Johan Gunnar Andersson?",
       "date": "1924",
@@ -737,12 +790,15 @@
       "attribution": "Johan Gunnar Andersson? · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Bronze_incense_burner%2C_F-2257%28nitrat%29.jpg",
       "text": [
-        "Public-domain historical record depicting Bronze incense burner, F-2257(nitrat) (1924, Johan Gunnar Andersson?). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京寺庙街道市井旧影（1924）」（1924，Johan Gunnar Andersson?）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1924 shows a large bronze incense burner in a temple courtyard, darkened by age and incense. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1924的照片记录了寺院炉火熏黑的青铜香炉。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Bílý ďábel v Pekingu 24", "北京历史风光旧影（1932）"],
+      "title": [
+        "Beijing Scene from Bílý ďábel v Pekingu (24) (1932)",
+        "北京旧影（《北京的白魔》24，1932）"
+      ],
       "creator": "Enrique Stanko Vráz",
       "date": "1932",
       "image": "pd-capital-museum-047.webp",
@@ -751,12 +807,15 @@
       "attribution": "Enrique Stanko Vráz · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_24.jpg",
       "text": [
-        "Public-domain historical record depicting Bílý ďábel v Pekingu 24 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1932）」（1932，Enrique Stanko Vráz）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1932 shows a Beijing street or building photographed for the 1932 Czech book about Peking. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1932的照片记录了1932年捷克游记《北京的白魔》中的北京街景或建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Bílý ďábel v Pekingu 25", "北京历史风光旧影（1932）"],
+      "title": [
+        "Beijing Scene from Bílý ďábel v Pekingu (25) (1932)",
+        "北京旧影（《北京的白魔》25，1932）"
+      ],
       "creator": "Enrique Stanko Vráz",
       "date": "1932",
       "image": "pd-capital-museum-048.webp",
@@ -765,12 +824,15 @@
       "attribution": "Enrique Stanko Vráz · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_25.jpg",
       "text": [
-        "Public-domain historical record depicting Bílý ďábel v Pekingu 25 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1932）」（1932，Enrique Stanko Vráz）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1932 shows another 1932 view of Peking from Vráz's travel book. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1932的照片记录了弗拉兹游记中的又一幅北京影像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Bílý ďábel v Pekingu 26", "北京历史风光旧影（1932）"],
+      "title": [
+        "Beijing Scene from Bílý ďábel v Pekingu (26) (1932)",
+        "北京旧影（《北京的白魔》26，1932）"
+      ],
       "creator": "Enrique Stanko Vráz",
       "date": "1932",
       "image": "pd-capital-museum-049.webp",
@@ -779,12 +841,15 @@
       "attribution": "Enrique Stanko Vráz · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_26.jpg",
       "text": [
-        "Public-domain historical record depicting Bílý ďábel v Pekingu 26 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1932）」（1932，Enrique Stanko Vráz）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1932 shows a further 1932 scene of Peking recorded by Vráz. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1932的照片记录了《北京的白魔》中的第三幅北京旧影。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Bílý ďábel v Pekingu 54", "北京卧佛寺"],
+      "title": [
+        "Wofo Temple from Bílý ďábel v Pekingu (1932)",
+        "卧佛寺（《北京的白魔》，1932）"
+      ],
       "creator": "Enrique Stanko Vráz",
       "date": "1932",
       "image": "pd-capital-museum-050.webp",
@@ -793,12 +858,15 @@
       "attribution": "Enrique Stanko Vráz · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:B%C3%ADl%C3%BD_%C4%8F%C3%A1bel_v_Pekingu_54.jpg",
       "text": [
-        "Public-domain historical record depicting Bílý ďábel v Pekingu 54 (1932, Enrique Stanko Vráz). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京卧佛寺」（1932，Enrique Stanko Vráz）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1932 shows the Wofo (Reclining Buddha) Temple near Beijing with its hall and courtyard. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1932的照片记录了北京卧佛寺的殿宇与庭院。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Caishikou Beheaded Corpses2", "北京街景旧影（1905）"],
+      "title": [
+        "Caishikou Beheaded Corpses2",
+        "北京街景旧影（1905）"
+      ],
       "creator": "Unknown author Unknown author",
       "date": "1905",
       "image": "pd-capital-museum-051.webp",
@@ -809,27 +877,31 @@
       "text": [
         "Public-domain historical record depicting Caishikou Beheaded Corpses2 (1905, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「北京街景旧影（1905）」（1905，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Changchunyuan Sluices of the Yuanmingyuan",
-        "长春历史风光旧影"
+        "Sluices of Changchunyuan, Yuanmingyuan (early 20th century)",
+        "圆明园长春园水闸（20世纪初）"
       ],
       "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-capital-museum-052.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Changchunyuan_Sluices_of_the_Yuanmingyuan.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Changchunyuan_Sluices_of_the_Yuanmingyuan.jpg",
       "text": [
-        "Public-domain historical record depicting Changchunyuan Sluices of the Yuanmingyuan (Early 20th century, Historical Archive). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「长春历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a stone water gate and sluice among the ruins of the Old Summer Palace. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了圆明园遗址中的石砌水闸。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Child beggar", "北京街道市井旧影（1934）"],
+      "title": [
+        "Child Beggar (1934)",
+        "乞讨儿童（1934）"
+      ],
       "creator": "Ellen Catleen",
       "date": "1934",
       "image": "pd-capital-museum-053.webp",
@@ -838,14 +910,14 @@
       "attribution": "Ellen Catleen · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Child_beggar.jpg",
       "text": [
-        "Public-domain historical record depicting Child beggar (1934, Ellen Catleen). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京街道市井旧影（1934）」（1934，Ellen Catleen）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1934 shows a portrait of a child beggar photographed in Beijing in 1934. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1934的照片记录了1934年北京一位乞讨儿童的肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "China - Peking. American Legation",
-        "北京历史风光旧影（1900）"
+        "American Legation, Peking (1900)",
+        "北京美国使馆（1900）"
       ],
       "creator": "Frank and Frances Carpenter Collection",
       "date": "1900",
@@ -855,16 +927,16 @@
       "attribution": "Frank and Frances Carpenter Collection · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:China_-_Peking._American_Legation_LCCN2006691451.tif",
       "text": [
-        "Public-domain historical record depicting China - Peking. American Legation (1900, Frank and Frances Carpenter Collection). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1900）」（1900，Frank and Frances Carpenter Collection）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900 shows the buildings and compound of the American legation in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1900的照片记录了北京东交民巷美国使馆的建筑与院落。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Chinese lanterns",
-        "小的紅燈籠被掛在街道的兩邊給人一種很濃郁的東方氣味"
+        "Chinese Lanterns in the Street (1910)",
+        "街边红灯笼（1910）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-capital-museum-055.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chinese_lanterns.jpg",
@@ -872,16 +944,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chinese_lanterns.jpg",
       "text": [
-        "Public-domain historical record depicting Chinese lanterns (1910, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「小的紅燈籠被掛在街道的兩邊給人一種很濃郁的東方氣味」（1910，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows red lanterns hanging along both sides of a Chinese street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了街道两侧悬挂的一排红灯笼。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Chinese Man with Bow and Arrow. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Chinese Man with Bow and Arrow, Beijing (1874)",
+        "北京持弓箭男子（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-056.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chinese_Man_with_Bow_and_Arrow._Beijing%2C_1874_WDL1907.png",
@@ -889,16 +961,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chinese_Man_with_Bow_and_Arrow._Beijing%2C_1874_WDL1907.png",
       "text": [
-        "Public-domain historical record depicting Chinese Man with Bow and Arrow. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a man holding a bow and arrow, photographed in Beijing in 1874. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京街头手持弓箭的男子。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Chongwenmennei Dajie",
-        "马路西侧（图左侧）是德国医院八角亭子式建筑"
+        "Chongwenmennei Dajie (1949)",
+        "崇文门内大街（1949）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1949",
       "image": "pd-capital-museum-057.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Chongwenmennei_Dajie.jpg",
@@ -906,16 +978,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Chongwenmennei_Dajie.jpg",
       "text": [
-        "Public-domain historical record depicting Chongwenmennei Dajie (1949, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「马路西侧（图左侧）是德国医院八角亭子式建筑」（1949，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1949 shows Chongwenmennei Street with the octagonal German hospital building on the west side. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1949的照片记录了崇文门内大街与路西德国医院的八角亭式建筑。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Decorative Archway Gate (Pailou) in the Xiang Shan Hunting Park, Beijing, 1874",
-        "西安城门集市旧影（1874）"
+        "Decorative Archway in the Xiang Shan Hunting Park (1874)",
+        "香山猎苑牌楼（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-058.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Decorative_Archway_Gate_%28Pailou%29_in_the_Xiang_Shan_Hunting_Park%2C_Beijing%2C_1874_WDL2116.png",
@@ -923,16 +995,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Decorative_Archway_Gate_%28Pailou%29_in_the_Xiang_Shan_Hunting_Park%2C_Beijing%2C_1874_WDL2116.png",
       "text": [
-        "Public-domain historical record depicting Decorative Archway Gate (Pailou) in the Xiang Shan Hunting Park, Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安城门集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a decorative pailou in the hunting park at Xiang Shan near Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京香山猎苑内的装饰牌楼。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Deutsche und russische Ansiedlungen Peking 1905",
-        "北京历史风光旧影（1905）"
+        "German and Russian Settlements in Peking (1905)",
+        "北京德俄侨民区（1905）"
       ],
-      "creator": "uploaded by-- Immanuel Giel 15:15, 5 June 2007 (UTC)",
+      "creator": "Immanuel Giel",
       "date": "1905",
       "image": "pd-capital-museum-059.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Deutsche_und_russische_Ansiedlungen_Peking_1905.jpg",
@@ -940,13 +1012,16 @@
       "attribution": "uploaded by-- Immanuel Giel 15:15, 5 June 2007 (UTC) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Deutsche_und_russische_Ansiedlungen_Peking_1905.jpg",
       "text": [
-        "Public-domain historical record depicting Deutsche und russische Ansiedlungen Peking 1905 (1905, uploaded by-- Immanuel Giel 15:15, 5 June 2007 (UTC)). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1905）」（1905，uploaded by-- Immanuel Giel 15:15, 5 June 2007 (UTC)）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1905 shows the German and Russian residential settlements in Peking in 1905. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1905的照片记录了1905年北京的德国与俄国侨民聚居街区。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Dongdan Pailou", "北京历史风光旧影（1906）"],
-      "creator": "山本讃七郎(1855-1943)",
+      "title": [
+        "Dongdan Pailou (1906)",
+        "东单牌楼（1906）"
+      ],
+      "creator": "山本讃七郎",
       "date": "1906",
       "image": "pd-capital-museum-060.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Dongdan_Pailou.jpg",
@@ -954,16 +1029,16 @@
       "attribution": "山本讃七郎(1855-1943) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dongdan_Pailou.jpg",
       "text": [
-        "Public-domain historical record depicting Dongdan Pailou (1906, 山本讃七郎(1855-1943)). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1906）」（1906，山本讃七郎(1855-1943)）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1906 shows the Dongdan decorative archway spanning a Beijing street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1906的照片记录了跨越北京街道的东单牌楼。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Dubbo Glazed-Tile Pagoda on Wanshou Shan, Summer Palace, Beijing, 1874",
-        "西安古塔集市旧影（1874）"
+        "Glazed-Tile Pagoda on Wanshou Shan (1874)",
+        "万寿山琉璃塔（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-061.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Dubbo_Glazed-Tile_Pagoda_on_Wanshou_Shan%2C_Summer_Palace%2C_Beijing%2C_1874_WDL2113.png",
@@ -971,16 +1046,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Dubbo_Glazed-Tile_Pagoda_on_Wanshou_Shan%2C_Summer_Palace%2C_Beijing%2C_1874_WDL2113.png",
       "text": [
-        "Public-domain historical record depicting Dubbo Glazed-Tile Pagoda on Wanshou Shan, Summer Palace, Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安古塔集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a glazed-tile pagoda rising on Wanshou Hill in the Summer Palace. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了颐和园万寿山上的琉璃宝塔。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Elegant Brick Pagoda on Yuquan Shan, Beijing, 1874",
-        "西安古塔集市旧影（1874）"
+        "Elegant Brick Pagoda on Yuquan Shan (1874)",
+        "玉泉山砖塔（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-062.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Elegant_Brick_Pagoda_on_Yuquan_Shan%2C_Beijing%2C_1874_WDL2114.png",
@@ -988,16 +1063,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Elegant_Brick_Pagoda_on_Yuquan_Shan%2C_Beijing%2C_1874_WDL2114.png",
       "text": [
-        "Public-domain historical record depicting Elegant Brick Pagoda on Yuquan Shan, Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安古塔集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a slender brick pagoda on Yuquan Hill near Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京玉泉山上的清秀砖塔。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Entrance of Richly Carved and Gilded Façade of a Shop in Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Carved Shop Façade in Beijing (1874)",
+        "北京雕花店铺门面（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-063.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Entrance_of_Richly_Carved_and_Gilded_Fa%C3%A7ade_of_a_Shop_in_Beijing%2C_1874_WDL2117.png",
@@ -1005,12 +1080,15 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Entrance_of_Richly_Carved_and_Gilded_Fa%C3%A7ade_of_a_Shop_in_Beijing%2C_1874_WDL2117.png",
       "text": [
-        "Public-domain historical record depicting Entrance of Richly Carved and Gilded Façade of a Shop in Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a richly carved and gilded shop frontage in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京店铺门口繁复的木雕与贴金装饰。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Examination hall, Peking", "北京历史风光旧影（1899）"],
+      "title": [
+        "Examination Hall, Peking (1899)",
+        "北京贡院（1899）"
+      ],
       "creator": "Not identified",
       "date": "1899",
       "image": "pd-capital-museum-064.webp",
@@ -1019,16 +1097,16 @@
       "attribution": "Not identified · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Examination_hall%2C_Peking.jpg",
       "text": [
-        "Public-domain historical record depicting Examination hall, Peking (1899, Not identified). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1899）」（1899，Not identified）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1899 shows the examination hall where imperial candidates were tested in Peking. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1899的照片记录了北京贡院考场建筑与号舍。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Exterior View of the Temple of Heaven (Tian Tan), Showing Marble Stone Stairs Leading to the Hall of...",
-        "西安寺庙集市旧影（1874）"
+        "Exterior of the Temple of Heaven (1874)",
+        "天坛外景（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-065.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Exterior_View_of_the_Temple_of_Heaven_%28Tian_Tan%29%2C_Showing_Marble_Stone_Stairs_Leading_to_the_Hall_of_Prayer_for_Good_Harvests._Beijing%2C_1874_WDL2122.png",
@@ -1036,16 +1114,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Exterior_View_of_the_Temple_of_Heaven_%28Tian_Tan%29%2C_Showing_Marble_Stone_Stairs_Leading_to_the_Hall_of_Prayer_for_Good_Harvests._Beijing%2C_1874_WDL2122.png",
       "text": [
-        "Public-domain historical record depicting Exterior View of the Temple of Heaven (Tian Tan), Showing Marble Stone Stairs Leading to the Hall of... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安寺庙集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows the Temple of Heaven with marble stairs leading up to the main hall. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了天坛大殿与通向殿前的汉白玉台阶。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Incense Burner in Northern Temple of Laoyemiao. Beijing, 1874",
-        "西安寺庙集市旧影（1874）"
+        "Incense Burner in the Northern Temple of Laoyemiao (1874)",
+        "老岳庙北殿香炉（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-066.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Incense_Burner_in_Northern_Temple_of_Laoyemiao._Beijing%2C_1874_WDL2111.png",
@@ -1053,16 +1131,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Incense_Burner_in_Northern_Temple_of_Laoyemiao._Beijing%2C_1874_WDL2111.png",
       "text": [
-        "Public-domain historical record depicting Incense Burner in Northern Temple of Laoyemiao. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安寺庙集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a large incense burner standing before the northern hall of Laoyemiao. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了老岳庙北殿前的大型香炉。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Incense Burners in Huang Si (Yellow Temple). Beijing, 1874",
-        "西安寺庙集市旧影（1874）"
+        "Incense Burners in Huang Si, the Yellow Temple (1874)",
+        "黄寺香炉（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-067.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Incense_Burners_in_Huang_Si_%28Yellow_Temple%29._Beijing%2C_1874_WDL2112.png",
@@ -1070,13 +1148,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Incense_Burners_in_Huang_Si_%28Yellow_Temple%29._Beijing%2C_1874_WDL2112.png",
       "text": [
-        "Public-domain historical record depicting Incense Burners in Huang Si (Yellow Temple). Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安寺庙集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows incense burners in the courtyard of the Yellow Temple in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京黄寺院落中的香炉。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Jztl-4", "北京铁路火车站旧影（1909）"],
-      "creator": "谭景棠 (Tan Jingtang, 1876－1915)",
+      "title": [
+        "Beijing Railway Station (1909)",
+        "北京火车站（1909）"
+      ],
+      "creator": "谭景棠",
       "date": "1909",
       "image": "pd-capital-museum-068.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Jztl-4.jpg",
@@ -1084,16 +1165,16 @@
       "attribution": "谭景棠 (Tan Jingtang, 1876－1915) · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Jztl-4.jpg",
       "text": [
-        "Public-domain historical record depicting Jztl-4 (1909, 谭景棠 (Tan Jingtang, 1876－1915)). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京铁路火车站旧影（1909）」（1909，谭景棠 (Tan Jingtang, 1876－1915)）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1909 shows the Beijing railway station and its platforms photographed in 1909. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1909的照片记录了1909年的北京火车站站台与站舍。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "New year prepare in beijing 2",
-        "北京最負盛名的量大市場隆福寺市場在這個大街的胡同裡"
+        "New Year Preparations at Longfusi Market (1910)",
+        "隆福寺市场年前景象（1910）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1910",
       "image": "pd-capital-museum-069.webp",
       "source": "https://commons.wikimedia.org/wiki/File:New_year_prepare_in_beijing_2.jpg",
@@ -1101,14 +1182,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:New_year_prepare_in_beijing_2.jpg",
       "text": [
-        "Public-domain historical record depicting New year prepare in beijing 2 (1910, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京最負盛名的量大市場隆福寺市場在這個大街的胡同裡」（1910，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1910 shows the Longfusi market busy with New Year preparations and street stalls. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1910的照片记录了隆福寺市场置办年货的摊棚与人流。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "On the grand canal between Tong-chow and Peking",
-        "北京港口运河旧影（1895）"
+        "Grand Canal between Tongzhou and Peking (1895)",
+        "通州至北京段大运河（1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -1118,16 +1199,16 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:On_the_grand_canal_between_Tong-chow_and_Peking_LCCN2004707951.jpg",
       "text": [
-        "Public-domain historical record depicting On the grand canal between Tong-chow and Peking (1895, William Henry Jackson). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京港口运河旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows boats on the Grand Canal between Tongzhou and Beijing, with flat banks and distant towns. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了通州至北京大运河上的舟船与平坦河岸。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "One of the Wives of Notable Man Mr. Yan Seated in Their Private Home Garden. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Wife of Mr. Yan in Her Garden, Beijing (I) (1874)",
+        "严姓显贵夫人在私宅花园（一）（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-071.webp",
       "source": "https://commons.wikimedia.org/wiki/File:One_of_the_Wives_of_Notable_Man_Mr._Yan_Seated_in_Their_Private_Home_Garden._Beijing%2C_1874_WDL1936.png",
@@ -1135,16 +1216,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:One_of_the_Wives_of_Notable_Man_Mr._Yan_Seated_in_Their_Private_Home_Garden._Beijing%2C_1874_WDL1936.png",
       "text": [
-        "Public-domain historical record depicting One of the Wives of Notable Man Mr. Yan Seated in Their Private Home Garden. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a woman seated in the private garden of a notable family in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京显贵私宅花园中端坐的女子。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "One of the Wives of Notable Man Mr. Yan Seated in Their Private Home Garden. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Wife of Mr. Yan in Her Garden, Beijing (II) (1874)",
+        "严姓显贵夫人在私宅花园（二）（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-072.webp",
       "source": "https://commons.wikimedia.org/wiki/File:One_of_the_Wives_of_Notable_Man_Mr._Yan_Seated_in_Their_Private_Home_Garden._Beijing%2C_1874_WDL1937.png",
@@ -1152,16 +1233,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:One_of_the_Wives_of_Notable_Man_Mr._Yan_Seated_in_Their_Private_Home_Garden._Beijing%2C_1874_WDL1937.png",
       "text": [
-        "Public-domain historical record depicting One of the Wives of Notable Man Mr. Yan Seated in Their Private Home Garden. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows another view of a notable man's wife in the family garden in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京显贵家眷在花园中的另一影像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Opening of Zhengyangmen Railway Station in 1901",
-        "衡阳铁路火车站旧影（1901）"
+        "Opening of Zhengyangmen Railway Station (1901)",
+        "正阳门火车站启用（1901）"
       ],
-      "creator": "Unknown author Unknown author",
+      "creator": "Unknown author / 佚名",
       "date": "1901",
       "image": "pd-capital-museum-073.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Opening_of_Zhengyangmen_Railway_Station_in_1901.jpg",
@@ -1169,13 +1250,16 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Opening_of_Zhengyangmen_Railway_Station_in_1901.jpg",
       "text": [
-        "Public-domain historical record depicting Opening of Zhengyangmen Railway Station in 1901 (1901, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「衡阳铁路火车站旧影（1901）」（1901，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1901 shows the opening of Zhengyangmen railway station with people gathered on the platform. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1901的照片记录了正阳门火车站启用时的站台人群。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Orthodoxy Church in Beijing", "北京教堂旧影（1901）"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Orthodox Church in Beijing (1901)",
+        "北京东正教堂（1901）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1901",
       "image": "pd-capital-museum-074.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Orthodoxy_Church_in_Beijing.jpg",
@@ -1183,14 +1267,14 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Orthodoxy_Church_in_Beijing.jpg",
       "text": [
-        "Public-domain historical record depicting Orthodoxy Church in Beijing (1901, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京教堂旧影（1901）」（1901，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1901 shows an Orthodox church building in Beijing with domes and a cross. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1901的照片记录了北京东正教堂的穹顶与十字架。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Peking - gateway in wall leading toward palace",
-        "北京城门城墙旧影（1895）"
+        "Gateway toward the Palace, Peking (1895)",
+        "北京城门通往宫殿的门道（1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -1200,14 +1284,14 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking_-_gateway_in_wall_leading_toward_palace_LCCN2004707955.jpg",
       "text": [
-        "Public-domain historical record depicting Peking - gateway in wall leading toward palace (1895, William Henry Jackson). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京城门城墙旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows a wall gateway directing the view toward the palace roofs in Peking. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了北京城墙门洞中望见的宫殿屋顶。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Peking - inside view of gateway leading toward the Emperor's Palace",
-        "北京城门港口旧影（1895）"
+        "Inside View of the Gateway toward the Emperor's Palace (1895)",
+        "宫门内望（1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -1217,14 +1301,14 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking_-_inside_view_of_gateway_leading_toward_the_Emperor%27s_Palace_LCCN2004707954.jpg",
       "text": [
-        "Public-domain historical record depicting Peking - inside view of gateway leading toward the Emperor's Palace (1895, William Henry Jackson). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京城门港口旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows an interior view through a palace gateway in the Forbidden City. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了故宫宫门内向内望去的景象。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Peking - Pangborn seated on horsedrawn cart",
-        "北京港口旧影（1895）"
+        "Pangborn Seated on a Horse-Drawn Cart, Peking (1895)",
+        "庞伯恩坐马车（北京，1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -1234,14 +1318,14 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking_-_Pangborn_seated_on_horsedrawn_cart_LCCN2004707956.jpg",
       "text": [
-        "Public-domain historical record depicting Peking - Pangborn seated on horsedrawn cart (1895, William Henry Jackson). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京港口旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows Pangborn seated on a horse-drawn cart on a Beijing street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了庞伯恩坐在北京街头马车上。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Peking - view along wall and Emperor's Palace",
-        "北京城墙港口旧影（1895）"
+        "View along the Wall and Emperor's Palace, Peking (I) (1895)",
+        "北京城墙与皇宫远景（一）（1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -1251,14 +1335,14 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking_-_view_along_wall_and_Emperor%27s_Palace_LCCN2004707500.jpg",
       "text": [
-        "Public-domain historical record depicting Peking - view along wall and Emperor's Palace (1895, William Henry Jackson). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京城墙港口旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows a view along the high city wall toward the roofs of the imperial palace. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了沿着北京城墙望向皇宫屋顶。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Peking - view along wall and Emperor's Palace",
-        "北京城墙港口旧影（1895）"
+        "View along the Wall and Emperor's Palace, Peking (II) (1895)",
+        "北京城墙与皇宫远景（二）（1895）"
       ],
       "creator": "William Henry Jackson",
       "date": "1895",
@@ -1268,16 +1352,16 @@
       "attribution": "William Henry Jackson · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Peking_-_view_along_wall_and_Emperor%27s_Palace_LCCN2004707953.jpg",
       "text": [
-        "Public-domain historical record depicting Peking - view along wall and Emperor's Palace (1895, William Henry Jackson). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京城墙港口旧影（1895）」（1895，William Henry Jackson）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1895 shows a second view of the palace and city wall seen from above. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1895的照片记录了从高处望去的北京城墙与宫殿。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Portable Kitchen and Diners. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Portable Kitchen and Diners, Beijing (1874)",
+        "流动食摊与食客（北京，1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-080.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Portable_Kitchen_and_Diners._Beijing%2C_1874_WDL2047.png",
@@ -1285,8 +1369,8 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Portable_Kitchen_and_Diners._Beijing%2C_1874_WDL2047.png",
       "text": [
-        "Public-domain historical record depicting Portable Kitchen and Diners. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a portable kitchen with diners gathered around it on a Beijing street. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了北京街头的流动灶台与围坐食客。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
@@ -1304,14 +1388,15 @@
       "text": [
         "Public-domain historical record depicting Procession of the Imperial Court to the Palace (1902, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
         "公有领域历史文献影像，呈现「北京宫殿旧影（1902）」（1902，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
-      ]
+      ],
+      "review": "pending"
     },
     {
       "title": [
-        "Qianmen Street in Beijing, Spanned by an Ornamental Gateway (Wu Pailou). Bridge of Beggars is in the...",
-        "西安桥梁城门旧影（1874）"
+        "Qianmen Street and the Wu Pailou (1874)",
+        "前门大街与五牌楼（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-082.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Qianmen_Street_in_Beijing%2C_Spanned_by_an_Ornamental_Gateway_%28Wu_Pailou%29._Bridge_of_Beggars_is_in_the_Foreground._China%2C_1874_WDL2110.png",
@@ -1319,16 +1404,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Qianmen_Street_in_Beijing%2C_Spanned_by_an_Ornamental_Gateway_%28Wu_Pailou%29._Bridge_of_Beggars_is_in_the_Foreground._China%2C_1874_WDL2110.png",
       "text": [
-        "Public-domain historical record depicting Qianmen Street in Beijing, Spanned by an Ornamental Gateway (Wu Pailou). Bridge of Beggars is in the... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安桥梁城门旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows Qianmen Street with a five-bay ornamental archway and the Bridge of Beggars. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了前门大街五牌楼与乞丐桥一带街景。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Russian Diplomatic Mission in Dongjiaominxiang, a Typical Chinese House with a Garden and Statuary, in the...",
-        "西安集市港口旧影（1874）"
+        "Russian Diplomatic Mission in Dongjiaominxiang (1874)",
+        "东交民巷俄国使团（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-083.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Russian_Diplomatic_Mission_in_Dongjiaominxiang%2C_a_Typical_Chinese_House_with_a_Garden_and_Statuary%2C_in_the_Legation_Quarter_of_Beijing%2C_1874_WDL2115.png",
@@ -1336,33 +1421,33 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Russian_Diplomatic_Mission_in_Dongjiaominxiang%2C_a_Typical_Chinese_House_with_a_Garden_and_Statuary%2C_in_the_Legation_Quarter_of_Beijing%2C_1874_WDL2115.png",
       "text": [
-        "Public-domain historical record depicting Russian Diplomatic Mission in Dongjiaominxiang, a Typical Chinese House with a Garden and Statuary, in the... (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows the Russian mission in Dongjiaominxiang in a Chinese-style house with garden statuary. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了东交民巷俄国使团的中式宅院、花园与石像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "See im Kaiserpalast Peking ca 1900",
-        "北京历史风光旧影（1900）"
+        "Imperial Palace, Peking (c. 1900)",
+        "北京皇宫（约1900）"
       ],
-      "creator": "uploaded by Immanuel Giel",
-      "date": "1900",
+      "creator": "Immanuel Giel",
+      "date": "c. 1900",
       "image": "pd-capital-museum-084.webp",
       "source": "https://commons.wikimedia.org/wiki/File:See_im_Kaiserpalast_Peking_ca_1900.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "uploaded by Immanuel Giel · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:See_im_Kaiserpalast_Peking_ca_1900.jpg",
       "text": [
-        "Public-domain historical record depicting See im Kaiserpalast Peking ca 1900 (1900, uploaded by Immanuel Giel). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影（1900）」（1900，uploaded by Immanuel Giel）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from c. 1900 shows a view of halls and courtyards inside the imperial palace in Peking. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于c. 1900的照片记录了皇宫内院殿宇与开阔庭院。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Seven-Story Stupa-Style Pagoda on Yuquan Shan, Beijing, 1874",
-        "西安古塔集市旧影（1874）"
+        "Seven-Story Stupa-Style Pagoda on Yuquan Shan (1874)",
+        "玉泉山七层塔式宝塔（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-085.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Seven-Story_Stupa-Style_Pagoda_on_Yuquan_Shan%2C_Beijing%2C_1874_WDL2118.png",
@@ -1370,47 +1455,50 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Seven-Story_Stupa-Style_Pagoda_on_Yuquan_Shan%2C_Beijing%2C_1874_WDL2118.png",
       "text": [
-        "Public-domain historical record depicting Seven-Story Stupa-Style Pagoda on Yuquan Shan, Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安古塔集市旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a seven-storey stupa-style pagoda standing on Yuquan Hill. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了玉泉山七层密檐式佛塔。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Shewi City ruins of the Yuanmingyuan", "北京历史风光旧影"],
+      "title": [
+        "Ruins of the Yuanmingyuan (early 20th century)",
+        "圆明园遗址残景（20世纪初）"
+      ],
       "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-capital-museum-086.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Shewi_City_ruins_of_the_Yuanmingyuan.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Shewi_City_ruins_of_the_Yuanmingyuan.jpg",
       "text": [
-        "Public-domain historical record depicting Shewi City ruins of the Yuanmingyuan (Early 20th century, Historical Archive). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows broken walls and scattered stone work among the ruins of the Old Summer Palace. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了圆明园荒废基址与散落石构件。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Side door of the guanshuifa in Yuanmingyuan",
-        "北京历史风光旧影"
+        "Side Door of Guanshuifa, Yuanmingyuan (early 20th century)",
+        "圆明园观水法侧门（20世纪初）"
       ],
       "creator": "Historical Archive",
-      "date": "Early 20th century",
+      "date": "early 20th century",
       "image": "pd-capital-museum-087.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Side_door_of_the_guanshuifa_in_Yuanmingyuan.jpg",
       "license": "PUBLIC-DOMAIN",
       "attribution": "Historical Archive · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Side_door_of_the_guanshuifa_in_Yuanmingyuan.jpg",
       "text": [
-        "Public-domain historical record depicting Side door of the guanshuifa in Yuanmingyuan (Early 20th century, Historical Archive). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京历史风光旧影」（Early 20th century，Historical Archive）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from early 20th century shows a side gate of the Guanshuifa waterworks in the Yuanmingyuan. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于early 20th century的照片记录了圆明园观水法遗址的侧门石构。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Son of an Alashan Prince, a Mongol Turned Chinese. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Son of the Alashan Prince (I) (1874)",
+        "阿拉善亲王之子（一）（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-088.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Son_of_an_Alashan_Prince%2C_a_Mongol_Turned_Chinese._Beijing%2C_1874_WDL1940.png",
@@ -1418,16 +1506,16 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Son_of_an_Alashan_Prince%2C_a_Mongol_Turned_Chinese._Beijing%2C_1874_WDL1940.png",
       "text": [
-        "Public-domain historical record depicting Son of an Alashan Prince, a Mongol Turned Chinese. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows a portrait of the son of an Alashan prince photographed in Beijing. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了阿拉善亲王之子在北京的肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Son of an Alashan Prince, a Telling Example of a Mongol Turned Chinese. Beijing, 1874",
-        "西安集市港口旧影（1874）"
+        "Son of the Alashan Prince (II) (1874)",
+        "阿拉善亲王之子（二）（1874）"
       ],
-      "creator": "Adolf Nikolay Boyarsky",
+      "creator": "Adolf Nikolay Boyarskii",
       "date": "1874",
       "image": "pd-capital-museum-089.webp",
       "source": "https://commons.wikimedia.org/wiki/File:Son_of_an_Alashan_Prince%2C_a_Telling_Example_of_a_Mongol_Turned_Chinese._Beijing%2C_1874_WDL2050.png",
@@ -1435,12 +1523,15 @@
       "attribution": "Adolf Nikolay Boyarsky · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Son_of_an_Alashan_Prince%2C_a_Telling_Example_of_a_Mongol_Turned_Chinese._Beijing%2C_1874_WDL2050.png",
       "text": [
-        "Public-domain historical record depicting Son of an Alashan Prince, a Telling Example of a Mongol Turned Chinese. Beijing, 1874 (1874, Adolf Nikolay Boyarsky). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「西安集市港口旧影（1874）」（1874，Adolf Nikolay Boyarsky）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1874 shows another portrait of the identically described young man from Alashan. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1874的照片记录了另一位阿拉善亲王之子的肖像。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["Street view, Beijing, building, 007420 (nitrat6x6)", "義昇祥"],
+      "title": [
+        "Beijing Street and Yishengxiang Shop (1918)",
+        "北京街道与义升祥（1918）"
+      ],
       "creator": "Osvald Sirén",
       "date": "1918",
       "image": "pd-capital-museum-090.webp",
@@ -1449,14 +1540,14 @@
       "attribution": "Osvald Sirén · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Street_view%2C_Beijing%2C_building%2C_007420_%28nitrat6x6%29.jpg",
       "text": [
-        "Public-domain historical record depicting Street view, Beijing, building, 007420 (nitrat6x6) (1918, Osvald Sirén). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「義昇祥」（1918，Osvald Sirén）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1918 shows a Beijing street with the Yishengxiang shopfront and people passing by. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1918的照片记录了北京街道上的义升祥店铺与行人。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
       "title": [
-        "Street view, Beijing, two men 007418(nitrat6x6)",
-        "岔子胡同西口"
+        "Two Men on a Beijing Street (1918)",
+        "北京街头两人（1918）"
       ],
       "creator": "Osvald Sirén",
       "date": "1918",
@@ -1466,13 +1557,16 @@
       "attribution": "Osvald Sirén · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:Street_view%2C_Beijing%2C_two_men_007418%28nitrat6x6%29.jpg",
       "text": [
-        "Public-domain historical record depicting Street view, Beijing, two men 007418(nitrat6x6) (1918, Osvald Sirén). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「岔子胡同西口」（1918，Osvald Sirén）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1918 shows two men standing or walking on a Beijing street photographed by Osvald Sirén. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1918的照片记录了喜仁龙镜头下北京街头的两名男子。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     },
     {
-      "title": ["12. PEKIN - La Bouteille de Pipermint", "北京北海旧照"],
-      "creator": "Unknown author Unknown author",
+      "title": [
+        "Beihai, Peking (1900)",
+        "北京北海旧影（1900）"
+      ],
+      "creator": "Unknown author / 佚名",
       "date": "1900",
       "image": "pd-capital-museum-092.webp",
       "source": "https://commons.wikimedia.org/wiki/File:12._PEKIN_-_La_Bouteille_de_Pipermint.jpg",
@@ -1480,8 +1574,8 @@
       "attribution": "Unknown author Unknown author · Public domain / 公有领域 · via Wikimedia Commons",
       "rights": "https://commons.wikimedia.org/wiki/File:12._PEKIN_-_La_Bouteille_de_Pipermint.jpg",
       "text": [
-        "Public-domain historical record depicting 12. PEKIN - La Bouteille de Pipermint (1900, Unknown author Unknown author). Selected independently as visual heritage context for 北京 rather than official museum holdings—examine the period architecture, street texture, and framing.",
-        "公有领域历史文献影像，呈现「北京北海旧照」（1900，Unknown author Unknown author）。本展厅为独立策展的北京历史专题（非馆方官方藏品），请细致观察画面中的时代建筑、街巷风貌与取景细节。"
+        "This photograph from 1900 shows a view of Beihai Park with water, white stupa and temple roofs. Look closely at the architecture, people and daily life recorded in the frame.",
+        "这张拍摄于1900的照片记录了北京北海公园水面、白塔与庙宇屋顶。仔细观察画面中的建筑、人物与日常生活细节。"
       ]
     }
   ],
